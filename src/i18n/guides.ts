@@ -56,6 +56,7 @@ export const GUIDE_SLUGS = [
   'renovating-while-living',
   'kitchen-renovation',
   'new-build-renovation',
+  'one-or-two-storey-house',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -339,6 +340,14 @@ const ka: Guide[] = [
           'ვნახულობთ ნაკვეთს, ვეცნობით პროექტს ან ერთად ვადგენთ მოთხოვნებს, შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა გაწერილი. ასე ხედავთ, რაში იხდით და სად შეიძლება დაზოგვა ხარისხის დაკარგვის გარეშე.',
         ],
       },
+      {
+        h2: '8. სახლის მშენებლობის ხარჯთაღრიცხვის სტრუქტურა',
+        paragraphs: [
+          'კარგად შედგენილ ხარჯთაღრიცხვაში სახლის მშენებლობა ეტაპებად არის დაყოფილი: მოსამზადებელი და მიწის სამუშაოები, საძირკველი, შავი კარკასი და სახურავი, ფანჯრები და საინჟინრო ქსელები, ფასადი, შიდა მოპირკეთება და ეზოს სამუშაოები.',
+          'თითოეულ ეტაპში ცალკეა სამუშაო და მასალა, მოცულობით და ერთეულით. ეს გეხმარებათ სხვადასხვა სამშენებლო კომპანიის შეთავაზებები ერთმანეთს შეადაროთ და ნახოთ, სად განსხვავდება ფასი და რატომ.',
+          'ხარჯთაღრიცხვაში ასევე ცალკე უნდა ჩანდეს, რა არ შედის ფასში: მაგალითად, პროექტი, ნებართვა, კომუნიკაციების მიერთება ან ავეჯი.',
+        ],
+      },
     ],
     faq: [
       {
@@ -361,9 +370,13 @@ const ka: Guide[] = [
         q: 'ფასში შედის პროექტი და ნებართვა?',
         a: 'ეს შეთანხმებაზეა დამოკიდებული. ხარჯთაღრიცხვაში ცალკე ეწერება, რას ვაკეთებთ ჩვენ და რას აგვარებს დამკვეთი.',
       },
+      {
+        q: 'როგორ შევადარო სხვადასხვა სამშენებლო კომპანიის ხარჯთაღრიცხვა?',
+        a: 'შეადარეთ ეტაპ-ეტაპ და სტრიქონ-სტრიქონ: მოცულობები, მასალის მარკა ან კლასი და ის, რა რჩება ფასის გარეთ. საერთო ჯამის შედარება ხშირად შეცდომაში შეგიყვანთ.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-11-24',
+    updated: '2026-11-28',
     related: ['winter-construction', 'reading-an-estimate', 'house-construction-stages'],
   },
   {
@@ -580,7 +593,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'energy-efficient-house', 'house-construction-cost'],
+    related: ['one-or-two-storey-house', 'house-construction-stages', 'energy-efficient-house'],
   },
   {
     slug: GUIDE_SLUGS[6],
@@ -793,7 +806,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-11-24',
-    related: ['choosing-a-plot', 'house-construction-mtskheta', 'building-permit-tbilisi'],
+    related: ['one-or-two-storey-house', 'choosing-a-plot', 'building-permit-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[9],
@@ -2572,6 +2585,86 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['black-white-green-frame', 'apartment-renovation', 'kitchen-renovation'],
   },
+  {
+    slug: GUIDE_SLUGS[32],
+    metaTitle: 'ერთსართულიანი თუ ორსართულიანი სახლის მშენებლობა | BAU BILD',
+    metaDescription:
+      'ერთსართულიანი თუ ორსართულიანი სახლის მშენებლობა: ნაკვეთის ზომა, საძირკველი და სახურავი, კიბე, გათბობა, მოხერხებულობა და ხარჯთაღრიცხვა. რას ავირჩიოთ.',
+    h1: 'ერთსართულიანი თუ ორსართულიანი სახლი: რომელი ავაშენოთ',
+    lead: 'სახლის მშენებლობის დაგეგმვისას ერთ-ერთი პირველი გადაწყვეტილებაა სართულების რაოდენობა. ერთი და იგივე საცხოვრებელი ფართი შეიძლება ერთ ან ორ სართულზე განლაგდეს, და ამ არჩევანზეა დამოკიდებული ნაკვეთის გამოყენება, კონსტრუქცია, ხარჯთაღრიცხვა და ყოველდღიური ცხოვრება. აქ ორივე ვარიანტს შევადარებთ.',
+    published: '2026-11-28',
+    sections: [
+      {
+        h2: '1. ნაკვეთის ზომა და განაშენიანება',
+        paragraphs: [
+          'ერთსართულიანი სახლი იმავე ფართისთვის უფრო მეტ მიწას იკავებს, ამიტომ მცირე ნაკვეთზე ეზოსთვის ნაკლები ადგილი რჩება. ორსართულიანი სახლი ნაკვეთს უფრო ეკონომიურად იყენებს და ეზოს, ავტოსადგომს და ბაღს მეტ ადგილს უტოვებს.',
+          'ნაკვეთის ფუნქციური ზონა და განაშენიანების კოეფიციენტები განსაზღვრავს, რა ფართის და სიმაღლის სახლი შეიძლება აშენდეს. ეს სართულების არჩევამდე უნდა გაირკვეს.',
+        ],
+      },
+      {
+        h2: '2. საძირკველი და სახურავი',
+        paragraphs: [
+          'ერთსართულიან სახლს დიდი საძირკველი და დიდი სახურავი აქვს იმავე საცხოვრებელ ფართზე. ორსართულიანს საძირკველი და სახურავი უფრო მცირე აქვს, მაგრამ კედლები და კონსტრუქცია მეტ დატვირთვას იღებს და სართულშუა გადახურვა ემატება.',
+          'ამიტომ ხარჯთაღრიცხვაში ეს ორი ვარიანტი სხვადასხვა სტრიქონით გამოირჩევა: ერთში მეტია საძირკველი და სახურავი, მეორეში გადახურვა, კიბე და კონსტრუქციის გამაგრება. რომელი გამოვა ხელსაყრელი, კონკრეტულ პროექტზე და გრუნტზეა დამოკიდებული.',
+        ],
+      },
+      {
+        h2: '3. სეისმურობა და კონსტრუქცია',
+        paragraphs: [
+          'საქართველო სეისმურად აქტიური რეგიონია, ამიტომ ნებისმიერი სახლის კონსტრუქცია კონსტრუქტორმა უნდა გაიანგარიშოს. ერთსართულიანი სახლი კონსტრუქციულად მარტივია, ორსართულიანს კი სწორად დაპროექტებული სარტყლები, სვეტები და გადახურვა სჭირდება.',
+          'კონსტრუქციის ტიპი (ბლოკი, მონოლითური კარკასი, კარკასული სახლი) სართულების რაოდენობასთან ერთად უნდა შეირჩეს.',
+        ],
+      },
+      {
+        h2: '4. მოხერხებულობა და კიბე',
+        paragraphs: [
+          'ერთსართულიანი სახლი მოსახერხებელია ხანდაზმული ადამიანებისთვის, მცირეწლოვანი ბავშვებისთვის და ყველასთვის, ვისაც კიბე უჭირს. ყველა ოთახი ერთ დონეზეა და ეზოში გასვლა ყველგან ადვილია.',
+          'ორსართულიან სახლში ჩვეულებრივ დღის ზონა (მისაღები, სამზარეულო) პირველ სართულზეა, საძინებლები კი მეორეზე. ეს კარგად ყოფს ხმაურიან და მშვიდ ზონებს, მაგრამ კიბე ფართს იკავებს და კარგად უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '5. გათბობა და ენერგოეფექტურობა',
+        paragraphs: [
+          'ორსართულიან სახლს იმავე ფართზე ნაკლები სახურავი და იატაკი აქვს გარე გარემოსთან კონტაქტში, რაც სითბოს დანაკარგს ამცირებს. ერთსართულიანში სახურავის და იატაკის დათბუნებას განსაკუთრებული ყურადღება სჭირდება.',
+          'ორივე შემთხვევაში მთავარია კედლების, სახურავის და ფანჯრების სწორი დათბუნება და გათბობის სისტემის დაგეგმვა პროექტის ეტაპზე.',
+        ],
+      },
+      {
+        h2: '6. მომავალი გაფართოება',
+        paragraphs: [
+          'თუ მომავალში ფართის გაზრდას გეგმავთ, ეს პროექტში წინასწარ უნდა ჩაიდოს. ერთსართულიან სახლზე მეორე სართულის დაშენება მხოლოდ მაშინ არის შესაძლებელი, თუ საძირკველი და კედლები ამ დატვირთვაზეა გათვლილი, და ამას ნებართვაც სჭირდება.',
+          'ზოგჯერ კარგი გამოსავალია მანსარდა: სახურავის ქვეშ სივრცე, რომელიც თავიდან შეიძლება ცარიელი დარჩეს და მოგვიანებით მოეწყოს.',
+        ],
+      },
+      {
+        h2: '7. როგორ მივიღოთ გადაწყვეტილება',
+        paragraphs: [
+          'ჩამოწერეთ, რამდენი ოთახი გჭირდებათ, ვინ იცხოვრებს სახლში და რა ზომის ეზო გინდათ. შემდეგ არქიტექტორთან ერთად ნახეთ, როგორ ეტევა ორივე ვარიანტი თქვენს ნაკვეთზე, და მოითხოვეთ ხარჯთაღრიცხვა ორივესთვის.',
+          'ასე გადაწყვეტილება რეალურ მონაცემებს დაეფუძნება და არა ზოგად წარმოდგენას იმაზე, რომელი სახლია „იაფი“.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი სახლის მშენებლობაა უფრო იაფი, ერთსართულიანის თუ ორსართულიანის?',
+        a: 'ერთი პასუხი არ არსებობს. ერთსართულიანს დიდი საძირკველი და სახურავი აქვს, ორსართულიანს კი გადახურვა, კიბე და უფრო რთული კონსტრუქცია. ზუსტად ამას ორივე ვარიანტის ხარჯთაღრიცხვა აჩვენებს.',
+      },
+      {
+        q: 'პატარა ნაკვეთზე რომელი სახლი ჯობს?',
+        a: 'მცირე ნაკვეთზე ორსართულიანი სახლი ჩვეულებრივ უკეთესია, რადგან ნაკლებ მიწას იკავებს და ეზოსთვის მეტი ადგილი რჩება.',
+      },
+      {
+        q: 'შეიძლება ერთსართულიან სახლს მოგვიანებით მეორე სართული დავაშენო?',
+        a: 'მხოლოდ მაშინ, თუ საძირკველი და კედლები ამ დატვირთვაზეა გათვლილი და ნებართვა მიიღება. ეს პროექტში თავიდანვე უნდა ჩაიდოს.',
+      },
+      {
+        q: 'აშენებთ ერთსართულიან და ორსართულიან სახლებს?',
+        a: 'დიახ. BAU BILD სახლის მშენებლობას აკეთებს თბილისში და მთელ საქართველოში, პროექტიდან გასაღების ჩაბარებამდე. დაგვიკავშირდით, ვნახავთ ნაკვეთს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-design', 'house-construction-cost', 'frame-vs-block-house'],
+  },
 ];
 
 const en: Guide[] = [
@@ -3056,7 +3149,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'energy-efficient-house', 'house-construction-cost'],
+    related: ['one-or-two-storey-house', 'house-construction-stages', 'energy-efficient-house'],
   },
   {
     slug: GUIDE_SLUGS[6],
@@ -3269,7 +3362,7 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-11-24',
-    related: ['choosing-a-plot', 'house-construction-mtskheta', 'building-permit-tbilisi'],
+    related: ['one-or-two-storey-house', 'choosing-a-plot', 'building-permit-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[9],
@@ -5043,6 +5136,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['black-white-green-frame', 'apartment-renovation', 'renovation-for-foreign-buyers'],
+  },
+  {
+    slug: GUIDE_SLUGS[32],
+    metaTitle: 'One-Storey or Two-Storey House: Which to Build | BAU BILD',
+    metaDescription:
+      'One-storey vs two-storey house construction in Georgia: plot size, foundation and roof, stairs, heating, comfort, future extension and the cost estimate.',
+    h1: 'One-storey or two-storey house: which to build',
+    lead: 'One of the first decisions when planning a house is the number of floors. The same living area can sit on one floor or two, and the choice affects how the plot is used, the structure, the cost estimate and daily life. Here we compare both options.',
+    published: '2026-11-28',
+    sections: [
+      {
+        h2: '1. Plot size and coverage',
+        paragraphs: [
+          'A one-storey house takes more land for the same area, leaving less room for the garden on a small plot. A two-storey house uses the plot more efficiently and leaves more space for the yard, parking and garden.',
+          'The plot zoning and building coefficients decide how large and how tall a house can be. Check these before choosing the number of floors.',
+        ],
+      },
+      {
+        h2: '2. Foundation and roof',
+        paragraphs: [
+          'A one-storey house has a larger foundation and roof for the same living area. A two-storey house has a smaller foundation and roof, but the walls carry more load and an intermediate floor slab is added.',
+          'So the two options differ line by line in the estimate: one has more foundation and roof, the other a floor slab, stairs and a stronger structure. Which works out better depends on the specific design and soil.',
+        ],
+      },
+      {
+        h2: '3. Seismic design and structure',
+        paragraphs: [
+          'Georgia is a seismically active region, so any house structure has to be calculated by a structural engineer. A one-storey house is structurally simpler, while a two-storey house needs properly designed ring beams, columns and floor slab.',
+          'The structural type (block, reinforced concrete frame, timber frame) should be chosen together with the number of floors.',
+        ],
+      },
+      {
+        h2: '4. Comfort and stairs',
+        paragraphs: [
+          'A one-storey house suits older people, small children and anyone who finds stairs difficult. Every room is on one level and the garden is easy to reach from everywhere.',
+          'In a two-storey house the day zone (living room, kitchen) is usually downstairs and bedrooms upstairs. That separates noisy and quiet areas well, but the stairs take space and need careful planning.',
+        ],
+      },
+      {
+        h2: '5. Heating and energy efficiency',
+        paragraphs: [
+          'For the same area a two-storey house has less roof and ground floor exposed to the outside, which reduces heat loss. In a one-storey house roof and floor insulation need particular attention.',
+          'In both cases what matters most is proper insulation of walls, roof and windows and planning the heating system at the design stage.',
+        ],
+      },
+      {
+        h2: '6. Future extension',
+        paragraphs: [
+          'If you plan to add space later, build it into the design from the start. Adding a second floor to a one-storey house is possible only if the foundation and walls are designed for that load, and it needs a permit.',
+          'An attic floor under the roof is often a good option: it can stay empty at first and be fitted out later.',
+        ],
+      },
+      {
+        h2: '7. How to decide',
+        paragraphs: [
+          'List how many rooms you need, who will live in the house and how big a garden you want. Then look with an architect at how both options fit your plot, and ask for an estimate for each.',
+          'That way the decision rests on real figures rather than a general idea of which house is cheaper.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which is cheaper to build, a one-storey or a two-storey house?',
+        a: 'There is no single answer. A one-storey house has a larger foundation and roof, a two-storey house has a floor slab, stairs and a more complex structure. Estimates for both options show the real difference.',
+      },
+      {
+        q: 'Which house is better on a small plot?',
+        a: 'On a small plot a two-storey house is usually better, because it takes less land and leaves more room for the garden.',
+      },
+      {
+        q: 'Can I add a second floor to a one-storey house later?',
+        a: 'Only if the foundation and walls are designed for that load and a permit is granted. Build it into the design from the start.',
+      },
+      {
+        q: 'Do you build one-storey and two-storey houses?',
+        a: 'Yes. BAU BILD builds houses in Tbilisi and across Georgia, from design to handover. Contact us and we will visit the plot and prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-design', 'house-construction-cost', 'building-in-georgia-foreigner'],
   },
 ];
 
