@@ -57,6 +57,7 @@ export const GUIDE_SLUGS = [
   'kitchen-renovation',
   'new-build-renovation',
   'one-or-two-storey-house',
+  'renovation-construction-batumi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1244,7 +1245,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['house-construction-mtskheta', 'old-apartment-renovation', 'black-white-green-frame'],
+    related: ['renovation-construction-batumi', 'house-construction-mtskheta', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[15],
@@ -2583,7 +2584,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['black-white-green-frame', 'apartment-renovation', 'kitchen-renovation'],
+    related: ['renovation-construction-batumi', 'black-white-green-frame', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[32],
@@ -2664,6 +2665,86 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-design', 'house-construction-cost', 'frame-vs-block-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[33],
+    metaTitle: 'რემონტი და მშენებლობა ბათუმში | BAU BILD',
+    metaDescription:
+      'ბინის რემონტი და სახლის მშენებლობა ბათუმში: ტენიანი კლიმატი და ბევრი ნალექი, ზღვის მარილიანი ჰაერი, ვენტილაცია და ობი, ახალ კორპუსებში რემონტი და გასაქირავებელი ბინები.',
+    h1: 'რემონტი და მშენებლობა ბათუმში: რით განსხვავდება ზღვისპირა ქალაქი',
+    lead: 'ბათუმი თბილისისგან განსხვავებული ქალაქია მშენებლობისა და რემონტისთვის: აქ ტენიანი სუბტროპიკული კლიმატია, ბევრი ნალექი მოდის, ზღვის ჰაერი მარილს შეიცავს, ხოლო ბინების დიდი ნაწილი ახალ მაღალსართულიან კორპუსებშია. ყველა ეს ფაქტორი მასალების შერჩევაზე და სამუშაოს თანმიმდევრობაზე მოქმედებს. აქ ავხსნით, რას უნდა მიაქციოთ ყურადღება ბინის რემონტისას ან სახლის მშენებლობისას ბათუმში.',
+    published: '2026-11-29',
+    sections: [
+      {
+        h2: '1. ტენი და ნალექი',
+        paragraphs: [
+          'ბათუმი საქართველოს ერთ-ერთი ყველაზე ნალექიანი ქალაქია და ჰაერის ტენიანობაც მაღალია მთელი წლის განმავლობაში. ამიტომ აქ ნესტი და ობი ყველაზე გავრცელებული პრობლემაა, როგორც ძველ, ისე ახალ შენობებში.',
+          'რემონტისას ლესვას, მოჭიმვას და შპაკლს მეტი დრო სჭირდება გასაშრობად. ნესტიან ზედაპირზე დაგებული ლამინატი, პარკეტი ან შპალერი შემდეგ ზიანდება, ამიტომ გაშრობის დრო გეგმაში თავიდანვე უნდა ჩაიდოს.',
+        ],
+      },
+      {
+        h2: '2. ვენტილაცია და ობის პრევენცია',
+        paragraphs: [
+          'ტენიან კლიმატში ვენტილაცია განსაკუთრებით მნიშვნელოვანია. აბაზანასა და სამზარეულოში საჭიროა მუშა გამწოვი, ოთახებში კი ჰაერის მოძრაობა, რომ ფანჯრებზე და კუთხეებში კონდენსატი არ დაგროვდეს.',
+          'კედლებისთვის აირჩიეთ ორთქლგამტარი და ობის საწინააღმდეგო დამატებით საღებავი, სველ წერტილებში კი ჰიდროიზოლაცია. ბევრ ბინაში კონდიციონერის გაშრობის რეჟიმი ან ჰაერის საშრობი ტენიანობას კარგად ამცირებს.',
+        ],
+      },
+      {
+        h2: '3. ზღვის მარილიანი ჰაერი',
+        paragraphs: [
+          'ზღვასთან ახლოს მარილიანი ჰაერი ლითონს უფრო სწრაფად აზიანებს. აივნის მოაჯირები, ფასადის სამაგრები, გარე ბლოკები და ჩამოსასხმელი სისტემა უნდა იყოს კოროზიამედეგი: უჟანგავი ფოლადის, შეღებილი ან ალუმინის.',
+          'ფანჯრებისა და კარების ფურნიტურაც მეტ მოვლას საჭიროებს. ფასადის მასალები და საღებავი შეარჩიეთ ზღვისპირა პირობებისთვის.',
+        ],
+      },
+      {
+        h2: '4. რემონტი ახალ კორპუსებში',
+        paragraphs: [
+          'ბათუმში ბინების დიდი ნაწილი ახალ მაღალსართულიან კომპლექსებშია, ხშირად შავ ან თეთრ კარკასში. აქ რემონტის წესები თბილისის ახალი კორპუსების მსგავსია: ჯერ ბინის მიღება და ხარვეზების დაფიქსირება, შემდეგ ინჟინერია, ლესვა, მოჭიმვა და მოპირკეთება.',
+          'მაღალ სართულებზე ქარი და წვიმა ფანჯრებს და აივნის კარებს მეტად ტვირთავს. ამიტომ რემონტამდე შეამოწმეთ მათი დალუქვა და წყლის ჩადინება.',
+        ],
+      },
+      {
+        h2: '5. გასაქირავებელი ბინის რემონტი',
+        paragraphs: [
+          'ბევრი ბათუმში ბინას გასაქირავებლად ყიდულობს. ასეთ ბინაში მთავარია გამძლე და ადვილად მოსავლელი მასალები: ფილა ან კერამოგრანიტი, გასარეცხი საღებავი, ნესტგამძლე კარები და ავეჯი.',
+          'გასაქირავებელ ბინაში ასევე ღირს ცალკე ჩამკეტი ონკანები, საიმედო ელექტრო ფარი და მარტივი, ადვილად შესაცვლელი სანათები. ეს მომავალ შეკეთებას აიოლებს.',
+        ],
+      },
+      {
+        h2: '6. სახლის მშენებლობა აჭარაში',
+        paragraphs: [
+          'ბათუმის შემოგარენში და აჭარის სოფლებში სახლები ხშირად ფერდობებზე შენდება. ასეთ ნაკვეთზე აუცილებელია გრუნტის კვლევა, დრენაჟი და საყრდენი კედლები, რადგან ბევრი წვიმა მეწყერის და ეროზიის რისკს ზრდის.',
+          'სახურავს ამ კლიმატში ძლიერი წვიმის და ქარის გაძლება სჭირდება: სწორი დახრა, საიმედო ჰიდროიზოლაცია და საკმარისი ზომის ღარები. საძირკველი და კედლები ტენისგან კარგად უნდა იყოს დაცული.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ბათუმში',
+        paragraphs: [
+          'ბათუმში ობიექტზე მუშაობა ისევე იწყება, როგორც სხვაგან: ვნახულობთ ბინას ან ნაკვეთს, ვთანხმდებით სამუშაოზე და ვამზადებთ დეტალურ ხარჯთაღრიცხვას, სადაც ადგილობრივი კლიმატის მოთხოვნები ცალკეა გათვალისწინებული.',
+          'თუ ბინის მეპატრონე სხვა ქალაქში ან ქვეყანაშია, სამუშაოს მიმდინარეობის შესახებ ინფორმაციას რეგულარულად ვაწვდით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით განსხვავდება ბინის რემონტი ბათუმში?',
+        a: 'ძირითადად ტენით და ზღვის ჰაერით. საჭიროა გაშრობისთვის მეტი დრო, კარგი ვენტილაცია, ობის საწინააღმდეგო მასალები და კოროზიამედეგი ლითონის დეტალები.',
+      },
+      {
+        q: 'როგორ ავიცილო თავიდან ობი ბათუმის ბინაში?',
+        a: 'მუშა გამწოვით აბაზანასა და სამზარეულოში, ოთახების რეგულარული განიავებით, ობის საწინააღმდეგო საღებავით და იმით, რომ მოპირკეთება მხოლოდ კარგად გამშრალ ზედაპირზე დაიდოს.',
+      },
+      {
+        q: 'რა მასალები ჯობს გასაქირავებელ ბინაში?',
+        a: 'გამძლე და ადვილად მოსავლელი: ფილა ან კერამოგრანიტი, გასარეცხი საღებავი, ნესტგამძლე კარები და ავეჯი, მარტივი და ადვილად შესაცვლელი სანათები.',
+      },
+      {
+        q: 'აკეთებთ რემონტს და მშენებლობას ბათუმში?',
+        a: 'დიახ. BAU BILD მუშაობს თბილისში და საქართველოს სხვა ქალაქებში, მათ შორის ბათუმში. დაგვიკავშირდით, ვნახავთ ობიექტს და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['construction-renovation-rustavi', 'new-build-renovation', 'renovation-for-foreign-buyers'],
   },
 ];
 
@@ -3800,7 +3881,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['house-construction-mtskheta', 'old-apartment-renovation', 'black-white-green-frame'],
+    related: ['renovation-construction-batumi', 'house-construction-mtskheta', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[15],
@@ -5135,7 +5216,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['black-white-green-frame', 'apartment-renovation', 'renovation-for-foreign-buyers'],
+    related: ['renovation-construction-batumi', 'black-white-green-frame', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[32],
@@ -5216,6 +5297,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-design', 'house-construction-cost', 'building-in-georgia-foreigner'],
+  },
+  {
+    slug: GUIDE_SLUGS[33],
+    metaTitle: 'Renovation and Construction in Batumi | BAU BILD',
+    metaDescription:
+      'Apartment renovation and house construction in Batumi: humid climate and heavy rain, salty sea air, ventilation and mould, renovating new build and rental apartments.',
+    h1: 'Renovation and construction in Batumi: what is different by the sea',
+    lead: 'Batumi is a different city from Tbilisi for building and renovation: the climate is humid subtropical with heavy rainfall, the sea air carries salt, and many apartments are in new high-rise blocks. All of this affects material choice and the order of works. Here is what to watch for when renovating an apartment or building a house in Batumi.',
+    published: '2026-11-29',
+    sections: [
+      {
+        h2: '1. Humidity and rainfall',
+        paragraphs: [
+          'Batumi is one of the rainiest cities in Georgia and humidity stays high all year. Damp and mould are therefore the most common problems in both old and new buildings.',
+          'Plaster, screed and filler take longer to dry during a renovation. Laminate, parquet or wallpaper laid on a damp surface gets damaged later, so plan the drying time from the start.',
+        ],
+      },
+      {
+        h2: '2. Ventilation and mould prevention',
+        paragraphs: [
+          'In a humid climate ventilation matters most. Bathrooms and kitchens need a working extractor, and rooms need air movement so condensation does not build up on windows and in corners.',
+          'Choose vapour-permeable paint with an anti-mould additive for walls and waterproofing in wet areas. In many apartments an air conditioner dry mode or a dehumidifier lowers humidity well.',
+        ],
+      },
+      {
+        h2: '3. Salty sea air',
+        paragraphs: [
+          'Near the sea, salty air damages metal faster. Balcony railings, facade fixings, outdoor units and gutters should be corrosion-resistant: stainless steel, coated steel or aluminium.',
+          'Window and door hardware also needs more care. Choose facade materials and paint suited to coastal conditions.',
+        ],
+      },
+      {
+        h2: '4. Renovating in new blocks',
+        paragraphs: [
+          'Many apartments in Batumi are in new high-rise complexes, often in shell or white frame. The rules are similar to new blocks in Tbilisi: take the apartment over and record defects, then services, plaster, screed and finishes.',
+          'On high floors wind and rain put more load on windows and balcony doors, so check their sealing and drainage before renovating.',
+        ],
+      },
+      {
+        h2: '5. Renovating a rental apartment',
+        paragraphs: [
+          'Many people buy apartments in Batumi to rent out. Durable, easy-care materials matter most: tiles or porcelain stoneware, washable paint, moisture-resistant doors and furniture.',
+          'Separate shut-off valves, a reliable consumer unit and simple, easily replaced light fittings also make future repairs easier.',
+        ],
+      },
+      {
+        h2: '6. Building a house in Adjara',
+        paragraphs: [
+          'Around Batumi and in Adjara villages, houses are often built on slopes. A soil survey, drainage and retaining walls are essential on such plots, because heavy rain raises the risk of landslides and erosion.',
+          'The roof must handle heavy rain and wind: the right pitch, reliable waterproofing and adequately sized gutters. Foundations and walls need good protection from moisture.',
+        ],
+      },
+      {
+        h2: '7. How we work in Batumi',
+        paragraphs: [
+          'Work in Batumi starts the same way as elsewhere: we visit the apartment or plot, agree the scope and prepare a detailed estimate that accounts for the local climate.',
+          'If the owner lives in another city or country, we keep them regularly updated on progress.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How is apartment renovation different in Batumi?',
+        a: 'Mainly because of humidity and sea air. It needs more drying time, good ventilation, anti-mould materials and corrosion-resistant metal parts.',
+      },
+      {
+        q: 'How do I prevent mould in a Batumi apartment?',
+        a: 'With working extractors in the bathroom and kitchen, regular airing, anti-mould paint and by laying finishes only on well-dried surfaces.',
+      },
+      {
+        q: 'What materials suit a rental apartment?',
+        a: 'Durable and easy-care ones: tiles or porcelain stoneware, washable paint, moisture-resistant doors and furniture, and simple, easily replaced light fittings.',
+      },
+      {
+        q: 'Do you work on renovation and construction in Batumi?',
+        a: 'Yes. BAU BILD works in Tbilisi and other cities in Georgia, including Batumi. Contact us and we will visit and prepare a detailed estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['construction-renovation-rustavi', 'new-build-renovation', 'renovation-for-foreign-buyers'],
   },
 ];
 
