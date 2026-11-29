@@ -58,6 +58,7 @@ export const GUIDE_SLUGS = [
   'new-build-renovation',
   'one-or-two-storey-house',
   'renovation-construction-batumi',
+  'house-interior-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -882,7 +883,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['bathroom-renovation', 'apartment-renovation', 'renovation-cost-factors'],
+    related: ['house-interior-renovation', 'bathroom-renovation', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -1182,7 +1183,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['solar-panels', 'facade-cladding', 'frame-vs-block-house'],
+    related: ['house-interior-renovation', 'solar-panels', 'facade-cladding'],
   },
   {
     slug: GUIDE_SLUGS[14],
@@ -2746,6 +2747,92 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['construction-renovation-rustavi', 'new-build-renovation', 'renovation-for-foreign-buyers'],
   },
+  {
+    slug: GUIDE_SLUGS[34],
+    metaTitle: 'კერძო სახლის რემონტი: რით განსხვავდება ბინის რემონტისგან | BAU BILD',
+    metaDescription:
+      'კერძო სახლის შიდა რემონტი: გათბობა და ქვაბი, სახურავის და იატაკის დათბუნება, ნესტი პირველ სართულზე და სარდაფში, კიბე, წყალი და კანალიზაცია, სამუშაოების თანმიმდევრობა.',
+    h1: 'კერძო სახლის რემონტი: რა უნდა იცოდეთ დაწყებამდე',
+    lead: 'სახლის რემონტი ბინის რემონტზე მეტ საკითხს მოიცავს: აქ თქვენ თავად ხართ პასუხისმგებელი გათბობაზე, წყალზე, კანალიზაციაზე, სახურავზე და იმაზე, რაც მიწასთან ახლოს ხდება. აქ ავხსნით, რით განსხვავდება კერძო სახლის შიდა რემონტი და რა თანმიმდევრობით ჯობს მისი დაგეგმვა.',
+    published: '2026-11-29',
+    sections: [
+      {
+        h2: '1. დაიწყეთ სახლის შემოწმებით',
+        paragraphs: [
+          'სანამ შიდა რემონტს დაიწყებთ, შეამოწმეთ ის, რაც შიგნით ვერ გამოსწორდება: სახურავი, ღარები, საძირკველი და კედლების ბზარები. თუ სახურავი ჟონავს ან საძირკველთან წყალი გროვდება, ახალი მოპირკეთება მალე დაზიანდება.',
+          'ასეთ შემთხვევაში ჯერ გარე სამუშაოები კეთდება: სახურავის შეკეთება, წყლის არინება, საჭიროების შემთხვევაში საძირკვლის ჰიდროიზოლაცია. შიდა რემონტი ამის შემდეგ იწყება.',
+        ],
+      },
+      {
+        h2: '2. გათბობა',
+        paragraphs: [
+          'სახლის რემონტი გათბობის სისტემის გადახედვის საუკეთესო დროა: ქვაბი, რადიატორები, იატაკის გათბობა ან მათი კომბინაცია. მილები კედლებში და მოჭიმვაში გადის, ამიტომ ეს საკითხი მოპირკეთებამდე უნდა გადაწყდეს.',
+          'ქვაბს სჭირდება სწორი ადგილი, ვენტილაცია და საკვამური, ხოლო გაზთან დაკავშირებული ნებისმიერი სამუშაო მხოლოდ უფლებამოსილმა სპეციალისტმა უნდა შეასრულოს.',
+        ],
+      },
+      {
+        h2: '3. დათბუნება',
+        paragraphs: [
+          'სახლი სითბოს კარგავს სახურავიდან, კედლებიდან, იატაკიდან და ფანჯრებიდან. რემონტისას ღირს სხვენის ან სახურავის დათბუნება, პირველი სართულის იატაკის დათბუნება და ძველი ფანჯრების შეცვლა.',
+          'კედლების დათბუნება ჯობს გარედან, ფასადიდან. შიგნიდან დათბუნება ოთახის ფართს ამცირებს და, თუ სწორად არ გაკეთდა, კედელში კონდენსატის და ობის რისკს ზრდის.',
+        ],
+      },
+      {
+        h2: '4. ნესტი პირველ სართულზე და სარდაფში',
+        paragraphs: [
+          'ძველ სახლებში ნესტი ხშირად ქვემოდან ამოდის: საძირკვლის ჰიდროიზოლაცია დაზიანებულია ან საერთოდ არ არის. ასეთ კედელზე ჩვეულებრივი ლესვა და შეღებვა პრობლემას არ ხსნის.',
+          'ჯერ ნესტის მიზეზი უნდა დადგინდეს და აღმოიფხვრას: დრენაჟი, ჰიდროიზოლაცია, ვენტილაცია. შემდეგ კედლები უნდა გაშრეს და მხოლოდ ამის შემდეგ კეთდება მოპირკეთება ნესტგამძლე მასალებით.',
+        ],
+      },
+      {
+        h2: '5. წყალი და კანალიზაცია',
+        paragraphs: [
+          'კერძო სახლში წყლის შეყვანა და კანალიზაციის გაყვანა თქვენი პასუხისმგებლობაა. რემონტისას შეამოწმეთ მილების მდგომარეობა, წნევა და კანალიზაციის დახრა, და თუ სახლი ცენტრალურ ქსელზე არ არის მიერთებული, სეპტიკური ავზის მდგომარეობაც.',
+          'ძველი ლითონის მილები ჯობს შეიცვალოს, სანამ კედლები და იატაკი ღიაა. ყველა სველ წერტილს და გარე ონკანს ცალკე ჩამკეტი სჭირდება.',
+        ],
+      },
+      {
+        h2: '6. ელექტროობა',
+        paragraphs: [
+          'ძველ სახლებში გაყვანილობა ხშირად თანამედროვე დატვირთვას ვერ უძლებს. რემონტისას ჯობს ახალი ფარი, ცალკე ხაზები ძლიერი მოწყობილობებისთვის, დამიწება და გარე განათების და ეზოს როზეტების წინასწარ დაგეგმვა.',
+        ],
+      },
+      {
+        h2: '7. კიბე, ტიხრები და გეგმარება',
+        paragraphs: [
+          'სახლის რემონტი ხშირად გეგმარების შეცვლასაც მოიცავს: ტიხრების მოხსნა ან დამატება, კიბის შეცვლა, სამზარეულოს და მისაღების გაერთიანება. მზიდი კედლის შეცვლამდე აუცილებელია კონსტრუქტორის დასკვნა.',
+          'ძველი კიბე ხშირად ვიწრო და ციცაბოა. მისი შეცვლა სივრცეს და უსაფრთხოებას აუმჯობესებს, მაგრამ გადახურვაში ღიობის შეცვლაც შეიძლება დასჭირდეს.',
+        ],
+      },
+      {
+        h2: '8. სამუშაოების თანმიმდევრობა',
+        paragraphs: [
+          'სახლის რემონტის ლოგიკური თანმიმდევრობაა: გარე პრობლემების გამოსწორება (სახურავი, ნესტი), დემონტაჟი, გეგმარების ცვლილებები, გათბობა, წყალი, კანალიზაცია და ელექტრო, ფანჯრები, ლესვა და მოჭიმვა, გაშრობა, ფილა, შპაკლი და შეღებვა, იატაკი, კარები და მოწყობილობები.',
+          'ერთი გუნდი, რომელიც ყველა ეტაპს აკეთებს, ამცირებს ხელოსნებს შორის კოორდინაციის პრობლემებს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით განსხვავდება სახლის რემონტი ბინის რემონტისგან?',
+        a: 'სახლში თქვენ ხართ პასუხისმგებელი გათბობაზე, სახურავზე, საძირკველზე, წყალზე და კანალიზაციაზე. ამიტომ რემონტი ხშირად გარე სამუშაოებით და საინჟინრო სისტემებით იწყება და მერე გადადის შიდა მოპირკეთებაზე.',
+      },
+      {
+        q: 'რა ვქნა, თუ სახლის პირველ სართულზე ნესტია?',
+        a: 'ჯერ დაადგინეთ მიზეზი: დაზიანებული ჰიდროიზოლაცია, წყალი საძირკველთან ან ვენტილაციის ნაკლებობა. მიზეზის აღმოფხვრამდე ლესვა და შეღებვა პრობლემას მხოლოდ დროებით მალავს.',
+      },
+      {
+        q: 'სახლის რემონტისას რომელი დათბუნება ჯობს?',
+        a: 'ყველაზე დიდი ეფექტი ჩვეულებრივ სახურავის ან სხვენის დათბუნებას აქვს, შემდეგ პირველი სართულის იატაკს და ფანჯრებს. კედლების დათბუნება ჯობს გარედან, ფასადიდან.',
+      },
+      {
+        q: 'აკეთებთ სახლის რემონტს თბილისში და რეგიონებში?',
+        a: 'დიახ. BAU BILD აკეთებს კერძო სახლების და ბინების რემონტს თბილისში და მთელ საქართველოში, ასევე სახურავის და ფასადის სამუშაოებს. დაგვიკავშირდით, ვნახავთ სახლს და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'roof-repair', 'energy-efficient-house'],
+  },
 ];
 
 const en: Guide[] = [
@@ -3518,7 +3605,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['bathroom-renovation', 'apartment-renovation', 'renovation-cost-factors'],
+    related: ['house-interior-renovation', 'bathroom-renovation', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -3818,7 +3905,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['solar-panels', 'facade-cladding', 'frame-vs-block-house'],
+    related: ['house-interior-renovation', 'solar-panels', 'facade-cladding'],
   },
   {
     slug: GUIDE_SLUGS[14],
@@ -5377,6 +5464,92 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['construction-renovation-rustavi', 'new-build-renovation', 'renovation-for-foreign-buyers'],
+  },
+  {
+    slug: GUIDE_SLUGS[34],
+    metaTitle: 'House Renovation: How It Differs from Apartment Renovation | BAU BILD',
+    metaDescription:
+      'Renovating a private house in Georgia: heating and boiler, roof and floor insulation, damp on the ground floor and basement, stairs, water and drainage, and the order of works.',
+    h1: 'House renovation: what to know before you start',
+    lead: 'Renovating a house covers more than renovating an apartment: you are responsible for heating, water, drainage, the roof and everything that happens close to the ground. Here is how a private house interior renovation differs and the order in which to plan it.',
+    published: '2026-11-29',
+    sections: [
+      {
+        h2: '1. Start by checking the house',
+        paragraphs: [
+          'Before the interior renovation, check what cannot be fixed from inside: the roof, gutters, foundation and wall cracks. If the roof leaks or water collects at the foundation, new finishes will soon be damaged.',
+          'In that case exterior work comes first: roof repair, water drainage and foundation waterproofing where needed. The interior renovation starts after that.',
+        ],
+      },
+      {
+        h2: '2. Heating',
+        paragraphs: [
+          'A house renovation is the best time to review the heating system: boiler, radiators, underfloor heating or a combination. Pipes run in the walls and screed, so decide this before finishes.',
+          'The boiler needs the right location, ventilation and flue, and any gas work must be done only by an authorised specialist.',
+        ],
+      },
+      {
+        h2: '3. Insulation',
+        paragraphs: [
+          'A house loses heat through the roof, walls, floor and windows. During renovation it pays to insulate the attic or roof and the ground floor and to replace old windows.',
+          'Wall insulation works best from the outside, on the facade. Internal insulation reduces room size and, if done badly, raises the risk of condensation and mould inside the wall.',
+        ],
+      },
+      {
+        h2: '4. Damp on the ground floor and in the basement',
+        paragraphs: [
+          'In older houses damp often rises from below: the foundation waterproofing is damaged or missing. Ordinary plaster and paint on such a wall do not solve the problem.',
+          'First find and remove the cause of the damp: drainage, waterproofing, ventilation. Then let the walls dry, and only then finish them with moisture-resistant materials.',
+        ],
+      },
+      {
+        h2: '5. Water and drainage',
+        paragraphs: [
+          'In a private house the water supply and drainage are your responsibility. During renovation check the pipes, the pressure and the fall of the drains, and if the house is not on the mains sewer, the condition of the septic tank too.',
+          'Replace old metal pipes while the walls and floors are open. Every wet area and outdoor tap needs its own shut-off valve.',
+        ],
+      },
+      {
+        h2: '6. Electrics',
+        paragraphs: [
+          'Wiring in older houses often cannot handle modern loads. During renovation a new consumer unit, separate circuits for high-power appliances, earthing and planned outdoor lighting and garden sockets are worth considering.',
+        ],
+      },
+      {
+        h2: '7. Stairs, partitions and layout',
+        paragraphs: [
+          'House renovations often include layout changes: removing or adding partitions, replacing the stairs, joining the kitchen and living room. A structural engineer must assess any change to a load-bearing wall.',
+          'Old stairs are often narrow and steep. Replacing them improves space and safety, but may require changing the opening in the floor slab.',
+        ],
+      },
+      {
+        h2: '8. Order of works',
+        paragraphs: [
+          'A logical order for a house renovation: fix exterior problems (roof, damp), strip-out, layout changes, heating, water, drainage and electrics, windows, plaster and screed, drying, tiling, skim coat and paint, flooring, doors and fixtures.',
+          'One team doing every stage reduces coordination problems between trades.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How is house renovation different from apartment renovation?',
+        a: 'In a house you are responsible for heating, the roof, the foundation, water and drainage. So renovation often starts with exterior work and services and then moves to interior finishes.',
+      },
+      {
+        q: 'What should I do about damp on the ground floor?',
+        a: 'First find the cause: damaged waterproofing, water at the foundation or poor ventilation. Until it is fixed, plaster and paint only hide the problem for a while.',
+      },
+      {
+        q: 'Which insulation matters most in a house renovation?',
+        a: 'Roof or attic insulation usually has the biggest effect, followed by the ground floor and windows. Wall insulation works best from the outside, on the facade.',
+      },
+      {
+        q: 'Do you renovate houses in Tbilisi and the regions?',
+        a: 'Yes. BAU BILD renovates private houses and apartments in Tbilisi and across Georgia, and also does roof and facade work. Contact us and we will visit and prepare a detailed estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'roof-repair', 'energy-efficient-house'],
   },
 ];
 
