@@ -59,6 +59,7 @@ export const GUIDE_SLUGS = [
   'one-or-two-storey-house',
   'renovation-construction-batumi',
   'house-interior-renovation',
+  'earthquake-resistant-house',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -71,8 +72,8 @@ export const guideUi: Record<Lang, { eyebrow: string; title: string; metaTitle: 
     eyebrow: 'რჩევები',
     title: 'რჩევები მშენებლობასა და რემონტზე',
     metaTitle: 'რჩევები მშენებლობასა და რემონტზე | BAU BILD',
-    metaDescription: 'პრაქტიკული რჩევები სახლის მშენებლობასა და ბინის რემონტზე: ეტაპები, ნებართვა, ხარჯთაღრიცხვა, სახურავი, ფასადი და მზის პანელები. BAU BILD, თბილისი.',
-    lead: 'რა უნდა იცოდეთ სახლის მშენებლობის ან რემონტის დაწყებამდე, მარტივად ახსნილი.',
+    metaDescription: 'პრაქტიკული რჩევები სახლის მშენებლობასა და ბინის რემონტზე: მშენებლობის ეტაპები, ხარჯთაღრიცხვა, ნებართვა, ბინის, სამზარეულოს და აბაზანის რემონტი, სახურავი და ფასადი.',
+    lead: 'რა უნდა იცოდეთ სახლის მშენებლობის, ბინის ან სახლის რემონტის დაწყებამდე, მარტივად ახსნილი. თბილისი, ბათუმი, რუსთავი, მცხეთა და მთელი საქართველო.',
     faq: 'ხშირი კითხვები',
     read: 'წაკითხვა',
     service: 'დაკავშირებული სერვისი',
@@ -595,7 +596,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['one-or-two-storey-house', 'house-construction-stages', 'energy-efficient-house'],
+    related: ['earthquake-resistant-house', 'one-or-two-storey-house', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[6],
@@ -2665,7 +2666,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-design', 'house-construction-cost', 'frame-vs-block-house'],
+    related: ['earthquake-resistant-house', 'house-design', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[33],
@@ -2832,6 +2833,86 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'roof-repair', 'energy-efficient-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[35],
+    metaTitle: 'სეისმომედეგი სახლის მშენებლობა საქართველოში | BAU BILD',
+    metaDescription:
+      'სეისმომედეგი მშენებლობა საქართველოში: კონსტრუქციული პროექტი, გრუნტი და საძირკველი, ანტისეისმური სარტყლები, არმირება, სიმეტრიული გეგმა, ძველი სახლის გამაგრება.',
+    h1: 'სეისმომედეგი სახლი: როგორ ავაშენოთ მიწისძვრის ზონაში',
+    lead: 'საქართველო სეისმურად აქტიური რეგიონია და მიწისძვრა აქ ნებისმიერი შენობის დაპროექტებისას გასათვალისწინებელია. სეისმომედეგობა არ არის ცალკე „დამატება“: ის პროექტით, გრუნტის კვლევით, სწორი კონსტრუქციით და ხარისხიანი მშენებლობით მიიღწევა. აქ ავხსნით ძირითად პრინციპებს, რაც თითოეულმა დამკვეთმა უნდა იცოდეს.',
+    published: '2026-11-29',
+    sections: [
+      {
+        h2: '1. კონსტრუქციული პროექტი და გაანგარიშება',
+        paragraphs: [
+          'სეისმომედეგი სახლი იწყება კონსტრუქტორის გაანგარიშებით. კონსტრუქტორი ითვალისწინებს ადგილის სეისმურობას, გრუნტს, სახლის ზომას და მასალებს და ამის მიხედვით ადგენს საძირკვლის, კედლების, სვეტების და გადახურვების ზომებს და არმირებას.',
+          'პროექტი მოქმედი სამშენებლო ნორმების მიხედვით უნდა მომზადდეს. პროექტის გარეშე, „თვალით“ აშენებული სახლი მიწისძვრის დროს ყველაზე დიდი რისკია.',
+        ],
+      },
+      {
+        h2: '2. გრუნტი და საძირკველი',
+        paragraphs: [
+          'ერთსა და იმავე მიწისძვრას სხვადასხვა გრუნტზე სხვადასხვა ეფექტი აქვს. რბილი, ნაყარი ან წყალგაჯერებული გრუნტი რხევას აძლიერებს, ამიტომ გეოლოგიური კვლევა სეისმომედეგობის საფუძველია.',
+          'საძირკველი შენობას ერთიან სისტემად უნდა აკავშირებდეს. ხშირად გამოიყენება ლენტური საძირკველი ან ფილა, რომელიც სახლის ყველა კედელს ერთმანეთთან აკავშირებს.',
+        ],
+      },
+      {
+        h2: '3. ფორმა და გეგმარება',
+        paragraphs: [
+          'სიმეტრიული და მარტივი ფორმის სახლი მიწისძვრას უკეთ უძლებს, ვიდრე რთული, მრავალკუთხა გეგმა. როცა სახლის ნაწილები სხვადასხვა სიმაღლის ან ზომისაა, პროექტში შეიძლება ანტისეისმური ნაკერი დასჭირდეს.',
+          'მნიშვნელოვანია, რომ მზიდი კედლები და სვეტები სართულებს შორის ერთმანეთის ზემოთ იყოს განლაგებული, ხოლო დიდი ღიობები, მაგალითად ფართო ვიტრაჟები, კონსტრუქტორთან ერთად დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '4. სარტყლები, სვეტები და არმირება',
+        paragraphs: [
+          'ბლოკის ან აგურის სახლში კედლები ცალკე მიწისძვრას კარგად ვერ უძლებს. ამიტომ კეთდება რკინაბეტონის ანტისეისმური სარტყლები სართულის დონეზე და ვერტიკალური სვეტები კუთხეებში და ღიობებთან, რომლებიც კედლებს ერთ ჩარჩოდ აკრავს.',
+          'მონოლითურ რკინაბეტონის კარკასში მთავარია არმატურის სწორი რაოდენობა, დიამეტრი და გადაბმა, განსაკუთრებით სვეტების და ძელების შეერთების ადგილებში. ეს მშენებლობის დროს ბეტონის ჩასხმამდე უნდა შემოწმდეს.',
+        ],
+      },
+      {
+        h2: '5. მასალების ხარისხი',
+        paragraphs: [
+          'სეისმომედეგობა მხოლოდ პროექტზე არ არის დამოკიდებული: სუსტი ბეტონი, არასწორად შეკრული არმატურა ან ცუდი ხარისხის ბლოკი პროექტის უპირატესობას აქრობს.',
+          'მოითხოვეთ, რომ ბეტონის კლასი და არმატურის ტიპი ხარჯთაღრიცხვაში იყოს მითითებული, ხოლო მნიშვნელოვანი ეტაპები, მაგალითად არმირება ბეტონის ჩასხმამდე, ერთად შემოწმდეს.',
+        ],
+      },
+      {
+        h2: '6. მსუბუქი სახურავი და ზედა სართულები',
+        paragraphs: [
+          'რაც უფრო მძიმეა შენობის ზედა ნაწილი, მით მეტი ძალა მოქმედებს მასზე მიწისძვრისას. მსუბუქი სახურავი და გონივრულად შერჩეული მასალები ზედა სართულზე შენობის დატვირთვას ამცირებს.',
+          'კარკასული სახლები, სწორი პროექტის შემთხვევაში, მსუბუქი წონის გამო მიწისძვრას ხშირად კარგად უძლებს.',
+        ],
+      },
+      {
+        h2: '7. ძველი სახლის გამაგრება',
+        paragraphs: [
+          'ძველ სახლებში, რომლებიც სეისმური მოთხოვნების გათვალისწინების გარეშე აშენდა, რემონტამდე ან დაშენებამდე ღირს კონსტრუქციის შეფასება. გამაგრება შეიძლება მოიცავდეს სარტყლების დამატებას, კედლების გაძლიერებას ან ბზარების ტექნიკურ შეკეთებას.',
+          'მზიდი კედლის მოხსნა ან ახალი სართულის დაშენება კონსტრუქტორის დასკვნის გარეშე არ შეიძლება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა ხდის სახლს სეისმომედეგს?',
+        a: 'კონსტრუქტორის გაანგარიშებით მომზადებული პროექტი, გრუნტის კვლევა, მარტივი და სიმეტრიული ფორმა, ანტისეისმური სარტყლები და სვეტები, სწორი არმირება და ხარისხიანი მასალები.',
+      },
+      {
+        q: 'ბლოკის სახლი სეისმომედეგია?',
+        a: 'შეიძლება იყოს, თუ კედლები რკინაბეტონის სარტყლებით და სვეტებით არის შეკრული და ყველაფერი პროექტის მიხედვით არის აშენებული. ბლოკის კედლები ჩარჩოს გარეშე მიწისძვრას კარგად ვერ უძლებს.',
+      },
+      {
+        q: 'შეიძლება ძველი სახლის სეისმური გამაგრება?',
+        a: 'ხშირად კი. ჯერ კონსტრუქტორი აფასებს შენობას, შემდეგ წყდება, რა სჭირდება: სარტყლები, კედლების გაძლიერება ან ბზარების შეკეთება.',
+      },
+      {
+        q: 'აშენებთ სეისმომედეგ სახლებს?',
+        a: 'დიახ. BAU BILD სახლს კონსტრუქციული პროექტის მიხედვით აშენებს და მნიშვნელოვან ეტაპებს, მათ შორის არმირებას, ბეტონის ჩასხმამდე ამოწმებს. დაგვიკავშირდით, ვნახავთ ნაკვეთს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['frame-vs-block-house', 'house-construction-stages', 'one-or-two-storey-house'],
   },
 ];
 
@@ -3317,7 +3398,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['one-or-two-storey-house', 'house-construction-stages', 'energy-efficient-house'],
+    related: ['earthquake-resistant-house', 'one-or-two-storey-house', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[6],
@@ -5383,7 +5464,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-design', 'house-construction-cost', 'building-in-georgia-foreigner'],
+    related: ['earthquake-resistant-house', 'house-design', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[33],
@@ -5550,6 +5631,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'roof-repair', 'energy-efficient-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[35],
+    metaTitle: 'Earthquake-Resistant House Construction in Georgia | BAU BILD',
+    metaDescription:
+      'Earthquake-resistant construction in Georgia: structural design, soil and foundations, seismic ring beams, reinforcement, symmetrical layout and strengthening older houses.',
+    h1: 'Earthquake-resistant house: how to build in a seismic zone',
+    lead: 'Georgia is a seismically active region, and earthquakes must be considered in the design of any building. Seismic resistance is not a separate add-on: it comes from the design, the soil survey, the right structure and good-quality construction. Here are the key principles every client should know.',
+    published: '2026-11-29',
+    sections: [
+      {
+        h2: '1. Structural design and calculation',
+        paragraphs: [
+          'An earthquake-resistant house starts with a structural engineer calculation. The engineer accounts for local seismicity, the soil, the size of the house and the materials, and sets the dimensions and reinforcement of foundations, walls, columns and floor slabs.',
+          'The design should follow current building codes. A house built without a design, by eye, is the greatest risk in an earthquake.',
+        ],
+      },
+      {
+        h2: '2. Soil and foundation',
+        paragraphs: [
+          'The same earthquake has different effects on different soils. Soft, filled or waterlogged ground amplifies shaking, so a geotechnical survey is the basis of seismic resistance.',
+          'The foundation should tie the building together as one system. A strip foundation or a raft that connects all the walls is common.',
+        ],
+      },
+      {
+        h2: '3. Shape and layout',
+        paragraphs: [
+          'A simple, symmetrical house withstands earthquakes better than a complex, many-cornered plan. When parts of the house differ in height or size, the design may need a seismic joint.',
+          'Load-bearing walls and columns should line up between floors, and large openings such as wide glazing should be planned with the structural engineer.',
+        ],
+      },
+      {
+        h2: '4. Ring beams, columns and reinforcement',
+        paragraphs: [
+          'In block or brick houses the walls alone do not resist earthquakes well. Reinforced concrete seismic ring beams at floor level and vertical columns at corners and openings tie the walls into one frame.',
+          'In a reinforced concrete frame what matters is the right amount, diameter and lapping of rebar, especially where columns meet beams. This should be checked before concrete is poured.',
+        ],
+      },
+      {
+        h2: '5. Material quality',
+        paragraphs: [
+          'Seismic resistance does not depend on the design alone: weak concrete, badly tied rebar or poor-quality blocks cancel the benefit of a good design.',
+          'Ask for the concrete class and rebar type to be stated in the estimate, and check key stages together, such as reinforcement before pouring.',
+        ],
+      },
+      {
+        h2: '6. Light roof and upper floors',
+        paragraphs: [
+          'The heavier the top of a building, the greater the forces on it in an earthquake. A light roof and sensible materials on the upper floor reduce the load.',
+          'Timber frame houses, when properly designed, often perform well in earthquakes because of their low weight.',
+        ],
+      },
+      {
+        h2: '7. Strengthening older houses',
+        paragraphs: [
+          'Older houses built without seismic requirements are worth a structural assessment before renovation or extension. Strengthening may include adding ring beams, reinforcing walls or technical crack repair.',
+          'Removing a load-bearing wall or adding a floor must not be done without a structural engineer report.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What makes a house earthquake-resistant?',
+        a: 'A design calculated by a structural engineer, a soil survey, a simple and symmetrical shape, seismic ring beams and columns, correct reinforcement and good-quality materials.',
+      },
+      {
+        q: 'Is a block house earthquake-resistant?',
+        a: 'It can be, if the walls are tied with reinforced concrete ring beams and columns and everything is built to the design. Block walls without a frame do not resist earthquakes well.',
+      },
+      {
+        q: 'Can an older house be strengthened against earthquakes?',
+        a: 'Often yes. A structural engineer first assesses the building, then decides what is needed: ring beams, wall reinforcement or crack repair.',
+      },
+      {
+        q: 'Do you build earthquake-resistant houses?',
+        a: 'Yes. BAU BILD builds to the structural design and checks key stages, including reinforcement before concrete is poured. Contact us and we will visit the plot and prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['frame-vs-block-house', 'house-construction-stages', 'building-in-georgia-foreigner'],
   },
 ];
 
