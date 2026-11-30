@@ -14,7 +14,7 @@ export const CONTACT = {
   email: 'info@baubild.ge',
   whatsapp: 'https://wa.me/995591948000',
   viber: 'viber://chat?number=%2B995591948000',
-  facebook: '',
+  facebook: 'https://www.facebook.com/profile.php?id=61596796183439',
   instagram: '',
 };
 
