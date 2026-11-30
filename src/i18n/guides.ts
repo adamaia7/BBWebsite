@@ -61,6 +61,7 @@ export const GUIDE_SLUGS = [
   'house-interior-renovation',
   'earthquake-resistant-house',
   'buying-materials',
+  'country-house',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -825,7 +826,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[9],
-    metaTitle: 'ძველი ბინის რემონტი: რა უნდა შეიცვალოს აუცილებლად | BAU BILD',
+    metaTitle: 'ძველი ბინის რემონტი თბილისში: რა უნდა შეიცვალოს | BAU BILD',
     metaDescription:
       'ძველი ბინის რემონტი თბილისში: ელექტროგაყვანილობა, წყალი და კანალიზაცია, ფანჯრები, იატაკი, კედლები და ვენტილაცია. რა შევცვალოთ პირველ რიგში და რას მივაქციოთ ყურადღება.',
     h1: 'ძველი ბინის რემონტი: რა უნდა შეიცვალოს აუცილებლად',
@@ -880,6 +881,14 @@ const ka: Guide[] = [
           'ჯერ სრულდება დემონტაჟი, შემდეგ ელექტრობა და სანტექნიკა, ფანჯრები, ბათქაში და მოჭიმვა, ბოლოს კი საბოლოო მოპირკეთება. ამ თანმიმდევრობის დარღვევა ხშირად ახალი სამუშაოს ნგრევას იწვევს.',
         ],
       },
+      {
+        h2: '8. ძველი კორპუსის ტიპი და რემონტი',
+        paragraphs: [
+          'თბილისის ძველ კორპუსებს შორის არის აგურის, ბლოკის და პანელური შენობები. ტიპზეა დამოკიდებული, რომელი კედელია მზიდი, რამდენად შეიძლება ღიობების გაკეთება და რა მდგომარეობაშია საერთო ინჟინერია: სადარბაზოს ელექტროფარი, წყლისა და კანალიზაციის დგარები.',
+          'ამიტომ ძველი ბინის რემონტი იწყება დათვალიერებით: ვამოწმებთ კედლებს, იატაკის ფენებს, სადენებს და მილებს და მხოლოდ ამის შემდეგ ვადგენთ, რა უნდა შეიცვალოს სრულად და რისი შენარჩუნება შეიძლება.',
+          'ძველ ბინაში რემონტისას ხშირად ჩნდება ფარული პრობლემები, მაგალითად დაზიანებული მილი იატაკის ქვეშ ან ძველი სადენი კედელში. ამიტომ ხარჯთაღრიცხვაში მცირე რეზერვის გათვალისწინება გონივრულია.',
+        ],
+      },
     ],
     faq: [
       {
@@ -891,11 +900,20 @@ const ka: Guide[] = [
         a: 'არამზიდი ტიხრის მოშლა, როგორც წესი, შესაძლებელია. მზიდ კედელს კი სპეციალისტის დასკვნისა და სათანადო შეთანხმების გარეშე არ უნდა შეეხოთ.',
       },
       {
+        q: 'აუცილებელია ძველ ბინაში ელექტროგაყვანილობის სრული შეცვლა?',
+        a: 'თუ ბინაში ძველი ალუმინის სადენებია ან გაყვანილობა თანამედროვე დატვირთვას ვერ უძლებს, სრული შეცვლა უსაფრთხოებისთვის საჭიროა. ზუსტ პასუხს ელექტრიკოსი ადგილზე შემოწმების შემდეგ გაძლევთ.',
+      },
+      {
+        q: 'რომელი უბნების ძველ ბინებს არემონტებთ?',
+        a: 'ძველი ბინების რემონტს ვაკეთებთ თბილისის ყველა უბანში: ვაკეში, საბურთალოზე, დიდუბეში, ნაძალადევში, გლდანში და სხვაგან, ასევე სხვა ქალაქებში.',
+      },
+      {
         q: 'რა ღირს ძველი ბინის რემონტი?',
         a: 'ფასი ბინის ფართზე, მდგომარეობასა და სამუშაოების მოცულობაზეა დამოკიდებული. ბინის ნახვის შემდეგ გიმზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
       },
     ],
     service: 'renovation-interior',
+    updated: '2026-11-30',
     related: ['house-interior-renovation', 'bathroom-renovation', 'apartment-renovation'],
   },
   {
@@ -2678,7 +2696,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['earthquake-resistant-house', 'house-design', 'house-construction-cost'],
+    related: ['country-house', 'earthquake-resistant-house', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[33],
@@ -3005,6 +3023,85 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['apartment-renovation', 'reading-an-estimate', 'renovation-cost-factors'],
+  },
+  {
+    slug: GUIDE_SLUGS[37],
+    metaTitle: 'აგარაკის მშენებლობა: რას მივაქციოთ ყურადღება | BAU BILD',
+    metaDescription:
+      'აგარაკის და საზაფხულო სახლის მშენებლობა: ნაკვეთი და მისასვლელი, წყალი და ელექტროობა, მასალის არჩევა, სეზონური თუ მთელი წლის სახლი, დაცვა ნესტისგან და სახლის მოვლა ზამთარში.',
+    h1: 'აგარაკის მშენებლობა: რა უნდა იცოდეთ დაწყებამდე',
+    lead: 'აგარაკი ხშირად ქალაქის სახლზე მარტივი ჩანს, მაგრამ მისი მშენებლობა თავის სირთულეებს მოიცავს: შორს მდებარე ნაკვეთი, შეზღუდული ინფრასტრუქტურა და სახლი, რომელიც ზოგჯერ თვეობით ცარიელი დგას. აქ ავხსნით, რა უნდა გადაწყვიტოთ აგარაკის მშენებლობის დაწყებამდე.',
+    published: '2026-11-30',
+    sections: [
+      {
+        h2: '1. სეზონური თუ მთელი წლის სახლი',
+        paragraphs: [
+          'პირველი გადაწყვეტილება ისაა, როდის იცხოვრებთ აგარაკზე. საზაფხულო სახლს ნაკლები თბოიზოლაცია და მარტივი გათბობა სჭირდება, ხოლო სახლს, სადაც ზამთარშიც ჩახვალთ, სრულფასოვანი თბოიზოლაცია, ხარისხიანი ფანჯრები და გათბობის სისტემა უნდა ჰქონდეს.',
+          'ეს არჩევანი მასალას, კედლების სისქეს და ინჟინერიას განსაზღვრავს, ამიტომ ის პროექტამდე უნდა გაკეთდეს. მოგვიანებით სეზონური სახლის მთელი წლის სახლად გადაკეთება ბევრად რთულია.',
+        ],
+      },
+      {
+        h2: '2. ნაკვეთი და მისასვლელი გზა',
+        paragraphs: [
+          'აგარაკის ნაკვეთი ხშირად მთაში, ფერდობზე ან სოფელშია. შეამოწმეთ, შეძლებს თუ არა სატვირთო მანქანა მასალის მიტანას, განსაკუთრებით წვიმიან სეზონზე. ვიწრო ან ტალახიანი გზა მშენებლობას ართულებს და ძვირს ხდის.',
+          'ფერდობზე ნაკვეთს დამატებითი სამუშაო სჭირდება: საყრდენი კედლები, წყლის არინება და შესაბამისი საძირკველი. ამიტომ ნაკვეთის ყიდვამდე ღირს მისი დათვალიერება სპეციალისტთან ერთად.',
+        ],
+      },
+      {
+        h2: '3. წყალი, ელექტროობა და კანალიზაცია',
+        paragraphs: [
+          'ქალაქისგან განსხვავებით, აგარაკზე ინფრასტრუქტურა ყოველთვის არ არის. გაარკვიეთ, არის თუ არა ახლოს ელექტროქსელი და წყალსადენი. თუ არა, საჭირო შეიძლება გახდეს ჭა, წყლის რეზერვუარი ან სეპტიკი.',
+          'ეს სამუშაოები ხარჯთაღრიცხვაში თავიდანვე უნდა ჩაიწეროს, რადგან ისინი მშენებლობის ღირებულებას მნიშვნელოვნად ცვლის.',
+        ],
+      },
+      {
+        h2: '4. მასალის არჩევა',
+        paragraphs: [
+          'აგარაკისთვის ხშირად ირჩევენ კარკასულ სახლს, რადგან მასალა მსუბუქია, მიტანა მარტივია და მშენებლობა სწრაფად მიმდინარეობს. ბლოკის სახლი უფრო მასიურია და ზამთრის ცივ პერიოდებს უკეთ იტანს, თუ სახლი ხშირად თბება.',
+          'არჩევანი დამოკიდებულია იმაზე, რამდენად ხშირად იცხოვრებთ სახლში, როგორია ადგილის კლიმატი და რამდენად ადვილია მასალის მიტანა.',
+        ],
+      },
+      {
+        h2: '5. დაცვა ნესტისა და სიცივისგან',
+        paragraphs: [
+          'ცარიელი სახლი, რომელიც არ თბება და არ ნიავდება, ნესტისა და ობისგან მეტად ზიანდება. ამიტომ აგარაკისთვის განსაკუთრებით მნიშვნელოვანია საძირკვლის და კედლების ჰიდროიზოლაცია, სახურავის და ღარების სწორი მოწყობა და ვენტილაცია.',
+          'მთის ზონაში გაითვალისწინეთ თოვლის დატვირთვა სახურავზე და ყინვა: წყლის მილები ისე უნდა დამონტაჟდეს, რომ ზამთარში არ გაიყინოს, ან მათი დაცლა იყოს შესაძლებელი.',
+        ],
+      },
+      {
+        h2: '6. მარტივი ფორმა და შემდგომი გაფართოება',
+        paragraphs: [
+          'მარტივი ფორმის სახლი უფრო იაფად შენდება და ნაკლებ მოვლას საჭიროებს. თუ მომავალში სახლის გაფართოებას გეგმავთ, მაგალითად ტერასის ან ოთახის დამატებას, ეს პროექტში წინასწარ გაითვალისწინეთ.',
+          'ტერასა და ფარდული აგარაკზე ხშირად მთავარი სივრცეა, ამიტომ ის სახლთან ერთად დაგეგმეთ და არა შემდეგ.',
+        ],
+      },
+      {
+        h2: '7. ნებართვა და დოკუმენტები',
+        paragraphs: [
+          'აგარაკზეც, ისევე როგორც სხვა სახლზე, მშენებლობამდე უნდა გაარკვიოთ, რა მოთხოვნები მოქმედებს ნაკვეთზე და რა დოკუმენტებია საჭირო. მოთხოვნები ადგილისა და შენობის მიხედვით განსხვავდება, ამიტომ ეს ადგილობრივ ორგანოში ან სპეციალისტთან დააზუსტეთ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აგარაკისთვის რომელი სახლი ჯობია, კარკასული თუ ბლოკის?',
+        a: 'კარკასული სახლი მსუბუქია და სწრაფად შენდება, რაც შორს მდებარე ნაკვეთზე მოსახერხებელია. ბლოკის სახლი უფრო მასიურია. არჩევანი დამოკიდებულია იმაზე, რამდენად ხშირად იცხოვრებთ სახლში და როგორია ადგილის კლიმატი.',
+      },
+      {
+        q: 'შეიძლება საზაფხულო სახლში ზამთარში ცხოვრება?',
+        a: 'თუ სახლი თავიდანვე მთელი წლისთვის არ არის დაპროექტებული, ზამთარში მისი გათბობა რთული და ძვირია. ამიტომ ეს გადაწყვეტილება მშენებლობამდე მიიღეთ.',
+      },
+      {
+        q: 'რა მოვაგვაროთ, თუ ნაკვეთზე წყალი და ელექტროობა არ არის?',
+        a: 'გაარკვიეთ ქსელზე მიერთების შესაძლებლობა. თუ ეს შეუძლებელია, შესაძლოა ჭა, წყლის რეზერვუარი ან სეპტიკი დაგჭირდეთ. ეს სამუშაოები ხარჯთაღრიცხვაში თავიდანვე ჩაწერეთ.',
+      },
+      {
+        q: 'აშენებთ აგარაკებს თბილისის გარეთ?',
+        a: 'დიახ. BAU BILD აშენებს აგარაკებს და საზაფხულო სახლებს მთელ საქართველოში. დაგვიკავშირდით, ვნახავთ ნაკვეთს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['one-or-two-storey-house', 'choosing-a-plot', 'frame-vs-block-house'],
   },
 ];
 
@@ -5556,7 +5653,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['earthquake-resistant-house', 'house-design', 'house-construction-cost'],
+    related: ['country-house', 'earthquake-resistant-house', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[33],
@@ -5883,6 +5980,85 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['apartment-renovation', 'reading-an-estimate', 'renovation-for-foreign-buyers'],
+  },
+  {
+    slug: GUIDE_SLUGS[37],
+    metaTitle: 'Building a Country House in Georgia | BAU BILD',
+    metaDescription:
+      'Building a country or summer house in Georgia: plot and access, water and power, choice of materials, seasonal or year-round house, protection from damp and looking after the house in winter.',
+    h1: 'Building a country house: what to know before you start',
+    lead: 'A country house often looks simpler than a city home, but building one has its own challenges: a remote plot, limited infrastructure and a house that sometimes stands empty for months. Here is what to decide before building a country house.',
+    published: '2026-11-30',
+    sections: [
+      {
+        h2: '1. Seasonal or year-round',
+        paragraphs: [
+          'The first decision is when you will live there. A summer house needs less insulation and simpler heating, while a house you will also visit in winter needs full insulation, good windows and a heating system.',
+          'This choice sets the materials, wall thickness and services, so make it before the design. Converting a seasonal house to year-round use later is much harder.',
+        ],
+      },
+      {
+        h2: '2. Plot and access road',
+        paragraphs: [
+          'Country plots are often in the mountains, on slopes or in villages. Check that a lorry can deliver materials, especially in the wet season. A narrow or muddy road makes building harder and more expensive.',
+          'A sloping plot needs extra work: retaining walls, drainage and a suitable foundation. It is worth visiting the plot with a specialist before buying.',
+        ],
+      },
+      {
+        h2: '3. Water, power and drainage',
+        paragraphs: [
+          'Unlike the city, a country plot does not always have infrastructure. Find out whether the power grid and water mains are nearby. If not, you may need a well, a water tank or a septic tank.',
+          'Put these works in the estimate from the start, because they change the cost of the build significantly.',
+        ],
+      },
+      {
+        h2: '4. Choice of materials',
+        paragraphs: [
+          'Timber frame is popular for country houses because the materials are light, easy to deliver and quick to build with. A block house is more massive and copes better with cold spells if it is heated often.',
+          'The choice depends on how often you will live there, the local climate and how easy it is to deliver materials.',
+        ],
+      },
+      {
+        h2: '5. Protection from damp and cold',
+        paragraphs: [
+          'An empty house that is not heated or aired suffers more from damp and mould. Waterproofing of foundation and walls, a properly built roof and gutters, and ventilation are especially important for a country house.',
+          'In the mountains, allow for snow load on the roof and frost: water pipes should be installed so they do not freeze in winter, or can be drained.',
+        ],
+      },
+      {
+        h2: '6. Simple shape and later extension',
+        paragraphs: [
+          'A simply shaped house is cheaper to build and needs less upkeep. If you plan to extend later, for example with a terrace or an extra room, allow for it in the design.',
+          'A terrace or veranda is often the main living space at a country house, so plan it with the house, not afterwards.',
+        ],
+      },
+      {
+        h2: '7. Permits and documents',
+        paragraphs: [
+          'As with any house, find out before building what requirements apply to the plot and which documents are needed. Requirements differ by location and building, so confirm them with the local authority or a specialist.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Timber frame or block for a country house?',
+        a: 'Timber frame is light and quick to build, which suits a remote plot. A block house is more massive. The choice depends on how often you will live there and the local climate.',
+      },
+      {
+        q: 'Can I live in a summer house in winter?',
+        a: 'If the house was not designed for year-round use, heating it in winter is hard and costly. Make this decision before building.',
+      },
+      {
+        q: 'What if the plot has no water or power?',
+        a: 'Check whether a grid connection is possible. If not, you may need a well, a water tank or a septic tank. Put these works in the estimate from the start.',
+      },
+      {
+        q: 'Do you build country houses outside Tbilisi?',
+        a: 'Yes. BAU BILD builds country and summer houses across Georgia. Contact us and we will visit the plot and prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['one-or-two-storey-house', 'choosing-a-plot', 'building-in-georgia-foreigner'],
   },
 ];
 
