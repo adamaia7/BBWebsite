@@ -60,6 +60,7 @@ export const GUIDE_SLUGS = [
   'renovation-construction-batumi',
   'house-interior-renovation',
   'earthquake-resistant-house',
+  'buying-materials',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -255,6 +256,13 @@ const ka: Guide[] = [
           'დასრულებისას ბინა ერთად დაათვალიერეთ: შეამოწმეთ როზეტები, ონკანები, კარების დაკეტვა, ფილის სიბრტყე და ნაკერები. შენიშვნები ჩამოწერეთ და გასწორების შემდეგ ჩაიბარეთ. ითხოვეთ ელექტრო და სანტექნიკური ქსელის სქემა, ის მომავალში დაგჭირდებათ.',
         ],
       },
+      {
+        h2: '7. მასალები და რემონტი სხვადასხვა ქალაქში',
+        paragraphs: [
+          'ბინის რემონტისას შავ მასალას, რომელიც კედლებში და იატაკში რჩება, ჩვეულებრივ რემონტის კომპანია ყიდულობს, ხოლო სუფთა მასალას, როგორიცაა ფილა, იატაკი და სანტექნიკა, დამკვეთი ირჩევს. ფილა და იატაკი ერთი პარტიიდან იყიდეთ და შეკვეთით მოსატანი ნივთები ადრე შეარჩიეთ, რომ რემონტი არ გაჩერდეს.',
+          'ბინის რემონტის პრინციპები ერთნაირია თბილისში, ბათუმში თუ რუსთავში, მაგრამ ადგილობრივი პირობები განსხვავდება: ბათუმში ტენიანობა მეტია და ტენგამძლე მასალებს მეტი მნიშვნელობა აქვს, ძველ კორპუსებში კი ხშირად ინჟინერიის სრული შეცვლაა საჭირო.',
+        ],
+      },
     ],
     faq: [
       {
@@ -278,13 +286,17 @@ const ka: Guide[] = [
         a: 'ორივე ვარიანტი შესაძლებელია. მთავარია, ეს ხელშეკრულებაში წინასწარ ჩაიწეროს, რომ გაუგებრობა არ მოხდეს.',
       },
       {
+        q: 'აკეთებთ ბინის რემონტს თბილისის გარეთ?',
+        a: 'დიახ. BAU BILD ბინის რემონტს ასრულებს თბილისში, ბათუმში, რუსთავში, მცხეთაში და საქართველოს სხვა ქალაქებში. ობიექტს ადგილზე ვნახავთ და ხარჯთაღრიცხვას მოგიმზადებთ.',
+      },
+      {
         q: 'რემონტს და ინტერიერის დიზაინს ერთი გუნდი აკეთებს?',
         a: 'დიახ. BAU BILD რემონტს დემონტაჟიდან ჩაბარებამდე ასრულებს და მთელი პროცესის განმავლობაში ერთი პასუხისმგებელი პირი გყავთ.',
       },
     ],
     service: 'renovation-interior',
-    updated: '2026-11-27',
-    related: ['renovating-while-living', 'common-renovation-mistakes', 'bathroom-renovation'],
+    updated: '2026-11-30',
+    related: ['buying-materials', 'renovating-while-living', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[2],
@@ -1110,7 +1122,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['common-renovation-mistakes', 'reading-an-estimate', 'cosmetic-vs-full-renovation'],
+    related: ['buying-materials', 'reading-an-estimate', 'cosmetic-vs-full-renovation'],
   },
   {
     slug: GUIDE_SLUGS[13],
@@ -1702,7 +1714,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['common-construction-mistakes', 'common-renovation-mistakes', 'house-construction-cost'],
+    related: ['buying-materials', 'common-construction-mistakes', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[21],
@@ -2914,6 +2926,86 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['frame-vs-block-house', 'house-construction-stages', 'one-or-two-storey-house'],
   },
+  {
+    slug: GUIDE_SLUGS[36],
+    metaTitle: 'სარემონტო მასალები: როგორ შევარჩიოთ და ვინ იყიდოს | BAU BILD',
+    metaDescription:
+      'ბინის რემონტის მასალები: შავი და სუფთა მასალა, ვინ ყიდულობს, როგორ ვადაროთ ხარისხი, რაოდენობა და მარაგი, მიწოდება და შენახვა, რა უნდა ეწეროს ხარჯთაღრიცხვაში.',
+    h1: 'სარემონტო მასალები: რა უნდა იცოდეთ შეძენამდე',
+    lead: 'ბინის რემონტის შედეგი დიდწილად მასალებზეა დამოკიდებული. ხშირი კითხვაა, ვინ უნდა იყიდოს მასალა, დამკვეთმა თუ სამშენებლო კომპანიამ, და როგორ ავიცილოთ თავიდან ზედმეტი ხარჯი, დაგვიანება და ცუდი ხარისხი. აქ ავხსნით, როგორ მუშაობს ეს პრაქტიკაში.',
+    published: '2026-11-30',
+    sections: [
+      {
+        h2: '1. შავი და სუფთა მასალა',
+        paragraphs: [
+          'შავი მასალა არის ის, რაც კედლებში, იატაკში და ჭერში რჩება: ბათქაში, მოჭიმვის ნარევი, თაბაშირმუყაო, პროფილები, სადენები, მილები, ჰიდროიზოლაცია. ის თვალით არ ჩანს, მაგრამ რემონტის ხანგრძლივობას სწორედ ის განსაზღვრავს.',
+          'სუფთა მასალა ის არის, რასაც ყოველდღე ხედავთ: ფილა, ლამინატი ან პარკეტი, საღებავი, კარები, სანტექნიკა, განათება. აქ არჩევანი უფრო მეტად გემოვნებასა და დიზაინზეა დამოკიდებული.',
+        ],
+      },
+      {
+        h2: '2. ვინ ყიდულობს მასალას',
+        paragraphs: [
+          'ყველაზე გავრცელებული მოდელია, როცა შავ მასალას რემონტის კომპანია ყიდულობს, ხოლო სუფთა მასალას დამკვეთი ირჩევს, ხშირად დიზაინერთან ან კომპანიასთან ერთად. ასე ტექნიკური მასალის ხარისხზე პასუხისმგებლობა შემსრულებელს რჩება, დამკვეთი კი თავად წყვეტს, როგორ გამოიყურება ბინა.',
+          'შესაძლებელია ისიც, რომ ყველა მასალა კომპანიამ შეიძინოს. მთავარია, რომ ეს წინასწარ შეთანხმდეს და ხარჯთაღრიცხვაში ცალკე ეწეროს, რა შედის სამუშაოში და რა მასალაში.',
+        ],
+      },
+      {
+        h2: '3. ხარისხის შედარება',
+        paragraphs: [
+          'ორი ერთნაირი სახელის მასალა შეიძლება ძალიან განსხვავდებოდეს. შეადარეთ არა მხოლოდ ფასი, არამედ ტექნიკური მახასიათებლები: ტენგამძლეობა, ცვეთამედეგობის კლასი, სისქე, დანიშნულება შიდა თუ გარე სამუშაოსთვის.',
+          'აბაზანისა და სამზარეულოსთვის აირჩიეთ ტენგამძლე მასალები, ხოლო დერეფანსა და მისაღებში, სადაც მოძრაობა მეტია, ცვეთამედეგი იატაკი.',
+        ],
+      },
+      {
+        h2: '4. რაოდენობა და მარაგი',
+        paragraphs: [
+          'რაოდენობა გაზომვის შემდეგ ითვლება და მას ემატება მარაგი ჭრისთვის და დანაკარგისთვის. ფილისა და იატაკის შემთხვევაში მარაგის ოდენობა დაგების სქემაზეც არის დამოკიდებული: დიაგონალურ დაგებას მეტი სჭირდება.',
+          'ფილა და იატაკი ერთი პარტიიდან იყიდეთ. სხვადასხვა პარტიაში ფერი ან ტონი შეიძლება ოდნავ განსხვავდებოდეს, ხოლო მოგვიანებით იგივე პარტიის პოვნა ყოველთვის შესაძლებელი არ არის. ცოტა მასალა შეინახეთ შემდგომი შეკეთებისთვის.',
+        ],
+      },
+      {
+        h2: '5. მიწოდების დრო და თანმიმდევრობა',
+        paragraphs: [
+          'ზოგი მასალა მაღაზიაში მარაგში არის, ზოგი შეკვეთით მოდის. შეკვეთით მოსატანი ნივთები, მაგალითად კარები, სამზარეულოს ავეჯი ან სპეციფიკური ფილა, ადრე შეარჩიეთ, რომ რემონტი მათ ლოდინში არ გაჩერდეს.',
+          'მასალა მაშინ უნდა მოვიდეს, როცა საჭიროა. ადრე მოტანილი მასალა ადგილს იკავებს და შეიძლება დაზიანდეს, გვიან მოტანილი კი სამუშაოს აჩერებს.',
+        ],
+      },
+      {
+        h2: '6. შენახვა ობიექტზე',
+        paragraphs: [
+          'თაბაშირმუყაო, ლამინატი და პარკეტი ტენს ვერ იტანს და მშრალ, დახურულ ოთახში უნდა ინახებოდეს. ლამინატსა და პარკეტს დაგებამდე ოთახის ტემპერატურასთან შეგუება სჭირდება.',
+          'ნარევებს და საღებავს ვარგისიანობის ვადა აქვს. შეამოწმეთ ის შეძენისას და ცივ ოთახში ნუ შეინახავთ.',
+        ],
+      },
+      {
+        h2: '7. რა უნდა ეწეროს ხარჯთაღრიცხვაში',
+        paragraphs: [
+          'კარგ ხარჯთაღრიცხვაში მასალა და სამუშაო ცალ-ცალკეა, ხოლო მასალის დასახელებასთან ერთად მითითებულია ტიპი და რაოდენობა. ასე შეგიძლიათ შეადაროთ სხვადასხვა კომპანიის შეთავაზება და დაინახოთ, სად არის განსხვავება.',
+          'თუ რომელიმე მასალა ჯერ არჩეული არ არის, ხარჯთაღრიცხვაში ის ცალკე პოზიციად აღინიშნება და არჩევის შემდეგ ზუსტდება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'ვინ ყიდულობს მასალას ბინის რემონტისას?',
+        a: 'ხშირად შავ მასალას რემონტის კომპანია ყიდულობს, ხოლო სუფთა მასალას, როგორიცაა ფილა, იატაკი და სანტექნიკა, დამკვეთი ირჩევს. ეს წინასწარ უნდა შეთანხმდეს და ხარჯთაღრიცხვაში აისახოს.',
+      },
+      {
+        q: 'რატომ უნდა ვიყიდო ფილა ერთი პარტიიდან?',
+        a: 'სხვადასხვა პარტიის ფილა ფერით ან ტონით შეიძლება განსხვავდებოდეს. ერთი პარტიიდან ყიდვა ამას გამორიცხავს, ხოლო მცირე მარაგი შემდგომ შეკეთებას ამარტივებს.',
+      },
+      {
+        q: 'რამდენი მარაგი უნდა დავამატო მასალას?',
+        a: 'ეს მასალასა და დაგების სქემაზეა დამოკიდებული. რაოდენობას გაზომვის შემდეგ ითვლის შემსრულებელი და ხარჯთაღრიცხვაში მიუთითებს.',
+      },
+      {
+        q: 'გვეხმარებით მასალის შერჩევაში?',
+        a: 'დიახ. BAU BILD ბინის რემონტისას შავ მასალას თავად ყიდულობს და სუფთა მასალის შერჩევაშიც გეხმარებათ, რომ ის ტექნიკურად სწორი იყოს თქვენი ბინისთვის. დაგვიკავშირდით, ვნახავთ ობიექტს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['apartment-renovation', 'reading-an-estimate', 'renovation-cost-factors'],
+  },
 ];
 
 const en: Guide[] = [
@@ -3912,7 +4004,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['common-renovation-mistakes', 'reading-an-estimate', 'cosmetic-vs-full-renovation'],
+    related: ['buying-materials', 'reading-an-estimate', 'cosmetic-vs-full-renovation'],
   },
   {
     slug: GUIDE_SLUGS[13],
@@ -4500,7 +4592,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['common-construction-mistakes', 'common-renovation-mistakes', 'house-construction-cost'],
+    related: ['buying-materials', 'common-construction-mistakes', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[21],
@@ -5711,6 +5803,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['frame-vs-block-house', 'house-construction-stages', 'building-in-georgia-foreigner'],
+  },
+  {
+    slug: GUIDE_SLUGS[36],
+    metaTitle: 'Renovation Materials: How to Choose and Who Buys | BAU BILD',
+    metaDescription:
+      'Apartment renovation materials in Georgia: rough and finishing materials, who buys what, comparing quality, quantities and spare stock, delivery, storage and what the estimate should show.',
+    h1: 'Renovation materials: what to know before you buy',
+    lead: 'The result of an apartment renovation depends heavily on the materials. A common question is who should buy them, the client or the contractor, and how to avoid extra cost, delays and poor quality. Here is how it works in practice.',
+    published: '2026-11-30',
+    sections: [
+      {
+        h2: '1. Rough and finishing materials',
+        paragraphs: [
+          'Rough materials stay inside the walls, floors and ceilings: plaster, screed, plasterboard, profiles, cables, pipes, waterproofing. You do not see them, but they decide how long the renovation lasts.',
+          'Finishing materials are what you see every day: tiles, laminate or parquet, paint, doors, sanitary ware, lighting. Here the choice is more about taste and design.',
+        ],
+      },
+      {
+        h2: '2. Who buys the materials',
+        paragraphs: [
+          'The most common model is that the contractor buys the rough materials while the client chooses the finishing materials, often with a designer or the contractor. That keeps responsibility for technical quality with the contractor, and the client decides how the apartment looks.',
+          'The contractor can also buy everything. What matters is agreeing this in advance and showing separately in the estimate what is labour and what is materials.',
+        ],
+      },
+      {
+        h2: '3. Comparing quality',
+        paragraphs: [
+          'Two materials with the same name can be very different. Compare technical properties, not just price: moisture resistance, wear class, thickness, and whether it is meant for indoor or outdoor use.',
+          'Choose moisture-resistant materials for bathrooms and kitchens, and hard-wearing flooring for hallways and living rooms where traffic is higher.',
+        ],
+      },
+      {
+        h2: '4. Quantities and spare stock',
+        paragraphs: [
+          'Quantities are calculated after measuring, plus an allowance for cutting and waste. For tiles and flooring the allowance also depends on the laying pattern: diagonal laying needs more.',
+          'Buy tiles and flooring from one batch. Colour or tone can vary slightly between batches, and finding the same batch later is not always possible. Keep a little material for future repairs.',
+        ],
+      },
+      {
+        h2: '5. Lead times and sequence',
+        paragraphs: [
+          'Some materials are in stock, others are made to order. Choose made-to-order items early, such as doors, kitchen units or special tiles, so the renovation does not stop while waiting.',
+          'Materials should arrive when they are needed. Delivered too early they take up space and can be damaged; too late and work stops.',
+        ],
+      },
+      {
+        h2: '6. Storage on site',
+        paragraphs: [
+          'Plasterboard, laminate and parquet do not tolerate moisture and should be stored in a dry, closed room. Laminate and parquet need time to acclimatise to room temperature before laying.',
+          'Mixes and paint have a shelf life. Check it when buying and do not store them in a cold room.',
+        ],
+      },
+      {
+        h2: '7. What the estimate should show',
+        paragraphs: [
+          'A good estimate separates materials from labour and states the type and quantity of each material. That lets you compare offers from different companies and see where they differ.',
+          'If a material has not been chosen yet, it is listed as a separate line and finalised once chosen.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Who buys materials in an apartment renovation?',
+        a: 'Often the contractor buys the rough materials while the client chooses finishing materials such as tiles, flooring and sanitary ware. This should be agreed in advance and reflected in the estimate.',
+      },
+      {
+        q: 'Why buy tiles from one batch?',
+        a: 'Tiles from different batches can differ in colour or tone. Buying from one batch avoids this, and a small spare stock makes later repairs easier.',
+      },
+      {
+        q: 'How much spare material should I add?',
+        a: 'It depends on the material and laying pattern. The contractor calculates quantities after measuring and states them in the estimate.',
+      },
+      {
+        q: 'Do you help choose materials?',
+        a: 'Yes. In apartment renovations BAU BILD buys the rough materials and helps you choose finishing materials that are technically right for your apartment. Contact us and we will visit and prepare an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['apartment-renovation', 'reading-an-estimate', 'renovation-for-foreign-buyers'],
   },
 ];
 
