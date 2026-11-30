@@ -62,6 +62,7 @@ export const GUIDE_SLUGS = [
   'earthquake-resistant-house',
   'buying-materials',
   'country-house',
+  'office-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1064,11 +1065,11 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-11-24',
-    related: ['pharmacy-fit-out', 'reading-an-estimate', 'choose-construction-company'],
+    related: ['office-renovation', 'pharmacy-fit-out', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[12],
-    metaTitle: 'რემონტის ფასი: რა განსაზღვრავს ბინისა და სახლის რემონტის ღირებულებას | BAU BILD',
+    metaTitle: 'რემონტის ფასი: ბინის, სახლის და ოფისის რემონტის ღირებულება | BAU BILD',
     metaDescription:
       'რაზეა დამოკიდებული რემონტის ფასი: ფართის მდგომარეობა, სამუშაოს მოცულობა, მასალები, ინჟინერია, ვადები და გეგმის ცვლილებები. როგორ მივიღოთ ზუსტი ხარჯთაღრიცხვა.',
     h1: 'რემონტის ფასი: რა განსაზღვრავს მის ღირებულებას',
@@ -1124,6 +1125,14 @@ const ka: Guide[] = [
           'რამდენიმე შეთავაზების შედარებისას ყურადღება მიაქციეთ, ერთსა და იმავე სამუშაოს და მასალას ადარებთ თუ არა. ყველაზე დაბალი ფასი ხშირად იმას ნიშნავს, რომ რაღაც სამუშაო ხარჯთაღრიცხვაში უბრალოდ არ შედის.',
         ],
       },
+      {
+        h2: '8. ბინის, სახლის და ოფისის რემონტი: რით განსხვავდება ფასი',
+        paragraphs: [
+          'ბინის რემონტში ფასს ყველაზე მეტად აბაზანა, სამზარეულო და მოპირკეთება განსაზღვრავს. კერძო სახლის რემონტს ხშირად ემატება სახურავი, ფასადი, გათბობის სისტემა და ეზოს სამუშაოები.',
+          'ოფისის რემონტში კი ფასზე მეტად მოქმედებს ტიხრები, ელექტრო და ქსელის წერტილები, განათება და კონდიცირება, ასევე ის, მიმდინარეობს თუ არა სამუშაო მოქმედ ოფისში ეტაპებად.',
+          'ამიტომ ერთი ფართის ბინისა და ოფისის რემონტი შეიძლება სულ სხვადასხვა ხარჯს მოითხოვდეს, თუნდაც მასალები მსგავსი იყოს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1135,12 +1144,21 @@ const ka: Guide[] = [
         a: 'ხშირად კი: წინასწარ კარგად დაგეგმილი რემონტი, გადაწყვეტილებების ცვლილებების გარეშე, და ძვირი მასალების გამოყენება მხოლოდ იქ, სადაც ეს მართლა საჭიროა, ხარჯს მნიშვნელოვნად ამცირებს.',
       },
       {
+        q: 'რემონტი კვადრატულობით როგორ ითვლება?',
+        a: 'კვადრატულ მეტრზე გათვლილი ფასი მხოლოდ მიახლოებითია, რადგან ერთი ფართის ორ ბინაში სამუშაოს მოცულობა შეიძლება სულ სხვადასხვა იყოს. ზუსტ ფასს გაძლევთ ხარჯთაღრიცხვა, სადაც თითოეული სამუშაო და მასალა რაოდენობით არის გაწერილი.',
+      },
+      {
+        q: 'შეიძლება რემონტის ფასი სამუშაოს დროს შეიცვალოს?',
+        a: 'ფასი შეიძლება შეიცვალოს, თუ გეგმა იცვლება ან დემონტაჟის შემდეგ ფარული პრობლემა ჩნდება. ამიტომ გადაწყვეტილებებს სამუშაოს დაწყებამდე ვაფიქსირებთ და ნებისმიერ ცვლილებას წინასწარ ვუთანხმებთ დამკვეთს.',
+      },
+      {
         q: 'მასალები ხარჯთაღრიცხვაში შედის?',
         a: 'როგორც გირჩევნიათ: შეგვიძლია მასალები ჩვენ შევარჩიოთ და შევიძინოთ, ან თქვენ მიერ შერჩეულით ვიმუშაოთ. ორივე შემთხვევაში ხარჯთაღრიცხვაში სამუშაოები და მასალები ცალ-ცალკეა.',
       },
     ],
     service: 'renovation-interior',
-    related: ['buying-materials', 'reading-an-estimate', 'cosmetic-vs-full-renovation'],
+    updated: '2026-11-30',
+    related: ['buying-materials', 'cosmetic-vs-full-renovation', 'office-renovation'],
   },
   {
     slug: GUIDE_SLUGS[13],
@@ -3103,6 +3121,97 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['one-or-two-storey-house', 'choosing-a-plot', 'frame-vs-block-house'],
   },
+  {
+    slug: GUIDE_SLUGS[38],
+    metaTitle: 'ოფისის რემონტი თბილისში: დაგეგმვა და მოწყობა | BAU BILD',
+    metaDescription:
+      'ოფისის რემონტი თბილისში: სივრცის გეგმარება, ტიხრები და აკუსტიკა, განათება, ქსელი და ელექტროობა, კონდიცირება, რემონტი მოქმედ ოფისში და ახალი ოფისის მოწყობა ბიზნეს ცენტრში.',
+    h1: 'ოფისის რემონტი: როგორ დავგეგმოთ ისე, რომ სამუშაო არ შეჩერდეს',
+    lead: 'ოფისის რემონტი ბინის რემონტისგან განსხვავდება: აქ მთავარია, რომ თანამშრომლებს კომფორტულად ემუშავოთ, ტექნიკას საკმარისი კვება და ქსელი ჰქონდეს, ხოლო თავად რემონტმა კომპანიის ყოველდღიური საქმე არ შეაჩეროს. აქ ავხსნით, რა უნდა გადაწყდეს ოფისის რემონტის დაწყებამდე.',
+    published: '2026-11-30',
+    sections: [
+      {
+        h2: '1. დაიწყეთ იმით, როგორ მუშაობს გუნდი',
+        paragraphs: [
+          'ოფისის გეგმარება გუნდის მუშაობის წესიდან გამომდინარეობს. ღია სივრცე (open space) კარგია გუნდური მუშაობისთვის, ცალკე კაბინეტები კი იქ, სადაც კონცენტრაცია ან კონფიდენციალურობაა საჭირო. ხშირად საუკეთესო შერეული ვარიანტია.',
+          'წინასწარ დათვალეთ სამუშაო ადგილები, შეხვედრების ოთახები, მისაღები, სამზარეულო ან დასასვენებელი ზონა, საწყობი და სერვერის ან ქსელის კარადის ადგილი. ასევე გაითვალისწინეთ, რომ გუნდი შეიძლება გაიზარდოს.',
+        ],
+      },
+      {
+        h2: '2. ტიხრები და აკუსტიკა',
+        paragraphs: [
+          'ოფისში ხმაური ერთ-ერთი მთავარი პრობლემაა. თაბაშირმუყაოს ტიხრები ხმის საიზოლაციო მასალით, მინის ტიხრები შეხვედრების ოთახებისთვის და აკუსტიკური ჭერი ღია სივრცეში ხმაურს მნიშვნელოვნად ამცირებს.',
+          'მინის ტიხრები სივრცეს ნათელს და ღიას ტოვებს, მაგრამ საუბრის კონფიდენციალურობისთვის საჭიროა სწორი დალუქვა და, საჭიროების შემთხვევაში, მქრქალი ფირი.',
+        ],
+      },
+      {
+        h2: '3. ელექტროობა, ქსელი და განათება',
+        paragraphs: [
+          'ოფისს ბინაზე მეტი როზეტი და მეტი ქსელის წერტილი სჭირდება: ყოველ სამუშაო ადგილზე კომპიუტერი, მონიტორი და სხვა ტექნიკა. ელექტრო და ქსელის კაბელები დაგეგმეთ ავეჯის განლაგებასთან ერთად, რომ მოგვიანებით გრძელი დამაგრძელებლები არ დაგჭირდეთ.',
+          'განათება ეკრანთან მუშაობისთვის უნდა იყოს თანაბარი და არ უნდა ქმნიდეს ანარეკლს მონიტორზე. ბუნებრივი სინათლე მაქსიმალურად გამოიყენეთ, სამუშაო ადგილები კი ფანჯრებთან ახლოს განალაგეთ.',
+        ],
+      },
+      {
+        h2: '4. კონდიცირება და ვენტილაცია',
+        paragraphs: [
+          'ბევრი ადამიანი და ტექნიკა ერთ სივრცეში ჰაერს სწრაფად აცხელებს და ამძიმებს. ამიტომ ოფისის რემონტისას კონდიცირება და სუფთა ჰაერის მიწოდება თავიდანვე უნდა დაიგეგმოს, განსაკუთრებით შეხვედრების ოთახებში.',
+          'თუ ოფისი ბიზნეს ცენტრშია, შენობის ცენტრალური სისტემის პირობები წინასწარ დააზუსტეთ მენეჯმენტთან.',
+        ],
+      },
+      {
+        h2: '5. მასალები, რომლებიც დატვირთვას უძლებს',
+        paragraphs: [
+          'ოფისის იატაკი, კედლები და კარები ყოველდღიურად დიდ დატვირთვას განიცდის. აირჩიეთ ცვეთამედეგი იატაკი, ადვილად გასაწმენდი საღებავი და მყარი კარის ფურნიტურა.',
+          'სველი წერტილები და სამზარეულო ოფისშიც ჰიდროიზოლაციით და სწორი ვენტილაციით უნდა მოეწყოს, ისევე როგორც საცხოვრებელში.',
+        ],
+      },
+      {
+        h2: '6. რემონტი მოქმედ ოფისში',
+        paragraphs: [
+          'თუ კომპანია რემონტის დროს მუშაობას აგრძელებს, სამუშაო ეტაპებად იყოფა: ჯერ ერთი ზონა კეთდება, თანამშრომლები მასში გადადიან და შემდეგ იწყება მომდევნო.',
+          'ხმაურიანი და მტვრიანი სამუშაოები შეიძლება საღამოს ან დასვენების დღეებში დაიგეგმოს, სამუშაო ზონა კი მტვრისგან იზოლირდეს. ეს ყველაფერი გრაფიკში და ხარჯთაღრიცხვაში წინასწარ უნდა აისახოს.',
+        ],
+      },
+      {
+        h2: '7. ახალი ოფისი ბიზნეს ცენტრში',
+        paragraphs: [
+          'ბიზნეს ცენტრებში ფართი ხშირად შავ ან თეთრ კარკასში გადაეცემა. ასეთ ფართში ოფისის მოწყობა ტიხრებით, ინჟინერიით და მოპირკეთებით სრულ ციკლს მოიცავს.',
+          'სამუშაოს დაწყებამდე გაარკვიეთ შენობის წესები: სამუშაო საათები, მასალის შეტანა, ხანძარსაწინააღმდეგო მოთხოვნები და ტექნიკური პირობები, რომლებსაც შენობის მენეჯმენტი ადგენს.',
+        ],
+      },
+      {
+        h2: '8. ხარჯთაღრიცხვა და ტენდერები',
+        paragraphs: [
+          'ოფისის რემონტის ფასი ფართზე, საწყის მდგომარეობაზე, ინჟინერიასა და მასალებზეა დამოკიდებული, ამიტომ ზუსტი ფასი მხოლოდ ობიექტის ნახვის შემდეგ დგინდება. კარგ ხარჯთაღრიცხვაში სამუშაოები და მასალები ცალ-ცალკეა გაწერილი.',
+          'კომპანიებს და ორგანიზაციებს, რომლებიც კონტრაქტორს ტენდერით არჩევენ, ხარჯთაღრიცხვას ტექნიკური დავალების მიხედვით ვუმზადებთ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება ოფისის რემონტი სამუშაოს შეუჩერებლად?',
+        a: 'დიახ. სამუშაოს ეტაპებად ვყოფთ, ხმაურიან სამუშაოებს საღამოს ან დასვენების დღეებში ვგეგმავთ და სამუშაო ზონას მტვრისგან ვიცავთ.',
+      },
+      {
+        q: 'ოფისის მოწყობას შავ ან თეთრ კარკასში აკეთებთ?',
+        a: 'დიახ. ვაკეთებთ ოფისის სრულ მოწყობას: ტიხრებს, ელექტროობას და ქსელს, განათებას, კონდიცირებას, სველ წერტილებს და მოპირკეთებას.',
+      },
+      {
+        q: 'მონაწილეობთ ტენდერებში?',
+        a: 'დიახ, ვმონაწილეობთ ტენდერებში და ხარჯთაღრიცხვას ტექნიკური დავალების მიხედვით ვამზადებთ.',
+      },
+      {
+        q: 'რა ღირს ოფისის რემონტი?',
+        a: 'ფასი ფართზე, მდგომარეობაზე, ინჟინერიასა და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
+      },
+      {
+        q: 'ოფისის რემონტს თბილისის გარეთაც აკეთებთ?',
+        a: 'დიახ. BAU BILD ოფისისა და კომერციული ფართის რემონტს აკეთებს თბილისში და საქართველოს სხვა ქალაქებშიც.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'black-white-green-frame', 'reading-an-estimate'],
+  },
 ];
 
 const en: Guide[] = [
@@ -4025,7 +4134,7 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-11-24',
-    related: ['pharmacy-fit-out', 'reading-an-estimate', 'choose-construction-company'],
+    related: ['office-renovation', 'pharmacy-fit-out', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[12],
@@ -4101,7 +4210,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['buying-materials', 'reading-an-estimate', 'cosmetic-vs-full-renovation'],
+    related: ['buying-materials', 'cosmetic-vs-full-renovation', 'office-renovation'],
   },
   {
     slug: GUIDE_SLUGS[13],
@@ -6059,6 +6168,97 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['one-or-two-storey-house', 'choosing-a-plot', 'building-in-georgia-foreigner'],
+  },
+  {
+    slug: GUIDE_SLUGS[38],
+    metaTitle: 'Office Renovation in Tbilisi: Planning and Fit-Out | BAU BILD',
+    metaDescription:
+      'Office renovation in Tbilisi: space planning, partitions and acoustics, lighting, power and data, air conditioning, renovating a working office and fitting out a new office in a business centre.',
+    h1: 'Office renovation: how to plan it so work does not stop',
+    lead: 'An office renovation differs from an apartment renovation: people need to work comfortably, equipment needs enough power and network, and the renovation itself should not stop the company. Here is what to decide before an office renovation starts.',
+    published: '2026-11-30',
+    sections: [
+      {
+        h2: '1. Start with how the team works',
+        paragraphs: [
+          'Office layout follows how the team works. Open space suits teamwork, separate rooms suit focus or confidential work. A mixed layout is often best.',
+          'Count workstations, meeting rooms, reception, kitchen or break area, storage and a place for the server or network cabinet. Allow for the team to grow.',
+        ],
+      },
+      {
+        h2: '2. Partitions and acoustics',
+        paragraphs: [
+          'Noise is one of the main office problems. Plasterboard partitions with sound insulation, glass partitions for meeting rooms and an acoustic ceiling in open areas reduce noise significantly.',
+          'Glass partitions keep the space bright and open, but for confidential conversations they need proper sealing and, if needed, frosted film.',
+        ],
+      },
+      {
+        h2: '3. Power, data and lighting',
+        paragraphs: [
+          'An office needs more sockets and data points than a home: a computer, monitor and other equipment at every desk. Plan power and data cabling together with the furniture layout so you do not need long extension leads later.',
+          'Lighting for screen work should be even and avoid glare on monitors. Use daylight as much as possible and place desks near windows.',
+        ],
+      },
+      {
+        h2: '4. Air conditioning and ventilation',
+        paragraphs: [
+          'Many people and machines in one room quickly make the air warm and stale. Plan air conditioning and fresh air supply from the start, especially in meeting rooms.',
+          'If the office is in a business centre, check the conditions of the building central system with management in advance.',
+        ],
+      },
+      {
+        h2: '5. Materials that take the load',
+        paragraphs: [
+          'Office floors, walls and doors take heavy daily use. Choose hard-wearing flooring, washable paint and solid door hardware.',
+          'Washrooms and the kitchen need waterproofing and proper ventilation in an office just as in a home.',
+        ],
+      },
+      {
+        h2: '6. Renovating a working office',
+        paragraphs: [
+          'If the company keeps working, the job is split into phases: one zone is finished, staff move into it, then the next zone starts.',
+          'Noisy and dusty work can be scheduled for evenings or weekends, and the work zone sealed against dust. All of this should be in the schedule and estimate from the start.',
+        ],
+      },
+      {
+        h2: '7. A new office in a business centre',
+        paragraphs: [
+          'Space in business centres is often handed over as a black or white frame. Fitting out an office in such a space is a full cycle of partitions, services and finishes.',
+          'Before starting, find out the building rules: working hours, delivery of materials, fire safety requirements and technical conditions set by building management.',
+        ],
+      },
+      {
+        h2: '8. Estimates and tenders',
+        paragraphs: [
+          'The cost of an office renovation depends on area, starting condition, services and materials, so an accurate price comes only after a site visit. A good estimate lists works and materials separately.',
+          'For companies and organisations that choose a contractor by tender, we prepare the estimate against the technical specification.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can an office be renovated without stopping work?',
+        a: 'Yes. We split the work into phases, schedule noisy work for evenings or weekends and protect the work zone from dust.',
+      },
+      {
+        q: 'Do you fit out offices in black or white frame?',
+        a: 'Yes. We do the full office fit-out: partitions, power and data, lighting, air conditioning, washrooms and finishes.',
+      },
+      {
+        q: 'Do you take part in tenders?',
+        a: 'Yes, we take part in tenders and prepare estimates against the technical specification.',
+      },
+      {
+        q: 'How much does an office renovation cost?',
+        a: 'It depends on area, condition, services and materials. After a site visit we prepare an estimate that lists works and materials separately.',
+      },
+      {
+        q: 'Do you renovate offices outside Tbilisi?',
+        a: 'Yes. BAU BILD renovates offices and commercial spaces in Tbilisi and other cities in Georgia.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'black-white-green-frame', 'reading-an-estimate'],
   },
 ];
 
