@@ -65,6 +65,7 @@ export const GUIDE_SLUGS = [
   'office-renovation',
   'renovation-construction-kutaisi',
   'renovation-timeline-factors',
+  'restaurant-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -560,7 +561,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[5],
-    metaTitle: 'კარკასული თუ ბლოკის სახლი: რომელი ავირჩიოთ | BAU BILD',
+    metaTitle: 'კარკასული თუ ბლოკის სახლის მშენებლობა: რომელი ავირჩიოთ | BAU BILD',
     metaDescription:
       'კარკასული (ხის ან მეტალის) და ბლოკის სახლის შედარება: მშენებლობის პროცესი, სითბო, ხმის იზოლაცია, ხანგამძლეობა, მოვლა და რა უნდა გაითვალისწინოთ საქართველოში.',
     h1: 'კარკასული თუ ბლოკის სახლი: რომელი ავირჩიოთ',
@@ -613,6 +614,14 @@ const ka: Guide[] = [
           'საბოლოო არჩევანამდე ღირს ნაკვეთის ნახვა და ორივე ვარიანტის ხარჯთაღრიცხვის შედარება ერთსა და იმავე ფართსა და მოპირკეთებაზე.',
         ],
       },
+      {
+        h2: '8. სახლის მშენებლობა საქართველოში: რას ითვალისწინებს არჩევანი',
+        paragraphs: [
+          'საქართველოში სახლის მშენებლობისას არჩევანზე გავლენას ახდენს კლიმატი, სეისმურობა და ადგილი. დასავლეთ საქართველოს ტენიან კლიმატში კარკასული სახლის ხის ელემენტებს განსაკუთრებული დაცვა სჭირდება ნესტისგან, აღმოსავლეთში კი ზაფხულის სიცხე და ზამთრის სიცივე თბოიზოლაციის ხარისხს უფრო მნიშვნელოვანს ხდის.',
+          'მთაში და შორს მდებარე ნაკვეთზე მსუბუქი კარკასის მიტანა და აწყობა ხშირად მარტივია, ქალაქში კი, სადაც ხელოსნები და მასალა ახლოსაა, ბლოკის სახლის მშენებლობაც მოსახერხებელია.',
+          'ორივე შემთხვევაში სახლის მშენებლობა გრუნტის კვლევით, პროექტით და დეტალური ხარჯთაღრიცხვით უნდა დაიწყოს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -624,11 +633,20 @@ const ka: Guide[] = [
         a: 'დიახ, თუ თბოიზოლაცია, ორთქლის ბარიერი, ფანჯრები და გათბობა სწორად არის შერჩეული და დამონტაჟებული.',
       },
       {
+        q: 'რომელი სახლი შენდება უფრო სწრაფად?',
+        a: 'კარკასული სახლის მშენებლობა, როგორც წესი, უფრო სწრაფია, რადგან ნაკლები სველი პროცესია და ხმობის დრო არ სჭირდება. ზუსტი გრაფიკი პროექტსა და ადგილზეა დამოკიდებული.',
+      },
+      {
+        q: 'რომელია უკეთესი სეისმური ზონისთვის?',
+        a: 'ორივე შეიძლება იყოს სეისმომედეგი, თუ სწორად დაპროექტდა და აშენდა. კარკასული სახლი მსუბუქია, ბლოკის სახლს კი სწორად მოწყობილი რკინაბეტონის სარტყლები და არმირება სჭირდება.',
+      },
+      {
         q: 'დამეხმარებით არჩევანში?',
         a: 'დიახ. ვნახულობთ ნაკვეთს, განვიხილავთ თქვენს გეგმებს და გეტყვით, რომელი ვარიანტი ერგება უკეთ, შემდეგ კი სახლს საძირკვლიდან ჩაბარებამდე ვაშენებთ.',
       },
     ],
     service: 'residential-construction',
+    updated: '2026-12-01',
     related: ['earthquake-resistant-house', 'one-or-two-storey-house', 'house-construction-stages'],
   },
   {
@@ -3245,7 +3263,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['commercial-fit-out', 'black-white-green-frame', 'reading-an-estimate'],
+    related: ['commercial-fit-out', 'restaurant-renovation', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[39],
@@ -3406,6 +3424,86 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-cost-factors', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[41],
+    metaTitle: 'კაფეს და რესტორნის რემონტი: რა დავგეგმოთ | BAU BILD',
+    metaDescription:
+      'კაფეს და რესტორნის რემონტი: სამზარეულოს ზონირება, გამწოვი და ვენტილაცია, ელექტროობა და გაზი, წყალი და კანალიზაცია, იატაკი, ხანძარსაწინააღმდეგო უსაფრთხოება და დარბაზის მოწყობა.',
+    h1: 'კაფეს და რესტორნის რემონტი: რა უნდა დაიგეგმოს წინასწარ',
+    lead: 'კაფეს ან რესტორნის რემონტი ჩვეულებრივი კომერციული ფართის რემონტისგან განსხვავდება: აქ მთავარია სამზარეულო, რომელსაც ძლიერი ვენტილაცია, საიმედო ინჟინერია და ადვილად მოსავლელი ზედაპირები სჭირდება. აქ ავხსნით, რა უნდა გადაწყდეს კაფეს ან რესტორნის რემონტამდე.',
+    published: '2026-12-01',
+    sections: [
+      {
+        h2: '1. დაიწყეთ სამზარეულოს ტექნოლოგიით',
+        paragraphs: [
+          'კაფეს რემონტი მენიუთი და სამზარეულოს ტექნოლოგიით იწყება: რა მზადდება, რა აღჭურვილობაა საჭირო და როგორ მოძრაობს პროდუქტი მიღებიდან მომზადებამდე და მიწოდებამდე.',
+          'სწორად დაგეგმილ სამზარეულოში ნედლი და მზა პროდუქტის, სუფთა და ჭუჭყიანი ჭურჭლის გზები არ კვეთს ერთმანეთს. ამიტომ ტექნოლოგიური გეგმა ტიხრებამდე და ინჟინერიამდე უნდა მომზადდეს.',
+        ],
+      },
+      {
+        h2: '2. გამწოვი და ვენტილაცია',
+        paragraphs: [
+          'ცხელი სამზარეულო ბევრ სითბოს, ორთქლს და ცხიმიან ჰაერს გამოყოფს. საჭიროა გამწოვი ქოლგები, ჰაერსატარები და სუფთა ჰაერის მიწოდება, რომ სამზარეულოში მუშაობა კომფორტული იყოს და სუნი დარბაზში არ გავიდეს.',
+          'ჰაერსატარის მარშრუტი და გამოსასვლელი წერტილი წინასწარ უნდა შეთანხმდეს შენობის მფლობელთან ან მენეჯმენტთან, რადგან ის მეზობლებზეც მოქმედებს.',
+        ],
+      },
+      {
+        h2: '3. ელექტროობა, გაზი და წყალი',
+        paragraphs: [
+          'სამზარეულოს აღჭურვილობა დიდ სიმძლავრეს მოიხმარს, ამიტომ ჯერ უნდა შემოწმდეს, რამდენ სიმძლავრეს უძლებს ობიექტის ქსელი, და საჭიროების შემთხვევაში გაიზარდოს. თუ გაზი გამოიყენება, მისი გაყვანა მხოლოდ შესაბამისი სპეციალისტის მიერ და მოქმედი მოთხოვნების დაცვით ხდება.',
+          'წყალი და კანალიზაცია საჭიროა ნიჟარებთან, ჭურჭლის სარეცხ მანქანასთან და აღჭურვილობასთან. ცხიმის დამჭერი კანალიზაციას დაბლოკვისგან იცავს.',
+        ],
+      },
+      {
+        h2: '4. იატაკი, კედლები და ჭერი',
+        paragraphs: [
+          'სამზარეულოს იატაკი უნდა იყოს მოცურების საწინააღმდეგო, ადვილად სარეცხი და წყალგაუმტარი, სადაც საჭიროა, ტრაპებით. კედლები სამზარეულოში ფილით ან სხვა ჰიგიენური, ადვილად სარეცხი მასალით იფარება.',
+          'დარბაზში მასალა ინტერიერის სტილს და დატვირთვას უნდა შეესაბამებოდეს: იატაკი დიდ მოძრაობას და სკამების გადაადგილებას უნდა უძლებდეს.',
+        ],
+      },
+      {
+        h2: '5. დარბაზი: აკუსტიკა და განათება',
+        paragraphs: [
+          'ხმაურიანი დარბაზი სტუმრებს ღლის. აკუსტიკური ჭერი, რბილი ზედაპირები და სწორად განლაგებული ტიხრები ხმაურს ამცირებს.',
+          'განათება ქმნის კაფეს ატმოსფეროს: ზოგადი, მაგიდის და დეკორატიული განათება ცალ-ცალკე ხაზებზე და რეგულირებადი უნდა იყოს.',
+        ],
+      },
+      {
+        h2: '6. უსაფრთხოება და ხელმისაწვდომობა',
+        paragraphs: [
+          'კვების ობიექტზე განსაკუთრებით მნიშვნელოვანია ხანძარსაწინააღმდეგო უსაფრთხოება, ევაკუაციის გზები და ხელმისაწვდომი შესასვლელი და სველი წერტილი.',
+          'კონკრეტული მოთხოვნები ობიექტის ტიპზე და ზომაზეა დამოკიდებული, ამიტომ ისინი პროექტის ეტაპზე უნდა დაზუსტდეს.',
+        ],
+      },
+      {
+        h2: '7. გრაფიკი და გახსნა',
+        paragraphs: [
+          'კაფეს რემონტის გრაფიკი უნდა მოიცავდეს აღჭურვილობის მიწოდებას და მონტაჟს, რადგან ზოგი დანადგარი შეკვეთით მოდის. ინჟინერია აღჭურვილობის ზუსტ ზომებსა და მიერთების წერტილებზე უნდა მომზადდეს.',
+          'ხარჯთაღრიცხვაში სამუშაოები და მასალები ცალ-ცალკე უნდა იყოს გაწერილი, რომ გახსნამდე მოულოდნელი ხარჯი არ გაჩნდეს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით იწყება კაფეს რემონტი?',
+        a: 'სამზარეულოს ტექნოლოგიური გეგმით: რა აღჭურვილობა დგება და როგორ მოძრაობს პროდუქტი. ამის მიხედვით იგეგმება ტიხრები, ვენტილაცია და ინჟინერია.',
+      },
+      {
+        q: 'რატომ არის ვენტილაცია ასეთი მნიშვნელოვანი?',
+        a: 'ცხელი სამზარეულო ბევრ სითბოს და ცხიმიან ჰაერს გამოყოფს. სუსტი ვენტილაციის დროს სამზარეულოში მუშაობა რთულია, სუნი კი დარბაზსა და მეზობლებთან ვრცელდება.',
+      },
+      {
+        q: 'აკეთებთ კაფეს და რესტორნის რემონტს თბილისში და სხვა ქალაქებში?',
+        a: 'დიახ. BAU BILD კომერციული ფართების, მათ შორის კვების ობიექტების რემონტს აკეთებს თბილისში და საქართველოს სხვა ქალაქებში.',
+      },
+      {
+        q: 'რა ღირს კაფეს რემონტი?',
+        a: 'ფასი ფართზე, მდგომარეობაზე, სამზარეულოს ინჟინერიასა და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'office-renovation', 'pharmacy-fit-out'],
   },
 ];
 
@@ -6453,7 +6551,7 @@ const en: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['commercial-fit-out', 'black-white-green-frame', 'reading-an-estimate'],
+    related: ['commercial-fit-out', 'restaurant-renovation', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[39],
@@ -6614,6 +6712,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-cost-factors', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[41],
+    metaTitle: 'Cafe and Restaurant Renovation: What to Plan | BAU BILD',
+    metaDescription:
+      'Cafe and restaurant renovation: kitchen zoning, extraction and ventilation, power and gas, water and drainage, flooring, fire safety and dining room fit-out.',
+    h1: 'Cafe and restaurant renovation: what to plan in advance',
+    lead: 'Renovating a cafe or restaurant differs from an ordinary commercial fit-out: the kitchen is the heart of it, and it needs strong ventilation, reliable services and easy-to-clean surfaces. Here is what to decide before a cafe or restaurant renovation.',
+    published: '2026-12-01',
+    sections: [
+      {
+        h2: '1. Start with the kitchen workflow',
+        paragraphs: [
+          'A cafe renovation starts with the menu and the kitchen workflow: what is cooked, what equipment is needed and how food moves from delivery to preparation and service.',
+          'In a well-planned kitchen, raw and ready food, clean and dirty dishes do not cross paths. So the kitchen plan should come before partitions and services.',
+        ],
+      },
+      {
+        h2: '2. Extraction and ventilation',
+        paragraphs: [
+          'A hot kitchen produces a lot of heat, steam and greasy air. Extraction hoods, ductwork and fresh air supply keep the kitchen workable and stop smells reaching the dining room.',
+          'The duct route and outlet point should be agreed in advance with the building owner or management, as they affect neighbours too.',
+        ],
+      },
+      {
+        h2: '3. Power, gas and water',
+        paragraphs: [
+          'Kitchen equipment draws a lot of power, so first check what capacity the supply allows and increase it if needed. If gas is used, it must be installed only by qualified specialists in line with current requirements.',
+          'Water and drainage are needed at sinks, the dishwasher and equipment. A grease trap protects drains from blockages.',
+        ],
+      },
+      {
+        h2: '4. Floors, walls and ceilings',
+        paragraphs: [
+          'Kitchen floors should be slip-resistant, washable and waterproof, with floor drains where needed. Kitchen walls are covered with tiles or another hygienic, washable material.',
+          'In the dining room, materials should match the style and the load: the floor must take heavy traffic and moving chairs.',
+        ],
+      },
+      {
+        h2: '5. Dining room: acoustics and lighting',
+        paragraphs: [
+          'A noisy dining room tires guests. An acoustic ceiling, soft surfaces and well-placed partitions reduce noise.',
+          'Lighting sets the mood: general, table and decorative lighting should be on separate, dimmable circuits.',
+        ],
+      },
+      {
+        h2: '6. Safety and accessibility',
+        paragraphs: [
+          'Fire safety, escape routes and an accessible entrance and washroom are especially important in a food business.',
+          'Specific requirements depend on the type and size of the venue, so they should be confirmed at the design stage.',
+        ],
+      },
+      {
+        h2: '7. Schedule and opening',
+        paragraphs: [
+          'The schedule should include delivery and installation of equipment, as some items are made to order. Services should be prepared to the exact sizes and connection points of the equipment.',
+          'The estimate should list works and materials separately so no unexpected costs appear before opening.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where does a cafe renovation start?',
+        a: 'With the kitchen workflow plan: which equipment goes where and how food moves. Partitions, ventilation and services follow from it.',
+      },
+      {
+        q: 'Why is ventilation so important?',
+        a: 'A hot kitchen produces a lot of heat and greasy air. With weak ventilation the kitchen is hard to work in and smells spread to the dining room and neighbours.',
+      },
+      {
+        q: 'Do you renovate cafes and restaurants in Tbilisi and other cities?',
+        a: 'Yes. BAU BILD renovates commercial spaces, including food venues, in Tbilisi and other cities in Georgia.',
+      },
+      {
+        q: 'How much does a cafe renovation cost?',
+        a: 'It depends on area, condition, kitchen services and materials. After a site visit we prepare an estimate.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'office-renovation', 'pharmacy-fit-out'],
   },
 ];
 
