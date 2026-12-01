@@ -63,6 +63,7 @@ export const GUIDE_SLUGS = [
   'buying-materials',
   'country-house',
   'office-renovation',
+  'renovation-construction-kutaisi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -439,6 +440,14 @@ const ka: Guide[] = [
           'ზოგჯერ თეთრი კარკასის ნაწილის თავიდან გაკეთება გვიწევს, მაგალითად, როცა როზეტების ან სველი წერტილების ადგილი თქვენს ინტერიერს არ ერგება. ეს ჯობს წინასწარ გადაწყდეს, ვიდრე მოპირკეთების შემდეგ.',
         ],
       },
+      {
+        h2: '6. შავი კარკასის რემონტი თბილისში: სად იწყება სამუშაო',
+        paragraphs: [
+          'შავ კარკასში ბინის რემონტი ნულიდან იწყება: ჯერ იგეგმება ოთახების განლაგება, ელექტრო წერტილები და სანტექნიკა, შემდეგ კეთდება ტიხრები, გაყვანილობა, ბათქაში და მოჭიმვა, და მხოლოდ ამის შემდეგ მოპირკეთება.',
+          'თეთრ კარკასში ეს ეტაპები ნაწილობრივ უკვე შესრულებულია, მაგრამ ხშირად საჭიროა მათი ხარისხის შემოწმება და გასწორება. მწვანე კარკასში კი, როგორც წესი, საბოლოო მოპირკეთება და ავეჯი რჩება.',
+          'თბილისში ახალ კორპუსებში ბინების უმეტესობა შავ ან თეთრ კარკასში იყიდება, ამიტომ ბინის რემონტი ხშირად სწორედ კარკასის დონის შეფასებით იწყება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -450,11 +459,20 @@ const ka: Guide[] = [
         a: 'ფასი ბინის ფართზე, კარკასის რეალურ მდგომარეობაზე, მასალებსა და ინტერიერის სირთულეზეა დამოკიდებული. ბინის ნახვის შემდეგ გიმზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
       },
       {
+        q: 'შეიძლება თეთრ კარკასში არსებული ბათქაში და მოჭიმვა დავტოვოთ?',
+        a: 'თუ ზედაპირები სწორია, მყარია და ბზარები არ აქვს, დიახ. თუ კედლები მრუდეა ან მოჭიმვა არათანაბარია, უმჯობესია ახლავე გასწორდეს, რადგან მოპირკეთების შემდეგ ეს გაცილებით ძნელია.',
+      },
+      {
+        q: 'რა განსხვავებაა შავი და თეთრი კარკასის რემონტს შორის?',
+        a: 'შავ კარკასში ყველა სამუშაო ნულიდან კეთდება, თეთრ კარკასში კი ნაწილი უკვე შესრულებულია. ამიტომ სამუშაოს მოცულობა და ხარჯთაღრიცხვა განსხვავებულია.',
+      },
+      {
         q: 'აკეთებთ რემონტს შავი კარკასიდან ბოლომდე?',
         a: 'დიახ. BAU BILD ბინას შავი ან თეთრი კარკასიდან მზა ინტერიერამდე ერთი გუნდით ამზადებს.',
       },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-01',
     related: ['new-build-renovation', 'apartment-renovation', 'cosmetic-vs-full-renovation'],
   },
   {
@@ -2794,7 +2812,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['construction-renovation-rustavi', 'new-build-renovation', 'renovation-for-foreign-buyers'],
+    related: ['renovation-construction-kutaisi', 'construction-renovation-rustavi', 'new-build-renovation'],
   },
   {
     slug: GUIDE_SLUGS[34],
@@ -3211,6 +3229,86 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'black-white-green-frame', 'reading-an-estimate'],
+  },
+  {
+    slug: GUIDE_SLUGS[39],
+    metaTitle: 'რემონტი და მშენებლობა ქუთაისში: ნესტი, გრუნტი, ძველი სახლები | BAU BILD',
+    metaDescription:
+      'ბინის და სახლის რემონტი და მშენებლობა ქუთაისში: ტენიანი კლიმატი და ჰიდროიზოლაცია, რიონის ხეობის გრუნტი, სეისმურობა, ძველი კორპუსები და აივნიანი სახლები.',
+    h1: 'რემონტი და მშენებლობა ქუთაისში: რა უნდა გაითვალისწინოთ',
+    lead: 'ქუთაისში რემონტი და მშენებლობა თბილისისგან რამდენიმე რამით განსხვავდება: აქ მეტი წვიმა და ტენია, ქალაქი მდინარის ხეობაში და ბორცვებზე დგას, ხოლო ძველი ქალაქის სახლები ხშირად განსაკუთრებულ მიდგომას ითხოვს. აქ ავხსნით, რა უნდა იცოდეთ ბინის რემონტამდე ან სახლის მშენებლობამდე ქუთაისში.',
+    published: '2026-12-01',
+    sections: [
+      {
+        h2: '1. ტენიანი კლიმატი და ჰიდროიზოლაცია',
+        paragraphs: [
+          'დასავლეთ საქართველოში, მათ შორის ქუთაისში, ნალექი აღმოსავლეთზე მეტია. ამიტომ ნესტი და ობი აქ რემონტის ერთ-ერთი მთავარი პრობლემაა, განსაკუთრებით პირველ სართულებზე, სარდაფებში და ჩრდილოეთით მიმართულ ოთახებში.',
+          'რემონტისას ყურადღება მიაქციეთ კედლებისა და იატაკის ჰიდროიზოლაციას, აბაზანისა და სამზარეულოს ვენტილაციას და ორთქლგამტარ მასალებს. კერძო სახლში კი სახურავს, ღარებს და წყლის არინებას საძირკვლიდან.',
+        ],
+      },
+      {
+        h2: '2. გრუნტი: მდინარის ხეობა და ბორცვები',
+        paragraphs: [
+          'ქუთაისი რიონის ხეობაშია, ქალაქის ნაწილი კი ბორცვებზე და ფერდობებზე დგას. მდინარესთან ახლოს გრუნტი შეიძლება იყოს ნაყარი ან წყალგაჯერებული, ფერდობზე კი მთავარი საკითხი მდგრადობა და წვიმის წყლის არინებაა.',
+          'ამიტომ სახლის მშენებლობა ქუთაისში გრუნტის კვლევით უნდა დაიწყოს. მისი შედეგით ირჩევა საძირკვლის ტიპი, სიღრმე და დრენაჟი.',
+        ],
+      },
+      {
+        h2: '3. სეისმურობა',
+        paragraphs: [
+          'იმერეთი და მეზობელი რაჭა სეისმურად აქტიური რეგიონებია. ახალი სახლი უნდა დაპროექტდეს სეისმური დატვირთვის გათვალისწინებით: მონოლითური სარტყლები, სწორად არმირებული კონსტრუქცია და მარტივი, სიმეტრიული ფორმა.',
+          'ძველ შენობაში რემონტისას მზიდი კედლების მოშლა ან ახალი ღიობების გაჭრა მხოლოდ კონსტრუქტორის შეფასების შემდეგ შეიძლება.',
+        ],
+      },
+      {
+        h2: '4. ძველი კორპუსები და აივნიანი სახლები',
+        paragraphs: [
+          'ქუთაისის ბინების დიდი ნაწილი ძველ კორპუსებშია, სადაც რემონტი ხშირად ელექტროგაყვანილობის, მილების და ფანჯრების სრულ შეცვლას მოითხოვს.',
+          'ძველ ქალაქში შემორჩენილია ორსართულიანი სახლები ხის აივნებით. ასეთ სახლზე მუშაობისას მნიშვნელოვანია ხის ელემენტების მდგომარეობის შეფასება, დაზიანებულის შეცვლა და ახალი მასალის ძველთან სწორად შეთავსება.',
+        ],
+      },
+      {
+        h2: '5. კერძო სახლის რემონტი და მშენებლობა',
+        paragraphs: [
+          'ქალაქში და მის გარშემო ბევრია კერძო სახლი ეზოთი. ასეთ სახლებზე ყველაზე ხშირი სამუშაოა სახურავის შეცვლა, ფასადის დათბუნება და მოპირკეთება, ასევე შიდა რემონტი და გათბობის სისტემის მოწყობა.',
+          'ახალი სახლის მშენებლობისას ტენიანი კლიმატის გამო მნიშვნელოვანია ცოკოლის სიმაღლე, საძირკვლის ჰიდროიზოლაცია და სახურავის საკმარისი გადმოშვერა.',
+        ],
+      },
+      {
+        h2: '6. ახალი ბინები და კომერციული ფართები',
+        paragraphs: [
+          'ქუთაისში ახალ კორპუსებში ბინები ხშირად შავ ან თეთრ კარკასში იყიდება. ასეთი ბინის რემონტი სრულ ციკლს მოიცავს: ტიხრები, ელექტროობა, სანტექნიკა, მოჭიმვა და მოპირკეთება.',
+          'ასევე ვაკეთებთ კომერციული ფართების რემონტს: ოფისების, მაღაზიების და სტუმრებისთვის განკუთვნილი სივრცეების.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ქუთაისში',
+        paragraphs: [
+          'ჯერ ვათვალიერებთ ობიექტს და ვაფასებთ მის მდგომარეობას. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა გაწერილი, და ვთანხმდებით გრაფიკზე.',
+          'სამუშაოს მიმდინარეობას ვაკონტროლებთ ადგილზე და დამკვეთს რეგულარულად ვაწვდით ინფორმაციას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აკეთებთ რემონტს ქუთაისში?',
+        a: 'დიახ. BAU BILD ბინის და სახლის რემონტს, ასევე სახლის მშენებლობას აკეთებს ქუთაისში და იმერეთის სხვა ქალაქებსა და სოფლებში.',
+      },
+      {
+        q: 'როგორ ავიცილოთ ნესტი ქუთაისის ბინაში?',
+        a: 'მთავარია ჰიდროიზოლაცია, ვენტილაცია და ორთქლგამტარი მასალები. თუ ნესტის მიზეზი სახურავი, ღარები ან მეზობლის მილია, ჯერ მიზეზი უნდა აღმოიფხვრას და მხოლოდ შემდეგ კეთდება მოპირკეთება.',
+      },
+      {
+        q: 'საჭიროა გრუნტის კვლევა სახლის მშენებლობამდე ქუთაისში?',
+        a: 'დიახ, რეკომენდებულია. მდინარის ხეობაში და ფერდობებზე გრუნტი ძალიან განსხვავდება, ამიტომ საძირკვლის ტიპი კვლევის შედეგით უნდა შეირჩეს.',
+      },
+      {
+        q: 'რა ღირს რემონტი ქუთაისში?',
+        a: 'ფასი ფართის მდგომარეობაზე, სამუშაოს მოცულობაზე და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-construction-batumi', 'earthquake-resistant-house', 'old-apartment-renovation'],
   },
 ];
 
@@ -5842,7 +5940,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['construction-renovation-rustavi', 'new-build-renovation', 'renovation-for-foreign-buyers'],
+    related: ['renovation-construction-kutaisi', 'construction-renovation-rustavi', 'new-build-renovation'],
   },
   {
     slug: GUIDE_SLUGS[34],
@@ -6259,6 +6357,86 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'black-white-green-frame', 'reading-an-estimate'],
+  },
+  {
+    slug: GUIDE_SLUGS[39],
+    metaTitle: 'Renovation and Construction in Kutaisi: Damp, Ground, Old Houses | BAU BILD',
+    metaDescription:
+      'Apartment and house renovation and construction in Kutaisi: humid climate and waterproofing, Rioni valley ground, seismic activity, old apartment blocks and balconied houses.',
+    h1: 'Renovation and construction in Kutaisi: what to consider',
+    lead: 'Renovating and building in Kutaisi differs from Tbilisi in several ways: more rain and humidity, a city set in a river valley and on hills, and old town houses that often need special care. Here is what to know before renovating an apartment or building a house in Kutaisi.',
+    published: '2026-12-01',
+    sections: [
+      {
+        h2: '1. Humid climate and waterproofing',
+        paragraphs: [
+          'Western Georgia, including Kutaisi, gets more rain than the east. Damp and mould are a main renovation issue here, especially on ground floors, in basements and in north-facing rooms.',
+          'When renovating, focus on wall and floor waterproofing, ventilation of bathrooms and kitchens, and vapour-open materials. In a private house, also on the roof, gutters and draining water away from the foundation.',
+        ],
+      },
+      {
+        h2: '2. Ground: river valley and hills',
+        paragraphs: [
+          'Kutaisi lies in the Rioni valley, and part of the city sits on hills and slopes. Near the river the ground may be made-up or waterlogged; on slopes the main issues are stability and rainwater drainage.',
+          'So building a house in Kutaisi should start with a ground survey. Its results set the foundation type, depth and drainage.',
+        ],
+      },
+      {
+        h2: '3. Seismic activity',
+        paragraphs: [
+          'Imereti and neighbouring Racha are seismically active regions. A new house should be designed for seismic loads: monolithic ring beams, properly reinforced structure and a simple, symmetrical shape.',
+          'When renovating an old building, removing load-bearing walls or cutting new openings should only happen after a structural engineer has assessed it.',
+        ],
+      },
+      {
+        h2: '4. Old apartment blocks and balconied houses',
+        paragraphs: [
+          'Many Kutaisi apartments are in older blocks, where renovation often means replacing wiring, pipes and windows completely.',
+          'The old town still has two-storey houses with timber balconies. Working on them means assessing the timber, replacing damaged parts and matching new materials with the old properly.',
+        ],
+      },
+      {
+        h2: '5. Private house renovation and construction',
+        paragraphs: [
+          'There are many private houses with yards in and around the city. The most common jobs are roof replacement, facade insulation and cladding, interior renovation and heating systems.',
+          'For a new house, the humid climate makes plinth height, foundation waterproofing and a generous roof overhang important.',
+        ],
+      },
+      {
+        h2: '6. New apartments and commercial spaces',
+        paragraphs: [
+          'New apartments in Kutaisi are often sold in black or white frame. Renovating them is a full cycle: partitions, electrics, plumbing, screed and finishes.',
+          'We also renovate commercial spaces: offices, shops and spaces for guests.',
+        ],
+      },
+      {
+        h2: '7. How we work in Kutaisi',
+        paragraphs: [
+          'First we inspect the property and assess its condition. Then we prepare an estimate with works and materials listed separately and agree a schedule.',
+          'We supervise the work on site and keep the client regularly informed.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you renovate in Kutaisi?',
+        a: 'Yes. BAU BILD renovates apartments and houses and builds houses in Kutaisi and other towns and villages in Imereti.',
+      },
+      {
+        q: 'How do I avoid damp in a Kutaisi apartment?',
+        a: 'Waterproofing, ventilation and vapour-open materials are key. If the damp comes from the roof, gutters or a neighbour pipe, fix the cause first and only then do the finishes.',
+      },
+      {
+        q: 'Is a ground survey needed before building in Kutaisi?',
+        a: 'Yes, it is recommended. Ground varies a lot in the river valley and on slopes, so the foundation type should follow the survey.',
+      },
+      {
+        q: 'How much does renovation cost in Kutaisi?',
+        a: 'It depends on the condition, scope of work and materials. After a site visit we prepare an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-construction-batumi', 'earthquake-resistant-house', 'old-apartment-renovation'],
   },
 ];
 
