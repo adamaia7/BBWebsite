@@ -64,6 +64,7 @@ export const GUIDE_SLUGS = [
   'country-house',
   'office-renovation',
   'renovation-construction-kutaisi',
+  'renovation-timeline-factors',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -764,7 +765,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[8],
-    metaTitle: 'სახლის დაპროექტება: რა შედის პროექტში და როგორ დავიწყოთ | BAU BILD',
+    metaTitle: 'სახლის დაპროექტება მშენებლობამდე: რა შედის პროექტში | BAU BILD',
     metaDescription:
       'სახლის დაპროექტება ეტაპობრივად: ესკიზი, არქიტექტურული და კონსტრუქციული ნაწილი, საინჟინრო ქსელები, ნებართვა. რა უნდა იცოდეთ მშენებლობის დაწყებამდე.',
     h1: 'სახლის დაპროექტება: რა შედის პროექტში და როგორ დავიწყოთ',
@@ -820,6 +821,14 @@ const ka: Guide[] = [
           'ასევე ხშირია ინტერნეტიდან აღებული მზა პროექტის გამოყენება ნაკვეთის, კლიმატისა და სეისმური მოთხოვნების გათვალისწინების გარეშე.',
         ],
       },
+      {
+        h2: '8. პროექტიდან სახლის მშენებლობამდე',
+        paragraphs: [
+          'კარგი პროექტი სახლის მშენებლობის ხარჯთაღრიცხვის საფუძველია: მის მიხედვით ითვლება მასალების რაოდენობა, სამუშაოს მოცულობა და ეტაპები. რაც უფრო დეტალურია პროექტი, მით ნაკლებია მოულოდნელი ხარჯი მშენებლობის დროს.',
+          'ამიტომ ღირს, რომ დამპროექტებელი და სამშენებლო კომპანია ადრეულ ეტაპზევე ერთად მუშაობდნენ: ასე პროექტში თავიდანვე აისახება ის, რაც ადგილზე პრაქტიკულად და ეკონომიურად შესრულდება.',
+          'BAU BILD ეხმარება დამკვეთს პროექტის მომზადებაში და შემდეგ ასრულებს სახლის მშენებლობას ერთი გუნდით, პროექტიდან ჩაბარებამდე.',
+        ],
+      },
     ],
     faq: [
       {
@@ -835,12 +844,20 @@ const ka: Guide[] = [
         a: 'დიახ. ვმუშაობთ კლიენტის მზა პროექტით ან გეხმარებით მის მომზადებაში. მზა პროექტის შემთხვევაში ჯერ ვამოწმებთ, რამდენად შესრულებადია ის და რა აკლია ზუსტი ხარჯთაღრიცხვისთვის.',
       },
       {
+        q: 'შეიძლება მშენებლობის დაწყება სრული პროექტის გარეშე?',
+        a: 'არ არის რეკომენდებული. პროექტის გარეშე რთულია ხარჯთაღრიცხვის ზუსტად შედგენა, ნებართვის მიღება და კონსტრუქციის სწორად შესრულება. ცვლილებები მშენებლობის დროს კი გაცილებით ძვირი ჯდება.',
+      },
+      {
+        q: 'პროექტში რა უნდა გაითვალისწინოს სახლის მშენებლობის კომპანიამ?',
+        a: 'გრუნტის კვლევის შედეგი, სეისმური მოთხოვნები, საინჟინრო ქსელები და მასალები, რომლებიც ადგილზე ხელმისაწვდომია. ამის გათვალისწინებით პროექტი უფრო ზუსტი და ეკონომიური ხდება.',
+      },
+      {
         q: 'რა ღირს სახლის დაპროექტება?',
         a: 'ეს დამოკიდებულია სახლის ფართზე, სირთულესა და პროექტის ნაწილებზე, რომლებიც გჭირდებათ. ფასი ინდივიდუალურია, ამიტომ დაგვიკავშირდით და დეტალებს ერთად განვიხილავთ.',
       },
     ],
     service: 'residential-construction',
-    updated: '2026-11-24',
+    updated: '2026-12-01',
     related: ['one-or-two-storey-house', 'choosing-a-plot', 'building-permit-tbilisi'],
   },
   {
@@ -1548,7 +1565,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-11-28',
-    related: ['common-renovation-mistakes', 'apartment-renovation', 'renovation-cost-factors'],
+    related: ['renovation-timeline-factors', 'renovation-cost-factors', 'common-renovation-mistakes'],
   },
   {
     slug: GUIDE_SLUGS[18],
@@ -2492,7 +2509,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['kitchen-renovation', 'apartment-renovation', 'common-renovation-mistakes'],
+    related: ['renovation-timeline-factors', 'kitchen-renovation', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[30],
@@ -3309,6 +3326,86 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-construction-batumi', 'earthquake-resistant-house', 'old-apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[40],
+    metaTitle: 'რამდენ ხანს გრძელდება რემონტი: რაზეა დამოკიდებული ვადა | BAU BILD',
+    metaDescription:
+      'რაზეა დამოკიდებული ბინის და სახლის რემონტის ვადა: სამუშაოს მოცულობა, ფართის მდგომარეობა, ხმობის დრო, მასალის მიწოდება, გადაწყვეტილებები და სეზონი. როგორ ავიცილოთ დაგვიანება.',
+    h1: 'რამდენ ხანს გრძელდება რემონტი და რაზეა დამოკიდებული ვადა',
+    lead: 'რემონტის დაწყებამდე ერთ-ერთი პირველი კითხვაა, როდის დასრულდება. ზუსტი პასუხი ყოველ ობიექტზე განსხვავებულია, მაგრამ ფაქტორები, რომლებიც ვადას განსაზღვრავს, ყოველთვის ერთი და იგივეა. აქ ავხსნით, რა ახანგრძლივებს რემონტს და როგორ დავგეგმოთ ის ისე, რომ ვადა დაცული იყოს.',
+    published: '2026-12-01',
+    sections: [
+      {
+        h2: '1. სამუშაოს მოცულობა',
+        paragraphs: [
+          'კოსმეტიკური რემონტი, სადაც კედლები იღებება და იატაკი იცვლება, ბევრად სწრაფად სრულდება, ვიდრე კაპიტალური, სადაც ელექტროობა, სანტექნიკა, ტიხრები და მოჭიმვა თავიდან კეთდება.',
+          'რაც უფრო მეტი სველი წერტილი, ელექტრო ხაზი და დეკორატიული დეტალია, მით მეტი ეტაპი ემატება გრაფიკს.',
+        ],
+      },
+      {
+        h2: '2. ფართის საწყისი მდგომარეობა',
+        paragraphs: [
+          'შავ კარკასში ყველაფერი ნულიდან კეთდება, თეთრ კარკასში ნაწილი უკვე შესრულებულია, ძველ ბინაში კი ჯერ დემონტაჟია საჭირო.',
+          'ძველ ბინაში დემონტაჟის შემდეგ ხშირად ჩნდება ფარული პრობლემები: დაზიანებული მილები, ძველი სადენები ან მრუდე კედლები. მათი გამოსწორება დამატებით დროს მოითხოვს, ამიტომ გრაფიკში მცირე რეზერვი გონივრულია.',
+        ],
+      },
+      {
+        h2: '3. ტექნოლოგიური შესვენებები',
+        paragraphs: [
+          'რემონტის ნაწილი დროს ითხოვს არა ხელოსნის მუშაობისთვის, არამედ მასალის გამოშრობისთვის. ბათქაში, მოჭიმვა, ჰიდროიზოლაცია და ფითხი სანამ სრულად არ გაშრება, შემდეგი ფენა არ უნდა დაიდოს.',
+          'ამ ეტაპების დაჩქარება ხარისხის ხარჯზე ხდება: ბზარები, აბურცული ლამინატი და აქერცლილი საღებავი ხშირად სწორედ ნაადრევად დადებული ფენის შედეგია.',
+        ],
+      },
+      {
+        h2: '4. მასალის შერჩევა და მიწოდება',
+        paragraphs: [
+          'თუ ფილა, სანტექნიკა, კარები ან ავეჯი წინასწარ არ არის შერჩეული და შეკვეთილი, სამუშაო ჩერდება და ხელოსნები ელოდებიან. ზოგიერთი მასალა შეკვეთით მოდის და მისი მიწოდება დროს მოითხოვს.',
+          'ამიტომ მასალის სია სამუშაოს დაწყებამდე უნდა შედგეს, შეკვეთით მოსატანი ნივთები კი რაც შეიძლება ადრე შეუკვეთოთ.',
+        ],
+      },
+      {
+        h2: '5. გადაწყვეტილებები და ცვლილებები',
+        paragraphs: [
+          'რემონტის დროს განლაგების, ელექტრო წერტილების ან მასალის შეცვლა გრაფიკის ერთ-ერთი მთავარი მტერია: უკვე შესრულებული სამუშაო ხშირად მოსაშლელი ხდება.',
+          'დიზაინ-პროექტი ან თუნდაც მარტივი გეგმა, სადაც ყველა წერტილი და მასალა წინასწარ არის განსაზღვრული, ვადას საგრძნობლად ამცირებს.',
+        ],
+      },
+      {
+        h2: '6. სეზონი და შენობის პირობები',
+        paragraphs: [
+          'ზამთარში გაუთბობელ ფართში ხმობა ნელდება, ზოგიერთი სამუშაო კი დაბალ ტემპერატურაზე საერთოდ არ კეთდება. ზაფხულის სიცხეში, პირიქით, ზოგი ფენა ზედმეტად სწრაფად შრება და მოვლას საჭიროებს.',
+          'მრავალბინიან კორპუსში ვადაზე მოქმედებს შენობის წესებიც: ხმაურიანი სამუშაოს დრო, ლიფტით მასალის აზიდვა და ნაგვის გატანა.',
+        ],
+      },
+      {
+        h2: '7. როგორ დავიცვათ ვადა',
+        paragraphs: [
+          'კარგი გრაფიკი იწყება დათვალიერებით და დეტალური ხარჯთაღრიცხვით. გრაფიკში ეტაპები თანმიმდევრობით უნდა იყოს: დემონტაჟი, უხეში სამუშაოები, ინჟინერია, მოჭიმვა და ბათქაში, მოპირკეთება და დასრულება.',
+          'რეგულარული ინფორმაცია სამუშაოს მიმდინარეობაზე და წინასწარ შეთანხმებული ცვლილებები ვადის დაცვის საუკეთესო საშუალებაა.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რატომ არ წერთ რემონტის ზუსტ ვადას საიტზე?',
+        a: 'იმიტომ, რომ ვადა ფართის მდგომარეობაზე, სამუშაოს მოცულობასა და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვადგენთ გრაფიკს ეტაპების მიხედვით.',
+      },
+      {
+        q: 'შეიძლება რემონტის დაჩქარება?',
+        a: 'ნაწილობრივ კი: მასალის წინასწარ შეკვეთით, გადაწყვეტილებების დროულად მიღებით და სამუშაოების სწორი თანმიმდევრობით. ხმობის დროის შემოკლება კი ხარისხს აზიანებს, ამიტომ ამას არ ვაკეთებთ.',
+      },
+      {
+        q: 'რამ შეიძლება გააჭიანუროს რემონტი?',
+        a: 'ყველაზე ხშირად: გეგმის შეცვლამ სამუშაოს დროს, მასალის დაგვიანებამ და ძველ ბინაში დემონტაჟის შემდეგ აღმოჩენილმა ფარულმა პრობლემებმა.',
+      },
+      {
+        q: 'ზამთარში რემონტი უფრო დიდხანს გრძელდება?',
+        a: 'შეიძლება, თუ ფართი არ თბება. გათბობის ან დროებითი გამათბობლების შემთხვევაში შიდა სამუშაოების უმეტესობა ზამთარშიც ნორმალურად მიმდინარეობს.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-cost-factors', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
   },
 ];
 
@@ -4676,7 +4773,7 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-11-28',
-    related: ['common-renovation-mistakes', 'apartment-renovation', 'renovation-cost-factors'],
+    related: ['renovation-timeline-factors', 'renovation-cost-factors', 'common-renovation-mistakes'],
   },
   {
     slug: GUIDE_SLUGS[18],
@@ -5620,7 +5717,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['kitchen-renovation', 'apartment-renovation', 'common-renovation-mistakes'],
+    related: ['renovation-timeline-factors', 'kitchen-renovation', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[30],
@@ -6437,6 +6534,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-construction-batumi', 'earthquake-resistant-house', 'old-apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[40],
+    metaTitle: 'How Long Does a Renovation Take: What Sets the Timeline | BAU BILD',
+    metaDescription:
+      'What sets the timeline of an apartment or house renovation: scope of work, starting condition, drying times, material delivery, decisions and season. How to avoid delays.',
+    h1: 'How long does a renovation take and what sets the timeline',
+    lead: 'One of the first questions before a renovation is when it will be finished. The exact answer differs for every property, but the factors that set the timeline are always the same. Here is what makes a renovation longer and how to plan it so the schedule holds.',
+    published: '2026-12-01',
+    sections: [
+      {
+        h2: '1. Scope of work',
+        paragraphs: [
+          'A cosmetic renovation with painted walls and new flooring finishes far sooner than a full renovation, where electrics, plumbing, partitions and screed are redone.',
+          'The more wet areas, electrical circuits and decorative details there are, the more stages the schedule has.',
+        ],
+      },
+      {
+        h2: '2. Starting condition',
+        paragraphs: [
+          'In black frame everything is done from scratch, in white frame part of it is already done, and an old apartment first needs strip-out.',
+          'After strip-out an old apartment often reveals hidden problems: damaged pipes, old wiring or crooked walls. Fixing them takes extra time, so a small reserve in the schedule is sensible.',
+        ],
+      },
+      {
+        h2: '3. Drying times',
+        paragraphs: [
+          'Part of a renovation takes time not for the work itself but for materials to dry. Plaster, screed, waterproofing and filler must dry fully before the next layer goes on.',
+          'Rushing these stages costs quality: cracks, swollen laminate and peeling paint are often the result of a layer laid too early.',
+        ],
+      },
+      {
+        h2: '4. Choosing and delivering materials',
+        paragraphs: [
+          'If tiles, sanitaryware, doors or furniture are not chosen and ordered in advance, work stops and the crew waits. Some items are made to order and take time to arrive.',
+          'So the materials list should be ready before work starts, and made-to-order items ordered as early as possible.',
+        ],
+      },
+      {
+        h2: '5. Decisions and changes',
+        paragraphs: [
+          'Changing the layout, electrical points or materials mid-renovation is one of the biggest schedule killers: finished work often has to be redone.',
+          'A design project, or even a simple plan with every point and material decided in advance, shortens the timeline noticeably.',
+        ],
+      },
+      {
+        h2: '6. Season and building conditions',
+        paragraphs: [
+          'In winter, drying slows down in an unheated space, and some work cannot be done at low temperatures at all. In summer heat, some layers dry too quickly and need care.',
+          'In an apartment block, building rules also matter: hours for noisy work, using the lift for materials and removing waste.',
+        ],
+      },
+      {
+        h2: '7. How to keep to the schedule',
+        paragraphs: [
+          'A good schedule starts with an inspection and a detailed estimate. Stages should follow in order: strip-out, rough work, services, screed and plaster, finishes and completion.',
+          'Regular updates on progress and changes agreed in advance are the best way to keep the timeline.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Why do you not give an exact renovation time on the website?',
+        a: 'Because it depends on the condition, scope and materials. After a site visit we set a schedule stage by stage.',
+      },
+      {
+        q: 'Can a renovation be sped up?',
+        a: 'Partly: by ordering materials early, deciding on time and doing the work in the right order. Shortening drying times harms quality, so we do not do it.',
+      },
+      {
+        q: 'What can delay a renovation?',
+        a: 'Most often: changing the plan mid-work, late materials and hidden problems found after strip-out in old apartments.',
+      },
+      {
+        q: 'Does renovation take longer in winter?',
+        a: 'It can, if the space is unheated. With heating or temporary heaters, most interior work goes on normally in winter.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-cost-factors', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
   },
 ];
 
