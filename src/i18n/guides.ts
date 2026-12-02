@@ -66,6 +66,7 @@ export const GUIDE_SLUGS = [
   'renovation-construction-kutaisi',
   'renovation-timeline-factors',
   'restaurant-renovation',
+  'house-construction-telavi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -479,7 +480,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[4],
-    metaTitle: 'როგორ ავირჩიოთ სამშენებლო კომპანია თბილისში: 8 რამ, რაც უნდა შეამოწმოთ | BAU BILD',
+    metaTitle: 'სამშენებლო და სარემონტო კომპანია: როგორ ავირჩიოთ თბილისში | BAU BILD',
     metaDescription:
       'როგორ ავირჩიოთ სამშენებლო ან სარემონტო კომპანია თბილისში: რა ჰკითხოთ, რა უნდა ეწეროს ხარჯთაღრიცხვასა და ხელშეკრულებაში და რა ნიშნები უნდა გაგაფრთხილოთ.',
     h1: 'როგორ ავირჩიოთ სამშენებლო კომპანია: რა უნდა შეამოწმოთ ხელშეკრულებამდე',
@@ -541,6 +542,14 @@ const ka: Guide[] = [
           'ფასი ობიექტის ნახვის გარეშე, მთელი თანხის წინასწარ მოთხოვნა, ხელშეკრულების გარეშე მუშაობის შეთავაზება, ბუნდოვანი პასუხები კითხვაზე „რა შედის ფასში“ და ზეწოლა, რომ „დღესვე“ გადაწყვიტოთ.',
         ],
       },
+      {
+        h2: '9. სარემონტო კომპანია: რა შეამოწმოთ ბინის რემონტამდე',
+        paragraphs: [
+          'ბინის რემონტისთვის კომპანიის არჩევისას იგივე წესები მოქმედებს, რაც მშენებლობისას, თუმცა რამდენიმე საკითხს მეტი ყურადღება სჭირდება: ვინ გააკეთებს ელექტროობას და სანტექნიკას, როგორ შემოწმდება დამალული სამუშაოები მოპირკეთებამდე და ვინ ყიდულობს მასალებს.',
+          'ჰკითხეთ, აკეთებს თუ არა კომპანია სრულ ციკლს, ტიხრებიდან და ინჟინერიიდან საბოლოო მოპირკეთებამდე, თუ მხოლოდ ცალკეულ სამუშაოებს. როცა სხვადასხვა ხელოსანი ცალ-ცალკე მუშაობს, შედეგზე პასუხისმგებლობის განსაზღვრა უფრო რთულია.',
+          'თუ ბინაში ცხოვრობთ რემონტის დროს, წინასწარ შეთანხმდით სამუშაო საათებზე, მტვრისგან დაცვაზე და იმაზე, რომელი ოთახი რა თანმიმდევრობით გაკეთდება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -552,11 +561,20 @@ const ka: Guide[] = [
         a: 'შეიძლება, მაგრამ მაშინ ხარისხსა და დროულ მიწოდებაზე პასუხისმგებლობა თქვენზე გადადის. ხელშეკრულებაში ცალკე ჩაწერეთ, ვინ რას ყიდულობს.',
       },
       {
+        q: 'რით განსხვავდება სამშენებლო და სარემონტო კომპანია?',
+        a: 'სამშენებლო კომპანია ახალ შენობას აშენებს საძირკვლიდან, სარემონტო კი არსებულ ფართს აახლებს. BAU BILD ორივეს აკეთებს: სახლის მშენებლობას, ბინის და სახლის რემონტს და კომერციული ფართების მოწყობას.',
+      },
+      {
+        q: 'როგორ შევამოწმო კომპანიის საიმედოობა ხელშეკრულებამდე?',
+        a: 'ჰკითხეთ, ვინ იქნება პასუხისმგებელი ობიექტზე, მოითხოვეთ დეტალური ხარჯთაღრიცხვა და წერილობითი ხელშეკრულება, და შეამოწმეთ, რამდენად ნათლად გიხსნიან სამუშაოს თანმიმდევრობას. ეს ბევრს გეტყვით კომპანიის მიდგომაზე.',
+      },
+      {
         q: 'როგორ მუშაობს BAU BILD?',
         a: 'ჯერ ობიექტს ვნახულობთ, შემდეგ გიმზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა, და სამუშაოს ერთი გუნდით, ეტაპებად ვასრულებთ.',
       },
     ],
     service: 'residential-construction',
+    updated: '2026-12-02',
     related: ['common-construction-mistakes', 'reading-an-estimate', 'house-construction-stages'],
   },
   {
@@ -1950,7 +1968,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'house-design', 'construction-renovation-rustavi'],
+    related: ['house-construction-telavi', 'house-design', 'construction-renovation-rustavi'],
   },
   {
     slug: GUIDE_SLUGS[23],
@@ -3172,7 +3190,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['one-or-two-storey-house', 'choosing-a-plot', 'frame-vs-block-house'],
+    related: ['house-construction-telavi', 'choosing-a-plot', 'frame-vs-block-house'],
   },
   {
     slug: GUIDE_SLUGS[38],
@@ -3504,6 +3522,86 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'office-renovation', 'pharmacy-fit-out'],
+  },
+  {
+    slug: GUIDE_SLUGS[42],
+    metaTitle: 'სახლის მშენებლობა თელავში და კახეთში: კლიმატი, გრუნტი, მარანი | BAU BILD',
+    metaDescription:
+      'სახლის მშენებლობა და რემონტი თელავში და კახეთში: ცხელი ზაფხული და ცივი ზამთარი, ფერდობები და თიხოვანი გრუნტი, სეისმურობა, მარანი და სასტუმრო სახლები.',
+    h1: 'სახლის მშენებლობა თელავში და კახეთში: რა უნდა გაითვალისწინოთ',
+    lead: 'თელავში და კახეთში სახლის მშენებლობას თავისი თავისებურებები აქვს: ცხელი ზაფხული და ცივი ზამთარი, ფერდობებზე და ალაზნის ველზე განსხვავებული გრუნტი, სეისმური რეგიონი და ტრადიცია, რომ სახლს ხშირად მარანი ან სტუმრების მისაღები სივრცე ახლავს. აქ ავხსნით, რა უნდა იცოდეთ მშენებლობამდე ან რემონტამდე.',
+    published: '2026-12-02',
+    sections: [
+      {
+        h2: '1. კლიმატი: ცხელი ზაფხული, ცივი ზამთარი',
+        paragraphs: [
+          'კახეთში ზაფხული ცხელი და მშრალია, ზამთარი კი შეიძლება ცივი იყოს ყინვით. ამიტომ სახლს ორივე სეზონისთვის სჭირდება დაცვა: კარგი თბოიზოლაცია კედლებზე და სახურავზე, ხარისხიანი ფანჯრები და მზისგან დაცვა სამხრეთ და დასავლეთ მხარეს.',
+          'გეგმარებისას სასარგებლოა ფარდული, აივანი ან სახურავის გადმოშვერა, რომელიც ზაფხულში ჩრდილს ქმნის, და ოთახების ისე განლაგება, რომ ბუნებრივი განიავება შესაძლებელი იყოს.',
+        ],
+      },
+      {
+        h2: '2. გრუნტი: ფერდობები და ალაზნის ველი',
+        paragraphs: [
+          'თელავი ფერდობზე დგას, ხოლო ქვემოთ ალაზნის ველი იწყება. ფერდობზე მთავარი საკითხია მდგრადობა, საყრდენი კედლები და წვიმის წყლის არინება. ველზე კი შეიძლება შეგხვდეთ თიხოვანი გრუნტი, რომელიც ტენიანობის ცვლილებისას იცვლის მოცულობას.',
+          'ამიტომ სახლის მშენებლობა გრუნტის კვლევით უნდა დაიწყოს. მისი შედეგით ირჩევა საძირკვლის ტიპი, სიღრმე და დრენაჟი.',
+        ],
+      },
+      {
+        h2: '3. სეისმურობა',
+        paragraphs: [
+          'კახეთი კავკასიონის მთისწინეთში მდებარეობს და სეისმურად აქტიური რეგიონია. ახალი სახლი უნდა დაპროექტდეს სეისმური დატვირთვის გათვალისწინებით: მონოლითური სარტყლები, სწორად არმირებული კონსტრუქცია და მარტივი, სიმეტრიული ფორმა.',
+          'ძველ ქვის ან აგურის სახლში რემონტისას, განსაკუთრებით კედლების მოშლისას ან სართულის დამატებისას, ჯერ კონსტრუქტორმა უნდა შეაფასოს შენობა.',
+        ],
+      },
+      {
+        h2: '4. მარანი და სარდაფი',
+        paragraphs: [
+          'კახეთში სახლთან ხშირად მარანი ან სარდაფი ეწყობა. მიწისქვეშა ან ნახევრად მიწისქვეშა სივრცეს სჭირდება კარგი ჰიდროიზოლაცია, დრენაჟი საძირკვლის გარშემო და ვენტილაცია, რომ შიგნით ნესტი არ დაგროვდეს.',
+          'თუ მარნის მოწყობა გეგმაში გაქვთ, ის დაპროექტების ეტაპზევე უნდა გაითვალისწინოთ, რადგან ის საძირკველზე, კიბეებზე და ინჟინერიაზე მოქმედებს.',
+        ],
+      },
+      {
+        h2: '5. ძველი სახლების რემონტი',
+        paragraphs: [
+          'თელავში და კახეთის სოფლებში ბევრია ძველი ქვის და აგურის სახლი, ხშირად ხის აივნით. ასეთ სახლზე ყველაზე ხშირი სამუშაოა სახურავის შეცვლა, კედლების გამაგრება, ელექტროგაყვანილობის და სანტექნიკის განახლება და თბოიზოლაცია.',
+          'ძველ კედელზე მასალის შერჩევისას მნიშვნელოვანია, რომ ის ორთქლგამტარი იყოს, თორემ ნესტი კედელში ჩაიკეტება.',
+        ],
+      },
+      {
+        h2: '6. სასტუმრო სახლები და კომერციული ფართები',
+        paragraphs: [
+          'კახეთში ბევრი ოჯახი სახლის ნაწილს სტუმრებისთვის აწყობს. ასეთ სახლში განსაკუთრებით მნიშვნელოვანია ცალკე სველი წერტილები ოთახებთან, ხმის იზოლაცია, საკმარისი სიმძლავრის ელექტრობა და წყალმომარაგება.',
+          'ასევე ვაკეთებთ კომერციული ფართების რემონტს და მშენებლობას: მაღაზიების, ოფისების და სტუმრებისთვის განკუთვნილი სივრცეების.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ თელავში და კახეთში',
+        paragraphs: [
+          'ჯერ ვათვალიერებთ ნაკვეთს ან არსებულ სახლს და ვაფასებთ მის მდგომარეობას. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა გაწერილი, და ვთანხმდებით გრაფიკზე.',
+          'ვმუშაობთ თელავში და კახეთის სხვა ქალაქებსა და სოფლებში. სამუშაოს მიმდინარეობას ვაკონტროლებთ ადგილზე და დამკვეთს რეგულარულად ვაწვდით ინფორმაციას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აშენებთ სახლებს თელავში?',
+        a: 'დიახ. BAU BILD სახლის მშენებლობას და რემონტს აკეთებს თელავში და კახეთის სხვა ქალაქებსა და სოფლებში.',
+      },
+      {
+        q: 'საჭიროა გრუნტის კვლევა კახეთში?',
+        a: 'დიახ, რეკომენდებულია. ფერდობზე და ალაზნის ველზე გრუნტი ძალიან განსხვავდება, ამიტომ საძირკვლის ტიპი კვლევის შედეგით უნდა შეირჩეს.',
+      },
+      {
+        q: 'შეიძლება მარნის მოწყობა არსებულ სახლში?',
+        a: 'ხშირად შეიძლება, მაგრამ ჯერ უნდა შეფასდეს საძირკველი, გრუნტი და გრუნტის წყლის დონე. მიწისქვეშა სივრცეს აუცილებლად სჭირდება ჰიდროიზოლაცია და ვენტილაცია.',
+      },
+      {
+        q: 'რა ღირს სახლის მშენებლობა თელავში?',
+        a: 'ფასი ნაკვეთზე, პროექტზე, მასალებზე და სამუშაოს მოცულობაზეა დამოკიდებული. ნაკვეთის ნახვის და პროექტის განხილვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-mtskheta', 'earthquake-resistant-house', 'country-house'],
   },
 ];
 
@@ -5238,7 +5336,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'house-design', 'construction-renovation-rustavi'],
+    related: ['house-construction-telavi', 'house-design', 'construction-renovation-rustavi'],
   },
   {
     slug: GUIDE_SLUGS[23],
@@ -6460,7 +6558,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['one-or-two-storey-house', 'choosing-a-plot', 'building-in-georgia-foreigner'],
+    related: ['house-construction-telavi', 'choosing-a-plot', 'frame-vs-block-house'],
   },
   {
     slug: GUIDE_SLUGS[38],
@@ -6792,6 +6890,86 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'office-renovation', 'pharmacy-fit-out'],
+  },
+  {
+    slug: GUIDE_SLUGS[42],
+    metaTitle: 'House Construction in Telavi and Kakheti: Climate, Ground, Cellars | BAU BILD',
+    metaDescription:
+      'Building and renovating a house in Telavi and Kakheti: hot summers and cold winters, slopes and clay ground, seismic activity, wine cellars and guest houses.',
+    h1: 'House construction in Telavi and Kakheti: what to consider',
+    lead: 'Building a house in Telavi and Kakheti has its own specifics: hot summers and cold winters, different ground on the slopes and in the Alazani valley, a seismic region, and a tradition of houses with a wine cellar or rooms for guests. Here is what to know before building or renovating.',
+    published: '2026-12-02',
+    sections: [
+      {
+        h2: '1. Climate: hot summers, cold winters',
+        paragraphs: [
+          'Summers in Kakheti are hot and dry, while winters can be cold with frost. A house needs protection for both: good insulation in walls and roof, quality windows and sun shading on the south and west sides.',
+          'In the layout, a porch, balcony or roof overhang that gives shade in summer helps, as does arranging rooms so natural cross-ventilation is possible.',
+        ],
+      },
+      {
+        h2: '2. Ground: slopes and the Alazani valley',
+        paragraphs: [
+          'Telavi sits on a slope, with the Alazani valley below. On slopes the main issues are stability, retaining walls and rainwater drainage. In the valley you may meet clay ground that changes volume as moisture changes.',
+          'So building a house should start with a ground survey. Its results set the foundation type, depth and drainage.',
+        ],
+      },
+      {
+        h2: '3. Seismic activity',
+        paragraphs: [
+          'Kakheti lies in the foothills of the Greater Caucasus and is a seismically active region. A new house should be designed for seismic loads: monolithic ring beams, properly reinforced structure and a simple, symmetrical shape.',
+          'When renovating an old stone or brick house, especially when removing walls or adding a floor, a structural engineer should assess the building first.',
+        ],
+      },
+      {
+        h2: '4. Wine cellar and basement',
+        paragraphs: [
+          'Houses in Kakheti often have a wine cellar (marani) or basement. An underground or semi-underground space needs good waterproofing, drainage around the foundation and ventilation so damp does not build up inside.',
+          'If you plan a cellar, include it at the design stage, because it affects the foundation, stairs and building services.',
+        ],
+      },
+      {
+        h2: '5. Renovating old houses',
+        paragraphs: [
+          'Telavi and Kakheti villages have many old stone and brick houses, often with timber balconies. The most common jobs are roof replacement, wall strengthening, new wiring and plumbing, and insulation.',
+          'On old walls, choose vapour-open materials, otherwise damp gets trapped inside the wall.',
+        ],
+      },
+      {
+        h2: '6. Guest houses and commercial spaces',
+        paragraphs: [
+          'Many families in Kakheti set aside part of their house for guests. Such a house especially needs en-suite bathrooms, sound insulation, enough electrical capacity and water supply.',
+          'We also renovate and build commercial spaces: shops, offices and spaces for guests.',
+        ],
+      },
+      {
+        h2: '7. How we work in Telavi and Kakheti',
+        paragraphs: [
+          'First we inspect the plot or existing house and assess its condition. Then we prepare an estimate with works and materials listed separately and agree a schedule.',
+          'We work in Telavi and other towns and villages of Kakheti. We supervise the work on site and keep the client regularly informed.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you build houses in Telavi?',
+        a: 'Yes. BAU BILD builds and renovates houses in Telavi and other towns and villages of Kakheti.',
+      },
+      {
+        q: 'Is a ground survey needed in Kakheti?',
+        a: 'Yes, it is recommended. Ground varies a lot between slopes and the Alazani valley, so the foundation type should follow the survey.',
+      },
+      {
+        q: 'Can a wine cellar be added to an existing house?',
+        a: 'Often yes, but the foundation, ground and groundwater level must be assessed first. An underground space always needs waterproofing and ventilation.',
+      },
+      {
+        q: 'How much does building a house in Telavi cost?',
+        a: 'It depends on the plot, design, materials and scope of work. After seeing the plot and discussing the design we prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-mtskheta', 'earthquake-resistant-house', 'country-house'],
   },
 ];
 
