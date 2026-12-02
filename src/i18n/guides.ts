@@ -68,6 +68,7 @@ export const GUIDE_SLUGS = [
   'restaurant-renovation',
   'house-construction-telavi',
   'renovation-sequence',
+  'construction-supervision',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -576,7 +577,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-02',
-    related: ['common-construction-mistakes', 'reading-an-estimate', 'house-construction-stages'],
+    related: ['construction-supervision', 'reading-an-estimate', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[5],
@@ -2482,7 +2483,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'choose-construction-company', 'house-construction-cost'],
+    related: ['construction-supervision', 'choose-construction-company', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[29],
@@ -3712,6 +3713,91 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['renovation-timeline-factors', 'apartment-renovation', 'common-renovation-mistakes'],
   },
+  {
+    slug: GUIDE_SLUGS[44],
+    metaTitle: 'მშენებლობის ზედამხედველობა: რა უნდა შეამოწმოს დამკვეთმა | BAU BILD',
+    metaDescription:
+      'სახლის მშენებლობის ზედამხედველობა დამკვეთის მხრიდან: რა შევამოწმოთ საძირკველზე, არმატურაზე, ბეტონზე, კედლებზე, სახურავზე და ინჟინერიაზე, და როდის მოვიწვიოთ დამოუკიდებელი სპეციალისტი.',
+    h1: 'მშენებლობის ზედამხედველობა: რას ამოწმებს დამკვეთი',
+    lead: 'სახლის მშენებლობისას დამკვეთს არ სჭირდება ინჟინრობა, მაგრამ სასარგებლოა იცოდეს, რომელ ეტაპზე რა უნდა ნახოს. ბევრი სამუშაო შემდეგ ეტაპზე იმალება: არმატურა ბეტონში, მილები კედელში, ჰიდროიზოლაცია მიწაში. აქ ავხსენით, რა შეამოწმოთ და როდის.',
+    published: '2026-12-02',
+    sections: [
+      {
+        h2: '1. რატომ არის ზედამხედველობა საჭირო',
+        paragraphs: [
+          'მშენებლობაში ყველაზე ძვირი შეცდომები ის არის, რაც დროულად არ შენიშნეს. როცა ბეტონი ჩაასხეს ან კედელი გალესეს, მის ქვეშ არსებული ხარვეზის გასწორება გაცილებით რთულია.',
+          'ზედამხედველობა უნდობლობას არ ნიშნავს. კარგი სამშენებლო კომპანია თავად გთავაზობთ, ყოველი მნიშვნელოვანი ეტაპის ბოლოს ერთად ნახოთ შესრულებული სამუშაო.',
+        ],
+      },
+      {
+        h2: '2. დაწყებამდე: პროექტი, ხარჯთაღრიცხვა, გრაფიკი',
+        paragraphs: [
+          'ზედამხედველობა ქაღალდით იწყება. დამკვეთს უნდა ჰქონდეს პროექტი, დეტალური ხარჯთაღრიცხვა და სამუშაოების გრაფიკი, რომ შეადაროს, რაც კეთდება, იმას, რაც შეთანხმდა.',
+          'წინასწარ შეთანხმდით, რომელ ეტაპებზე მოხდება შემოწმება და ვინ დაესწრება.',
+        ],
+      },
+      {
+        h2: '3. მიწის სამუშაოები და საძირკველი',
+        paragraphs: [
+          'საძირკვლის ქვაბულის გათხრის შემდეგ ნახეთ, შეესაბამება თუ არა სიღრმე და ზომები პროექტს და ხომ არ დგას ქვაბულში წყალი.',
+          'ბეტონის ჩასხმამდე ყველაზე მნიშვნელოვანი შემოწმებაა არმატურა: დიამეტრი, ბიჯი, გადაბმა და ის, რომ არმატურა ყალიბს არ ეხება და ბეტონის საფარი დარჩება. ასევე საძირკვლის ჰიდროიზოლაცია, სანამ მიწით დაიფარება.',
+        ],
+      },
+      {
+        h2: '4. ბეტონი და კარკასი',
+        paragraphs: [
+          'ჩასხმისას სასარგებლოა იცოდეთ, რა მარკის ბეტონი შემოვიდა და შეესაბამება თუ არა ის პროექტს. ბეტონი ზამთარში და ცხელ ამინდში დამატებით მოვლას საჭიროებს.',
+          'სვეტების, რიგელების და გადახურვის ფილების არმატურა ასევე ჩასხმამდე მოწმდება. ყალიბის მოხსნის შემდეგ ნახეთ, ხომ არ არის ბეტონში სიცარიელეები ან გაშიშვლებული არმატურა.',
+        ],
+      },
+      {
+        h2: '5. კედლები და სეისმური სარტყლები',
+        paragraphs: [
+          'კედლების წყობისას მოწმდება წყობის სისწორე, ნაკერების შევსება და ის, რომ ღიობები პროექტის მიხედვითაა. სეისმური სარტყლები და ღიობების ზემოთ ზღუდარები პროექტის მიხედვით უნდა მოეწყოს.',
+        ],
+      },
+      {
+        h2: '6. სახურავი',
+        paragraphs: [
+          'სახურავზე მნიშვნელოვანია კონსტრუქციის დამაგრება, ორთქლ- და ჰიდროიზოლაციის ფენები, დათბუნება და კვანძები: საკვამურების, ფანჯრების და კედლებთან მიერთების ადგილები. სწორედ ამ კვანძებიდან იწყება ჟონვა ყველაზე ხშირად.',
+        ],
+      },
+      {
+        h2: '7. ინჟინერია დამალვამდე',
+        paragraphs: [
+          'ელექტროგაყვანილობა, წყალი, კანალიზაცია და გათბობა ბათქაშამდე და მოჭიმვამდე უნდა შემოწმდეს. წყლის და გათბობის მილები წნევით გამოიცდება, ელექტრო ხაზები კი მოწმდება ჩართვამდე.',
+          'სასარგებლოა, ბათქაშამდე გადაიღოთ ფოტოები, სადაც მილები და კაბელები გადის. მომავალში თაროს ან ავეჯის დამაგრებისას ეს დაგეხმარებათ.',
+        ],
+      },
+      {
+        h2: '8. როდის მოვიწვიოთ დამოუკიდებელი სპეციალისტი',
+        paragraphs: [
+          'თუ თავად ვერ ახერხებთ შემოწმებას, შეგიძლიათ მოიწვიოთ დამოუკიდებელი ინჟინერი ან ტექნიკური ზედამხედველი, რომელიც თქვენ ინტერესებს წარმოადგენს. ეს განსაკუთრებით სასარგებლოა საძირკვლის, კარკასის და სახურავის ეტაპებზე.',
+          'BAU BILD ყოველი ეტაპის ბოლოს ამოწმებს შესრულებულ სამუშაოს, სანამ შემდეგზე გადავა, და დამკვეთს რეგულარულად აწვდის ინფორმაციას მიმდინარეობაზე.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'უნდა ვიყო ობიექტზე ყოველდღე?',
+        a: 'არა. უფრო მნიშვნელოვანია, იყოთ საკვანძო ეტაპებზე: ბეტონის ჩასხმამდე არმატურის შემოწმებისას, ინჟინერიის დამალვამდე და სახურავის მოწყობისას.',
+      },
+      {
+        q: 'რა არის ფარული სამუშაო?',
+        a: 'სამუშაო, რომელიც შემდეგ ეტაპზე დაიფარება და აღარ ჩანს: არმატურა, ჰიდროიზოლაცია, მილები და კაბელები. მისი შემოწმება მხოლოდ დაფარვამდეა შესაძლებელი.',
+      },
+      {
+        q: 'ღირს დამოუკიდებელი ზედამხედველის აყვანა?',
+        a: 'თუ მშენებლობას ხშირად ვერ ესწრებით ან სამშენებლო საკითხებში არ ერკვევით, ეს სასარგებლოა. მთავარია, ზედამხედველი თქვენ წინაშე იყოს პასუხისმგებელი.',
+      },
+      {
+        q: 'რა გავაკეთო, თუ ხარვეზს შევნიშნავ?',
+        a: 'ჯერ ფოტო გადაიღეთ და დაუყოვნებლივ აცნობეთ სამშენებლო კომპანიას, სანამ სამუშაო დაიფარება. შეთანხმდით, როგორ და როდის გასწორდება.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-stages', 'common-construction-mistakes', 'reading-an-estimate'],
+  },
 ];
 
 const en: Guide[] = [
@@ -4123,7 +4209,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['common-construction-mistakes', 'reading-an-estimate', 'house-construction-stages'],
+    related: ['construction-supervision', 'reading-an-estimate', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[5],
@@ -5942,7 +6028,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'choose-construction-company', 'building-in-georgia-foreigner'],
+    related: ['construction-supervision', 'choose-construction-company', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[29],
@@ -7171,6 +7257,91 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-timeline-factors', 'apartment-renovation', 'common-renovation-mistakes'],
+  },
+  {
+    slug: GUIDE_SLUGS[44],
+    metaTitle: 'Construction Supervision: What the Client Should Check | BAU BILD',
+    metaDescription:
+      'Supervising your house build as the client: what to check on the foundation, rebar, concrete, walls, roof and services, and when to bring in an independent engineer.',
+    h1: 'Construction supervision: what the client checks',
+    lead: 'When building a house, the client does not need to be an engineer, but it helps to know what to look at and when. Much of the work gets covered at the next stage: rebar in concrete, pipes in walls, waterproofing in the ground. Here is what to check and when.',
+    published: '2026-12-02',
+    sections: [
+      {
+        h2: '1. Why supervision matters',
+        paragraphs: [
+          'The most expensive construction mistakes are the ones not noticed in time. Once concrete is poured or a wall plastered, fixing a defect underneath is much harder.',
+          'Supervision is not distrust. A good builder invites you to review the work together at the end of each key stage.',
+        ],
+      },
+      {
+        h2: '2. Before starting: design, estimate, schedule',
+        paragraphs: [
+          'Supervision starts on paper. The client should have the design, a detailed estimate and a work schedule to compare what is built with what was agreed.',
+          'Agree in advance at which stages checks will take place and who will attend.',
+        ],
+      },
+      {
+        h2: '3. Earthworks and foundation',
+        paragraphs: [
+          'After the foundation is dug, check that depth and size match the design and that there is no standing water.',
+          'Before pouring, the key check is the rebar: diameter, spacing, laps, and that it does not touch the formwork so concrete cover remains. Also the foundation waterproofing before it is backfilled.',
+        ],
+      },
+      {
+        h2: '4. Concrete and frame',
+        paragraphs: [
+          'During pouring it helps to know which concrete grade arrived and whether it matches the design. Concrete needs extra care in winter and in hot weather.',
+          'Rebar in columns, beams and slabs is also checked before pouring. After stripping the formwork, look for voids or exposed rebar.',
+        ],
+      },
+      {
+        h2: '5. Walls and seismic ring beams',
+        paragraphs: [
+          'When walls go up, check straightness, filled joints and that openings follow the design. Seismic ring beams and lintels above openings should be built as designed.',
+        ],
+      },
+      {
+        h2: '6. Roof',
+        paragraphs: [
+          'On the roof, structure fixing, vapour and waterproof layers, insulation and details matter: chimneys, roof windows and wall junctions. Leaks most often start at these details.',
+        ],
+      },
+      {
+        h2: '7. Services before they are hidden',
+        paragraphs: [
+          'Wiring, water, drainage and heating must be checked before plaster and screed. Water and heating pipes are pressure-tested and circuits checked before energising.',
+          'It helps to photograph pipe and cable routes before plastering. Later, when fixing shelves or furniture, this will help.',
+        ],
+      },
+      {
+        h2: '8. When to bring in an independent specialist',
+        paragraphs: [
+          'If you cannot check yourself, you can hire an independent engineer or technical supervisor who represents your interests. This is especially useful at foundation, frame and roof stages.',
+          'BAU BILD checks the work at the end of each stage before moving on and keeps the client regularly informed of progress.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do I need to be on site every day?',
+        a: 'No. It matters more to be there at key stages: rebar checks before pouring, before services are covered, and during roofing.',
+      },
+      {
+        q: 'What is hidden work?',
+        a: 'Work that gets covered at the next stage and is no longer visible: rebar, waterproofing, pipes and cables. It can only be checked before it is covered.',
+      },
+      {
+        q: 'Is an independent supervisor worth it?',
+        a: 'If you cannot visit often or are not familiar with construction, it helps. The key is that the supervisor answers to you.',
+      },
+      {
+        q: 'What if I spot a defect?',
+        a: 'Photograph it and tell the builder right away, before the work is covered. Agree how and when it will be fixed.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-stages', 'common-construction-mistakes', 'reading-an-estimate'],
   },
 ];
 
