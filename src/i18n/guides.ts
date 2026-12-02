@@ -67,6 +67,7 @@ export const GUIDE_SLUGS = [
   'renovation-timeline-factors',
   'restaurant-renovation',
   'house-construction-telavi',
+  'renovation-sequence',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1061,7 +1062,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[11],
-    metaTitle: 'ოფისისა და მაღაზიის რემონტი: როგორ დავგეგმოთ კომერციული ფართი | BAU BILD',
+    metaTitle: 'ოფისის და მაღაზიის რემონტი თბილისში: კომერციული ფართის მოწყობა | BAU BILD',
     metaDescription:
       'კომერციული ფართის რემონტი ეტაპობრივად: ოფისი, მაღაზია, აფთიაქი. გეგმარება, ინჟინერია, მასალები, ბრენდის სტანდარტები და რემონტი ბიზნესის გაუჩერებლად.',
     h1: 'ოფისისა და მაღაზიის რემონტი: როგორ დავგეგმოთ კომერციული ფართი',
@@ -1115,6 +1116,14 @@ const ka: Guide[] = [
           'რემონტის ბოლოს ფართი უნდა ჩაბარდეს სრულად მზა მდგომარეობაში: დალაგებული, შემოწმებული ელექტროობით, ვენტილაციითა და სანტექნიკით, ისე რომ მასში ავეჯი დაიდგას და ობიექტი გაიხსნას.',
         ],
       },
+      {
+        h2: '8. მაღაზიის რემონტი: ვიტრინა, განათება და დამხმარე სივრცე',
+        paragraphs: [
+          'მაღაზიის რემონტისას სავაჭრო დარბაზი და დამხმარე სივრცე ერთად იგეგმება: სად იქნება სალარო, თაროები და ვიტრინები, სად ინახება მარაგი და როგორ შემოდის საქონელი ისე, რომ მყიდველს ხელი არ შეუშალოს.',
+          'განათება მაღაზიაში საქონლის წარმოჩენის ნაწილია, ამიტომ სანათების ადგილები თაროების და ვიტრინების განლაგებასთან ერთად უნდა დაიგეგმოს. იატაკისთვის კი ირჩევა მასალა, რომელიც ინტენსიურ მოძრაობას და ხშირ წმენდას უძლებს.',
+          'ფასადი და შესასვლელი მაღაზიის პირველი შთაბეჭდილებაა. თუ ფასადზე ან აბრაზე ცვლილება იგეგმება, საჭირო შეთანხმებები წინასწარ უნდა გაირკვეს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1130,12 +1139,20 @@ const ka: Guide[] = [
         a: 'აფთიაქს სჭირდება მკაფიო ზონირება, მედიკამენტების შესანახი პირობები, კარგი ვენტილაცია და კონდიცირება და ადვილად მოსავლელი ზედაპირები. დაწვრილებით ცალკე სტატიაში ვწერთ.',
       },
       {
+        q: 'აკეთებთ მაღაზიის რემონტს თბილისში?',
+        a: 'დიახ. BAU BILD აკეთებს მაღაზიების, ოფისების, აფთიაქების და სხვა კომერციული ფართების რემონტს თბილისში და საქართველოს სხვა ქალაქებში.',
+      },
+      {
+        q: 'რით განსხვავდება კომერციული ფართის რემონტი ბინის რემონტისგან?',
+        a: 'კომერციულ ფართში მეტი ყურადღება ეთმობა დატვირთვაგამძლე მასალებს, უსაფრთხოების მოთხოვნებს, ბრენდის სტანდარტებს და ვადას, რადგან ობიექტის გახსნის თარიღი ხშირად წინასწარაა დაგეგმილი.',
+      },
+      {
         q: 'რა ღირს ოფისის ან მაღაზიის რემონტი?',
         a: 'ფასი ფართის ზომაზე, მდგომარეობაზე, ინჟინერიასა და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
       },
     ],
     service: 'commercial-construction',
-    updated: '2026-11-24',
+    updated: '2026-12-02',
     related: ['office-renovation', 'pharmacy-fit-out', 'reading-an-estimate'],
   },
   {
@@ -2378,7 +2395,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['apartment-renovation', 'reading-an-estimate', 'bathroom-renovation'],
+    related: ['renovation-sequence', 'apartment-renovation', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[28],
@@ -3441,7 +3458,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-cost-factors', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
+    related: ['renovation-sequence', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
   },
   {
     slug: GUIDE_SLUGS[41],
@@ -3602,6 +3619,98 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-mtskheta', 'earthquake-resistant-house', 'country-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[43],
+    metaTitle: 'რემონტის თანმიმდევრობა: რა რის შემდეგ კეთდება ბინის რემონტისას | BAU BILD',
+    metaDescription:
+      'ბინის რემონტის სწორი თანმიმდევრობა: დაშლა, ელექტროობა და სანტექნიკა, ტიხრები, ბათქაში, მოჭიმვა, ფილა, ჭერი, შეღებვა, იატაკი და კარები. რატომ არის რიგი მნიშვნელოვანი.',
+    h1: 'რემონტის თანმიმდევრობა: რა რის შემდეგ კეთდება',
+    lead: 'ბინის რემონტში ბევრი შეცდომა არასწორი თანმიმდევრობიდან მოდის: ფილა იგება გაყვანილობის შემოწმებამდე, კედელი იღებება მოჭიმვის გაშრობამდე ან იატაკი იგება მანამ, სანამ ჭერზე სამუშაო დასრულდება. აქ აღვწერეთ ეტაპები იმ რიგით, რომლითაც ჩვეულებრივ კეთდება სრული რემონტი, და ავხსენით, რატომ.',
+    published: '2026-12-02',
+    sections: [
+      {
+        h2: '1. მომზადება: პროექტი, ხარჯთაღრიცხვა და მასალები',
+        paragraphs: [
+          'რემონტი სამშენებლო სამუშაოებამდე იწყება. ჯერ განისაზღვრება ოთახების განლაგება, ელექტრო წერტილების, განათების და სანტექნიკის ადგილები და ავეჯის ზომები, განსაკუთრებით სამზარეულოში და აბაზანაში.',
+          'ამის შემდეგ მზადდება ხარჯთაღრიცხვა და იგეგმება, რომელი მასალა როდის უნდა იყოს ობიექტზე. მასალა, რომელსაც შეკვეთის შემდეგ ლოდინი სჭირდება, დროზე უნდა შეუკვეთოთ, რომ სამუშაო არ გაჩერდეს.',
+        ],
+      },
+      {
+        h2: '2. დაშლა და გაწმენდა',
+        paragraphs: [
+          'ძველი ბინის რემონტი ძველი მოპირკეთების, ტიხრების, მილების და გაყვანილობის მოხსნით იწყება. ამ ეტაპზე ხშირად ჩნდება ის, რაც მანამდე არ ჩანდა: ბზარები, ნესტი ან დაზიანებული გადახურვის ფილები.',
+          'მზიდი კედლების მოშლა ან ახალი ღიობის გაჭრა მხოლოდ კონსტრუქტორის შეფასების შემდეგ შეიძლება.',
+        ],
+      },
+      {
+        h2: '3. ტიხრები და ღიობები',
+        paragraphs: [
+          'ახალი ტიხრები ინჟინერიამდე შენდება, რადგან ელექტრო და სანტექნიკის წერტილები სწორედ მათზე იგეგმება. ამ ეტაპზე ზუსტდება კარების ღიობების ზომებიც.',
+        ],
+      },
+      {
+        h2: '4. ინჟინერია: ელექტროობა, სანტექნიკა, გათბობა, ვენტილაცია',
+        paragraphs: [
+          'ბათქაშამდე და მოჭიმვამდე კეთდება ყველა ის სამუშაო, რომელიც კედელში ან იატაკში დაიმალება: ელექტროგაყვანილობა, წყლის და კანალიზაციის მილები, გათბობის მილები, კონდიციონერის ტრასები და ვენტილაცია.',
+          'სანამ ეს სამუშაოები დაიმალება, აუცილებელია მათი შემოწმება: წყლის მილების წნევით გამოცდა და ელექტრო ხაზების შემოწმება. ამ ეტაპზე დაშვებული შეცდომის გამოსწორება მოპირკეთების შემდეგ გაცილებით რთულია.',
+        ],
+      },
+      {
+        h2: '5. ბათქაში და მოჭიმვა',
+        paragraphs: [
+          'ინჟინერიის შემდეგ კედლები ილესება, ხოლო იატაკზე კეთდება მოჭიმვა. ორივე სველი პროცესია და შრობას საჭიროებს. თუ შემდეგ ეტაპზე ნაადრევად გადახვალთ, ტენი მოპირკეთების ქვეშ ჩაიკეტება.',
+          'იატაკის გათბობა, თუ დაგეგმილია, მოჭიმვამდე ეწყობა.',
+        ],
+      },
+      {
+        h2: '6. ჰიდროიზოლაცია და ფილა',
+        paragraphs: [
+          'აბაზანაში და სამზარეულოს სველ ზონაში ჯერ კეთდება ჰიდროიზოლაცია, შემდეგ კი ფილა. ფილის დაგებამდე უნდა იყოს ცნობილი სანტექნიკის მოწყობილობების ზუსტი ადგილები, რომ გამოსასვლელები ფილის განლაგებას დაემთხვეს.',
+        ],
+      },
+      {
+        h2: '7. ჭერი, ფითხი და შეღებვა',
+        paragraphs: [
+          'თაბაშირმუყაოს ჭერი და კონსტრუქციები კეთდება მას შემდეგ, რაც ჭერში გასავლელი ყველა კაბელი და ტრასა მზადაა. შემდეგ კედლები და ჭერი ფითხდება, იხეხება და იღებება.',
+          'ჯერ ჭერი, შემდეგ კედლები: ასე ზემოდან ჩამოსული მტვერი და საღებავი ქვემოთ უკვე დასრულებულ ზედაპირს არ აზიანებს.',
+        ],
+      },
+      {
+        h2: '8. იატაკი, კარები და საბოლოო მონტაჟი',
+        paragraphs: [
+          'იატაკის საფარი (ლამინატი, პარკეტი და სხვა) ჩვეულებრივ ბოლოს იგება, როცა სველი და მტვრიანი სამუშაოები დასრულებულია. შემდეგ მონტაჟდება შიდა კარები, პლინტუსები, როზეტები, ჩამრთველები და სანათები.',
+          'ბოლოს მონტაჟდება სამზარეულო, სანტექნიკა და ავეჯი, და კეთდება საბოლოო დასუფთავება.',
+        ],
+      },
+      {
+        h2: '9. რატომ არის თანმიმდევრობა მნიშვნელოვანი',
+        paragraphs: [
+          'სწორი რიგი ზოგავს დროს და ფულს: არ გიწევთ დასრულებული ზედაპირის დაშლა იმისთვის, რომ დავიწყებული კაბელი ან მილი გაიყვანოთ. ის ასევე იცავს ხარისხს, რადგან ყოველი ეტაპი წინა ეტაპის სწორად დასრულებაზეა დამოკიდებული.',
+          'BAU BILD რემონტს გეგმავს ეტაპობრივად და ყოველი ეტაპის ბოლოს ამოწმებს შესრულებულ სამუშაოს, სანამ შემდეგზე გადავა.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით იწყება ბინის რემონტი?',
+        a: 'პროექტით და ხარჯთაღრიცხვით. სამშენებლო სამუშაოებიდან კი დაშლით, ტიხრებით და ინჟინერიით: ელექტროობა და სანტექნიკა ბათქაშამდე და მოჭიმვამდე უნდა გაკეთდეს.',
+      },
+      {
+        q: 'რა კეთდება ჯერ, ფილა თუ შეღებვა?',
+        a: 'სველ ზონებში ჯერ ჰიდროიზოლაცია და ფილა კეთდება, შემდეგ ჭერი და კედლების შეღებვა. იატაკის საფარი, როგორც წესი, ბოლოს იგება.',
+      },
+      {
+        q: 'შეიძლება ოთახ-ოთახ გავაკეთოთ რემონტი?',
+        a: 'შეიძლება, განსაკუთრებით თუ ბინაში ცხოვრობთ. თუმცა ელექტროობა, სანტექნიკა და გათბობა უმჯობესია მთელ ბინაში ერთად დაიგეგმოს, რომ სისტემა ერთიანად იმუშაოს.',
+      },
+      {
+        q: 'რატომ უნდა გაშრეს მოჭიმვა?',
+        a: 'თუ მოჭიმვაზე ნაადრევად დაიგება იატაკი, ტენი ქვემოთ ჩაიკეტება და შეიძლება საფარი დააზიანოს. შრობის დრო მასალაზე, სისქეზე და ოთახის პირობებზეა დამოკიდებული.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-timeline-factors', 'apartment-renovation', 'common-renovation-mistakes'],
   },
 ];
 
@@ -5746,7 +5855,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['apartment-renovation', 'reading-an-estimate', 'renovation-for-foreign-buyers'],
+    related: ['renovation-sequence', 'apartment-renovation', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[28],
@@ -6809,7 +6918,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-cost-factors', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
+    related: ['renovation-sequence', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
   },
   {
     slug: GUIDE_SLUGS[41],
@@ -6970,6 +7079,98 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-mtskheta', 'earthquake-resistant-house', 'country-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[43],
+    metaTitle: 'Renovation Sequence: What Comes After What in an Apartment Renovation | BAU BILD',
+    metaDescription:
+      'The right order for an apartment renovation: demolition, electrics and plumbing, partitions, plaster, screed, tiles, ceilings, painting, flooring and doors, and why the order matters.',
+    h1: 'Renovation sequence: what comes after what',
+    lead: 'Many renovation mistakes come from the wrong order: tiles laid before the wiring is checked, walls painted before the screed has dried, or floors laid before ceiling work is done. Here are the stages in the order a full renovation usually follows, and why.',
+    published: '2026-12-02',
+    sections: [
+      {
+        h2: '1. Preparation: design, estimate and materials',
+        paragraphs: [
+          'Renovation starts before any building work. First the layout, socket, lighting and plumbing positions and furniture sizes are decided, especially in the kitchen and bathroom.',
+          'Then the estimate is prepared and you plan which material must be on site when. Order materials with a lead time early so work does not stop.',
+        ],
+      },
+      {
+        h2: '2. Demolition and clearing',
+        paragraphs: [
+          'Renovating an old apartment starts with removing old finishes, partitions, pipes and wiring. This stage often reveals what was hidden: cracks, damp or damaged slabs.',
+          'Removing load-bearing walls or cutting new openings should only happen after a structural engineer has assessed it.',
+        ],
+      },
+      {
+        h2: '3. Partitions and openings',
+        paragraphs: [
+          'New partitions go up before the services, because sockets and plumbing points are planned on them. Door opening sizes are also fixed at this stage.',
+        ],
+      },
+      {
+        h2: '4. Services: electrics, plumbing, heating, ventilation',
+        paragraphs: [
+          'Everything that will be hidden in walls or floors is done before plaster and screed: wiring, water and drain pipes, heating pipes, air conditioning lines and ventilation.',
+          'Before it is covered, it must be tested: water pipes pressure-tested and electrical circuits checked. A mistake here is much harder to fix after the finishes.',
+        ],
+      },
+      {
+        h2: '5. Plaster and screed',
+        paragraphs: [
+          'After the services, walls are plastered and floors screeded. Both are wet processes that need drying time. Moving on too early traps moisture under the finishes.',
+          'Underfloor heating, if planned, goes in before the screed.',
+        ],
+      },
+      {
+        h2: '6. Waterproofing and tiles',
+        paragraphs: [
+          'In the bathroom and the wet area of the kitchen, waterproofing comes first, then tiles. The exact positions of sanitary fittings must be known before tiling so outlets line up with the tile layout.',
+        ],
+      },
+      {
+        h2: '7. Ceilings, skim and paint',
+        paragraphs: [
+          'Plasterboard ceilings and features go in once every cable and duct that runs through the ceiling is ready. Then walls and ceilings are skimmed, sanded and painted.',
+          'Ceiling first, then walls: that way dust and paint from above do not damage finished surfaces below.',
+        ],
+      },
+      {
+        h2: '8. Flooring, doors and final fitting',
+        paragraphs: [
+          'Floor coverings such as laminate or parquet usually go down last, once wet and dusty work is finished. Then interior doors, skirting, sockets, switches and lights are fitted.',
+          'Finally the kitchen, sanitary ware and furniture are installed and the apartment is cleaned.',
+        ],
+      },
+      {
+        h2: '9. Why the order matters',
+        paragraphs: [
+          'The right order saves time and money: you do not have to break a finished surface to run a forgotten cable or pipe. It also protects quality, because each stage depends on the previous one being done right.',
+          'BAU BILD plans renovation in stages and checks the work at the end of each stage before moving to the next.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What does an apartment renovation start with?',
+        a: 'With design and an estimate. On site, with demolition, partitions and services: electrics and plumbing must be done before plaster and screed.',
+      },
+      {
+        q: 'Tiles or paint first?',
+        a: 'In wet areas waterproofing and tiles come first, then ceilings and wall painting. Floor coverings usually go down last.',
+      },
+      {
+        q: 'Can I renovate room by room?',
+        a: 'Yes, especially if you live there. But electrics, plumbing and heating are best planned for the whole apartment at once so the systems work together.',
+      },
+      {
+        q: 'Why must screed dry?',
+        a: 'If flooring goes down on screed too early, moisture gets trapped and can damage it. Drying time depends on the material, thickness and room conditions.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-timeline-factors', 'apartment-renovation', 'common-renovation-mistakes'],
   },
 ];
 
