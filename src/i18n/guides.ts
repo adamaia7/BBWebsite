@@ -70,6 +70,7 @@ export const GUIDE_SLUGS = [
   'renovation-sequence',
   'construction-supervision',
   'renovation-construction-gori',
+  'electrical-rewiring',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -989,7 +990,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-11-30',
-    related: ['house-interior-renovation', 'bathroom-renovation', 'apartment-renovation'],
+    related: ['electrical-rewiring', 'house-interior-renovation', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -3729,7 +3730,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-timeline-factors', 'apartment-renovation', 'common-renovation-mistakes'],
+    related: ['electrical-rewiring', 'renovation-timeline-factors', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[44],
@@ -3894,6 +3895,85 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['construction-renovation-rustavi', 'house-construction-mtskheta', 'old-apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[46],
+    metaTitle: 'ელექტროგაყვანილობის შეცვლა რემონტისას: როდის და როგორ | BAU BILD',
+    metaDescription:
+      'ელექტროგაყვანილობა ბინის რემონტისას: როდის უნდა შეიცვალოს ძველი გაყვანილობა, როგორ დავგეგმოთ წერტილები, ხაზები და ფარი, და რატომ კეთდება ეს ბათქაშამდე.',
+    h1: 'ელექტრო გაყვანილობის შეცვლა რემონტისას: რა უნდა იცოდეთ',
+    lead: 'ელექტროგაყვანილობა რემონტის ის ნაწილია, რომელიც დასრულების შემდეგ აღარ ჩანს, მაგრამ ყოველდღე მუშაობს. ძველ ბინაში მისი შეცვლა ხშირად აუცილებელია, ახალ ბინაში კი მთავარია სწორი დაგეგმვა. აქ ავხსენით, როდის იცვლება გაყვანილობა, როგორ იგეგმება და რა თანმიმდევრობით კეთდება.',
+    published: '2026-12-03',
+    sections: [
+      {
+        h2: '1. როდის უნდა შეიცვალოს გაყვანილობა',
+        paragraphs: [
+          'ძველ კორპუსებში გაყვანილობა ხშირად თანამედროვე დატვირთვისთვის არ არის გათვლილი: სამზარეულოს ტექნიკა, კონდიციონერი, წყლის გამაცხელებელი და ელექტრო გათბობა ერთად ბევრ ენერგიას მოითხოვს.',
+          'შეცვლაზე ფიქრის საბაბია ძველი ალუმინის სადენები, დამიწების არარსებობა, ხშირად ამომრთველის ამოვარდნა, გამთბარი როზეტები ან ჩამრთველები და დამწვრობის სუნი. კაპიტალური რემონტისას გაყვანილობა, როგორც წესი, სრულად იცვლება.',
+        ],
+      },
+      {
+        h2: '2. დაგეგმვა: წერტილები ავეჯამდე',
+        paragraphs: [
+          'გაყვანილობა ავეჯის და ტექნიკის განლაგებიდან იგეგმება. წინასწარ უნდა იცოდეთ, სად იქნება საწოლი, დივანი, ტელევიზორი, სამუშაო მაგიდა, სამზარეულოს ტექნიკა და სარეცხი მანქანა.',
+          'ყოველ ოთახში დაითვალეთ, რამდენი როზეტი გჭირდებათ და სად, სად იქნება ჩამრთველები და სანათები, და სად გჭირდებათ ინტერნეტის და ტელევიზიის კაბელი.',
+        ],
+      },
+      {
+        h2: '3. ხაზები და ელექტრო ფარი',
+        paragraphs: [
+          'მძლავრი მოწყობილობები, როგორიცაა ელექტროქურა, ღუმელი, წყლის გამაცხელებელი და კონდიციონერი, ცალკე ხაზებზე უნდა იყოს. განათება და როზეტები ასევე ცალ-ცალკე ჯგუფებად იყოფა.',
+          'ელექტრო ფარში ყოველ ხაზს თავისი ამომრთველი აქვს, ხოლო სველ ზონებს დამატებითი დაცვა სჭირდება. ფარზე ხაზების აღნიშვნა მომავალში ბევრ დროს დაგიზოგავთ.',
+        ],
+      },
+      {
+        h2: '4. დამიწება და სველი ზონები',
+        paragraphs: [
+          'ახალ გაყვანილობაში დამიწება აუცილებელია. ძველ კორპუსში ის ხშირად არ არის, ამიტომ წინასწარ უნდა გაირკვეს, როგორ მოეწყობა.',
+          'აბაზანაში და სამზარეულოს ნიჟარასთან როზეტები და სანათები წყლისგან დაცული უნდა იყოს და წყლის წყაროსგან უსაფრთხო მანძილზე განთავსდეს.',
+        ],
+      },
+      {
+        h2: '5. როდის კეთდება რემონტის თანმიმდევრობაში',
+        paragraphs: [
+          'გაყვანილობა ტიხრების აშენების შემდეგ და ბათქაშამდე კეთდება. ჯერ კედლებში იჭრება არხები, ეწყობა გოფრირებული მილები და კაბელები, მონტაჟდება როზეტების კოლოფები და ფარი.',
+          'დაფარვამდე ხაზები უნდა შემოწმდეს, ხოლო კაბელების გავლის ადგილები ფოტოზე გადაიღეთ. ეს დაგეხმარებათ მომავალში, როცა კედელში რამის დამაგრება დაგჭირდებათ.',
+        ],
+      },
+      {
+        h2: '6. რა მასალები ავირჩიოთ',
+        paragraphs: [
+          'სადენის კვეთა დატვირთვის მიხედვით ირჩევა: განათებისთვის, როზეტებისთვის და მძლავრი ტექნიკისთვის განსხვავებული. მნიშვნელოვანია სპილენძის სადენები და ხარისხიანი ამომრთველები.',
+          'როზეტები და ჩამრთველები მოპირკეთების ბოლოს მონტაჟდება, ამიტომ მათი დიზაინის არჩევა ბოლომდე შეიძლება.',
+        ],
+      },
+      {
+        h2: '7. ვინ უნდა გააკეთოს',
+        paragraphs: [
+          'ელექტრო სამუშაო კვალიფიციურმა ელექტრიკოსმა უნდა შეასრულოს. BAU BILD ელექტროგაყვანილობას რემონტის საერთო გეგმაში აერთიანებს: წერტილები ავეჯთან ერთად იგეგმება, ხაზები კი დაფარვამდე მოწმდება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'უნდა შევცვალო გაყვანილობა ძველ ბინაში?',
+        a: 'თუ გაყვანილობა ძველია, ალუმინისაა ან დამიწება არ აქვს, კაპიტალური რემონტისას მისი სრული შეცვლა რეკომენდებულია. მოპირკეთების შემდეგ ამის გაკეთება გაცილებით რთულია.',
+      },
+      {
+        q: 'როდის კეთდება გაყვანილობა რემონტისას?',
+        a: 'ტიხრების შემდეგ და ბათქაშამდე. ამ დროს კედლებში ჯერ კიდევ შეიძლება არხების გაჭრა და ყველაფრის შემოწმება.',
+      },
+      {
+        q: 'რამდენი როზეტი დავგეგმო?',
+        a: 'ეს ავეჯის და ტექნიკის განლაგებაზეა დამოკიდებული. უმჯობესია, ყოველ ოთახში დაითვალოთ, რა მოწყობილობა სად იქნება, და ცოტა მარაგიც დატოვოთ.',
+      },
+      {
+        q: 'შეიძლება გაყვანილობის ნაწილობრივ შეცვლა?',
+        a: 'შეიძლება, თუ არსებული ნაწილი კარგ მდგომარეობაშია. თუმცა ძველი და ახალი ხაზების შეერთება ფრთხილად უნდა შეფასდეს.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'renovation-sequence', 'kitchen-renovation'],
   },
 ];
 
@@ -4667,7 +4747,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['house-interior-renovation', 'bathroom-renovation', 'apartment-renovation'],
+    related: ['electrical-rewiring', 'house-interior-renovation', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -7353,7 +7433,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-timeline-factors', 'apartment-renovation', 'common-renovation-mistakes'],
+    related: ['electrical-rewiring', 'renovation-timeline-factors', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[44],
@@ -7518,6 +7598,85 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['construction-renovation-rustavi', 'house-construction-mtskheta', 'old-apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[46],
+    metaTitle: 'Electrical Rewiring During Renovation: When and How | BAU BILD',
+    metaDescription:
+      'Electrical wiring in an apartment renovation: when old wiring should be replaced, how to plan points, circuits and the panel, and why it is done before plastering.',
+    h1: 'Electrical rewiring during renovation: what to know',
+    lead: 'Wiring is the part of a renovation you no longer see when it is done, but it works every day. In an old apartment replacing it is often necessary; in a new one, good planning is what matters. Here is when wiring is replaced, how it is planned and in what order it is done.',
+    published: '2026-12-03',
+    sections: [
+      {
+        h2: '1. When wiring should be replaced',
+        paragraphs: [
+          'Wiring in older blocks is often not designed for modern loads: kitchen appliances, air conditioning, water heaters and electric heating together draw a lot of power.',
+          'Signs to consider replacement include old aluminium wires, no earthing, breakers tripping often, warm sockets or switches and a burning smell. In a full renovation, wiring is usually replaced completely.',
+        ],
+      },
+      {
+        h2: '2. Planning: points before furniture',
+        paragraphs: [
+          'Wiring is planned from the furniture and appliance layout. Know in advance where the bed, sofa, TV, desk, kitchen appliances and washing machine will be.',
+          'Count for each room how many sockets you need and where, where switches and lights will be, and where internet and TV cables are needed.',
+        ],
+      },
+      {
+        h2: '3. Circuits and the panel',
+        paragraphs: [
+          'High-power appliances such as an electric hob, oven, water heater and air conditioner should be on separate circuits. Lighting and sockets are also split into separate groups.',
+          'In the panel each circuit has its own breaker, and wet areas need extra protection. Labelling circuits in the panel saves a lot of time later.',
+        ],
+      },
+      {
+        h2: '4. Earthing and wet areas',
+        paragraphs: [
+          'Earthing is essential in new wiring. Older blocks often lack it, so how it will be arranged should be clarified in advance.',
+          'In the bathroom and by the kitchen sink, sockets and lights should be protected from water and placed at a safe distance from water sources.',
+        ],
+      },
+      {
+        h2: '5. Where it fits in the renovation sequence',
+        paragraphs: [
+          'Wiring is done after partitions and before plastering. Channels are cut in the walls, conduits and cables laid, socket boxes and the panel installed.',
+          'Circuits should be tested before they are covered, and cable routes photographed. This helps later when you need to fix something to the wall.',
+        ],
+      },
+      {
+        h2: '6. Which materials to choose',
+        paragraphs: [
+          'Cable size is chosen by load: different for lighting, sockets and high-power appliances. Copper cables and quality breakers matter.',
+          'Sockets and switches are fitted at the end of finishing, so their design can be chosen late.',
+        ],
+      },
+      {
+        h2: '7. Who should do it',
+        paragraphs: [
+          'Electrical work should be done by a qualified electrician. BAU BILD integrates wiring into the overall renovation plan: points are planned together with furniture and circuits are checked before they are covered.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Should I replace wiring in an old apartment?',
+        a: 'If the wiring is old, aluminium or has no earthing, full replacement is recommended during a full renovation. Doing it after the finishes is much harder.',
+      },
+      {
+        q: 'When is wiring done during renovation?',
+        a: 'After partitions and before plastering, while channels can still be cut and everything checked.',
+      },
+      {
+        q: 'How many sockets should I plan?',
+        a: 'It depends on the furniture and appliance layout. Count what goes where in each room and leave some spare.',
+      },
+      {
+        q: 'Can wiring be replaced partially?',
+        a: 'Yes, if the existing part is in good condition. But joining old and new circuits should be assessed carefully.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'renovation-sequence', 'kitchen-renovation'],
   },
 ];
 
