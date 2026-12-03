@@ -71,6 +71,7 @@ export const GUIDE_SLUGS = [
   'construction-supervision',
   'renovation-construction-gori',
   'electrical-rewiring',
+  'window-replacement',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1323,7 +1324,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-interior-renovation', 'solar-panels', 'facade-cladding'],
+    related: ['window-replacement', 'house-interior-renovation', 'facade-cladding'],
   },
   {
     slug: GUIDE_SLUGS[14],
@@ -2649,7 +2650,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[31],
-    metaTitle: 'ახალი ბინის რემონტი ახალ აშენებულ კორპუსში | BAU BILD',
+    metaTitle: 'ახალი ბინის რემონტი თბილისში: რემონტი ახალ აშენებულ კორპუსში | BAU BILD',
     metaDescription:
       'ახალი ბინის რემონტი თბილისში: რა შევამოწმოთ ბინის მიღებისას, რით განსხვავდება ახალ კორპუსში რემონტი, ნესტი და ჯდენა, საინჟინრო ქსელები და სამუშაოების თანმიმდევრობა.',
     h1: 'ახალი ბინის რემონტი: რა უნდა იცოდეთ ახალ კორპუსში შესვლამდე',
@@ -2705,6 +2706,13 @@ const ka: Guide[] = [
           'ფასადის, აივნის მოაჯირის ან საერთო ქსელების შეცვლა ჩვეულებრივ ცალკე შეთანხმებას მოითხოვს.',
         ],
       },
+      {
+        h2: '8. ახალი ბინის რემონტი ზამთარში',
+        paragraphs: [
+          'ახალი ბინის რემონტი ზამთარშიც შეიძლება, თუ ბინა თბება. ბათქაში, მოჭიმვა, ფილის წებო და საღებავი გარკვეულ ტემპერატურაზე უნდა გაშრეს, ამიტომ ცივ ბინაში ეს სამუშაოები ნელა მიდის ან ხარისხი ზარალდება.',
+          'თუ კორპუსში გათბობა ჯერ არ არის, დროებითი გათბობა და ვენტილაცია უნდა დაიგეგმოს, რომ ტენი გავიდეს და კედლები არ დაიორთქლოს. ფანჯრების დაყენება და გარე ღიობების დახურვა ზამთრის რემონტის პირველი ნაბიჯია.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2720,11 +2728,20 @@ const ka: Guide[] = [
         a: 'თეთრ კარკასში ლესვა და მოჭიმვა უკვე გაკეთებულია, ამიტომ სამუშაო ნაკლებია, მაგრამ მაინც საჭიროა სველი წერტილები, შპაკლი და შეღებვა, იატაკი, კარები და სანტექნიკა. ასევე შეამოწმეთ ლესვის და ინჟინერიის ხარისხი.',
       },
       {
+        q: 'შეიძლება ახალი ბინის რემონტი ზამთარში?',
+        a: 'შეიძლება, თუ ბინა თბება და ვენტილირდება. სველი სამუშაოები, როგორიცაა ბათქაში და მოჭიმვა, სითბოს და შრობის დროს მოითხოვს, ამიტომ ცივ ბინაში ჯერ დროებითი გათბობა ეწყობა.',
+      },
+      {
+        q: 'რა ვიყიდო ახალი ბინისთვის რემონტამდე?',
+        a: 'ჯერ პროექტი და ხარჯთაღრიცხვა მოამზადეთ, შემდეგ კი ის მასალები შეუკვეთეთ, რომლებსაც ლოდინი სჭირდება: ფანჯრები, კარები, სამზარეულო. ასე სამუშაო მასალის მოლოდინში არ გაჩერდება.',
+      },
+      {
         q: 'აკეთებთ ახალი ბინის რემონტს თბილისში?',
         a: 'დიახ. BAU BILD აკეთებს ახალი და ძველი ბინების რემონტს თბილისში და მთელ საქართველოში, შავი კარკასიდან მზა ინტერიერამდე. დაგვიკავშირდით, ვნახავთ ბინას და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-03',
     related: ['renovation-construction-batumi', 'black-white-green-frame', 'apartment-renovation'],
   },
   {
@@ -3975,6 +3992,86 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'renovation-sequence', 'kitchen-renovation'],
   },
+  {
+    slug: GUIDE_SLUGS[47],
+    metaTitle: 'ფანჯრების შეცვლა რემონტისას: პროფილი, მინაპაკეტი, მონტაჟი | BAU BILD',
+    metaDescription:
+      'ფანჯრების შეცვლა ბინის და სახლის რემონტისას: როდის ღირს შეცვლა, როგორ ავირჩიოთ პროფილი და მინაპაკეტი, რატომ არის მონტაჟი მთავარი და როდის კეთდება რემონტის თანმიმდევრობაში.',
+    h1: 'ფანჯრების შეცვლა რემონტისას: როდის და როგორ',
+    lead: 'ფანჯარა სახლის სითბოს, ხმაურისგან დაცვის და კომფორტის დიდ ნაწილს განსაზღვრავს. რემონტი ფანჯრების შეცვლის საუკეთესო დროა, რადგან ფერდოები და კედლის შეერთებები ისედაც კეთდება. აქ ავხსენით, როდის ღირს შეცვლა, რა უნდა აირჩიოთ და რას მიაქციოთ ყურადღება მონტაჟისას.',
+    published: '2026-12-03',
+    sections: [
+      {
+        h2: '1. როდის ღირს ფანჯრების შეცვლა',
+        paragraphs: [
+          'ფანჯრის შეცვლაზე ფიქრის საბაბია ქარის შემოსვლა დაკეტილ ფანჯარაში, ორთქლი ან ყინული მინაზე ზამთარში, ძნელად დასაკეტი ჩარჩო, გაფუჭებული ფურნიტურა და ძლიერი ხმაური ქუჩიდან.',
+          'ძველ ბინებში ხის ან ადრეული პლასტმასის ფანჯრები ხშირად ვეღარ იცავს სითბოს. თუ კაპიტალურ რემონტს აკეთებთ, ფანჯრების შეცვლა იმავე დროს ჯობს, რომ ფერდოები და კედლები ერთხელ გაკეთდეს.',
+        ],
+      },
+      {
+        h2: '2. პროფილი: პლასტმასი, ალუმინი თუ ხე',
+        paragraphs: [
+          'მეტალოპლასტმასის ფანჯარა ყველაზე გავრცელებულია: კარგად იცავს სითბოს და მოვლა მარტივია. ალუმინის პროფილი მყარია და დიდი ზომის ვიტრაჟებისთვის გამოიყენება, საცხოვრებელში კი თერმული ხიდის მქონე პროფილი უნდა აირჩიოთ. ხის ფანჯარა ბუნებრივი და ლამაზია, მაგრამ მეტ მოვლას ითხოვს.',
+          'პროფილში მნიშვნელოვანია კამერების რაოდენობა და სიღრმე, ასევე გამაგრება, განსაკუთრებით დიდ ფანჯრებზე.',
+        ],
+      },
+      {
+        h2: '3. მინაპაკეტი',
+        paragraphs: [
+          'მინაპაკეტი ფანჯრის ფართობის უდიდესი ნაწილია და სითბოს დიდი ნაწილი სწორედ მასზე გადის. ორკამერიანი მინაპაკეტი და ენერგოდამზოგი მინა ზამთარში სითბოს უკეთ ინარჩუნებს.',
+          'ხმაურიან ქუჩაზე სასარგებლოა სხვადასხვა სისქის მინები, მზიან მხარეს კი მზისგან დამცავი მინა, რომელიც ზაფხულში ოთახის გადახურებას ამცირებს.',
+        ],
+      },
+      {
+        h2: '4. მონტაჟი: ყველაზე მნიშვნელოვანი ნაწილი',
+        paragraphs: [
+          'კარგი ფანჯარაც კი ცუდად იმუშავებს, თუ არასწორად დამონტაჟდა. ჩარჩო უნდა დაყენდეს თარაზოში, სწორად დამაგრდეს კედელზე, ხოლო ჩარჩოსა და კედელს შორის ნაკერი შეივსოს და ორივე მხრიდან დაიცვას.',
+          'შიგნიდან ნაკერს ორთქლისგან დაცვა სჭირდება, გარედან კი წვიმისგან და მზისგან. სწორედ ამ ნაკერიდან იწყება ხშირად ნესტი, ობი და ქარის შემოსვლა ფანჯრის გარშემო.',
+        ],
+      },
+      {
+        h2: '5. როდის კეთდება რემონტის თანმიმდევრობაში',
+        paragraphs: [
+          'ფანჯრები უმჯობესია დამონტაჟდეს ბათქაშამდე ან მასთან ერთად, რომ ფერდოები ახალ ჩარჩოზე გაკეთდეს და შეერთება სუფთად დამუშავდეს.',
+          'მონტაჟის შემდეგ ფანჯრები დაფარეთ დამცავი ფირით, რომ შემდეგ სამუშაოებზე მტვერმა, ბათქაშმა და საღებავმა არ დააზიანოს.',
+        ],
+      },
+      {
+        h2: '6. ფანჯრის რაფა და ფერდოები',
+        paragraphs: [
+          'შიდა რაფა და ფერდოები ფანჯრის დასრულებული სახის ნაწილია. ფერდოები შეიძლება გაკეთდეს ბათქაშით, თაბაშირმუყაოთი ან პლასტმასის პანელით, მთავარია შიგნით დათბუნება, რომ კუთხეებში კონდენსატი არ დაგროვდეს.',
+          'გარე რაფამ წყალი კედლიდან უნდა გადაიყვანოს, ამიტომ მას საკმარისი დახრა და გადმოშვერა სჭირდება.',
+        ],
+      },
+      {
+        h2: '7. ძველ კორპუსში ფანჯრების შეცვლა',
+        paragraphs: [
+          'ძველ კორპუსში ფანჯრის ზომა ხშირად არასტანდარტულია და ღიობი არათანაბარია, ამიტომ ზომები ადგილზე ზუსტად უნდა აიღოს სპეციალისტმა.',
+          'თუ ფასადის ფერი ან ფანჯრის ფორმა კორპუსში ერთიანია, ახალი ფანჯრის შერჩევისას ესეც გაითვალისწინეთ. BAU BILD ფანჯრების შეცვლას რემონტის საერთო გეგმაში აერთიანებს, ფერდოებით და მოპირკეთებით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'როდის ჯობს ფანჯრების შეცვლა, რემონტამდე თუ შემდეგ?',
+        a: 'რემონტის დროს, ბათქაშამდე ან მასთან ერთად. ასე ფერდოები ახალ ჩარჩოზე გაკეთდება და დასრულებული კედლის დაზიანება აღარ მოგიწევთ.',
+      },
+      {
+        q: 'რომელი ფანჯარა ჯობს ბინისთვის?',
+        a: 'ბინების უმეტესობისთვის მეტალოპლასტმასის ფანჯარა ორკამერიანი მინაპაკეტით კარგი არჩევანია. ხმაურიან ქუჩაზე ან მზიან მხარეს სპეციალური მინა დამატებით სარგებელს იძლევა.',
+      },
+      {
+        q: 'რატომ ორთქლდება ახალი ფანჯარა?',
+        a: 'ხშირად მიზეზი ოთახის მაღალი ტენიანობა და ცუდი ვენტილაციაა. თუ ორთქლი ჩარჩოს კიდეებთან ან ფერდოებზე ჩნდება, შესაძლოა მონტაჟის ნაკერი ან ფერდოს დათბუნება იყოს პრობლემა.',
+      },
+      {
+        q: 'შეიძლება ფანჯრების შეცვლა ზამთარში?',
+        a: 'შეიძლება. ფანჯრის მონტაჟი სწრაფად კეთდება და ოთახი დიდხანს ღია არ რჩება, თუმცა მონტაჟის მასალებისთვის ტემპერატურის მოთხოვნები უნდა დაცული იყოს.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'energy-efficient-house', 'renovation-sequence'],
+  },
 ];
 
 const en: Guide[] = [
@@ -5047,7 +5144,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-interior-renovation', 'solar-panels', 'facade-cladding'],
+    related: ['window-replacement', 'house-interior-renovation', 'facade-cladding'],
   },
   {
     slug: GUIDE_SLUGS[14],
@@ -7677,6 +7774,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'renovation-sequence', 'kitchen-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[47],
+    metaTitle: 'Window Replacement During Renovation: Profile, Glazing, Fitting | BAU BILD',
+    metaDescription:
+      'Replacing windows during an apartment or house renovation: when it is worth it, how to choose the profile and glazing, why fitting matters most and where it fits in the renovation sequence.',
+    h1: 'Window replacement during renovation: when and how',
+    lead: 'Windows decide much of a home warmth, noise protection and comfort. A renovation is the best time to replace them, because reveals and wall junctions are being done anyway. Here is when replacement is worth it, what to choose and what to watch during fitting.',
+    published: '2026-12-03',
+    sections: [
+      {
+        h2: '1. When window replacement is worth it',
+        paragraphs: [
+          'Signs include draughts through closed windows, condensation or ice on glass in winter, frames that are hard to close, broken hardware and strong street noise.',
+          'In old apartments, timber or early plastic windows often no longer keep heat in. In a full renovation, replacing windows at the same time means reveals and walls are done once.',
+        ],
+      },
+      {
+        h2: '2. Profile: uPVC, aluminium or timber',
+        paragraphs: [
+          'uPVC windows are the most common: good thermal performance and easy care. Aluminium is strong and used for large glazing; in homes choose a thermally broken profile. Timber is natural and attractive but needs more maintenance.',
+          'In a profile, the number and depth of chambers and the reinforcement matter, especially on large windows.',
+        ],
+      },
+      {
+        h2: '3. Glazing',
+        paragraphs: [
+          'The glazing unit is most of a window area, and much heat is lost through it. Triple glazing with low-e glass keeps heat better in winter.',
+          'On a noisy street, panes of different thickness help; on the sunny side, solar control glass reduces overheating in summer.',
+        ],
+      },
+      {
+        h2: '4. Fitting: the most important part',
+        paragraphs: [
+          'Even a good window performs badly if fitted wrongly. The frame must be level, properly fixed to the wall, and the joint between frame and wall filled and protected on both sides.',
+          'The joint needs a vapour barrier inside and protection from rain and sun outside. Damp, mould and draughts around windows often start at this joint.',
+        ],
+      },
+      {
+        h2: '5. Where it fits in the renovation sequence',
+        paragraphs: [
+          'Windows are best fitted before or together with plastering, so reveals are formed on the new frame and the junction is finished cleanly.',
+          'After fitting, cover the windows with protective film so dust, plaster and paint from later work do not damage them.',
+        ],
+      },
+      {
+        h2: '6. Sills and reveals',
+        paragraphs: [
+          'Interior sills and reveals are part of the finished window. Reveals can be plaster, plasterboard or uPVC panels; insulating them matters so condensation does not collect in corners.',
+          'The exterior sill should shed water away from the wall, so it needs enough slope and overhang.',
+        ],
+      },
+      {
+        h2: '7. Replacing windows in an old block',
+        paragraphs: [
+          'In older blocks window sizes are often non-standard and openings uneven, so measurements should be taken on site by a specialist.',
+          'If facade colour or window style is uniform across the block, take that into account too. BAU BILD includes window replacement in the overall renovation plan, with reveals and finishes.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Before or after renovation?',
+        a: 'During it, before or together with plastering. Reveals are then formed on the new frame and you do not damage finished walls.',
+      },
+      {
+        q: 'Which window is best for an apartment?',
+        a: 'For most apartments, uPVC with triple glazing is a good choice. On a noisy street or sunny side, special glass adds value.',
+      },
+      {
+        q: 'Why does a new window steam up?',
+        a: 'Often because of high indoor humidity and poor ventilation. If condensation appears at the frame edges or reveals, the fitting joint or reveal insulation may be the problem.',
+      },
+      {
+        q: 'Can windows be replaced in winter?',
+        a: 'Yes. Fitting is quick and the room is not open for long, but temperature requirements for fitting materials must be met.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'energy-efficient-house', 'renovation-sequence'],
   },
 ];
 
