@@ -69,6 +69,7 @@ export const GUIDE_SLUGS = [
   'house-construction-telavi',
   'renovation-sequence',
   'construction-supervision',
+  'renovation-construction-gori',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1384,7 +1385,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-batumi', 'house-construction-mtskheta', 'old-apartment-renovation'],
+    related: ['renovation-construction-gori', 'house-construction-mtskheta', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[15],
@@ -2887,7 +2888,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[34],
-    metaTitle: 'კერძო სახლის რემონტი: რით განსხვავდება ბინის რემონტისგან | BAU BILD',
+    metaTitle: 'სახლის რემონტი: კერძო სახლის რემონტი და რით განსხვავდება ბინისგან | BAU BILD',
     metaDescription:
       'კერძო სახლის შიდა რემონტი: გათბობა და ქვაბი, სახურავის და იატაკის დათბუნება, ნესტი პირველ სართულზე და სარდაფში, კიბე, წყალი და კანალიზაცია, სამუშაოების თანმიმდევრობა.',
     h1: 'კერძო სახლის რემონტი: რა უნდა იცოდეთ დაწყებამდე',
@@ -2949,6 +2950,14 @@ const ka: Guide[] = [
           'ერთი გუნდი, რომელიც ყველა ეტაპს აკეთებს, ამცირებს ხელოსნებს შორის კოორდინაციის პრობლემებს.',
         ],
       },
+      {
+        h2: '9. გარე სამუშაოები: სახურავი, ფასადი და წყლის არინება',
+        paragraphs: [
+          'სახლის რემონტი ხშირად გარედან უნდა დაიწყოს. თუ სახურავი ჟონავს, ღარები დაზიანებულია ან წვიმის წყალი საძირკველთან გროვდება, შიდა მოპირკეთება მალე დაზიანდება.',
+          'ამიტომ სახლის რემონტის გეგმაში ჯერ მოწმდება სახურავი, ფასადი, ღარები და წყლის არინება, და მხოლოდ შემდეგ იწყება შიდა სამუშაოები. თუ ფასადის დათბუნება იგეგმება, ის უმჯობესია ფანჯრების შეცვლასთან ერთად გაკეთდეს.',
+          'BAU BILD სახლის რემონტს სრულად აკეთებს: სახურავიდან და ფასადიდან შიდა ინჟინერიამდე და მოპირკეთებამდე.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2964,11 +2973,20 @@ const ka: Guide[] = [
         a: 'ყველაზე დიდი ეფექტი ჩვეულებრივ სახურავის ან სხვენის დათბუნებას აქვს, შემდეგ პირველი სართულის იატაკს და ფანჯრებს. კედლების დათბუნება ჯობს გარედან, ფასადიდან.',
       },
       {
+        q: 'სახლის რემონტი გარედან უნდა დავიწყოთ თუ შიგნიდან?',
+        a: 'თუ სახურავი ჟონავს ან კედლებში ნესტია, ჯერ გარე პრობლემები უნდა მოგვარდეს: სახურავი, ღარები და წყლის არინება. წინააღმდეგ შემთხვევაში შიდა რემონტი მალე დაზიანდება.',
+      },
+      {
+        q: 'შეიძლება სახლის რემონტი ეტაპობრივად გავაკეთოთ?',
+        a: 'დიახ. ხშირად ჯერ კეთდება სახურავი, ფასადი და ინჟინერია, შემდეგ კი ოთახების მოპირკეთება. მთავარია, ეტაპები ისე დაიგეგმოს, რომ შემდეგმა ეტაპმა წინა არ დააზიანოს.',
+      },
+      {
         q: 'აკეთებთ სახლის რემონტს თბილისში და რეგიონებში?',
         a: 'დიახ. BAU BILD აკეთებს კერძო სახლების და ბინების რემონტს თბილისში და მთელ საქართველოში, ასევე სახურავის და ფასადის სამუშაოებს. დაგვიკავშირდით, ვნახავთ სახლს და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-03',
     related: ['old-apartment-renovation', 'roof-repair', 'energy-efficient-house'],
   },
   {
@@ -3797,6 +3815,85 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-stages', 'common-construction-mistakes', 'reading-an-estimate'],
+  },
+  {
+    slug: GUIDE_SLUGS[45],
+    metaTitle: 'რემონტი და მშენებლობა გორში: ბინები, კერძო სახლები, კლიმატი | BAU BILD',
+    metaDescription:
+      'ბინის და სახლის რემონტი და სახლის მშენებლობა გორში და შიდა ქართლში: ცივი ზამთარი და ცხელი ზაფხული, მდინარის ტერასების გრუნტი, სეისმურობა, ძველი კორპუსები და ეზოიანი სახლები.',
+    h1: 'რემონტი და მშენებლობა გორში: რა უნდა გაითვალისწინოთ',
+    lead: 'გორი და შიდა ქართლი რემონტისა და მშენებლობისთვის თავისი პირობებით გამოირჩევა: კონტინენტური კლიმატი ცივი ზამთრით, მტკვრისა და ლიახვის ხეობების გრუნტი, სეისმური რეგიონი და ძველი კორპუსებისა და ეზოიანი სახლების ნაზავი. აქ ავხსნით, რა უნდა იცოდეთ ბინის რემონტამდე ან სახლის მშენებლობამდე გორში.',
+    published: '2026-12-03',
+    sections: [
+      {
+        h2: '1. კლიმატი: ცივი ზამთარი და ცხელი ზაფხული',
+        paragraphs: [
+          'შიდა ქართლში ზამთარი თბილისზე ცივია, ზაფხული კი ცხელი და მშრალი. ამიტომ რემონტისას განსაკუთრებით მნიშვნელოვანია თბოიზოლაცია, ხარისხიანი ფანჯრები და გათბობის სისტემა, რომელიც მთელ სახლს თანაბრად ათბობს.',
+          'ფასადის და სახურავის დათბუნება როგორც ზამთარში სითბოს ინარჩუნებს, ისე ზაფხულში სიცხისგან იცავს.',
+        ],
+      },
+      {
+        h2: '2. გრუნტი: მდინარის ტერასები',
+        paragraphs: [
+          'გორი მტკვრისა და ლიახვის შესართავთან მდებარეობს. მდინარის ტერასებზე გრუნტი შეიძლება იყოს ხრეშოვანი ან ნაყარი, ზოგან კი გრუნტის წყალი ახლოსაა.',
+          'ამიტომ ახალი სახლის მშენებლობა გრუნტის კვლევით უნდა დაიწყოს. მისი შედეგით ირჩევა საძირკვლის ტიპი, სიღრმე, ჰიდროიზოლაცია და დრენაჟი.',
+        ],
+      },
+      {
+        h2: '3. სეისმურობა',
+        paragraphs: [
+          'შიდა ქართლი სეისმურად აქტიურ ზონაშია. ახალი სახლი უნდა დაპროექტდეს სეისმური დატვირთვის გათვალისწინებით: მონოლითური სარტყლები, სწორად არმირებული კონსტრუქცია და მარტივი, სიმეტრიული ფორმა.',
+          'ძველ შენობაში მზიდი კედლების მოშლა, ახალი ღიობის გაჭრა ან სართულის დამატება მხოლოდ კონსტრუქტორის შეფასების შემდეგ შეიძლება.',
+        ],
+      },
+      {
+        h2: '4. ძველი კორპუსების ბინები',
+        paragraphs: [
+          'გორის ბინების დიდი ნაწილი ძველ კორპუსებშია. ასეთი ბინის რემონტი ხშირად კაპიტალურია: ელექტროგაყვანილობის, წყლის და კანალიზაციის მილების, ფანჯრების და იატაკის სრული შეცვლა.',
+          'ძველ ბინაში ხშირია კედლების და იატაკის უსწორობა, ამიტომ ბათქაში და მოჭიმვა რემონტის მნიშვნელოვანი ნაწილია.',
+        ],
+      },
+      {
+        h2: '5. კერძო სახლები ეზოთი',
+        paragraphs: [
+          'ქალაქში და მის გარშემო ბევრია კერძო სახლი ეზოთი. ასეთ სახლებზე ყველაზე ხშირი სამუშაოა სახურავის შეცვლა, ფასადის დათბუნება, გათბობის მოწყობა, სველი წერტილების განახლება და შიდა რემონტი.',
+          'ახალი სახლის მშენებლობისას ცივი ზამთრის გამო მნიშვნელოვანია კარგად დათბუნებული კედლები და სახურავი, ასევე გათბობის სისტემის დაგეგმვა პროექტის ეტაპზევე.',
+        ],
+      },
+      {
+        h2: '6. კომერციული ფართები',
+        paragraphs: [
+          'გორში ასევე ვაკეთებთ კომერციული ფართების რემონტს და მოწყობას: მაღაზიების, ოფისების, აფთიაქების და სტუმრებისთვის განკუთვნილი სივრცეების.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ გორში',
+        paragraphs: [
+          'ჯერ ვათვალიერებთ ბინას, სახლს ან ნაკვეთს და ვაფასებთ მის მდგომარეობას. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა გაწერილი, და ვთანხმდებით გრაფიკზე.',
+          'ვმუშაობთ გორში და შიდა ქართლის სხვა ქალაქებსა და სოფლებში. სამუშაოს მიმდინარეობას ვაკონტროლებთ ადგილზე და დამკვეთს რეგულარულად ვაწვდით ინფორმაციას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აკეთებთ რემონტს გორში?',
+        a: 'დიახ. BAU BILD ბინის და სახლის რემონტს, ასევე სახლის მშენებლობას აკეთებს გორში და შიდა ქართლის სხვა ქალაქებსა და სოფლებში.',
+      },
+      {
+        q: 'როგორ შევინარჩუნო სითბო ძველ ბინაში ზამთარში?',
+        a: 'მთავარია ხარისხიანი ფანჯრები, ფასადის ან კედლების დათბუნება და გამართული გათბობა. ძველ კორპუსში ფასადის დათბუნება ხშირად მეზობლებთან შეთანხმებას მოითხოვს, ამიტომ ზოგჯერ შიდა დათბუნება ირჩევა.',
+      },
+      {
+        q: 'საჭიროა გრუნტის კვლევა სახლის მშენებლობამდე გორში?',
+        a: 'დიახ, რეკომენდებულია. მდინარის ტერასებზე გრუნტი და გრუნტის წყლის დონე ძალიან განსხვავდება, ამიტომ საძირკველი კვლევის შედეგით უნდა შეირჩეს.',
+      },
+      {
+        q: 'რა ღირს რემონტი გორში?',
+        a: 'ფასი ფართის მდგომარეობაზე, სამუშაოს მოცულობაზე და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['construction-renovation-rustavi', 'house-construction-mtskheta', 'old-apartment-renovation'],
   },
 ];
 
@@ -4933,7 +5030,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-batumi', 'house-construction-mtskheta', 'old-apartment-renovation'],
+    related: ['renovation-construction-gori', 'house-construction-mtskheta', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[15],
@@ -7342,6 +7439,85 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-stages', 'common-construction-mistakes', 'reading-an-estimate'],
+  },
+  {
+    slug: GUIDE_SLUGS[45],
+    metaTitle: 'Renovation and Construction in Gori: Apartments, Houses, Climate | BAU BILD',
+    metaDescription:
+      'Apartment and house renovation and house construction in Gori and Shida Kartli: cold winters and hot summers, river terrace ground, seismic activity, old apartment blocks and houses with yards.',
+    h1: 'Renovation and construction in Gori: what to consider',
+    lead: 'Gori and Shida Kartli have their own conditions for renovation and construction: a continental climate with cold winters, the ground of the Mtkvari and Liakhvi valleys, a seismic region, and a mix of old apartment blocks and houses with yards. Here is what to know before renovating an apartment or building a house in Gori.',
+    published: '2026-12-03',
+    sections: [
+      {
+        h2: '1. Climate: cold winters and hot summers',
+        paragraphs: [
+          'Winters in Shida Kartli are colder than in Tbilisi, while summers are hot and dry. Insulation, quality windows and a heating system that warms the whole house evenly matter especially.',
+          'Insulating the facade and roof keeps heat in during winter and protects from heat in summer.',
+        ],
+      },
+      {
+        h2: '2. Ground: river terraces',
+        paragraphs: [
+          'Gori lies where the Liakhvi meets the Mtkvari. On river terraces the ground may be gravelly or made-up, and in places groundwater is close to the surface.',
+          'So building a new house should start with a ground survey. Its results set the foundation type, depth, waterproofing and drainage.',
+        ],
+      },
+      {
+        h2: '3. Seismic activity',
+        paragraphs: [
+          'Shida Kartli is in a seismically active zone. A new house should be designed for seismic loads: monolithic ring beams, properly reinforced structure and a simple, symmetrical shape.',
+          'In an old building, removing load-bearing walls, cutting new openings or adding a floor should only happen after a structural engineer has assessed it.',
+        ],
+      },
+      {
+        h2: '4. Apartments in old blocks',
+        paragraphs: [
+          'Many Gori apartments are in older blocks. Renovating them is often a full renovation: replacing wiring, water and drain pipes, windows and floors.',
+          'Uneven walls and floors are common in old apartments, so plastering and screeding are a major part of the work.',
+        ],
+      },
+      {
+        h2: '5. Private houses with yards',
+        paragraphs: [
+          'There are many private houses with yards in and around the city. The most common jobs are roof replacement, facade insulation, heating, new bathrooms and interior renovation.',
+          'For a new house, the cold winters make well-insulated walls and roof important, as is planning the heating system at the design stage.',
+        ],
+      },
+      {
+        h2: '6. Commercial spaces',
+        paragraphs: [
+          'In Gori we also renovate and fit out commercial spaces: shops, offices, pharmacies and spaces for guests.',
+        ],
+      },
+      {
+        h2: '7. How we work in Gori',
+        paragraphs: [
+          'First we inspect the apartment, house or plot and assess its condition. Then we prepare an estimate with works and materials listed separately and agree a schedule.',
+          'We work in Gori and other towns and villages of Shida Kartli. We supervise the work on site and keep the client regularly informed.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you renovate in Gori?',
+        a: 'Yes. BAU BILD renovates apartments and houses and builds houses in Gori and other towns and villages of Shida Kartli.',
+      },
+      {
+        q: 'How do I keep an old apartment warm in winter?',
+        a: 'Quality windows, facade or wall insulation and a working heating system are key. In an old block, facade insulation often needs agreement with neighbours, so interior insulation is sometimes chosen.',
+      },
+      {
+        q: 'Is a ground survey needed before building in Gori?',
+        a: 'Yes, it is recommended. Ground and groundwater levels vary a lot on river terraces, so the foundation should follow the survey.',
+      },
+      {
+        q: 'How much does renovation cost in Gori?',
+        a: 'It depends on the condition, scope of work and materials. After a site visit we prepare an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['construction-renovation-rustavi', 'house-construction-mtskheta', 'old-apartment-renovation'],
   },
 ];
 
