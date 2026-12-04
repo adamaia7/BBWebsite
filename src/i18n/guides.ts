@@ -73,6 +73,7 @@ export const GUIDE_SLUGS = [
   'electrical-rewiring',
   'window-replacement',
   'house-construction-zugdidi',
+  'house-on-slope',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -291,6 +292,14 @@ const ka: Guide[] = [
           'ბინის რემონტის პრინციპები ერთნაირია თბილისში, ბათუმში თუ რუსთავში, მაგრამ ადგილობრივი პირობები განსხვავდება: ბათუმში ტენიანობა მეტია და ტენგამძლე მასალებს მეტი მნიშვნელობა აქვს, ძველ კორპუსებში კი ხშირად ინჟინერიის სრული შეცვლაა საჭირო.',
         ],
       },
+      {
+        h2: '8. ბინის რემონტი ერთიანად თუ ოთახ-ოთახ',
+        paragraphs: [
+          'ბინის რემონტი შეიძლება ერთიანად გაკეთდეს ან ეტაპობრივად, ოთახ-ოთახ. ერთიანი რემონტი ჩვეულებრივ უფრო სწრაფი და ეკონომიურია, რადგან ელექტროგაყვანილობა, მილები და მოჭიმვა მთელ ბინაში ერთდროულად კეთდება.',
+          'თუ ბინაში ცხოვრობთ ან ბიუჯეტს ნაწილებად ანაწილებთ, ეტაპობრივი რემონტიც შესაძლებელია. ამ დროს მნიშვნელოვანია, რომ საერთო სისტემები, მაგალითად ელექტროფარი, სანტექნიკის მაგისტრალი და გათბობა, თავიდანვე მთელი ბინისთვის დაიგეგმოს.',
+          'BAU BILD ბინის რემონტის გეგმას ორივე ვარიანტისთვის ამზადებს და ხარჯთაღრიცხვას ეტაპებად ყოფს, რომ თქვენთვის მოსახერხებელი გზა აირჩიოთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -321,9 +330,17 @@ const ka: Guide[] = [
         q: 'რემონტს და ინტერიერის დიზაინს ერთი გუნდი აკეთებს?',
         a: 'დიახ. BAU BILD რემონტს დემონტაჟიდან ჩაბარებამდე ასრულებს და მთელი პროცესის განმავლობაში ერთი პასუხისმგებელი პირი გყავთ.',
       },
+      {
+        q: 'შეიძლება ბინის რემონტი ეტაპობრივად, ოთახ-ოთახ?',
+        a: 'დიახ. ამ დროს საერთო სისტემები, ელექტროობა, წყალი და გათბობა, თავიდანვე მთელი ბინისთვის უნდა დაიგეგმოს, რომ შემდეგ უკვე გარემონტებული ოთახის დაზიანება არ მოგიწიოთ.',
+      },
+      {
+        q: 'რა უნდა გავაკეთო ბინის რემონტის დაწყებამდე?',
+        a: 'გადაწყვიტეთ, რა გინდათ შეცვალოთ, მოამზადეთ გეგმა ან დიზაინი, მიიღეთ ხარჯთაღრიცხვა და შეატყობინეთ მეზობლებს. ამის შემდეგ შედგება სამუშაოების გრაფიკი და იწყება რემონტი.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-11-30',
+    updated: '2026-12-04',
     related: ['buying-materials', 'renovating-while-living', 'bathroom-renovation'],
   },
   {
@@ -2246,7 +2263,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-design', 'building-permit-tbilisi', 'house-construction-mtskheta'],
+    related: ['house-on-slope', 'house-design', 'building-permit-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[26],
@@ -4168,6 +4185,92 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-kutaisi', 'renovation-construction-batumi', 'roof-leak'],
+  },
+  {
+    slug: GUIDE_SLUGS[49],
+    metaTitle: 'სახლის მშენებლობა ფერდობზე: საძირკველი, საყრდენი კედლები, დრენაჟი | BAU BILD',
+    metaDescription:
+      'სახლის მშენებლობა ფერდობზე: გრუნტის კვლევა, საფეხურებრივი საძირკველი, საყრდენი კედლები, წყლის არინება, დაპროექტება რელიეფზე და სამშენებლო ტექნიკის მისასვლელი.',
+    h1: 'სახლის მშენებლობა ფერდობზე: რა უნდა იცოდეთ',
+    lead: 'თბილისის შემოგარენში და საქართველოს ბევრ რეგიონში საუკეთესო ხედის ნაკვეთები ხშირად ფერდობზეა. ფერდობზე სახლის მშენებლობა სრულიად შესაძლებელია, მაგრამ ის სწორ კვლევას, დაპროექტებას და წყლის მართვას მოითხოვს. აქ ავხსნით, რით განსხვავდება ფერდობზე მშენებლობა ბრტყელ ნაკვეთზე მშენებლობისგან.',
+    published: '2026-12-04',
+    sections: [
+      {
+        h2: '1. რატომ ირჩევენ ფერდობს',
+        paragraphs: [
+          'ფერდობზე ნაკვეთს ხშირად აქვს უკეთესი ხედი, მეტი მზე და ბუნებრივი სიჩუმე. რელიეფი საშუალებას იძლევა, სახლი რამდენიმე დონეზე განლაგდეს და ქვედა სართული ნაწილობრივ მიწაში ჩაჯდეს.',
+          'მეორე მხრივ, ფერდობზე მშენებლობა მეტ საინჟინრო სამუშაოს მოითხოვს: მიწის სამუშაოებს, საყრდენ კედლებს და დრენაჟს. ეს ყველაფერი ხარჯთაღრიცხვაში თავიდანვე უნდა იყოს გათვალისწინებული.',
+        ],
+      },
+      {
+        h2: '2. გრუნტის კვლევა სავალდებულო ნაბიჯია',
+        paragraphs: [
+          'ფერდობზე გრუნტის კვლევა ბრტყელ ნაკვეთზე უფრო მნიშვნელოვანია. საჭიროა გაირკვეს გრუნტის ფენები, კლდის სიღრმე, გრუნტის წყალი და მეწყრის რისკი.',
+          'კვლევის შედეგით კონსტრუქტორი ირჩევს საძირკვლის ტიპს და განსაზღვრავს, სად და რა სიმაღლის საყრდენი კედელია საჭირო. კვლევის გარეშე ფერდობზე მშენებლობის დაწყება სერიოზული რისკია.',
+        ],
+      },
+      {
+        h2: '3. საძირკველი ფერდობზე',
+        paragraphs: [
+          'ფერდობზე ხშირად კეთდება საფეხურებრივი ლენტური საძირკველი, რომელიც რელიეფს მიჰყვება. ზოგ შემთხვევაში, სუსტი ზედა ფენის დროს, ხიმინჯები გამოიყენება, რომ დატვირთვა მყარ ფენას გადაეცეს.',
+          'ხშირად სახლის ქვედა სართული ან ცოკოლი თავად ასრულებს საყრდენი კედლის როლს. ასეთ კედელს განსაკუთრებით ძლიერი არმირება და ჰიდროიზოლაცია სჭირდება, რადგან მას გრუნტი აწვება.',
+        ],
+      },
+      {
+        h2: '4. საყრდენი კედლები და ტერასები',
+        paragraphs: [
+          'როცა ნაკვეთზე სწორი ეზო, მისასვლელი ან ავტოსადგომი გჭირდებათ, საყრდენი კედლებია საჭირო. ისინი დაპროექტებული უნდა იყოს გრუნტის წნევაზე და წყლის არინებაზე, და არა მხოლოდ ქვის წყობით.',
+          'მაღალი საყრდენი კედლის ნაცვლად ხშირად უკეთესია რამდენიმე დაბალი ტერასა. ეს უფრო მდგრადია და ეზოს უფრო ლამაზს ხდის.',
+        ],
+      },
+      {
+        h2: '5. წყალი: ყველაზე მთავარი თემა',
+        paragraphs: [
+          'ფერდობზე წვიმის და გრუნტის წყალი ზემოდან ქვემოთ მოედინება და სახლის ზედა მხარეს გროვდება. ამიტომ სახლის ზემოთ საჭიროა წყლის ამრიდი არხი, ხოლო საძირკველთან და საყრდენ კედლებთან დრენაჟი.',
+          'წყლის არასწორი არინება ფერდობზე სახლის ყველაზე გავრცელებული პრობლემაა: ნესტიანი ქვედა სართული, დაბზარული საყრდენი კედლები და გრუნტის ჩამოცურება.',
+        ],
+      },
+      {
+        h2: '6. დაპროექტება რელიეფზე',
+        paragraphs: [
+          'კარგი პროექტი რელიეფს იყენებს და არა მასთან ებრძვის. მაგალითად, სახლი შეიძლება განლაგდეს ნახევარსართულებად, შესასვლელი ზედა დონიდან იყოს, ხოლო ტერასა და ეზო ქვედა დონიდან.',
+          'რაც უფრო ნაკლებ მიწას ამოიღებთ და გადაიტანთ, მით ნაკლებია საყრდენი კედლების საჭიროება და მშენებლობის ხარჯი.',
+        ],
+      },
+      {
+        h2: '7. სეისმურობა და ფერდობი',
+        paragraphs: [
+          'საქართველო სეისმურად აქტიური ქვეყანაა, ფერდობზე კი მიწისძვრის დროს დამატებითი დატვირთვები ჩნდება. ამიტომ კონსტრუქცია სეისმური დატვირთვის გათვალისწინებით უნდა დაპროექტდეს, ხოლო სახლის ნაწილები სხვადასხვა დონეზე სწორად უნდა დაუკავშირდეს ერთმანეთს.',
+        ],
+      },
+      {
+        h2: '8. მისასვლელი და სამშენებლო ტექნიკა',
+        paragraphs: [
+          'ფერდობზე ხშირად რთულია ექსკავატორის, ბეტონის მიქსერის და ტუმბოს მისვლა. ეს მშენებლობის გრაფიკზე და ხარჯზე მოქმედებს, ამიტომ ნაკვეთის ყიდვამდე უნდა შემოწმდეს მისასვლელი გზა.',
+          'BAU BILD ფერდობზე სახლის მშენებლობას ნაკვეთის დათვალიერებით იწყებს: ვაფასებთ რელიეფს, მისასვლელს და წყლის მოძრაობას, ვეხმარებით გრუნტის კვლევის და პროექტის ორგანიზებაში და ვამზადებთ ეტაპებად დაყოფილ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება სახლის აშენება ციცაბო ფერდობზე?',
+        a: 'ხშირად კი, მაგრამ რაც უფრო ციცაბოა ფერდობი, მით მეტი საინჟინრო სამუშაოა საჭირო. საბოლოო პასუხს გრუნტის კვლევა და კონსტრუქტორის დასკვნა იძლევა.',
+      },
+      {
+        q: 'რა ღირს სახლის მშენებლობა ფერდობზე?',
+        a: 'ფასი დამოკიდებულია ფერდობის დახრილობაზე, გრუნტზე, საყრდენი კედლების მოცულობაზე და მისასვლელზე. ნაკვეთის ნახვის და პროექტის განხილვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+      {
+        q: 'როგორ დავიცვა ფერდობზე სახლი წყლისგან?',
+        a: 'საჭიროა წყლის ამრიდი არხი სახლის ზემოთ, დრენაჟი საძირკველთან და საყრდენ კედლებთან, ჰიდროიზოლაცია მიწაში ჩაფლულ კედლებზე და სახურავის წყლის სწორი არინება.',
+      },
+      {
+        q: 'აკეთებთ სახლის მშენებლობას ფერდობზე თბილისის შემოგარენში?',
+        a: 'დიახ. BAU BILD სახლის მშენებლობას აკეთებს თბილისში, მის შემოგარენში და საქართველოს სხვა რეგიონებში, მათ შორის ფერდობზე მდებარე ნაკვეთებზე.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['choosing-a-plot', 'earthquake-resistant-house', 'house-design'],
   },
 ];
 
@@ -6142,7 +6245,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-design', 'building-in-georgia-foreigner', 'house-construction-mtskheta'],
+    related: ['house-on-slope', 'house-design', 'building-permit-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[26],
@@ -8031,6 +8134,92 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-kutaisi', 'renovation-construction-batumi', 'roof-leak'],
+  },
+  {
+    slug: GUIDE_SLUGS[49],
+    metaTitle: 'Building a House on a Slope: Foundation, Retaining Walls, Drainage | BAU BILD',
+    metaDescription:
+      'Building a house on a slope: ground survey, stepped foundations, retaining walls, water management, designing with the terrain and site access for construction equipment.',
+    h1: 'Building a house on a slope: what to know',
+    lead: 'Around Tbilisi and in many regions of Georgia, the plots with the best views are often on a slope. Building on a slope is entirely possible, but it needs a proper survey, design and water management. Here is how building on a slope differs from building on flat ground.',
+    published: '2026-12-04',
+    sections: [
+      {
+        h2: '1. Why people choose a slope',
+        paragraphs: [
+          'A sloping plot often has a better view, more sun and natural quiet. The terrain lets a house sit on several levels, with the lower floor partly set into the ground.',
+          'On the other hand, building on a slope means more engineering: earthworks, retaining walls and drainage. All of this should be in the estimate from the start.',
+        ],
+      },
+      {
+        h2: '2. A ground survey is essential',
+        paragraphs: [
+          'On a slope a ground survey matters even more than on flat ground. You need to know the soil layers, depth to rock, groundwater and landslide risk.',
+          'From the survey the structural engineer chooses the foundation type and decides where retaining walls are needed and how high. Starting on a slope without a survey is a serious risk.',
+        ],
+      },
+      {
+        h2: '3. Foundations on a slope',
+        paragraphs: [
+          'A stepped strip foundation that follows the terrain is common on slopes. Where the top layer is weak, piles are sometimes used to carry loads to firm ground.',
+          'Often the lower floor or plinth of the house itself acts as a retaining wall. Such a wall needs strong reinforcement and waterproofing, because the ground presses against it.',
+        ],
+      },
+      {
+        h2: '4. Retaining walls and terraces',
+        paragraphs: [
+          'When you need a level yard, driveway or parking, retaining walls are required. They must be designed for earth pressure and drainage, not just stacked stone.',
+          'Instead of one high retaining wall, several low terraces are often better. They are more stable and make the garden more attractive.',
+        ],
+      },
+      {
+        h2: '5. Water: the most important topic',
+        paragraphs: [
+          'On a slope, rain and groundwater flow downhill and collect on the uphill side of the house. So a cut-off drain above the house is needed, with drainage at the foundation and retaining walls.',
+          'Poor drainage is the most common problem with houses on slopes: a damp lower floor, cracked retaining walls and ground movement.',
+        ],
+      },
+      {
+        h2: '6. Designing with the terrain',
+        paragraphs: [
+          'A good design works with the terrain, not against it. For example, the house can be laid out on split levels, with the entrance from the upper level and the terrace and garden from the lower one.',
+          'The less earth you dig out and move, the fewer retaining walls you need and the lower the construction cost.',
+        ],
+      },
+      {
+        h2: '7. Seismic activity and slopes',
+        paragraphs: [
+          'Georgia is seismically active, and slopes add extra loads during an earthquake. So the structure should be designed for seismic loads, and parts of the house on different levels must be properly tied together.',
+        ],
+      },
+      {
+        h2: '8. Access and construction equipment',
+        paragraphs: [
+          'On a slope it is often hard to get an excavator, concrete mixer and pump to the site. This affects schedule and cost, so check the access road before buying the plot.',
+          'BAU BILD starts every house on a slope with a site visit: we assess the terrain, access and how water moves, help organise the ground survey and design, and prepare an estimate split into stages.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can a house be built on a steep slope?',
+        a: 'Often yes, but the steeper the slope, the more engineering is needed. The final answer comes from the ground survey and the structural engineer.',
+      },
+      {
+        q: 'How much does building on a slope cost?',
+        a: 'It depends on the gradient, soil, amount of retaining walls and access. After seeing the plot and discussing the design we prepare an estimate.',
+      },
+      {
+        q: 'How do I protect a house on a slope from water?',
+        a: 'You need a cut-off drain above the house, drainage at the foundation and retaining walls, waterproofing on walls below ground and proper roof drainage.',
+      },
+      {
+        q: 'Do you build houses on slopes around Tbilisi?',
+        a: 'Yes. BAU BILD builds houses in Tbilisi, around it and in other regions of Georgia, including on sloping plots.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['choosing-a-plot', 'earthquake-resistant-house', 'house-design'],
   },
 ];
 
