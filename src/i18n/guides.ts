@@ -74,6 +74,7 @@ export const GUIDE_SLUGS = [
   'window-replacement',
   'house-construction-zugdidi',
   'house-on-slope',
+  'stairwell-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1025,7 +1026,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-11-30',
-    related: ['electrical-rewiring', 'house-interior-renovation', 'bathroom-renovation'],
+    related: ['stairwell-renovation', 'electrical-rewiring', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -1573,7 +1574,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[17],
-    metaTitle: 'კოსმეტიკური თუ კაპიტალური რემონტი: რომელი გჭირდებათ | BAU BILD',
+    metaTitle: 'კოსმეტიკური თუ კაპიტალური რემონტი და რემონტი კვადრატულობით | BAU BILD',
     metaDescription:
       'რით განსხვავდება კოსმეტიკური და კაპიტალური რემონტი: სამუშაოების ჩამონათვალი, როდის საკმარისია კოსმეტიკური, როდის არის კაპიტალური აუცილებელი და როგორ დავგეგმოთ.',
     h1: 'კოსმეტიკური თუ კაპიტალური რემონტი: რომელი გჭირდებათ',
@@ -1653,9 +1654,13 @@ const ka: Guide[] = [
         q: 'შეიძლება რემონტის ფასი კვადრატულობით დაითვალოს?',
         a: 'კვადრატულობით ფასი მხოლოდ საორიენტაციოა. ზუსტი ფასი დამოკიდებულია რემონტის ტიპზე, მასალებზე და სველი წერტილების რაოდენობაზე, ამიტომ მას ობიექტის ნახვის შემდეგ დეტალური ხარჯთაღრიცხვით ვადგენთ.',
       },
+      {
+        q: 'რატომ განსხვავდება რემონტის ფასი კვადრატულობით სხვადასხვა ბინაში?',
+        a: 'იმიტომ, რომ ერთი და იგივე ფართის ბინებში სამუშაოს მოცულობა განსხვავებულია: ერთგან საკმარისია შეღებვა და იატაკის შეცვლა, მეორეგან კი საჭიროა ელექტროობის, მილების, ბათქაშის და მოჭიმვის სრული შეცვლა. ამიტომ ზუსტ ფასს ბინის ნახვის შემდეგ შედგენილი ხარჯთაღრიცხვა იძლევა.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-11-28',
+    updated: '2026-12-04',
     related: ['renovation-timeline-factors', 'renovation-cost-factors', 'common-renovation-mistakes'],
   },
   {
@@ -4272,6 +4277,86 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['choosing-a-plot', 'earthquake-resistant-house', 'house-design'],
   },
+  {
+    slug: GUIDE_SLUGS[50],
+    metaTitle: 'სადარბაზოს რემონტი: როგორ ორგანიზდება კორპუსის სადარბაზოს რემონტი | BAU BILD',
+    metaDescription:
+      'კორპუსის სადარბაზოს რემონტი: მეზობლებთან შეთანხმება, ხარჯთაღრიცხვა, სამუშაოების თანმიმდევრობა, კიბე, კედლები, განათება, კარები და ელექტროობა, რემონტი მცხოვრებლების შეწუხების გარეშე.',
+    h1: 'კორპუსის სადარბაზოს რემონტი: როგორ ორგანიზდება',
+    lead: 'სადარბაზო კორპუსის სახეა: აქ შედიან მაცხოვრებლები, სტუმრები და კურიერები ყოველდღე. ძველ კორპუსებში სადარბაზოს რემონტი ხშირად წლების განმავლობაში იდება, რადგან მას მეზობლების შეთანხმება და საერთო ბიუჯეტი სჭირდება. აქ ავხსნით, როგორ ორგანიზდება სადარბაზოს რემონტი ეტაპობრივად და რა უნდა გაითვალისწინოთ.',
+    published: '2026-12-04',
+    sections: [
+      {
+        h2: '1. მეზობლებთან შეთანხმება',
+        paragraphs: [
+          'სადარბაზო საერთო საკუთრებაა, ამიტომ რემონტი მაცხოვრებლების შეთანხმებით უნდა დაიწყოს. ჩვეულებრივ, ამას ბინათმესაკუთრეთა ამხანაგობა ან მეზობლების ინიციატიური ჯგუფი აორგანიზებს.',
+          'კარგია, თუ თავიდანვე შეთანხმდებით, ვინ იქნება კონტაქტი კომპანიასთან, როგორ გადანაწილდება ხარჯი და როგორ მიიღებთ გადაწყვეტილებებს მასალასა და ფერზე. ზოგ შემთხვევაში შესაძლებელია ადგილობრივი თვითმმართველობის თანადაფინანსების პროგრამებიც, ამიტომ ღირს მათი გადამოწმება თქვენს მუნიციპალიტეტში.',
+        ],
+      },
+      {
+        h2: '2. დათვალიერება და ხარჯთაღრიცხვა',
+        paragraphs: [
+          'რემონტამდე სადარბაზო დეტალურად უნდა დათვალიერდეს: კედლების და ჭერის მდგომარეობა, ნესტი, კიბის საფეხურები და მოაჯირი, ფანჯრები, შესასვლელი კარი, ელექტროგაყვანილობა და განათება.',
+          'ხარჯთაღრიცხვა უმჯობესია სამუშაოებად იყოს დაყოფილი, რომ მეზობლებმა იცოდნენ, რისთვის იხდიან და საჭიროების შემთხვევაში რემონტი ეტაპებად გაყონ.',
+        ],
+      },
+      {
+        h2: '3. ჯერ ინჟინერია, შემდეგ მოპირკეთება',
+        paragraphs: [
+          'ისევე როგორც ბინის რემონტში, სადარბაზოშიც ჯერ კეთდება ის, რაც კედელში ან ჭერშია: ელექტროგაყვანილობა, განათების წერტილები, საერთო ფარი, საჭიროების შემთხვევაში წყლის და კანალიზაციის მილები.',
+          'თუ კაბელები ღიადაა გაყვანილი ან ძველ ფარში ბევრი არეულობაა, მათი მოწესრიგება კედლების შეღებვამდე უნდა მოხდეს, თორემ ახალ მოპირკეთებას მალევე დააზიანებთ.',
+        ],
+      },
+      {
+        h2: '4. კედლები, ჭერი და ნესტი',
+        paragraphs: [
+          'ძველ სადარბაზოში ხშირად ბათქაში ჩამოცვენილია, კედლებზე ნესტის და ობის ლაქებია. ჯერ ნესტის მიზეზი უნდა აღმოიფხვრას, მაგალითად სახურავიდან ჟონვა ან დაზიანებული მილი, შემდეგ კი კედელი გაიწმინდოს, დამუშავდეს და შელესოს.',
+          'სადარბაზოსთვის უმჯობესია გამძლე, ადვილად გასაწმენდი საღებავი ან კედლის ქვედა ნაწილზე დამცავი მოპირკეთება, რადგან აქ კედლებს ხშირად ეხებიან.',
+        ],
+      },
+      {
+        h2: '5. კიბე, მოაჯირი და იატაკი',
+        paragraphs: [
+          'კიბის დაზიანებული საფეხურები და კიდეები საფრთხეს ქმნის, ამიტომ მათი აღდგენა რემონტის მნიშვნელოვანი ნაწილია. საფეხურებზე შეიძლება მოეწყოს მოცურების საწინააღმდეგო ზედაპირი.',
+          'მოაჯირი მყარად უნდა იყოს დამაგრებული. ძველი ლითონის მოაჯირი ხშირად იწმინდება, ჟანგისგან მუშავდება და ხელახლა იღებება.',
+        ],
+      },
+      {
+        h2: '6. განათება, კარები და ფანჯრები',
+        paragraphs: [
+          'სადარბაზოში ხშირად მონტაჟდება მოძრაობის სენსორიანი ეკონომიური განათება, რომელიც მხოლოდ საჭიროებისას ირთვება.',
+          'შესასვლელი კარის და სადარბაზოს ფანჯრების შეცვლა სითბოს ინარჩუნებს და ზამთარში სადარბაზოს ნაკლებად აცივებს. ეს სამუშაოები ხშირად ფასადის დათბუნებასთან ერთად იგეგმება.',
+        ],
+      },
+      {
+        h2: '7. როგორ ტარდება რემონტი მაცხოვრებლების შეწუხების გარეშე',
+        paragraphs: [
+          'სადარბაზოში ხალხი მთელი დღე დადის, ამიტომ სამუშაოები ისე უნდა დაიგეგმოს, რომ გასასვლელი ყოველთვის თავისუფალი და უსაფრთხო იყოს. მტვრიანი სამუშაოები სართულ-სართულ კეთდება, ხოლო ხმაურიანი სამუშაოები შეთანხმებულ საათებში.',
+          'BAU BILD სადარბაზოს რემონტს ობიექტის დათვალიერებით იწყებს, ამზადებს სამუშაოებად დაყოფილ ხარჯთაღრიცხვას და ეხმარება მეზობლებს გრაფიკის დაგეგმვაში.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'ვინ უნდა გადაწყვიტოს სადარბაზოს რემონტი?',
+        a: 'სადარბაზო საერთო სივრცეა, ამიტომ რემონტზე გადაწყვეტილებას მაცხოვრებლები ერთად იღებენ, ჩვეულებრივ ამხანაგობის ან ინიციატიური ჯგუფის მეშვეობით.',
+      },
+      {
+        q: 'შეიძლება სადარბაზოს რემონტი ეტაპებად?',
+        a: 'დიახ. მაგალითად, ჯერ ელექტროობა და განათება, შემდეგ კედლები და ჭერი, ბოლოს კიბე და კარები. მთავარია, ინჟინერია მოპირკეთებამდე გაკეთდეს.',
+      },
+      {
+        q: 'რა ღირს სადარბაზოს რემონტი?',
+        a: 'ფასი დამოკიდებულია სართულების რაოდენობაზე, სადარბაზოს მდგომარეობაზე და სამუშაოების მოცულობაზე. დათვალიერების შემდეგ ვამზადებთ ხარჯთაღრიცხვას, რომელიც მეზობლებს შორის გასანაწილებლად მოსახერხებელია.',
+      },
+      {
+        q: 'აკეთებთ სადარბაზოს რემონტს თბილისში?',
+        a: 'დიახ. BAU BILD სადარბაზოს რემონტს აკეთებს თბილისში და საქართველოს სხვა ქალაქებში.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'facade-cladding', 'electrical-rewiring'],
+  },
 ];
 
 const en: Guide[] = [
@@ -5044,7 +5129,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['electrical-rewiring', 'house-interior-renovation', 'bathroom-renovation'],
+    related: ['stairwell-renovation', 'electrical-rewiring', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -8220,6 +8305,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['choosing-a-plot', 'earthquake-resistant-house', 'house-design'],
+  },
+  {
+    slug: GUIDE_SLUGS[50],
+    metaTitle: 'Stairwell Renovation in Apartment Blocks: How It Works | BAU BILD',
+    metaDescription:
+      'Renovating an apartment block stairwell: agreeing with neighbours, the estimate, order of works, stairs, walls, lighting, doors and wiring, and working without disrupting residents.',
+    h1: 'Apartment block stairwell renovation: how it works',
+    lead: 'The stairwell is the face of an apartment block: residents, guests and couriers use it every day. In older blocks stairwell renovation is often put off for years, because it needs neighbours to agree and a shared budget. Here is how a stairwell renovation is organised step by step and what to keep in mind.',
+    published: '2026-12-04',
+    sections: [
+      {
+        h2: '1. Agreeing with neighbours',
+        paragraphs: [
+          'The stairwell is shared property, so renovation should start with residents agreeing. Usually this is organised by the homeowners association or an initiative group of neighbours.',
+          'It helps to agree from the start who will be the contact with the company, how costs will be shared and how decisions on materials and colours will be made. In some cases local government co-funding programmes may exist, so it is worth checking with your municipality.',
+        ],
+      },
+      {
+        h2: '2. Inspection and estimate',
+        paragraphs: [
+          'Before renovating, the stairwell should be inspected in detail: walls and ceiling, damp, steps and handrail, windows, entrance door, wiring and lighting.',
+          'The estimate is best split by works, so neighbours know what they are paying for and can split the renovation into stages if needed.',
+        ],
+      },
+      {
+        h2: '3. Services first, then finishes',
+        paragraphs: [
+          'As in an apartment, in a stairwell the work inside walls and ceilings comes first: wiring, light points, the shared panel and, if needed, water and drain pipes.',
+          'If cables run on the surface or the old panel is a mess, tidy them before painting the walls, or the new finish will soon be damaged.',
+        ],
+      },
+      {
+        h2: '4. Walls, ceiling and damp',
+        paragraphs: [
+          'Old stairwells often have flaking plaster and damp or mould stains. First remove the cause of damp, such as a roof leak or damaged pipe, then clean, treat and replaster the wall.',
+          'For a stairwell, durable, easy-to-clean paint or a protective lower wall finish is better, because walls get touched a lot.',
+        ],
+      },
+      {
+        h2: '5. Stairs, handrail and floor',
+        paragraphs: [
+          'Damaged steps and edges are a hazard, so repairing them is an important part of the work. Steps can get an anti-slip surface.',
+          'The handrail must be firmly fixed. An old metal handrail is often cleaned, treated for rust and repainted.',
+        ],
+      },
+      {
+        h2: '6. Lighting, doors and windows',
+        paragraphs: [
+          'Energy-saving lighting with motion sensors is often installed, switching on only when needed.',
+          'Replacing the entrance door and stairwell windows keeps heat in and makes the stairwell less cold in winter. This is often planned together with facade insulation.',
+        ],
+      },
+      {
+        h2: '7. Renovating without disrupting residents',
+        paragraphs: [
+          'People use the stairwell all day, so work must be planned so the way through is always clear and safe. Dusty work is done floor by floor and noisy work at agreed hours.',
+          'BAU BILD starts every stairwell renovation with an inspection, prepares an estimate split by works and helps neighbours plan the schedule.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Who decides on a stairwell renovation?',
+        a: 'The stairwell is a shared space, so residents decide together, usually through the homeowners association or an initiative group.',
+      },
+      {
+        q: 'Can a stairwell be renovated in stages?',
+        a: 'Yes. For example, wiring and lighting first, then walls and ceiling, and finally stairs and doors. The key is to do services before finishes.',
+      },
+      {
+        q: 'How much does a stairwell renovation cost?',
+        a: 'It depends on the number of floors, the condition of the stairwell and the scope of work. After an inspection we prepare an estimate that is easy to share between neighbours.',
+      },
+      {
+        q: 'Do you renovate stairwells in Tbilisi?',
+        a: 'Yes. BAU BILD renovates stairwells in Tbilisi and other cities in Georgia.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'facade-cladding', 'electrical-rewiring'],
   },
 ];
 
