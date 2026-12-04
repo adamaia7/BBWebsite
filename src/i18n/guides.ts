@@ -72,6 +72,7 @@ export const GUIDE_SLUGS = [
   'renovation-construction-gori',
   'electrical-rewiring',
   'window-replacement',
+  'house-construction-zugdidi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -111,7 +112,7 @@ export const guideUi: Record<Lang, { eyebrow: string; title: string; metaTitle: 
 const ka: Guide[] = [
   {
     slug: GUIDE_SLUGS[0],
-    metaTitle: 'სახლის მშენებლობის ეტაპები: დაპროექტებიდან გასაღებამდე | BAU BILD',
+    metaTitle: 'სახლის მშენებლობა: ეტაპები დაპროექტებიდან გასაღებამდე | BAU BILD',
     metaDescription:
       'სახლის მშენებლობის ეტაპები თანმიმდევრობით: ნაკვეთი, სახლის დაპროექტება, ხარჯთაღრიცხვა, ნებართვა, საძირკველი, შავი, თეთრი და მწვანე კარკასი, ჩაბარება.',
     h1: 'სახლის მშენებლობის ეტაპები: პროექტიდან გასაღების ჩაბარებამდე',
@@ -183,6 +184,14 @@ const ka: Guide[] = [
           'დასრულების შემდეგ ობიექტი ერთად მოწმდება და შენიშვნები დასრულებამდე სწორდება. შენობის კლასის მიხედვით შეიძლება საჭირო გახდეს ექსპლუატაციაში მიღების აქტი, რომლის შემდეგაც სახლი საჯარო რეესტრში რეგისტრირდება.',
         ],
       },
+      {
+        h2: '11. ხარჯთაღრიცხვა და დაფინანსება ეტაპების მიხედვით',
+        paragraphs: [
+          'სახლის მშენებლობის ხარჯთაღრიცხვა ყველაზე გასაგებია, როცა ეტაპების მიხედვითაა დაყოფილი: საძირკველი, კარკასი და კედლები, სახურავი, ფანჯრები და კარები, ინჟინერია, შიდა და გარე მოპირკეთება. ასე ჩანს, რა ღირს თითოეული ეტაპი და როდის რა თანხა დაგჭირდებათ.',
+          'თუ სახლს ეტაპობრივად აშენებთ, მნიშვნელოვანია, რომ ყოველი ეტაპი დასრულებული და დაცული დარჩეს. მაგალითად, ამოყვანილი კედლები სახურავის გარეშე ზამთარს არ უნდა შეხვდეს, ხოლო საძირკველი ჰიდროიზოლაციის გარეშე დიდხანს არ უნდა დარჩეს.',
+          'BAU BILD სახლის მშენებლობის ხარჯთაღრიცხვას ეტაპებად ამზადებს, სამუშაოებით და მასალებით ცალ-ცალკე, რომ დამკვეთმა ბიუჯეტი და გრაფიკი წინასწარ დაგეგმოს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -213,9 +222,17 @@ const ka: Guide[] = [
         q: 'რატომ განსხვავდება სხვადასხვა კომპანიის ხარჯთაღრიცხვა?',
         a: 'ხშირად იმიტომ, რომ ერთსა და იმავე სახლს სხვადასხვა მოცულობით, მასალით ან ეტაპების ჩამონათვალით ითვლიან. შეადარეთ სტრიქონ-სტრიქონ: რა შედის თითოეულ ეტაპში, რა მასალაა მითითებული და რა რჩება ფასის გარეთ.',
       },
+      {
+        q: 'შეიძლება სახლის მშენებლობა ეტაპებად, თანხის მიხედვით?',
+        a: 'დიახ. ბევრი დამკვეთი სახლს ეტაპობრივად აშენებს. მთავარია, ხარჯთაღრიცხვა ეტაპებად იყოს დაყოფილი და თითოეული ეტაპი ისე დასრულდეს, რომ კონსტრუქცია ამინდისგან დაცული დარჩეს.',
+      },
+      {
+        q: 'რა შედის სახლის მშენებლობის ხარჯთაღრიცხვაში?',
+        a: 'ხარჯთაღრიცხვაში ეტაპების მიხედვით იწერება სამუშაოები და მასალები: მიწის სამუშაოები და საძირკველი, კედლები და გადახურვა, სახურავი, ფანჯრები, ინჟინერია და მოპირკეთება. ასე მარტივია შედარება და კონტროლი.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-11-28',
+    updated: '2026-12-04',
     related: ['house-construction-mtskheta', 'house-design', 'house-construction-cost'],
   },
   {
@@ -3415,7 +3432,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-batumi', 'earthquake-resistant-house', 'old-apartment-renovation'],
+    related: ['house-construction-zugdidi', 'renovation-construction-batumi', 'earthquake-resistant-house'],
   },
   {
     slug: GUIDE_SLUGS[40],
@@ -4071,6 +4088,86 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'energy-efficient-house', 'renovation-sequence'],
+  },
+  {
+    slug: GUIDE_SLUGS[48],
+    metaTitle: 'სახლის მშენებლობა ზუგდიდში და რემონტი სამეგრელოში | BAU BILD',
+    metaDescription:
+      'სახლის მშენებლობა და რემონტი ზუგდიდში და სამეგრელოში: ნოტიო კლიმატი და ხშირი წვიმა, კოლხეთის დაბლობის გრუნტი და გრუნტის წყალი, სეისმურობა, ეზოიანი სახლები და ძველი კორპუსები.',
+    h1: 'სახლის მშენებლობა ზუგდიდში: რა უნდა გაითვალისწინოთ',
+    lead: 'ზუგდიდი და სამეგრელო მშენებლობისა და რემონტისთვის თბილისისგან ძალიან განსხვავებული რეგიონია: თბილი და ნოტიო კლიმატი, ხშირი და ძლიერი წვიმები, დაბლობის გრუნტი მაღალი გრუნტის წყლით და ეზოიანი სახლების ტრადიცია. აქ ავხსნით, რა უნდა იცოდეთ სახლის მშენებლობამდე ან რემონტამდე ზუგდიდში.',
+    published: '2026-12-04',
+    sections: [
+      {
+        h2: '1. კლიმატი: ნესტი და ხშირი წვიმა',
+        paragraphs: [
+          'დასავლეთ საქართველოში, მათ შორის სამეგრელოში, ნალექი ბევრად მეტია, ვიდრე აღმოსავლეთში, ჰაერი კი წლის დიდ ნაწილში ნოტიოა. ზამთარი რბილია, ზაფხული ცხელი და ტენიანი.',
+          'ამიტომ ზუგდიდში სახლის მშენებლობის და რემონტის მთავარი თემა წყალი და ნესტია: სახურავი, ღარები, ფასადი და ჰიდროიზოლაცია ისე უნდა გაკეთდეს, რომ წვიმის წყალი სახლს და საძირკველს დაშორდეს.',
+        ],
+      },
+      {
+        h2: '2. გრუნტი და გრუნტის წყალი',
+        paragraphs: [
+          'ზუგდიდი კოლხეთის დაბლობის კიდეზე, ენგურის ხეობის მახლობლად მდებარეობს. ასეთ ადგილებში გრუნტი ხშირად თიხნარი ან ალუვიურია, გრუნტის წყალი კი ზოგან ზედაპირთან ახლოსაა.',
+          'ამიტომ ახალი სახლის მშენებლობა გრუნტის კვლევით უნდა დაიწყოს. მისი შედეგით ირჩევა საძირკვლის ტიპი და სიღრმე, ასევე საძირკვლის ჰიდროიზოლაცია და დრენაჟი ნაკვეთზე.',
+        ],
+      },
+      {
+        h2: '3. მაღალი ცოკოლი და სველი სართულის დაცვა',
+        paragraphs: [
+          'ნოტიო რეგიონში სახლის პირველი სართული მიწის ნესტისგან კარგად უნდა იყოს დაცული. ხშირად სახლს მაღალ ცოკოლზე სვამენ, ხოლო ცოკოლსა და კედელს შორის ჰორიზონტალური ჰიდროიზოლაცია კეთდება.',
+          'სარდაფის მოწყობა მაღალი გრუნტის წყლის პირობებში განსაკუთრებულ ჰიდროიზოლაციას და დრენაჟს მოითხოვს, ამიტომ ეს გადაწყვეტილება პროექტის ეტაპზე უნდა მიიღოთ.',
+        ],
+      },
+      {
+        h2: '4. სეისმურობა',
+        paragraphs: [
+          'სამეგრელო, ისევე როგორც საქართველოს დიდი ნაწილი, სეისმურად აქტიურ ზონაშია. ახალი სახლი სეისმური დატვირთვის გათვალისწინებით უნდა დაპროექტდეს: მონოლითური სარტყლები, სწორად არმირებული კონსტრუქცია და მარტივი ფორმა.',
+          'ძველ სახლში მზიდი კედლის მოშლა, ახალი ღიობის გაჭრა ან სართულის დამატება მხოლოდ კონსტრუქტორის შეფასების შემდეგ შეიძლება.',
+        ],
+      },
+      {
+        h2: '5. სახურავი და ფასადი ნოტიო კლიმატში',
+        paragraphs: [
+          'ხშირი წვიმის გამო სახურავის დახრილობა, სახურავის მასალა, ღარები და წყალსაწრეტები განსაკუთრებით მნიშვნელოვანია. სახურავის სისტემაში საჭიროა ჰიდრო და ორთქლის ბარიერი და კარგი ვენტილაცია.',
+          'ფასადისთვის უმჯობესია ტენგამძლე, ორთქლგამტარი მასალები, რომ კედელმა შრობა შეძლოს და ობი არ გაჩნდეს.',
+        ],
+      },
+      {
+        h2: '6. ეზოიანი სახლები და ძველი კორპუსები',
+        paragraphs: [
+          'ზუგდიდში და მის გარშემო ბევრია კერძო სახლი დიდი ეზოთი. ასეთ სახლებზე ყველაზე ხშირი სამუშაოა სახურავის შეცვლა, ფასადის განახლება, ნესტის აღმოფხვრა, სველი წერტილების და შიდა სივრცის რემონტი.',
+          'ქალაქის ძველ კორპუსებში ბინის რემონტი ხშირად კაპიტალურია: ელექტროგაყვანილობის, მილების, ფანჯრების და იატაკის შეცვლა, ნესტიანი კედლების დამუშავება.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ზუგდიდში',
+        paragraphs: [
+          'ჯერ ვათვალიერებთ ნაკვეთს, სახლს ან ბინას და ვაფასებთ მის მდგომარეობას. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა გაწერილი, და ვთანხმდებით გრაფიკზე.',
+          'ვმუშაობთ ზუგდიდში და სამეგრელოს სხვა ქალაქებსა და სოფლებში. სამუშაოს მიმდინარეობას ვაკონტროლებთ ადგილზე და დამკვეთს რეგულარულად ვაწვდით ინფორმაციას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აკეთებთ სახლის მშენებლობას ზუგდიდში?',
+        a: 'დიახ. BAU BILD სახლის მშენებლობას და რემონტს აკეთებს ზუგდიდში და სამეგრელოს სხვა ქალაქებსა და სოფლებში.',
+      },
+      {
+        q: 'საჭიროა გრუნტის კვლევა ზუგდიდში სახლის მშენებლობამდე?',
+        a: 'დიახ, რეკომენდებულია. დაბლობის გრუნტი და გრუნტის წყლის დონე ნაკვეთიდან ნაკვეთამდე განსხვავდება, ამიტომ საძირკველი კვლევის შედეგით უნდა შეირჩეს.',
+      },
+      {
+        q: 'როგორ დავიცვა სახლი ნესტისგან?',
+        a: 'მთავარია წყლის სწორი არინება სახურავიდან და ეზოდან, საძირკვლის და ცოკოლის ჰიდროიზოლაცია, ორთქლგამტარი ფასადი და კარგი ვენტილაცია სახლში.',
+      },
+      {
+        q: 'რა ღირს სახლის მშენებლობა ზუგდიდში?',
+        a: 'ფასი პროექტზე, ნაკვეთის პირობებზე, ფართზე და მასალებზეა დამოკიდებული. ნაკვეთის ნახვის და პროექტის განხილვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-kutaisi', 'renovation-construction-batumi', 'roof-leak'],
   },
 ];
 
@@ -7198,7 +7295,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-batumi', 'earthquake-resistant-house', 'old-apartment-renovation'],
+    related: ['house-construction-zugdidi', 'renovation-construction-batumi', 'earthquake-resistant-house'],
   },
   {
     slug: GUIDE_SLUGS[40],
@@ -7854,6 +7951,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'energy-efficient-house', 'renovation-sequence'],
+  },
+  {
+    slug: GUIDE_SLUGS[48],
+    metaTitle: 'House Construction in Zugdidi and Renovation in Samegrelo | BAU BILD',
+    metaDescription:
+      'House construction and renovation in Zugdidi and Samegrelo: a humid climate with heavy rain, Kolkheti lowland ground and high groundwater, seismic activity, houses with yards and old apartment blocks.',
+    h1: 'House construction in Zugdidi: what to consider',
+    lead: 'Zugdidi and Samegrelo are very different from Tbilisi for building and renovation: a warm, humid climate, frequent heavy rain, lowland ground with high groundwater and a tradition of houses with large yards. Here is what to know before building or renovating a house in Zugdidi.',
+    published: '2026-12-04',
+    sections: [
+      {
+        h2: '1. Climate: damp and frequent rain',
+        paragraphs: [
+          'Western Georgia, including Samegrelo, gets much more rain than the east, and the air is humid for much of the year. Winters are mild, summers hot and humid.',
+          'So the main theme of building and renovating in Zugdidi is water and damp: the roof, gutters, facade and waterproofing must keep rainwater away from the house and foundation.',
+        ],
+      },
+      {
+        h2: '2. Ground and groundwater',
+        paragraphs: [
+          'Zugdidi sits at the edge of the Kolkheti lowland, near the Enguri valley. Ground in such places is often clayey or alluvial, and in places groundwater is close to the surface.',
+          'So building a new house should start with a ground survey. Its results set the foundation type and depth, as well as foundation waterproofing and site drainage.',
+        ],
+      },
+      {
+        h2: '3. A raised plinth and protecting the ground floor',
+        paragraphs: [
+          'In a humid region the ground floor must be well protected from ground moisture. Houses are often set on a raised plinth, with a horizontal damp-proof layer between plinth and wall.',
+          'A basement with high groundwater needs special waterproofing and drainage, so this decision belongs at the design stage.',
+        ],
+      },
+      {
+        h2: '4. Seismic activity',
+        paragraphs: [
+          'Samegrelo, like much of Georgia, is in a seismically active zone. A new house should be designed for seismic loads: monolithic ring beams, properly reinforced structure and a simple shape.',
+          'In an old house, removing a load-bearing wall, cutting a new opening or adding a floor should only happen after a structural engineer has assessed it.',
+        ],
+      },
+      {
+        h2: '5. Roof and facade in a humid climate',
+        paragraphs: [
+          'With frequent rain, roof pitch, roofing material, gutters and downpipes matter especially. The roof build-up needs waterproofing and vapour barriers and good ventilation.',
+          'For the facade, moisture-resistant, vapour-open materials are better, so the wall can dry out and mould does not appear.',
+        ],
+      },
+      {
+        h2: '6. Houses with yards and old apartment blocks',
+        paragraphs: [
+          'There are many private houses with large yards in and around Zugdidi. The most common jobs are roof replacement, facade renewal, fixing damp, and bathroom and interior renovation.',
+          'In the older city blocks, apartment renovation is often a full renovation: replacing wiring, pipes, windows and floors and treating damp walls.',
+        ],
+      },
+      {
+        h2: '7. How we work in Zugdidi',
+        paragraphs: [
+          'First we inspect the plot, house or apartment and assess its condition. Then we prepare an estimate with works and materials listed separately and agree a schedule.',
+          'We work in Zugdidi and other towns and villages of Samegrelo. We supervise the work on site and keep the client regularly informed.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you build houses in Zugdidi?',
+        a: 'Yes. BAU BILD builds and renovates houses in Zugdidi and other towns and villages of Samegrelo.',
+      },
+      {
+        q: 'Is a ground survey needed before building in Zugdidi?',
+        a: 'Yes, it is recommended. Lowland ground and groundwater levels vary from plot to plot, so the foundation should follow the survey.',
+      },
+      {
+        q: 'How do I protect a house from damp?',
+        a: 'Key points are proper drainage of water from the roof and yard, waterproofing of the foundation and plinth, a vapour-open facade and good ventilation inside.',
+      },
+      {
+        q: 'How much does building a house in Zugdidi cost?',
+        a: 'It depends on the design, plot conditions, floor area and materials. After seeing the plot and discussing the design we prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-kutaisi', 'renovation-construction-batumi', 'roof-leak'],
   },
 ];
 
