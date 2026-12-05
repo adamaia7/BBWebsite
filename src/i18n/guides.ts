@@ -77,6 +77,7 @@ export const GUIDE_SLUGS = [
   'stairwell-renovation',
   'house-construction-akhaltsikhe',
   'garage-construction',
+  'basement-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2639,7 +2640,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[30],
-    metaTitle: 'სამზარეულოს რემონტი: განლაგება, ინჟინერია და მასალები | BAU BILD',
+    metaTitle: 'სამზარეულოს რემონტი თბილისში: განლაგება, ინჟინერია და მასალები | BAU BILD',
     metaDescription:
       'სამზარეულოს რემონტი ბინაში ან სახლში: განლაგება, წყალი და კანალიზაცია, ელექტროობა, გამწოვი და ვენტილაცია, ზედაპირები და სამუშაოების თანმიმდევრობა.',
     h1: 'სამზარეულოს რემონტი: განლაგებიდან ავეჯის დამონტაჟებამდე',
@@ -2695,6 +2696,14 @@ const ka: Guide[] = [
           'ყველა მათგანი თავიდან აიცილება, თუ ავეჯის ნახაზი და საინჟინრო სქემა რემონტის დაწყებამდე ერთად შეთანხმდება.',
         ],
       },
+      {
+        h2: '8. სამზარეულოს რემონტი ძველ და ახალ ბინაში',
+        paragraphs: [
+          'ძველ ბინაში სამზარეულოს რემონტი ხშირად მილების და ელექტროგაყვანილობის სრულ შეცვლას მოითხოვს, რადგან ძველი სისტემები ახალი ტექნიკის დატვირთვას ვერ უძლებს. ასევე ხშირია უსწორო კედლები, რომლებიც ავეჯის დამონტაჟებამდე უნდა გასწორდეს.',
+          'ახალ ბინაში, შავ ან თეთრ კარკასში, სამზარეულოს განლაგების თავისუფლება მეტია, მაგრამ მნიშვნელოვანია, რომ წყლის, კანალიზაციის და გამწოვის წერტილები ავეჯის პროექტთან ერთად დაიგეგმოს, სანამ კედლები და იატაკი დასრულდება.',
+          'BAU BILD სამზარეულოს რემონტს ბინის რემონტის ნაწილად ან ცალკე აკეთებს და ავეჯის მწარმოებელთან ზომებს რემონტის დაწყებამდე ათანხმებს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2713,8 +2722,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ სამზარეულოს და ბინის რემონტს თბილისში?',
         a: 'დიახ. BAU BILD აკეთებს სამზარეულოს, აბაზანის და მთლიანი ბინის რემონტს თბილისში და მთელ საქართველოში. დაგვიკავშირდით, ვნახავთ ობიექტს და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'როდის შევუკვეთო სამზარეულოს ავეჯი რემონტის დროს?',
+        a: 'ავეჯის პროექტი რემონტის დაწყებამდე უნდა გქონდეთ, რომ წყლის, ელექტროობის და გამწოვის წერტილები სწორად განლაგდეს. ზუსტი ზომები კი კედლების და იატაკის დასრულების შემდეგ იზომება.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-05',
     related: ['new-build-renovation', 'apartment-renovation', 'bathroom-renovation'],
   },
   {
@@ -4305,7 +4319,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['choosing-a-plot', 'earthquake-resistant-house', 'house-design'],
+    related: ['basement-construction', 'choosing-a-plot', 'earthquake-resistant-house'],
   },
   {
     slug: GUIDE_SLUGS[50],
@@ -4546,6 +4560,86 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['country-house', 'one-or-two-storey-house', 'roofing-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[53],
+    metaTitle: 'სარდაფის მშენებლობა: როდის ღირს და როგორ დავიცვათ წყლისგან | BAU BILD',
+    metaDescription:
+      'სარდაფის და ცოკოლის სართულის მშენებლობა კერძო სახლში: როდის ღირს, გრუნტის წყალი, ჰიდროიზოლაცია და დრენაჟი, კედლები და გადახურვა, ვენტილაცია, განათება და ხშირი შეცდომები.',
+    h1: 'სარდაფის მშენებლობა: როდის ღირს და რა უნდა იცოდეთ',
+    lead: 'სარდაფი ან ცოკოლის სართული სახლს დამატებით ფართს აძლევს: სათავსოს, საქვაბეს, სამრეცხაოს, ღვინის მარანს ან სავარჯიშო ოთახს. მაგრამ მიწის ქვეშ მშენებლობა ყველაზე მგრძნობიარე ნაწილია წყლის, ნესტის და კონსტრუქციის თვალსაზრისით. აქ ავხსნით, როდის ღირს სარდაფის მშენებლობა და როგორ გაკეთდეს ის სწორად.',
+    published: '2026-12-05',
+    sections: [
+      {
+        h2: '1. სარდაფი თუ ცოკოლის სართული',
+        paragraphs: [
+          'სარდაფი მთლიანად ან თითქმის მთლიანად მიწის ქვეშაა, ცოკოლის სართული კი ნაწილობრივ, ისე რომ კედლების ზედა ნაწილში ფანჯრები შეიძლება გაკეთდეს. ცოკოლის სართული უფრო ნათელია და ადვილად ნიავდება, ამიტომ მასში საცხოვრებელი ან სამუშაო ოთახის მოწყობაც შესაძლებელია.',
+          'ფერდობზე ნაკვეთი ხშირად ბუნებრივად იძლევა ცოკოლის სართულს: ერთი მხრიდან ის მიწაშია, მეორე მხრიდან კი პირდაპირ ეზოში გადის.',
+        ],
+      },
+      {
+        h2: '2. როდის ღირს სარდაფის მშენებლობა',
+        paragraphs: [
+          'სარდაფი ღირს, როცა ნაკვეთი პატარაა და დამატებითი ფართი სხვაგან ვერ ეტევა, როცა საქვაბე, სათავსო ან მარანი სახლის საცხოვრებელ ნაწილს არ უნდა დაიკავებდეს, ან როცა რელიეფი ცოკოლის სართულს ბუნებრივად გთავაზობთ.',
+          'არ ღირს, როცა გრუნტის წყალი ძალიან მაღლაა და სარდაფის სიმშრალის უზრუნველყოფა არაპროპორციულად ძვირი ხდება. ამ შემთხვევაში ხშირად ჯობს სათავსო ან საქვაბე ცალკე მიშენებაში მოეწყოს.',
+        ],
+      },
+      {
+        h2: '3. გრუნტის კვლევა და გრუნტის წყალი',
+        paragraphs: [
+          'სარდაფის გადაწყვეტილებამდე აუცილებელია გრუნტის კვლევა. მთავარი კითხვაა, სად არის გრუნტის წყლის დონე და როგორ იცვლება ის სეზონურად, განსაკუთრებით გაზაფხულზე და ძლიერი წვიმების შემდეგ.',
+          'კვლევის შედეგით ირჩევა ჰიდროიზოლაციის ტიპი, დრენაჟის საჭიროება და საძირკვლის კონსტრუქცია.',
+        ],
+      },
+      {
+        h2: '4. ჰიდროიზოლაცია და დრენაჟი',
+        paragraphs: [
+          'სარდაფის კედლები და იატაკი გარედან უწყვეტ ჰიდროიზოლაციას საჭიროებს, რომელიც მექანიკური დაზიანებისგან დაცულია. ყველაზე სუსტი ადგილებია კედლისა და იატაკის შეერთება, მილების გასასვლელები და სამშენებლო ნაკერები.',
+          'საძირკვლის გარშემო დრენაჟი და სახლიდან წყლის სწორი არინება სარდაფზე წყლის წნევას ამცირებს. მშენებლობის შემდეგ გარე ჰიდროიზოლაციის შეკეთება ძალიან რთული და ძვირია, ამიტომ ის თავიდანვე ხარისხიანად უნდა გაკეთდეს.',
+        ],
+      },
+      {
+        h2: '5. კედლები და გადახურვა',
+        paragraphs: [
+          'სარდაფის კედლებს გრუნტი აწვება, ამიტომ ისინი ჩვეულებრივ მონოლითური რკინაბეტონისგან კეთდება, კონსტრუქტორის გაანგარიშებით. სარდაფის გადახურვა მთელი სახლის საფუძველია და სეისმური დატვირთვის გათვალისწინებით უნდა დაპროექტდეს.',
+          'თუ სარდაფი სახლის მხოლოდ ნაწილის ქვეშაა, სახლის სხვადასხვა ნაწილის საძირკვლების კავშირი განსაკუთრებულ ყურადღებას საჭიროებს.',
+        ],
+      },
+      {
+        h2: '6. ვენტილაცია, ნესტი და განათება',
+        paragraphs: [
+          'მშრალ სარდაფშიც კი შეიძლება ნესტი დაგროვდეს, თუ ვენტილაცია არ არის. საჭიროა ჰაერის მიწოდება და გაწოვა, ხოლო საქვაბისთვის ცალკე ვენტილაციის მოთხოვნები.',
+          'ცოკოლის სართულში ფანჯრებისთვის ხშირად ფანჯრის ორმოები კეთდება, რომლებსაც საკუთარი წყალგაყვანა სჭირდებათ, რომ წვიმის წყალი ფანჯარასთან არ დადგეს.',
+        ],
+      },
+      {
+        h2: '7. ხშირი შეცდომები და როგორ ვმუშაობთ',
+        paragraphs: [
+          'ყველაზე ხშირი შეცდომებია: სარდაფის აშენება გრუნტის კვლევის გარეშე, ჰიდროიზოლაციის დაზოგვა, დრენაჟის გამოტოვება და ვენტილაციის დავიწყება. ასეთი შეცდომების გამოსწორება სახლის აშენების შემდეგ ბევრად ძვირი ჯდება.',
+          'BAU BILD სარდაფის საჭიროებას სახლის დაპროექტების ეტაპზე განიხილავს: ვაფასებთ ნაკვეთს და გრუნტს, ვეხმარებით კვლევის ორგანიზებაში და ვამზადებთ ხარჯთაღრიცხვას, სადაც ჰიდროიზოლაცია და დრენაჟი ცალკეა გაწერილი.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'ღირს სარდაფის აშენება კერძო სახლში?',
+        a: 'ღირს, როცა დამატებითი ფართი გჭირდებათ და გრუნტის პირობები ამის საშუალებას იძლევა. მაღალი გრუნტის წყლის დროს ხშირად უფრო გონივრულია სათავსო ან საქვაბე მიწის ზემოთ მოეწყოს.',
+      },
+      {
+        q: 'როგორ დავიცვა სარდაფი წყლისგან?',
+        a: 'საჭიროა უწყვეტი გარე ჰიდროიზოლაცია კედლებზე და იატაკზე, ნაკერების და მილების გასასვლელების დალუქვა, დრენაჟი საძირკვლის გარშემო და სახლიდან წყლის სწორი არინება.',
+      },
+      {
+        q: 'შეიძლება სარდაფის დამატება უკვე აშენებულ სახლზე?',
+        a: 'ტექნიკურად ზოგჯერ შესაძლებელია, მაგრამ ეს რთული და რისკიანი სამუშაოა, რომელიც არსებული საძირკვლის გამაგრებას მოითხოვს. ამიტომ სარდაფი უმჯობესია სახლის დაპროექტების ეტაპზე დაიგეგმოს.',
+      },
+      {
+        q: 'რა ღირს სარდაფის მშენებლობა?',
+        a: 'ფასი დამოკიდებულია ფართზე, სიღრმეზე, გრუნტზე, გრუნტის წყლის დონეზე და ჰიდროიზოლაციის სისტემაზე. პროექტის და ნაკვეთის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'house-design', 'one-or-two-storey-house'],
   },
 ];
 
@@ -8494,7 +8588,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['choosing-a-plot', 'earthquake-resistant-house', 'house-design'],
+    related: ['basement-construction', 'choosing-a-plot', 'earthquake-resistant-house'],
   },
   {
     slug: GUIDE_SLUGS[50],
@@ -8735,6 +8829,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['country-house', 'one-or-two-storey-house', 'roofing-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[53],
+    metaTitle: 'Basement Construction: When It Is Worth It and How to Keep It Dry | BAU BILD',
+    metaDescription:
+      'Building a basement or lower ground floor in a private house: when it is worth it, groundwater, waterproofing and drainage, walls and slab, ventilation, light and common mistakes.',
+    h1: 'Basement construction: when it is worth it and what to know',
+    lead: 'A basement or lower ground floor gives a house extra space: storage, a boiler room, laundry, a wine cellar or a gym. But building below ground is the most sensitive part of a house when it comes to water, damp and structure. Here is when a basement is worth building and how to do it properly.',
+    published: '2026-12-05',
+    sections: [
+      {
+        h2: '1. Basement or lower ground floor',
+        paragraphs: [
+          'A basement is fully or almost fully below ground, while a lower ground floor is partly below ground, so windows can sit in the upper part of the walls. A lower ground floor is lighter and easier to ventilate, so it can even hold living or work rooms.',
+          'A sloping plot often gives a lower ground floor naturally: it is in the ground on one side and opens straight onto the garden on the other.',
+        ],
+      },
+      {
+        h2: '2. When a basement is worth it',
+        paragraphs: [
+          'A basement is worth it when the plot is small and extra space will not fit elsewhere, when the boiler room, storage or cellar should not take up living space, or when the terrain naturally offers a lower ground floor.',
+          'It is not worth it when groundwater is very high and keeping the basement dry becomes disproportionately expensive. Then storage or a boiler room is often better in a separate extension.',
+        ],
+      },
+      {
+        h2: '3. Ground survey and groundwater',
+        paragraphs: [
+          'A ground survey is essential before deciding on a basement. The key question is where the groundwater level is and how it changes with the seasons, especially in spring and after heavy rain.',
+          'The survey results decide the type of waterproofing, the need for drainage and the foundation design.',
+        ],
+      },
+      {
+        h2: '4. Waterproofing and drainage',
+        paragraphs: [
+          'Basement walls and floor need continuous external waterproofing, protected from mechanical damage. The weakest points are the wall-to-floor joint, pipe penetrations and construction joints.',
+          'Drainage around the foundation and proper drainage away from the house reduce water pressure on the basement. Repairing external waterproofing after construction is very hard and expensive, so it must be done well from the start.',
+        ],
+      },
+      {
+        h2: '5. Walls and slab',
+        paragraphs: [
+          'The ground presses against basement walls, so they are usually monolithic reinforced concrete, designed by a structural engineer. The basement slab is the base of the whole house and should be designed for seismic loads.',
+          'If the basement is under only part of the house, the connection between foundations of different parts needs special attention.',
+        ],
+      },
+      {
+        h2: '6. Ventilation, damp and light',
+        paragraphs: [
+          'Even a dry basement can gather damp without ventilation. Air supply and extract are needed, with separate ventilation requirements for a boiler room.',
+          'Lower ground floor windows often have light wells, which need their own drainage so rainwater does not pool at the window.',
+        ],
+      },
+      {
+        h2: '7. Common mistakes and how we work',
+        paragraphs: [
+          'The most common mistakes are building a basement without a ground survey, saving on waterproofing, skipping drainage and forgetting ventilation. Fixing these after the house is built costs far more.',
+          'BAU BILD discusses the need for a basement at the design stage: we assess the plot and ground, help organise the survey and prepare an estimate with waterproofing and drainage listed separately.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is a basement worth building in a private house?',
+        a: 'It is worth it when you need extra space and ground conditions allow it. With high groundwater it is often wiser to put storage or a boiler room above ground.',
+      },
+      {
+        q: 'How do I keep a basement dry?',
+        a: 'You need continuous external waterproofing on walls and floor, sealed joints and pipe penetrations, drainage around the foundation and proper drainage of water away from the house.',
+      },
+      {
+        q: 'Can a basement be added to an existing house?',
+        a: 'It is sometimes technically possible, but it is complex and risky work that requires underpinning the existing foundation. So a basement is best planned at the design stage.',
+      },
+      {
+        q: 'How much does a basement cost?',
+        a: 'It depends on area, depth, ground, groundwater level and the waterproofing system. After seeing the design and plot we prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'house-design', 'one-or-two-storey-house'],
   },
 ];
 
