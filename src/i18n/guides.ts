@@ -75,6 +75,7 @@ export const GUIDE_SLUGS = [
   'house-construction-zugdidi',
   'house-on-slope',
   'stairwell-renovation',
+  'house-construction-akhaltsikhe',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -409,6 +410,14 @@ const ka: Guide[] = [
           'ხარჯთაღრიცხვაში ასევე ცალკე უნდა ჩანდეს, რა არ შედის ფასში: მაგალითად, პროექტი, ნებართვა, კომუნიკაციების მიერთება ან ავეჯი.',
         ],
       },
+      {
+        h2: '9. რატომ განსხვავდება სახლის მშენებლობის ხარჯთაღრიცხვა რეგიონების მიხედვით',
+        paragraphs: [
+          'ერთი და იგივე პროექტის სახლის მშენებლობის ხარჯთაღრიცხვა სხვადასხვა რეგიონში შეიძლება განსხვავდებოდეს. ცივ, მაღალმთიან რეგიონში მეტი დათბუნება, ღრმა საძირკველი და თოვლზე გათვლილი სახურავია საჭირო, ნოტიო დასავლეთ საქართველოში კი მეტი ჰიდროიზოლაცია და დრენაჟი.',
+          'ფერდობზე ნაკვეთი საყრდენ კედლებს და მიწის სამუშაოებს ამატებს, ხოლო ქალაქიდან მოშორებით მასალის ტრანსპორტირება და ტექნიკის მისვლა ხარჯზე მოქმედებს.',
+          'ამიტომ სახლის მშენებლობის ხარჯთაღრიცხვა ყოველთვის კონკრეტული ნაკვეთის და კონკრეტული პროექტის მიხედვით მზადდება. BAU BILD ხარჯთაღრიცხვას ნაკვეთის დათვალიერების შემდეგ ადგენს, ეტაპებად და სამუშაოებად დაყოფილს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -435,9 +444,17 @@ const ka: Guide[] = [
         q: 'როგორ შევადარო სხვადასხვა სამშენებლო კომპანიის ხარჯთაღრიცხვა?',
         a: 'შეადარეთ ეტაპ-ეტაპ და სტრიქონ-სტრიქონ: მოცულობები, მასალის მარკა ან კლასი და ის, რა რჩება ფასის გარეთ. საერთო ჯამის შედარება ხშირად შეცდომაში შეგიყვანთ.',
       },
+      {
+        q: 'რატომ განსხვავდება ერთი პროექტის ფასი სხვადასხვა ნაკვეთზე?',
+        a: 'იმიტომ, რომ ნაკვეთის გრუნტი, რელიეფი, კლიმატი და მისასვლელი განსხვავებულია. ეს ცვლის საძირკვლის, დათბუნების, ჰიდროიზოლაციის და მიწის სამუშაოების მოცულობას.',
+      },
+      {
+        q: 'როდის შეიძლება ზუსტი ხარჯთაღრიცხვის მიღება სახლის მშენებლობაზე?',
+        a: 'ზუსტი ხარჯთაღრიცხვისთვის საჭიროა პროექტი და ნაკვეთის დათვალიერება, იდეალურად გრუნტის კვლევის შედეგებიც. მანამდე შესაძლებელია მხოლოდ მიახლოებითი შეფასება.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-11-28',
+    updated: '2026-12-05',
     related: ['winter-construction', 'reading-an-estimate', 'house-construction-stages'],
   },
   {
@@ -3694,7 +3711,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-mtskheta', 'earthquake-resistant-house', 'country-house'],
+    related: ['house-construction-akhaltsikhe', 'earthquake-resistant-house', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[43],
@@ -4356,6 +4373,86 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'facade-cladding', 'electrical-rewiring'],
+  },
+  {
+    slug: GUIDE_SLUGS[51],
+    metaTitle: 'სახლის მშენებლობა ახალციხეში და სამცხე-ჯავახეთში | BAU BILD',
+    metaDescription:
+      'სახლის მშენებლობა და რემონტი ახალციხეში და სამცხე-ჯავახეთში: მაღალმთიანი კლიმატი, ცივი და თოვლიანი ზამთარი, გრუნტის გაყინვა, სეისმურობა, ქვის სახლები და ძველი კორპუსები.',
+    h1: 'სახლის მშენებლობა ახალციხეში: რა უნდა გაითვალისწინოთ',
+    lead: 'ახალციხე და სამცხე-ჯავახეთი ზღვის დონიდან მაღლა მდებარეობს, ამიტომ აქ მშენებლობის პირობები თბილისისგან და დასავლეთ საქართველოსგან განსხვავდება: ზამთარი ცივი და თოვლიანია, ზაფხული მშრალი, გრუნტი კი ზამთარში იყინება. აქ ავხსნით, რა უნდა იცოდეთ სახლის მშენებლობამდე ან რემონტამდე ახალციხეში.',
+    published: '2026-12-05',
+    sections: [
+      {
+        h2: '1. კლიმატი: ცივი ზამთარი და დიდი ტემპერატურული სხვაობა',
+        paragraphs: [
+          'სამცხე-ჯავახეთში ზამთარი ხანგრძლივი და ცივია, ხშირად თოვლით, ხოლო დღისა და ღამის ტემპერატურას შორის სხვაობა დიდია. ზაფხული შედარებით მშრალი და თბილია.',
+          'ამიტომ ახალციხეში სახლის მშენებლობის მთავარი თემა სითბოს შენარჩუნებაა: კედლების, სახურავის და იატაკის დათბუნება, ხარისხიანი ფანჯრები და გათბობის სისტემა, რომელიც პროექტის ეტაპზევე იგეგმება.',
+        ],
+      },
+      {
+        h2: '2. გრუნტის გაყინვა და საძირკველი',
+        paragraphs: [
+          'ცივ ზამთარში გრუნტი გარკვეულ სიღრმემდე იყინება. თუ საძირკველი გაყინვის სიღრმეზე მაღლაა, გაყინვა და გალღობა მას ამოძრავებს და კედლებში ბზარებს იწვევს.',
+          'ამიტომ საძირკვლის სიღრმე და ტიპი გრუნტის კვლევით და ადგილობრივი პირობების გათვალისწინებით უნდა შეირჩეს. მნიშვნელოვანია საძირკვლის დათბუნება და წყლის არინებაც, რადგან სველი გრუნტი უფრო მეტად იყინება.',
+        ],
+      },
+      {
+        h2: '3. გრუნტი: მდინარის ტერასები და კლდოვანი ფერდობები',
+        paragraphs: [
+          'ახალციხე მტკვრის ხეობაში მდებარეობს. ქალაქში და მის გარშემო გვხვდება როგორც მდინარის ტერასების ხრეშოვანი და თიხნარი გრუნტი, ისე კლდოვანი ფერდობები.',
+          'ფერდობზე ნაკვეთისთვის საჭიროა საფეხურებრივი საძირკველი, საყრდენი კედლები და დრენაჟი, ხოლო ბრტყელ ტერასაზე მთავარია გრუნტის წყლის დონის და გრუნტის სიმყარის შემოწმება.',
+        ],
+      },
+      {
+        h2: '4. სეისმურობა',
+        paragraphs: [
+          'სამცხე-ჯავახეთი საქართველოს ერთ-ერთი სეისმურად აქტიური რეგიონია. ახალი სახლი სეისმური დატვირთვის გათვალისწინებით უნდა დაპროექტდეს: მონოლითური სარტყლები, სწორად არმირებული კონსტრუქცია და მარტივი, სიმეტრიული ფორმა.',
+          'ძველ ქვის სახლში მზიდი კედლების მოშლა, დიდი ღიობების გაჭრა ან სართულის დამატება მხოლოდ კონსტრუქტორის შეფასების შემდეგ შეიძლება.',
+        ],
+      },
+      {
+        h2: '5. სახურავი თოვლისთვის',
+        paragraphs: [
+          'თოვლიან ზამთარში სახურავს დიდი დატვირთვა აწვება, ამიტომ სახურავის კონსტრუქცია თოვლის დატვირთვაზე უნდა გაითვალოს. მნიშვნელოვანია თოვლის შემაკავებლები, რომ თოვლი უცებ არ ჩამოიშალოს შესასვლელთან.',
+          'სახურავის კარგი დათბუნება და ვენტილაცია ხელს უშლის ყინულის ფენის წარმოქმნას სახურავის კიდეზე და ღარების დაზიანებას.',
+        ],
+      },
+      {
+        h2: '6. ქვის სახლები, ძველი კორპუსები და რემონტი',
+        paragraphs: [
+          'რეგიონში ბევრია ძველი ქვის სახლი და საბჭოთა პერიოდის კორპუსი. ქვის სახლის რემონტისას ხშირად საჭიროა სახურავის შეცვლა, კედლების დათბუნება, ფანჯრების შეცვლა და გათბობის მოწყობა, ისე რომ ქვის კედელმა ნესტი არ დააგროვოს.',
+          'ძველ კორპუსში ბინის რემონტი ხშირად კაპიტალურია: ელექტროგაყვანილობის, მილების, ფანჯრების და იატაკის შეცვლა და სითბოს დანაკარგის შემცირება.',
+        ],
+      },
+      {
+        h2: '7. მშენებლობის სეზონი და როგორ ვმუშაობთ',
+        paragraphs: [
+          'ცივ რეგიონში ბეტონის და წყობის სამუშაოები უმჯობესია თბილ სეზონში დაიგეგმოს, ხოლო ზამთარში, თუ სახლი დახურულია, შიდა სამუშაოები გაგრძელდეს. ამიტომ გრაფიკი თავიდანვე სეზონს უნდა მოერგოს.',
+          'BAU BILD მუშაობს ახალციხეში და სამცხე-ჯავახეთის სხვა ქალაქებსა და სოფლებში. ვიწყებთ ნაკვეთის ან სახლის დათვალიერებით, ვამზადებთ ხარჯთაღრიცხვას სამუშაოებით და მასალებით ცალ-ცალკე და ვაკონტროლებთ სამუშაოს ადგილზე.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აკეთებთ სახლის მშენებლობას ახალციხეში?',
+        a: 'დიახ. BAU BILD სახლის მშენებლობას და რემონტს აკეთებს ახალციხეში და სამცხე-ჯავახეთის სხვა ქალაქებსა და სოფლებში.',
+      },
+      {
+        q: 'რამდენად ღრმა უნდა იყოს საძირკველი ცივ რეგიონში?',
+        a: 'საძირკველი გრუნტის გაყინვის სიღრმეზე ღრმად ან სათანადოდ დათბუნებული უნდა იყოს. ზუსტ სიღრმეს გრუნტის კვლევა და კონსტრუქტორი განსაზღვრავს.',
+      },
+      {
+        q: 'შეიძლება მშენებლობა ზამთარში?',
+        a: 'საძირკვლის და ბეტონის სამუშაოები ცივ ამინდში განსაკუთრებულ ზომებს მოითხოვს, ამიტომ ისინი უმჯობესია თბილ სეზონში დაიგეგმოს. დახურულ სახლში შიდა სამუშაოები ზამთარშიც შეიძლება.',
+      },
+      {
+        q: 'რა ღირს სახლის მშენებლობა ახალციხეში?',
+        a: 'ფასი პროექტზე, ნაკვეთზე, ფართზე და მასალებზეა დამოკიდებული. ნაკვეთის ნახვის და პროექტის განხილვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-telavi', 'winter-construction', 'earthquake-resistant-house'],
   },
 ];
 
@@ -7723,7 +7820,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-mtskheta', 'earthquake-resistant-house', 'country-house'],
+    related: ['house-construction-akhaltsikhe', 'earthquake-resistant-house', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[43],
@@ -8385,6 +8482,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'facade-cladding', 'electrical-rewiring'],
+  },
+  {
+    slug: GUIDE_SLUGS[51],
+    metaTitle: 'House Construction in Akhaltsikhe and Samtskhe-Javakheti | BAU BILD',
+    metaDescription:
+      'House construction and renovation in Akhaltsikhe and Samtskhe-Javakheti: an upland climate, cold snowy winters, frost in the ground, seismic activity, stone houses and old apartment blocks.',
+    h1: 'House construction in Akhaltsikhe: what to consider',
+    lead: 'Akhaltsikhe and Samtskhe-Javakheti lie high above sea level, so building conditions differ from both Tbilisi and western Georgia: winters are cold and snowy, summers dry, and the ground freezes in winter. Here is what to know before building or renovating a house in Akhaltsikhe.',
+    published: '2026-12-05',
+    sections: [
+      {
+        h2: '1. Climate: cold winters and big temperature swings',
+        paragraphs: [
+          'Winters in Samtskhe-Javakheti are long and cold, often with snow, and the difference between day and night temperatures is large. Summers are relatively dry and warm.',
+          'So the main theme of building in Akhaltsikhe is keeping heat in: insulating walls, roof and floors, quality windows and a heating system planned at the design stage.',
+        ],
+      },
+      {
+        h2: '2. Frost in the ground and foundations',
+        paragraphs: [
+          'In cold winters the ground freezes to a certain depth. If the foundation sits above the frost line, freezing and thawing move it and cause cracks in the walls.',
+          'So foundation depth and type should be chosen from a ground survey and local conditions. Insulating the foundation and draining water away also matter, because wet ground freezes more.',
+        ],
+      },
+      {
+        h2: '3. Ground: river terraces and rocky slopes',
+        paragraphs: [
+          'Akhaltsikhe lies in the Mtkvari valley. In and around the town there is both gravelly and clayey river terrace ground and rocky slopes.',
+          'A sloping plot needs a stepped foundation, retaining walls and drainage, while on a flat terrace the key is checking groundwater level and ground strength.',
+        ],
+      },
+      {
+        h2: '4. Seismic activity',
+        paragraphs: [
+          'Samtskhe-Javakheti is one of the seismically active regions of Georgia. A new house should be designed for seismic loads: monolithic ring beams, properly reinforced structure and a simple, symmetrical shape.',
+          'In an old stone house, removing load-bearing walls, cutting large openings or adding a floor should only happen after a structural engineer has assessed it.',
+        ],
+      },
+      {
+        h2: '5. A roof built for snow',
+        paragraphs: [
+          'In snowy winters the roof carries a heavy load, so the roof structure must be designed for snow. Snow guards matter too, so snow does not slide off suddenly over the entrance.',
+          'Good roof insulation and ventilation help prevent ice dams at the roof edge and damage to gutters.',
+        ],
+      },
+      {
+        h2: '6. Stone houses, old blocks and renovation',
+        paragraphs: [
+          'The region has many old stone houses and Soviet-era apartment blocks. Renovating a stone house often means replacing the roof, insulating walls, replacing windows and installing heating, without trapping damp in the stone walls.',
+          'In an old block, apartment renovation is often a full renovation: replacing wiring, pipes, windows and floors and cutting heat loss.',
+        ],
+      },
+      {
+        h2: '7. Building season and how we work',
+        paragraphs: [
+          'In a cold region, concrete and masonry work is best planned for the warm season, while interior work can continue in winter once the house is closed in. So the schedule should fit the season from the start.',
+          'BAU BILD works in Akhaltsikhe and other towns and villages of Samtskhe-Javakheti. We start with a visit to the plot or house, prepare an estimate with works and materials listed separately and supervise the work on site.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you build houses in Akhaltsikhe?',
+        a: 'Yes. BAU BILD builds and renovates houses in Akhaltsikhe and other towns and villages of Samtskhe-Javakheti.',
+      },
+      {
+        q: 'How deep should a foundation be in a cold region?',
+        a: 'The foundation should go below the frost line or be properly insulated. The exact depth is set by the ground survey and the structural engineer.',
+      },
+      {
+        q: 'Can I build in winter?',
+        a: 'Foundation and concrete work in cold weather needs special measures, so it is better planned for the warm season. Interior work can go on in winter once the house is closed in.',
+      },
+      {
+        q: 'How much does building a house in Akhaltsikhe cost?',
+        a: 'It depends on the design, plot, floor area and materials. After seeing the plot and discussing the design we prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-telavi', 'winter-construction', 'earthquake-resistant-house'],
   },
 ];
 
