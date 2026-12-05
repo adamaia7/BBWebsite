@@ -76,6 +76,7 @@ export const GUIDE_SLUGS = [
   'house-on-slope',
   'stairwell-renovation',
   'house-construction-akhaltsikhe',
+  'garage-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1277,6 +1278,14 @@ const ka: Guide[] = [
           'ამიტომ ერთი ფართის ბინისა და ოფისის რემონტი შეიძლება სულ სხვადასხვა ხარჯს მოითხოვდეს, თუნდაც მასალები მსგავსი იყოს.',
         ],
       },
+      {
+        h2: '9. როგორ დავგეგმოთ რემონტის ბიუჯეტი',
+        paragraphs: [
+          'რემონტის ბიუჯეტის დაგეგმვა ხარჯთაღრიცხვით იწყება, მაგრამ მასზე არ მთავრდება. კარგია, თუ ბიუჯეტში წინასწარ გაითვალისწინებთ რეზერვს გაუთვალისწინებელი სამუშაოებისთვის, რადგან ძველ ბინაში კედლის ან იატაკის გახსნისას ხშირად ჩნდება ის, რაც დათვალიერებისას არ ჩანდა.',
+          'ასევე მნიშვნელოვანია, წინასწარ გადაწყვიტოთ, სად არ დაზოგავთ და სად შეიძლება იაფი ვარიანტის არჩევა. ინჟინერია, ჰიდროიზოლაცია და ელექტროობა ის სამუშაოებია, რომელთა ხელახლა გაკეთება ყველაზე ძვირია, ამიტომ აქ დაზოგვა არ ღირს.',
+          'BAU BILD რემონტის ხარჯთაღრიცხვას ეტაპებად ამზადებს და დამკვეთთან ერთად განიხილავს, სად შეიძლება ბიუჯეტის ოპტიმიზაცია ხარისხის დაკარგვის გარეშე.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1299,9 +1308,13 @@ const ka: Guide[] = [
         q: 'მასალები ხარჯთაღრიცხვაში შედის?',
         a: 'როგორც გირჩევნიათ: შეგვიძლია მასალები ჩვენ შევარჩიოთ და შევიძინოთ, ან თქვენ მიერ შერჩეულით ვიმუშაოთ. ორივე შემთხვევაში ხარჯთაღრიცხვაში სამუშაოები და მასალები ცალ-ცალკეა.',
       },
+      {
+        q: 'რაში არ ღირს რემონტის დროს დაზოგვა?',
+        a: 'ელექტროგაყვანილობაში, წყლის და კანალიზაციის მილებში, ჰიდროიზოლაციასა და ფანჯრებში. ამ სამუშაოების ხელახლა გაკეთება ახალი მოპირკეთების დაზიანებას ნიშნავს, ამიტომ ისინი თავიდანვე ხარისხიანად უნდა გაკეთდეს.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-11-30',
+    updated: '2026-12-05',
     related: ['buying-materials', 'cosmetic-vs-full-renovation', 'office-renovation'],
   },
   {
@@ -3300,7 +3313,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-telavi', 'choosing-a-plot', 'frame-vs-block-house'],
+    related: ['garage-construction', 'choosing-a-plot', 'frame-vs-block-house'],
   },
   {
     slug: GUIDE_SLUGS[38],
@@ -4453,6 +4466,86 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-telavi', 'winter-construction', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[52],
+    metaTitle: 'გარაჟის მშენებლობა: საძირკველი, კედლები, სახურავი და კარი | BAU BILD',
+    metaDescription:
+      'გარაჟის მშენებლობა კერძო სახლთან: ცალკე თუ სახლზე მიშენებული, საძირკველი და იატაკი, კედლის მასალა, სახურავი, ჭიშკარი, ელექტროობა, ვენტილაცია და წყლის არინება.',
+    h1: 'გარაჟის მშენებლობა: რა უნდა გაითვალისწინოთ',
+    lead: 'გარაჟი კერძო სახლის ერთ-ერთი ყველაზე ხშირი დამატებაა: მანქანისთვის, ხელსაწყოებისთვის ან სათავსოსთვის. მარტივი შენობაა, მაგრამ მასაც სწორი საძირკველი, იატაკი, სახურავი და წყლის არინება სჭირდება. აქ ავხსნით, რა უნდა გადაწყვიტოთ გარაჟის მშენებლობამდე.',
+    published: '2026-12-05',
+    sections: [
+      {
+        h2: '1. ცალკე გარაჟი თუ სახლზე მიშენებული',
+        paragraphs: [
+          'გარაჟი შეიძლება ცალკე იდგეს ეზოში ან სახლს მიეშენოს. მიშენებული გარაჟი მოსახერხებელია, რადგან სახლიდან პირდაპირ შედიხართ, მაგრამ საჭიროებს სწორ კავშირს სახლის კონსტრუქციასთან და კარგ იზოლაციას სახლსა და გარაჟს შორის.',
+          'ცალკე მდგომი გარაჟი უფრო მარტივი ასაშენებელია და სახლის კონსტრუქციაზე არ მოქმედებს. მთავარია, ჭიშკრამდე მისასვლელი და მანქანის მობრუნების ადგილი ეზოში თავიდანვე დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '2. ზომა და განლაგება',
+        paragraphs: [
+          'გარაჟის ზომა მანქანების რაოდენობაზე და დამატებით ფუნქციებზეა დამოკიდებული: ხელსაწყოები, თაროები, ველოსიპედები ან სახელოსნო. კარგია, თუ მანქანის გვერდით კარის გასაღები და გასასვლელი ადგილი რჩება.',
+          'გარაჟის განთავსება ნაკვეთზე ადგილობრივი განაშენიანების წესებს უნდა შეესაბამებოდეს, ამიტომ ეს საკითხი მშენებლობამდე უნდა გადამოწმდეს.',
+        ],
+      },
+      {
+        h2: '3. საძირკველი და იატაკი',
+        paragraphs: [
+          'გარაჟისთვის ხშირად კეთდება ლენტური საძირკველი ან მონოლითური ფილა. იატაკი მანქანის წონას და ზეთისა და საწვავის წვეთებს უნდა უძლებდეს, ამიტომ ჩვეულებრივ არმირებული ბეტონის იატაკი კეთდება.',
+          'იატაკს მცირე დახრილობა უნდა ჰქონდეს ჭიშკრისკენ ან ტრაპისკენ, რომ წვიმის და თოვლის წყალი, რომელიც მანქანას ჩამოაქვს, არ დადგეს.',
+        ],
+      },
+      {
+        h2: '4. კედლები: ბლოკი, აგური თუ კარკასი',
+        paragraphs: [
+          'გარაჟის კედლები ხშირად ბლოკით ან აგურით შენდება. ეს გამძლე და ცეცხლგამძლე ვარიანტია. ლითონის ან ხის კარკასი უფრო მსუბუქი და სწრაფი ასაშენებელია, მაგრამ საჭიროებს კარგ მოპირკეთებას და დაცვას ნესტისგან.',
+          'თუ გარაჟი სახლზეა მიშენებული, მათ შორის კედელი ცეცხლგამძლე მასალისგან უნდა იყოს და კარი მჭიდროდ უნდა იკეტებოდეს.',
+        ],
+      },
+      {
+        h2: '5. სახურავი და წყლის არინება',
+        paragraphs: [
+          'გარაჟის სახურავი შეიძლება იყოს ბრტყელი ან დახრილი. ბრტყელს სანდო ჰიდროიზოლაცია და წყლის გადინება სჭირდება, დახრილი კი უფრო მარტივია წყლის არინებისთვის და სახლის სახურავთან ერთ სტილში ჯდება.',
+          'ღარები და წყალსაწრეტები ისე უნდა მოეწყოს, რომ წყალი ჭიშკართან და საძირკველთან არ ჩამოვიდეს.',
+        ],
+      },
+      {
+        h2: '6. ჭიშკარი, ელექტროობა და ვენტილაცია',
+        paragraphs: [
+          'ჭიშკარი შეიძლება იყოს სექციური, აწევ-დასაწევი, გასაღები ან მოძრავი. ავტომატური ჭიშკრისთვის ელექტროკაბელი კედლის ამოყვანამდე უნდა გაიყვანოს.',
+          'გარაჟში საჭიროა საკმარისი განათება, როზეტები ხელსაწყოებისთვის და ვენტილაცია, რომ გამონაბოლქვი და ნესტი არ დაგროვდეს. თუ გარაჟს სახელოსნოდაც იყენებთ, ელექტროობა ამის გათვალისწინებით უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD გარაჟის მშენებლობას ნაკვეთის დათვალიერებით იწყებს: ვარჩევთ ადგილს, ზომას და მასალას, ვამზადებთ ხარჯთაღრიცხვას სამუშაოებით და მასალებით ცალ-ცალკე და ვაშენებთ საძირკვლიდან ჭიშკრამდე.',
+          'გარაჟის მშენებლობა შეიძლება სახლის მშენებლობასთან ერთად ან მოგვიანებით, ცალკე ეტაპად გაკეთდეს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა ჯობს გარაჟისთვის, ბლოკი თუ კარკასი?',
+        a: 'ბლოკი და აგური უფრო გამძლე და ცეცხლგამძლეა, კარკასი კი უფრო მსუბუქი და სწრაფი ასაშენებელი. არჩევანი დამოკიდებულია გარაჟის დანიშნულებაზე, ბიუჯეტზე და იმაზე, მიშენებულია თუ ცალკე დგას.',
+      },
+      {
+        q: 'საჭიროა საძირკველი პატარა გარაჟისთვის?',
+        a: 'დიახ. მანქანის წონისთვის და კედლების სიმყარისთვის საჭიროა სწორი საძირკველი და არმირებული იატაკი, თორემ იატაკი შეიძლება დაბზარდეს და ჩაჯდეს.',
+      },
+      {
+        q: 'შეიძლება გარაჟის სახლზე მიშენება?',
+        a: 'დიახ, მაგრამ მიშენება სწორად უნდა დაუკავშირდეს სახლის საძირკველს და კონსტრუქციას, ხოლო სახლსა და გარაჟს შორის კედელი ცეცხლგამძლე უნდა იყოს.',
+      },
+      {
+        q: 'რა ღირს გარაჟის მშენებლობა?',
+        a: 'ფასი დამოკიდებულია ზომაზე, მასალაზე, სახურავის ტიპზე და ჭიშკარზე. ადგილის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['country-house', 'one-or-two-storey-house', 'roofing-materials'],
   },
 ];
 
@@ -7409,7 +7502,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-telavi', 'choosing-a-plot', 'frame-vs-block-house'],
+    related: ['garage-construction', 'choosing-a-plot', 'frame-vs-block-house'],
   },
   {
     slug: GUIDE_SLUGS[38],
@@ -8562,6 +8655,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-telavi', 'winter-construction', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[52],
+    metaTitle: 'Garage Construction: Foundation, Walls, Roof and Door | BAU BILD',
+    metaDescription:
+      'Building a garage next to a private house: detached or attached, foundation and floor, wall materials, roof, garage door, wiring, ventilation and drainage.',
+    h1: 'Garage construction: what to consider',
+    lead: 'A garage is one of the most common additions to a private house: for a car, tools or storage. It is a simple building, but it still needs the right foundation, floor, roof and drainage. Here is what to decide before building a garage.',
+    published: '2026-12-05',
+    sections: [
+      {
+        h2: '1. Detached or attached',
+        paragraphs: [
+          'A garage can stand on its own in the yard or be attached to the house. An attached garage is convenient because you go straight in from the house, but it needs a proper connection to the house structure and good separation between house and garage.',
+          'A detached garage is simpler to build and does not affect the house structure. The key is to plan the driveway to the door and room to turn the car from the start.',
+        ],
+      },
+      {
+        h2: '2. Size and layout',
+        paragraphs: [
+          'Garage size depends on the number of cars and extra uses: tools, shelves, bikes or a workshop. It helps to leave room to open doors and walk beside the car.',
+          'Placing the garage on the plot must follow local planning rules, so check this before building.',
+        ],
+      },
+      {
+        h2: '3. Foundation and floor',
+        paragraphs: [
+          'A garage often gets a strip foundation or a monolithic slab. The floor must take the weight of a car and drips of oil and fuel, so a reinforced concrete floor is usual.',
+          'The floor should slope slightly towards the door or a drain, so rain and snow water brought in by the car does not pool.',
+        ],
+      },
+      {
+        h2: '4. Walls: block, brick or frame',
+        paragraphs: [
+          'Garage walls are often built in block or brick. This is durable and fire-resistant. A steel or timber frame is lighter and quicker to build, but needs good cladding and protection from damp.',
+          'If the garage is attached to the house, the wall between them should be fire-resistant and the door should close tightly.',
+        ],
+      },
+      {
+        h2: '5. Roof and drainage',
+        paragraphs: [
+          'A garage roof can be flat or pitched. A flat roof needs reliable waterproofing and drainage, while a pitched roof drains more easily and matches the house roof.',
+          'Gutters and downpipes should keep water away from the door and the foundation.',
+        ],
+      },
+      {
+        h2: '6. Door, wiring and ventilation',
+        paragraphs: [
+          'The door can be sectional, up-and-over, swing or sliding. For an automatic door, run the cable before the walls go up.',
+          'A garage needs enough light, sockets for tools and ventilation so exhaust fumes and damp do not build up. If you also use it as a workshop, plan the wiring for that.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD starts every garage with a site visit: we choose location, size and materials, prepare an estimate with works and materials listed separately and build from foundation to door.',
+          'A garage can be built together with the house or later as a separate stage.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Block or frame for a garage?',
+        a: 'Block and brick are more durable and fire-resistant, a frame is lighter and quicker to build. The choice depends on use, budget and whether the garage is attached or detached.',
+      },
+      {
+        q: 'Does a small garage need a foundation?',
+        a: 'Yes. For the weight of a car and stable walls you need a proper foundation and reinforced floor, or the floor may crack and settle.',
+      },
+      {
+        q: 'Can a garage be attached to the house?',
+        a: 'Yes, but it must be properly tied to the house foundation and structure, and the wall between house and garage should be fire-resistant.',
+      },
+      {
+        q: 'How much does building a garage cost?',
+        a: 'It depends on size, materials, roof type and door. After seeing the site we prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['country-house', 'one-or-two-storey-house', 'roofing-materials'],
   },
 ];
 
