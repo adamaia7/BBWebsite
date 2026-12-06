@@ -78,6 +78,7 @@ export const GUIDE_SLUGS = [
   'house-construction-akhaltsikhe',
   'garage-construction',
   'basement-construction',
+  'renovation-construction-poti',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2303,7 +2304,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[26],
-    metaTitle: 'აბაზანის რემონტი: სამუშაოების თანმიმდევრობა და ჰიდროიზოლაცია | BAU BILD',
+    metaTitle: 'აბაზანის რემონტი თბილისში: თანმიმდევრობა და ჰიდროიზოლაცია | BAU BILD',
     metaDescription:
       'აბაზანის რემონტი სწორი თანმიმდევრობით: დემონტაჟი, სანტექნიკა, ელექტროობა, მოჭიმვა დახრით, ჰიდროიზოლაცია, კაფელი, ვენტილაცია და მოწყობილობები.',
     h1: 'აბაზანის რემონტი: სამუშაოების თანმიმდევრობა და ჰიდროიზოლაცია',
@@ -2362,6 +2363,14 @@ const ka: Guide[] = [
           'ბოლოს მონტაჟდება მოწყობილობები, შემრევები, სარკე და აქსესუარები. ყველაფერი მუშაობაში შეამოწმეთ: წყლის ნაკადი, დრენაჟი, გაჟონვა შეერთებებთან.',
         ],
       },
+      {
+        h2: '8. აბაზანის რემონტი ძველ კორპუსში',
+        paragraphs: [
+          'ძველ კორპუსში აბაზანის რემონტისას განსაკუთრებული ყურადღება სჭირდება საერთო ვერტიკალურ მილებს. თუ ისინი ძველი და დაზიანებულია, მათი შეცვლა მეზობლებთან შეთანხმებით უმჯობესია რემონტის დროს მოხდეს, სანამ კედელი ფილით დაიფარება.',
+          'ასევე მნიშვნელოვანია ქვედა მეზობლის დაცვა: იატაკის სრული ჰიდროიზოლაცია კედლებზე ამოსვლით და სველი წერტილების სწორი შეერთება. ძველ სახლში ვენტილაციის არხი ხშირად დახშულია, ამიტომ მისი შემოწმება და საჭიროებისას ძალით გამწოვის დაყენება ობის თავიდან აცილებას უწყობს ხელს.',
+          'BAU BILD აბაზანის რემონტს ცალკე ან ბინის რემონტის ნაწილად აკეთებს და დემონტაჟის შემდეგ ყოველთვის ამოწმებს მილებს, ვენტილაციას და იატაკის მდგომარეობას.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2380,8 +2389,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ მხოლოდ აბაზანის რემონტს, ბინის დანარჩენი ნაწილის გარეშე?',
         a: 'დიახ. დაგვიკავშირდით, ვნახავთ აბაზანას, შევაფასებთ მილების, ვენტილაციის და ზედაპირების მდგომარეობას და შევადგენთ სამუშაოების დეტალურ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'საჭიროა საერთო მილის შეცვლა აბაზანის რემონტისას?',
+        a: 'თუ საერთო ვერტიკალური მილი ძველი ან დაზიანებულია, მისი შეცვლა რემონტის დროს ჯობს, ფილის დაგებამდე. ეს სამუშაო მეზობლებთან შეთანხმებას მოითხოვს.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-06',
     related: ['kitchen-renovation', 'apartment-renovation', 'old-apartment-renovation'],
   },
   {
@@ -2985,7 +2999,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-kutaisi', 'construction-renovation-rustavi', 'new-build-renovation'],
+    related: ['renovation-construction-poti', 'renovation-construction-kutaisi', 'new-build-renovation'],
   },
   {
     slug: GUIDE_SLUGS[34],
@@ -4640,6 +4654,85 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-on-slope', 'house-design', 'one-or-two-storey-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[54],
+    metaTitle: 'რემონტი და მშენებლობა ფოთში: ნესტი, ჭაობიანი გრუნტი, ზღვის ქარი | BAU BILD',
+    metaDescription:
+      'ბინის და სახლის რემონტი და მშენებლობა ფოთში: ძალიან ნოტიო კლიმატი, კოლხეთის დაბლობის სუსტი და ჭაობიანი გრუნტი, მაღალი გრუნტის წყალი, მარილიანი ზღვის ჰაერი და ქარი, ძველი კორპუსები და კომერციული ობიექტები.',
+    h1: 'რემონტი და მშენებლობა ფოთში: რა უნდა გაითვალისწინოთ',
+    lead: 'ფოთი ზღვისპირა საპორტო ქალაქია კოლხეთის დაბლობზე, რიონის შესართავთან. აქ რემონტისა და მშენებლობის პირობები განსაკუთრებულია: ძალიან ნოტიო ჰაერი, ხშირი წვიმა, სუსტი და წყალგაჯერებული გრუნტი, მარილიანი ზღვის ქარი. აქ ავხსნით, რა უნდა იცოდეთ ბინის რემონტამდე ან სახლის მშენებლობამდე ფოთში.',
+    published: '2026-12-06',
+    sections: [
+      {
+        h2: '1. კლიმატი: ნესტი მთელი წლის განმავლობაში',
+        paragraphs: [
+          'ფოთი საქართველოს ერთ-ერთი ყველაზე ნოტიო და წვიმიანი ქალაქია. ზამთარი რბილია, მაგრამ ჰაერი თითქმის მუდმივად ტენიანია, ამიტომ ბინებში და სახლებში ობი და ნესტი ყველაზე გავრცელებული პრობლემაა.',
+          'რემონტისას მთავარია ვენტილაცია, ტენგამძლე მასალები და კედლების სწორი დამუშავება ანტისეპტიკით, რომ ობი ახალი მოპირკეთების ქვეშ არ დაბრუნდეს.',
+        ],
+      },
+      {
+        h2: '2. გრუნტი: სუსტი, ჭაობიანი და წყალგაჯერებული',
+        paragraphs: [
+          'ქალაქის დიდი ნაწილი დაბლობზე, ყოფილ ჭაობიან ტერიტორიებზე და მდინარის ნალექებზე დგას. ასეთი გრუნტი ხშირად სუსტია და მასში გრუნტის წყალი ზედაპირთან ძალიან ახლოსაა.',
+          'ამიტომ ფოთში სახლის მშენებლობა გრუნტის კვლევის გარეშე არ უნდა დაიწყოს. სუსტ გრუნტზე ხშირად საჭიროა მონოლითური ფილა ან ხიმინჯები, ხოლო სარდაფის მოწყობა მაღალი გრუნტის წყლის გამო ხშირად არ ღირს.',
+        ],
+      },
+      {
+        h2: '3. წყლის არინება და დატბორვისგან დაცვა',
+        paragraphs: [
+          'ხშირი და ძლიერი წვიმის დროს დაბალ ადგილებში წყალი შეიძლება დიდხანს დადგეს. ახალი სახლის პირველი სართულის იატაკი უმჯობესია მიწის დონიდან საკმარისად მაღლა იყოს, ეზოს კი სწორი დახრილობა და წყალგაყვანა ჰქონდეს.',
+          'სახურავის ღარები და წყალსაწრეტები ისე უნდა მოეწყოს, რომ წყალი საძირკველს დაშორდეს და ეზოს სადრენაჟო სისტემაში ჩავიდეს.',
+        ],
+      },
+      {
+        h2: '4. მარილიანი ზღვის ჰაერი და ქარი',
+        paragraphs: [
+          'ზღვის სიახლოვეს ჰაერში მარილი ლითონს სწრაფად აჟანგებს. ამიტომ ფასადზე, აივნებზე და სახურავზე ლითონის ელემენტებისთვის საჭიროა კოროზიამედეგი მასალები ან კარგი დამცავი საფარი.',
+          'ზღვიდან ქარი წვიმას კედლებზე ირიბად აყრის, ამიტომ ფასადი, ფანჯრების პერიმეტრი და აივნების შეერთებები განსაკუთრებით კარგად უნდა იყოს დალუქული.',
+        ],
+      },
+      {
+        h2: '5. ძველი კორპუსების ბინები',
+        paragraphs: [
+          'ფოთის ბინების დიდი ნაწილი ძველ კორპუსებშია. ასეთი ბინის რემონტი ხშირად კაპიტალურია: ელექტროგაყვანილობის, მილების, ფანჯრების შეცვლა და ნესტიანი კედლების და კუთხეების დამუშავება.',
+          'პირველ სართულებზე ხშირად ნესტი სარდაფიდან და გრუნტიდან ადის, ამიტომ იატაკის ჰიდროიზოლაცია და კედლის ქვედა ნაწილის დამუშავება რემონტის მნიშვნელოვანი ნაწილია.',
+        ],
+      },
+      {
+        h2: '6. კომერციული და საწყობის ობიექტები',
+        paragraphs: [
+          'როგორც საპორტო და სავაჭრო ქალაქში, ფოთში ბევრია ოფისი, მაღაზია და საწყობი. ასეთი ობიექტების რემონტისას მნიშვნელოვანია გამძლე იატაკი, ნესტისგან დაცვა და სამუშაოს დაგეგმვა ისე, რომ ბიზნესის საქმიანობა მინიმალურად შეფერხდეს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ფოთში',
+        paragraphs: [
+          'ჯერ ვათვალიერებთ ბინას, სახლს, კომერციულ ფართს ან ნაკვეთს და ვაფასებთ მის მდგომარეობას, განსაკუთრებით ნესტს და წყლის არინებას. შემდეგ ვამზადებთ ხარჯთაღრიცხვას სამუშაოებით და მასალებით ცალ-ცალკე და ვთანხმდებით გრაფიკზე.',
+          'ვმუშაობთ ფოთში და სამეგრელოსა და გურიის სანაპირო ზოლის სხვა დასახლებებში. სამუშაოს ვაკონტროლებთ ადგილზე და დამკვეთს რეგულარულად ვაწვდით ინფორმაციას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აკეთებთ რემონტს ფოთში?',
+        a: 'დიახ. BAU BILD ბინის, სახლის და კომერციული ფართის რემონტს, ასევე სახლის მშენებლობას აკეთებს ფოთში და სანაპირო ზოლის სხვა დასახლებებში.',
+      },
+      {
+        q: 'როგორ მოვიშორო ობი ფოთის ბინაში?',
+        a: 'ჯერ უნდა აღმოიფხვრას ნესტის მიზეზი, შემდეგ კედელი გაიწმინდოს და ანტისეპტიკით დამუშავდეს. მთავარია ვენტილაცია, ტენგამძლე მასალები და სწორად დაყენებული ფანჯრები.',
+      },
+      {
+        q: 'რა საძირკველი ჯობს ფოთში სახლისთვის?',
+        a: 'სუსტ და წყალგაჯერებულ გრუნტზე ხშირად მონოლითური ფილა ან ხიმინჯები გამოიყენება. საბოლოო გადაწყვეტილებას გრუნტის კვლევის შედეგით კონსტრუქტორი იღებს.',
+      },
+      {
+        q: 'რა ღირს რემონტი ფოთში?',
+        a: 'ფასი ფართის მდგომარეობაზე, სამუშაოს მოცულობაზე და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-construction-batumi', 'house-construction-zugdidi', 'roof-leak'],
   },
 ];
 
@@ -7271,7 +7364,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-kutaisi', 'construction-renovation-rustavi', 'new-build-renovation'],
+    related: ['renovation-construction-poti', 'renovation-construction-kutaisi', 'new-build-renovation'],
   },
   {
     slug: GUIDE_SLUGS[34],
@@ -8909,6 +9002,85 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-on-slope', 'house-design', 'one-or-two-storey-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[54],
+    metaTitle: 'Renovation and Construction in Poti: Damp, Marshy Ground, Sea Wind | BAU BILD',
+    metaDescription:
+      'Apartment and house renovation and construction in Poti: a very humid climate, weak and marshy Kolkheti lowland ground, high groundwater, salty sea air and wind, old apartment blocks and commercial premises.',
+    h1: 'Renovation and construction in Poti: what to consider',
+    lead: 'Poti is a coastal port city on the Kolkheti lowland, at the mouth of the Rioni. Conditions for renovation and building are special here: very humid air, frequent rain, weak waterlogged ground and salty sea wind. Here is what to know before renovating an apartment or building a house in Poti.',
+    published: '2026-12-06',
+    sections: [
+      {
+        h2: '1. Climate: damp all year round',
+        paragraphs: [
+          'Poti is one of the most humid and rainy cities in Georgia. Winters are mild, but the air is almost always moist, so mould and damp are the most common problems in apartments and houses.',
+          'In renovation the key is ventilation, moisture-resistant materials and proper wall treatment with antiseptic, so mould does not come back under the new finish.',
+        ],
+      },
+      {
+        h2: '2. Ground: weak, marshy and waterlogged',
+        paragraphs: [
+          'Much of the city stands on lowland, former marshland and river deposits. Such ground is often weak, with groundwater very close to the surface.',
+          'So building a house in Poti should not start without a ground survey. On weak ground a monolithic slab or piles are often needed, and a basement is often not worth it because of high groundwater.',
+        ],
+      },
+      {
+        h2: '3. Drainage and flood protection',
+        paragraphs: [
+          'In heavy rain, water can stand for a long time in low spots. The ground floor of a new house is best set well above ground level, and the yard needs proper falls and drainage.',
+          'Gutters and downpipes should carry water away from the foundation into the yard drainage system.',
+        ],
+      },
+      {
+        h2: '4. Salty sea air and wind',
+        paragraphs: [
+          'Near the sea, salt in the air quickly corrodes metal. So metal elements on facades, balconies and roofs need corrosion-resistant materials or good protective coatings.',
+          'Sea wind drives rain against walls at an angle, so facades, window perimeters and balcony joints must be sealed especially well.',
+        ],
+      },
+      {
+        h2: '5. Apartments in old blocks',
+        paragraphs: [
+          'Many Poti apartments are in older blocks. Renovating them is often a full renovation: replacing wiring, pipes and windows and treating damp walls and corners.',
+          'On ground floors damp often rises from the basement and ground, so floor waterproofing and treating the lower part of walls are an important part of the work.',
+        ],
+      },
+      {
+        h2: '6. Commercial and warehouse premises',
+        paragraphs: [
+          'As a port and trading city, Poti has many offices, shops and warehouses. Renovating them calls for durable floors, protection from damp and planning the work so the business is disrupted as little as possible.',
+        ],
+      },
+      {
+        h2: '7. How we work in Poti',
+        paragraphs: [
+          'First we inspect the apartment, house, commercial space or plot and assess its condition, especially damp and drainage. Then we prepare an estimate with works and materials listed separately and agree a schedule.',
+          'We work in Poti and other settlements along the Samegrelo and Guria coast. We supervise the work on site and keep the client regularly informed.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you renovate in Poti?',
+        a: 'Yes. BAU BILD renovates apartments, houses and commercial spaces and builds houses in Poti and other coastal settlements.',
+      },
+      {
+        q: 'How do I get rid of mould in a Poti apartment?',
+        a: 'First remove the cause of damp, then clean the wall and treat it with antiseptic. The key is ventilation, moisture-resistant materials and properly installed windows.',
+      },
+      {
+        q: 'What foundation suits a house in Poti?',
+        a: 'On weak, waterlogged ground a monolithic slab or piles are often used. The structural engineer makes the final decision based on the ground survey.',
+      },
+      {
+        q: 'How much does renovation cost in Poti?',
+        a: 'It depends on the condition, scope of work and materials. After a site visit we prepare an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-construction-batumi', 'house-construction-zugdidi', 'roof-leak'],
   },
 ];
 
