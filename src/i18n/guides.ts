@@ -80,6 +80,7 @@ export const GUIDE_SLUGS = [
   'basement-construction',
   'renovation-construction-poti',
   'fence-construction',
+  'warehouse-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1225,7 +1226,7 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-12-02',
-    related: ['office-renovation', 'pharmacy-fit-out', 'reading-an-estimate'],
+    related: ['office-renovation', 'warehouse-construction', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[12],
@@ -2413,7 +2414,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[27],
-    metaTitle: 'რემონტის ყველაზე ხშირი შეცდომები და როგორ ავიცილოთ | BAU BILD',
+    metaTitle: 'ბინის რემონტის ყველაზე ხშირი შეცდომები და როგორ ავიცილოთ | BAU BILD',
     metaDescription:
       'ბინის ან სახლის რემონტის ყველაზე ხშირი შეცდომები: გეგმის გარეშე დაწყება, ბუნდოვანი ხარჯთაღრიცხვა, ძველი გაყვანილობა, ჰიდროიზოლაცია, გაშრობა და ჩაბარება.',
     h1: 'რემონტის ყველაზე ხშირი შეცდომები და როგორ ავიცილოთ ისინი',
@@ -2476,6 +2477,13 @@ const ka: Guide[] = [
           'ხარვეზები ჩამოწერეთ და შეთანხმდით, როდის გასწორდება. ასევე მოითხოვეთ გაყვანილობის სქემა ან ფოტოები, რომ მომავალში იცოდეთ, სად გადის მილები და კაბელები.',
         ],
       },
+      {
+        h2: '9. გადაწყვეტილებების შეცვლა რემონტის შუაში',
+        paragraphs: [
+          'ერთ-ერთი ყველაზე ძვირი შეცდომაა გეგმის შეცვლა მაშინ, როცა სამუშაო უკვე მიმდინარეობს: როზეტის ან ნათურის გადატანა ბათქაშის შემდეგ, სველი წერტილის გადაადგილება ფილის დაგების შემდეგ ან ტიხრის დამატება შეღებვის შემდეგ. ყოველი ასეთი ცვლილება დასრულებული სამუშაოს დანგრევას და თავიდან გაკეთებას ნიშნავს.',
+          'ამის თავიდან ასაცილებლად ავეჯის, ტექნიკის და განათების განლაგება რემონტის დაწყებამდე უნდა გადაწყდეს და ნახაზზე აისახოს. თუ ცვლილება მაინც საჭიროა, ის წერილობით უნდა შეთანხმდეს და მისი ღირებულება სამუშაოს დაწყებამდე უნდა ცნობილი იყოს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2494,8 +2502,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ ბინის და სახლის რემონტს თბილისში?',
         a: 'დიახ. ვაკეთებთ ბინისა და სახლის რემონტს თბილისში და მთელ საქართველოში, შავი კარკასიდან მზა ინტერიერამდე. დაგვიკავშირდით, ვნახავთ ობიექტს და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'შეიძლება გეგმის შეცვლა უკვე დაწყებულ რემონტში?',
+        a: 'შეიძლება, მაგრამ რაც უფრო გვიან, მით უფრო ძვირია, რადგან ხშირად დასრულებული სამუშაოს დანგრევას მოითხოვს. ამიტომ ავეჯის, ტექნიკის და განათების განლაგება წინასწარ უნდა გადაწყდეს, ხოლო ყოველი ცვლილება წერილობით შეთანხმდეს.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-06',
     related: ['renovation-sequence', 'apartment-renovation', 'reading-an-estimate'],
   },
   {
@@ -4825,6 +4838,84 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['garage-construction', 'choosing-a-plot', 'country-house'],
   },
+  {
+    slug: GUIDE_SLUGS[56],
+    metaTitle: 'საწყობის მშენებლობა: დაგეგმვა, კონსტრუქცია და იატაკი | BAU BILD',
+    metaDescription:
+      'საწყობის და მცირე სამრეწველო შენობის მშენებლობა: ნაკვეთი და მისასვლელი, ლითონის თუ რკინაბეტონის კარკასი, იატაკი დატვირთვაზე, ჭიშკარი, დათბუნება და ინჟინერია.',
+    h1: 'საწყობის მშენებლობა: რით იწყება და რა უნდა გაითვალისწინოთ',
+    lead: 'საწყობი სახლისგან განსხვავებით მოქმედი ბიზნესის ინსტრუმენტია: მისი ფორმა, სიმაღლე, იატაკი და ჭიშკარი იმაზეა დამოკიდებული, რა შეინახება და როგორ იმოძრავებს ტვირთი. აქ ავხსნით, როგორ იგეგმება საწყობის ან მცირე სამრეწველო შენობის მშენებლობა.',
+    published: '2026-12-06',
+    sections: [
+      {
+        h2: '1. დაიწყეთ ტვირთით და პროცესით',
+        paragraphs: [
+          'პირველი კითხვაა, რა შეინახება და როგორ: პალეტები თაროებზე, მძიმე ტექნიკა, მაცივარში შესანახი პროდუქცია თუ წარმოების ხაზი. აქედან გამომდინარეობს შენობის სიმაღლე, სვეტებს შორის მანძილი, იატაკის მზიდუნარიანობა და ჭიშკრების რაოდენობა.',
+          'კარგია, თუ შემკვეთი თავიდანვე აღწერს ტვირთის მოძრაობას: სად შემოდის მანქანა, სად იტვირთება, სად ინახება და საიდან გადის. ეს სქემა პროექტის საფუძველი ხდება.',
+        ],
+      },
+      {
+        h2: '2. ნაკვეთი და მისასვლელი',
+        paragraphs: [
+          'საწყობის ნაკვეთზე მთავარია მისასვლელი სატვირთო მანქანებისთვის, მოსახვევი სივრცე და დატვირთვის ზონა. ასევე უნდა შემოწმდეს ელექტროენერგიის, წყლის და კანალიზაციის მიერთების შესაძლებლობა და გრუნტის მდგომარეობა.',
+          'ნაკვეთის მიზნობრიობა და სამშენებლო ნებართვის პირობები მშენებლობამდე უნდა გადამოწმდეს შესაბამის უწყებაში.',
+        ],
+      },
+      {
+        h2: '3. კარკასი: ლითონი თუ რკინაბეტონი',
+        paragraphs: [
+          'საწყობებისთვის ხშირად ლითონის კარკასს ირჩევენ: ის დიდ მალებს ფარავს, სწრაფად აიწყობა და შიდა სივრცეს სვეტებისგან ათავისუფლებს. კედლები და სახურავი ამ შემთხვევაში ხშირად სენდვიჩ-პანელებით კეთდება.',
+          'რკინაბეტონის კარკასი ან ბლოკის კედლები უფრო მასიურია და მაშინ ჯდება, როცა საჭიროა ცეცხლგამძლეობა, ხმის იზოლაცია ან შენობაზე მეორე სართულის დაშენება. არჩევანი კონსტრუქტორის გაანგარიშებით კეთდება.',
+        ],
+      },
+      {
+        h2: '4. იატაკი: საწყობის ყველაზე დატვირთული ნაწილი',
+        paragraphs: [
+          'საწყობის იატაკი თაროების, პალეტების და დამტვირთავი ტექნიკის წონას უძლებს, ამიტომ ის მყარ, კარგად დატკეპნილ საფუძველზე და არმირებული ბეტონით კეთდება. ზედაპირი უნდა იყოს სწორი და მტვრისგან დაცული.',
+          'იატაკის ტიპი, სისქე და არმირება პროექტში დატვირთვის მიხედვით განისაზღვრება. ეს ის ადგილია, სადაც დაზოგვა მოგვიანებით ბზარებით და ჩაჯდომით ბრუნდება.',
+        ],
+      },
+      {
+        h2: '5. ჭიშკარი, სახურავი და დათბუნება',
+        paragraphs: [
+          'ჭიშკრის ზომა და ტიპი ტრანსპორტზეა დამოკიდებული. სექციური ან სწრაფად მოძრავი ჭიშკარი სითბოს უკეთ ინარჩუნებს. დატვირთვის ზონაში ხშირად აკეთებენ ფარდულს ან რამპას.',
+          'გაუთბობელ საწყობსაც სჭირდება წყალგაუმტარი სახურავი, კარგი წყალარინება და ვენტილაცია, რომ შიგნით კონდენსატი არ დაგროვდეს. გასათბობ ან მაცივარ საწყობში დათბუნების სისქე და პანელების ტიპი წინასწარ გამოითვლება.',
+        ],
+      },
+      {
+        h2: '6. ინჟინერია და უსაფრთხოება',
+        paragraphs: [
+          'საწყობს სჭირდება საკმარისი ელექტროსიმძლავრე, ბუნებრივი და ხელოვნური განათება, ხანძარსაწინააღმდეგო სისტემა და ევაკუაციის გზები. ოფისი, სველი წერტილები და პერსონალის ოთახი შენობის ნაწილია და გეგმაში თავიდანვე უნდა აისახოს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD საწყობის მშენებლობას ნაკვეთის დათვალიერებით და შემკვეთის პროცესის გაცნობით იწყებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას და ვაშენებთ ეტაპობრივად: საძირკველი, კარკასი, სახურავი და კედლები, იატაკი, ინჟინერია და ჩაბარება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი ჯობს საწყობისთვის, ლითონის თუ რკინაბეტონის კარკასი?',
+        a: 'ლითონის კარკასი დიდ მალებს ფარავს და სწრაფად აიწყობა, ამიტომ საწყობებისთვის ხშირად ის ირჩევა. რკინაბეტონი ჯობს, როცა საჭიროა მეტი ცეცხლგამძლეობა, ხმის იზოლაცია ან დაშენება. გადაწყვეტილება კონსტრუქტორის გაანგარიშებით მიიღება.',
+      },
+      {
+        q: 'რატომ არის საწყობის იატაკი ასეთი მნიშვნელოვანი?',
+        a: 'იატაკი თაროების, ტვირთის და ტექნიკის წონას უძლებს. თუ საფუძველი ან არმირება არასაკმარისია, იატაკი იბზარება და ჯდება, რის გამოსწორებაც მოქმედ საწყობში რთულია.',
+      },
+      {
+        q: 'აშენებთ საწყობს თბილისის გარეთ?',
+        a: 'დიახ, ვმუშაობთ მთელ საქართველოში. სამუშაოს დაწყებამდე ნაკვეთს ადგილზე ვათვალიერებთ.',
+      },
+      {
+        q: 'რა ღირს საწყობის მშენებლობა?',
+        a: 'ფასი ფართზე, სიმაღლეზე, კარკასის ტიპზე, იატაკზე, დათბუნებაზე და ინჟინერიაზეა დამოკიდებული. ნაკვეთის ნახვის და მოთხოვნების გაცნობის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'choosing-a-plot', 'construction-supervision'],
+  },
 ];
 
 const en: Guide[] = [
@@ -5747,7 +5838,7 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-11-24',
-    related: ['office-renovation', 'pharmacy-fit-out', 'reading-an-estimate'],
+    related: ['office-renovation', 'warehouse-construction', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[12],
@@ -9250,6 +9341,84 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['garage-construction', 'choosing-a-plot', 'country-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[56],
+    metaTitle: 'Warehouse Construction: Planning, Structure and Floors | BAU BILD',
+    metaDescription:
+      'Building a warehouse or small industrial building: plot and access, steel or reinforced concrete frame, heavy-duty floors, gates, insulation and services.',
+    h1: 'Warehouse construction: where it starts and what to consider',
+    lead: 'Unlike a house, a warehouse is a working business tool: its shape, height, floor and gates depend on what is stored and how goods move. Here is how building a warehouse or small industrial building is planned.',
+    published: '2026-12-06',
+    sections: [
+      {
+        h2: '1. Start with the goods and the process',
+        paragraphs: [
+          'The first question is what will be stored and how: pallets on racks, heavy equipment, chilled products or a production line. This determines the building height, column spacing, floor load capacity and number of gates.',
+          'It helps if the client describes the flow from the start: where trucks arrive, where they load, where goods are stored and where they leave. That diagram becomes the basis of the design.',
+        ],
+      },
+      {
+        h2: '2. Plot and access',
+        paragraphs: [
+          'For a warehouse plot the key points are truck access, turning space and a loading area. Also check connections for power, water and sewage, and the ground conditions.',
+          'The plot designation and building permit conditions should be checked with the relevant authority before building.',
+        ],
+      },
+      {
+        h2: '3. Frame: steel or reinforced concrete',
+        paragraphs: [
+          'Warehouses often use a steel frame: it spans large distances, goes up quickly and keeps the interior free of columns. Walls and roof are then often made of sandwich panels.',
+          'A reinforced concrete frame or block walls are heavier and suit cases that need fire resistance, sound insulation or a future upper floor. The choice is made from a structural engineer\'s calculation.',
+        ],
+      },
+      {
+        h2: '4. The floor: the most loaded part',
+        paragraphs: [
+          'A warehouse floor carries racks, pallets and handling equipment, so it is built on a firm, well-compacted base with reinforced concrete. The surface should be level and dust-proof.',
+          'Floor type, thickness and reinforcement are set in the design from the loads. This is where savings come back later as cracks and settlement.',
+        ],
+      },
+      {
+        h2: '5. Gates, roof and insulation',
+        paragraphs: [
+          'Gate size and type depend on the vehicles. Sectional or high-speed doors hold heat better. A canopy or ramp is often built at the loading area.',
+          'Even an unheated warehouse needs a watertight roof, good drainage and ventilation so condensation does not build up inside. For heated or cold-storage warehouses the insulation thickness and panel type are calculated in advance.',
+        ],
+      },
+      {
+        h2: '6. Services and safety',
+        paragraphs: [
+          'A warehouse needs enough electrical capacity, natural and artificial light, fire protection and escape routes. Office space, toilets and a staff room are part of the building and should be in the plan from the start.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD starts a warehouse project with a site visit and by learning the client\'s process. We then prepare an estimate and build in stages: foundation, frame, roof and walls, floor, services and handover.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which is better for a warehouse, steel or concrete frame?',
+        a: 'A steel frame spans large distances and goes up quickly, so it is often chosen for warehouses. Concrete is better when more fire resistance, sound insulation or a future extension is needed. The decision follows a structural calculation.',
+      },
+      {
+        q: 'Why does the warehouse floor matter so much?',
+        a: 'The floor carries racks, goods and equipment. If the base or reinforcement is not enough, the floor cracks and settles, which is hard to fix in a working warehouse.',
+      },
+      {
+        q: 'Do you build warehouses outside Tbilisi?',
+        a: 'Yes, we work across Georgia. We visit the plot before starting.',
+      },
+      {
+        q: 'How much does a warehouse cost to build?',
+        a: 'It depends on area, height, frame type, floor, insulation and services. After seeing the plot and the requirements we prepare an estimate.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'choosing-a-plot', 'construction-supervision'],
   },
 ];
 
