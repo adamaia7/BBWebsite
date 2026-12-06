@@ -79,6 +79,7 @@ export const GUIDE_SLUGS = [
   'garage-construction',
   'basement-construction',
   'renovation-construction-poti',
+  'fence-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1021,6 +1022,14 @@ const ka: Guide[] = [
           'ძველ ბინაში რემონტისას ხშირად ჩნდება ფარული პრობლემები, მაგალითად დაზიანებული მილი იატაკის ქვეშ ან ძველი სადენი კედელში. ამიტომ ხარჯთაღრიცხვაში მცირე რეზერვის გათვალისწინება გონივრულია.',
         ],
       },
+      {
+        h2: '9. ნესტი და ობი ძველ ბინაში',
+        paragraphs: [
+          'ძველ ბინაში ნესტის და ობის მიზეზი ხშირად რამდენიმეა ერთად: სახურავიდან ან მეზობლისგან ჟონვა, დაზიანებული მილი, ცივი კუთხეები და ვენტილაციის ნაკლებობა. რემონტამდე ყველა მიზეზი უნდა გამოვლინდეს, თორემ ობი ახალი საღებავის ქვეშ დაბრუნდება.',
+          'დაზიანებული ბათქაში უნდა მოიხსნას, კედელი გაშრეს და ანტისეპტიკით დამუშავდეს. ცივი კედლების და კუთხეების დათბუნება და ვენტილაციის აღდგენა, განსაკუთრებით აბაზანაში და სამზარეულოში, ნესტის დაბრუნებას ხელს უშლის.',
+          'BAU BILD ძველი ბინის რემონტის დაწყებამდე ნესტის წყაროებს ამოწმებს და მის აღმოფხვრას ხარჯთაღრიცხვაში ცალკე სამუშაოდ წერს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1043,9 +1052,13 @@ const ka: Guide[] = [
         q: 'რა ღირს ძველი ბინის რემონტი?',
         a: 'ფასი ბინის ფართზე, მდგომარეობასა და სამუშაოების მოცულობაზეა დამოკიდებული. ბინის ნახვის შემდეგ გიმზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
       },
+      {
+        q: 'როგორ მოვიშორო ობი ძველ ბინაში რემონტისას?',
+        a: 'ჯერ უნდა აღმოიფხვრას ნესტის მიზეზი, შემდეგ დაზიანებული ბათქაში მოიხსნას, კედელი გაშრეს და ანტისეპტიკით დამუშავდეს. ბოლოს საჭიროა ვენტილაციის აღდგენა და, თუ კედელი ცივია, მისი დათბუნება.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     related: ['stairwell-renovation', 'electrical-rewiring', 'bathroom-renovation'],
   },
   {
@@ -4573,7 +4586,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'one-or-two-storey-house', 'roofing-materials'],
+    related: ['fence-construction', 'country-house', 'roofing-materials'],
   },
   {
     slug: GUIDE_SLUGS[53],
@@ -4733,6 +4746,84 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-construction-batumi', 'house-construction-zugdidi', 'roof-leak'],
+  },
+  {
+    slug: GUIDE_SLUGS[55],
+    metaTitle: 'ღობის მშენებლობა: მასალები, საძირკველი და ჭიშკარი | BAU BILD',
+    metaDescription:
+      'ღობის მშენებლობა კერძო სახლის და ნაკვეთის გარშემო: ბლოკის, ქვის, ლითონის და კომბინირებული ღობე, საძირკველი, ბოძები, ჭიშკარი, წყლის არინება და ფერდობზე ღობე.',
+    h1: 'ღობის მშენებლობა: რა უნდა გაითვალისწინოთ',
+    lead: 'ღობე ხშირად პირველი რამაა, რასაც ნაკვეთზე აშენებენ: ის საზღვარს აჩენს, იცავს ეზოს და სახლის გარეგნობის ნაწილი ხდება. მარტივი ნაგებობა ჩანს, მაგრამ არასწორი საძირკველი ან წყლის არინება ღობეს რამდენიმე წელიწადში ახრის ან ბზარავს. აქ ავხსნით, როგორ აშენდეს ღობე სწორად.',
+    published: '2026-12-06',
+    sections: [
+      {
+        h2: '1. ჯერ საზღვრები და წესები',
+        paragraphs: [
+          'ღობის აშენებამდე ნაკვეთის საზღვრები ზუსტად უნდა იყოს დადგენილი, იდეალურად აზომვითი ნახაზით. მეზობელთან საზღვარზე ღობე უმჯობესია წინასწარ შეთანხმებით აშენდეს.',
+          'ღობის სიმაღლე და ტიპი ქუჩის მხარეს ზოგჯერ ადგილობრივ წესებს ექვემდებარება, ამიტომ ეს საკითხი მშენებლობამდე უნდა გადამოწმდეს მუნიციპალიტეტში.',
+        ],
+      },
+      {
+        h2: '2. მასალის არჩევა',
+        paragraphs: [
+          'ბლოკის ან აგურის ღობე მყარია, ხმას ამცირებს და ეზოს სრულად ფარავს, მაგრამ მძიმეა და ძლიერ საძირკველს საჭიროებს. ქვის ღობე ლამაზი და გამძლეა, თუმცა მეტ შრომას მოითხოვს.',
+          'ლითონის ღობე, მაგალითად პროფილის ფურცელი, გისოსი ან ბადე, მსუბუქია და სწრაფად შენდება. ხშირად ირჩევენ კომბინირებულ ვარიანტს: ბლოკის ან ქვის ბოძები და ცოკოლი, მათ შორის ლითონის სექციებით.',
+        ],
+      },
+      {
+        h2: '3. საძირკველი და ბოძები',
+        paragraphs: [
+          'მძიმე, ქვის ან ბლოკის ღობეს ლენტური საძირკველი სჭირდება, რომლის სიღრმე გრუნტზე და კლიმატზეა დამოკიდებული. ცივ რეგიონებში საძირკველი გრუნტის გაყინვის გათვალისწინებით უნდა გაკეთდეს.',
+          'მსუბუქი ლითონის ღობისთვის ხშირად საკმარისია ბეტონში ჩასმული ბოძები ან ბოძებს შორის დაბალი ბეტონის ცოკოლი, რომელიც ღობის ქვედა ნაწილს ნესტისგან და მიწისგან იცავს.',
+        ],
+      },
+      {
+        h2: '4. წყალი და ღობე',
+        paragraphs: [
+          'ღობე წყლის მოძრაობას ეზოში არ უნდა უშლიდეს ხელს. თუ ნაკვეთი დახრილია, მყარი ღობე შეიძლება კაშხალივით იქცეს და წყალი ეზოში დააგუბოს. ამიტომ ცოკოლში საჭიროა წყალგამტარი ხვრელები ან ღობის გასწვრივ დრენაჟი.',
+          'ბლოკის ღობის თავზე საჭიროა თავსახური, რომ წვიმის წყალი წყობაში არ ჩავიდეს და ზამთარში ყინვამ არ დააზიანოს.',
+        ],
+      },
+      {
+        h2: '5. ღობე ფერდობზე',
+        paragraphs: [
+          'ფერდობზე ღობე ჩვეულებრივ საფეხურებად შენდება, ისე რომ თითოეული სექცია ჰორიზონტალური იყოს. თუ ღობე ამავე დროს გრუნტს აკავებს, ის უკვე საყრდენი კედელია და კონსტრუქტორის გაანგარიშებას საჭიროებს.',
+        ],
+      },
+      {
+        h2: '6. ჭიშკარი და კარი',
+        paragraphs: [
+          'ჭიშკარი შეიძლება იყოს გასაღები ან მოძრავი. მოძრავი ჭიშკარი ადგილს ზოგავს, მაგრამ ღობის გასწვრივ თავისუფალ სივრცეს და საკუთარ საძირკველს საჭიროებს. ავტომატური ჭიშკრისთვის ელექტროკაბელი ღობის აშენებამდე უნდა გაიყვანოს.',
+          'ჭიშკრის ბოძები ღობის ყველაზე დატვირთული ნაწილია, ამიტომ მათ ძლიერი საძირკველი და არმატურა სჭირდებათ.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD ღობის მშენებლობას ნაკვეთის დათვალიერებით იწყებს: ვამოწმებთ საზღვრებს, რელიეფს და წყლის მოძრაობას, ვარჩევთ მასალას და ვამზადებთ ხარჯთაღრიცხვას. ღობე შეიძლება აშენდეს სახლის მშენებლობამდე, მის პარალელურად ან შემდეგ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა ღობე ჯობს კერძო სახლისთვის?',
+        a: 'ეს დამოკიდებულია მიზანზე: სრული დახურვისთვის და ხმაურისგან დაცვისთვის ბლოკის ან ქვის ღობე ჯობს, სწრაფი და ეკონომიური ვარიანტისთვის კი ლითონის. ხშირად კომბინირებული ღობე ირჩევა.',
+      },
+      {
+        q: 'საჭიროა საძირკველი ღობისთვის?',
+        a: 'მძიმე ღობისთვის, ბლოკის ან ქვის, საჭიროა ლენტური საძირკველი. მსუბუქ ლითონის ღობეს ბეტონში ჩასმული ბოძები ან დაბალი ცოკოლი ყოფნის.',
+      },
+      {
+        q: 'როგორ ავაშენო ღობე დახრილ ნაკვეთზე?',
+        a: 'ღობე საფეხურებად შენდება, ხოლო თუ ის გრუნტს აკავებს, საყრდენი კედელივით უნდა დაპროექტდეს. ასევე მნიშვნელოვანია წყლის გასასვლელი, რომ წყალი ღობესთან არ დაგროვდეს.',
+      },
+      {
+        q: 'რა ღირს ღობის მშენებლობა?',
+        a: 'ფასი სიგრძეზე, სიმაღლეზე, მასალაზე, საძირკველზე და ჭიშკარზეა დამოკიდებული. ნაკვეთის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['garage-construction', 'choosing-a-plot', 'country-house'],
   },
 ];
 
@@ -8921,7 +9012,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'one-or-two-storey-house', 'roofing-materials'],
+    related: ['fence-construction', 'country-house', 'roofing-materials'],
   },
   {
     slug: GUIDE_SLUGS[53],
@@ -9081,6 +9172,84 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-construction-batumi', 'house-construction-zugdidi', 'roof-leak'],
+  },
+  {
+    slug: GUIDE_SLUGS[55],
+    metaTitle: 'Fence Construction: Materials, Foundation and Gates | BAU BILD',
+    metaDescription:
+      'Building a fence around a private house or plot: block, stone, metal and combined fences, foundations, posts, gates, drainage and fences on slopes.',
+    h1: 'Fence construction: what to consider',
+    lead: 'A fence is often the first thing built on a plot: it marks the boundary, protects the yard and becomes part of how the house looks. It seems simple, but the wrong foundation or drainage can tilt or crack a fence within a few years. Here is how to build a fence properly.',
+    published: '2026-12-06',
+    sections: [
+      {
+        h2: '1. Boundaries and rules first',
+        paragraphs: [
+          'Before building a fence the plot boundaries should be established precisely, ideally with a survey drawing. A fence on the boundary with a neighbour is best built by agreement.',
+          'Fence height and type on the street side are sometimes subject to local rules, so check with the municipality before building.',
+        ],
+      },
+      {
+        h2: '2. Choosing materials',
+        paragraphs: [
+          'A block or brick fence is solid, cuts noise and fully screens the yard, but it is heavy and needs a strong foundation. A stone fence is attractive and durable but takes more work.',
+          'A metal fence, such as profiled sheet, railings or mesh, is light and quick to build. A combined option is common: block or stone posts and a plinth with metal panels between them.',
+        ],
+      },
+      {
+        h2: '3. Foundation and posts',
+        paragraphs: [
+          'A heavy stone or block fence needs a strip foundation, its depth depending on ground and climate. In cold regions the foundation should allow for frost depth.',
+          'For a light metal fence, posts set in concrete are often enough, or a low concrete plinth between posts that protects the bottom of the fence from damp and soil.',
+        ],
+      },
+      {
+        h2: '4. Water and fences',
+        paragraphs: [
+          'A fence should not block water moving across the yard. On a sloping plot a solid fence can act like a dam and pool water in the yard. So the plinth needs weep holes or there should be drainage along the fence.',
+          'A block fence needs a coping on top so rainwater does not soak into the masonry and frost does not damage it in winter.',
+        ],
+      },
+      {
+        h2: '5. Fences on slopes',
+        paragraphs: [
+          'On a slope a fence is usually built in steps so each section is level. If the fence also holds back soil, it is a retaining wall and needs a structural engineer.',
+        ],
+      },
+      {
+        h2: '6. Gates and doors',
+        paragraphs: [
+          'A gate can be swing or sliding. A sliding gate saves space but needs clear room along the fence and its own foundation. For an automatic gate, run the cable before the fence goes up.',
+          'Gate posts are the most loaded part of the fence, so they need a strong foundation and reinforcement.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD starts every fence with a site visit: we check boundaries, terrain and water flow, choose materials and prepare an estimate. A fence can be built before, during or after building the house.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What fence is best for a private house?',
+        a: 'It depends on the goal: for full screening and noise protection a block or stone fence is better, for a quick and economical option a metal one. A combined fence is often chosen.',
+      },
+      {
+        q: 'Does a fence need a foundation?',
+        a: 'A heavy block or stone fence needs a strip foundation. A light metal fence can do with posts set in concrete or a low plinth.',
+      },
+      {
+        q: 'How do I build a fence on a sloping plot?',
+        a: 'The fence is built in steps, and if it holds back soil it should be designed as a retaining wall. A way for water to pass is also important, so it does not collect at the fence.',
+      },
+      {
+        q: 'How much does a fence cost?',
+        a: 'It depends on length, height, material, foundation and gate. After seeing the plot we prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['garage-construction', 'choosing-a-plot', 'country-house'],
   },
 ];
 
