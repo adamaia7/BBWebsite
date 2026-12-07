@@ -81,6 +81,7 @@ export const GUIDE_SLUGS = [
   'renovation-construction-poti',
   'fence-construction',
   'warehouse-construction',
+  'renovation-vake',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -348,7 +349,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-04',
-    related: ['buying-materials', 'renovating-while-living', 'bathroom-renovation'],
+    related: ['renovation-vake', 'renovating-while-living', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[2],
@@ -4439,7 +4440,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'facade-cladding', 'electrical-rewiring'],
+    related: ['old-apartment-renovation', 'renovation-vake', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[51],
@@ -4916,6 +4917,78 @@ const ka: Guide[] = [
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'choosing-a-plot', 'construction-supervision'],
   },
+  {
+    slug: GUIDE_SLUGS[57],
+    metaTitle: 'ბინის რემონტი ვაკეში: ძველი და ახალი კორპუსები | BAU BILD',
+    metaDescription:
+      'ბინის რემონტი ვაკეში: ძველი აგურის და საბჭოთა კორპუსები, ახალი კომპლექსები ფერდობზე, მზიდი კედლები, ხის გადახურვები, მასალის მიტანა ვიწრო ქუჩებში და მეზობლებთან შეთანხმება.',
+    h1: 'ბინის რემონტი ვაკეში: რა განსხვავებაა ძველ და ახალ კორპუსებს შორის',
+    lead: 'ვაკე თბილისის ერთ-ერთი ყველაზე მრავალფეროვანი უბანია: აქ გვერდიგვერდ დგას ძველი აგურის სახლები მაღალი ჭერით, საბჭოთა პერიოდის კორპუსები და ახალი საცხოვრებელი კომპლექსები ფერდობზე. ამიტომ ბინის რემონტი ვაკეში ყოველთვის კორპუსის ტიპის გარკვევით იწყება. აქ ავხსნით, რა უნდა გაითვალისწინოთ თითოეულ შემთხვევაში.',
+    published: '2026-12-07',
+    sections: [
+      {
+        h2: '1. ძველი აგურის სახლები: მაღალი ჭერი და სქელი კედლები',
+        paragraphs: [
+          'ვაკის ძველ ქუჩებზე ბევრი შენობა სქელი აგურის კედლებით და მაღალი ჭერითაა აშენებული. ასეთ ბინებში ხშირად შემორჩენილია ხის გადახურვები და ძველი ბათქაში, რომელიც კედელს ადგილ-ადგილ შორდება.',
+          'რემონტამდე უნდა შემოწმდეს გადახურვის ძელების მდგომარეობა, განსაკუთრებით სველი წერტილების ქვეშ. მაღალი ჭერი ხარაჩოს და მეტ მასალას საჭიროებს, მაგრამ იძლევა საშუალებას, ჭერში ვენტილაცია ან განათება დამალოთ ისე, რომ სიმაღლე არ იგრძნობოდეს.',
+        ],
+      },
+      {
+        h2: '2. საბჭოთა კორპუსები: გაყვანილობა, მილები და ტიხრები',
+        paragraphs: [
+          'ვაკის საბჭოთა პერიოდის კორპუსებში რემონტი ხშირად ძველი ბინის სრულ განახლებას ნიშნავს: ელექტროგაყვანილობის და მილების შეცვლას, ვენტილაციის აღდგენას და ფანჯრების გამოცვლას.',
+          'ბევრს სურს სამზარეულოს და მისაღების გაერთიანება. ამ დროს მთავარია, გაირკვეს, რომელი კედელია მზიდი. თბილისი სეისმურ ზონაშია, ამიტომ მზიდი კედლის ან ფილის შეცვლა მხოლოდ კონსტრუქტორის დასკვნით და საჭირო ნებართვით შეიძლება.',
+        ],
+      },
+      {
+        h2: '3. ახალი კომპლექსები: შავი და თეთრი კარკასი',
+        paragraphs: [
+          'ვაკის ზედა ნაწილში და პარკის მიმდებარე ტერიტორიაზე ბევრი ახალი კომპლექსია, სადაც ბინა შავ ან თეთრ კარკასში გადაიცემა. აქ რემონტი ნულიდან იწყება: ტიხრები, ინჟინერია, მოჭიმვა, ფილა და მოპირკეთება.',
+          'ახალ კორპუსში მნიშვნელოვანია კომპლექსის შიდა წესების გაცნობა: სამუშაო საათები, ლიფტის გამოყენება, ნარჩენების გატანა და ფასადზე კონდიციონერის განთავსების მოთხოვნები.',
+        ],
+      },
+      {
+        h2: '4. ლოჯისტიკა: ვიწრო ქუჩები და პარკირება',
+        paragraphs: [
+          'ვაკის ბევრ ქუჩაზე პარკირება რთულია, ძველ შენობებში კი ლიფტი ან პატარაა, ან საერთოდ არ არის. ამიტომ წინასწარ იგეგმება, როდის და როგორ მოიტანება მასალა და როგორ გაიტანება სამშენებლო ნარჩენი.',
+          'მასალის ერთად, სწორ დროს მიტანა ზოგავს დროს და ამცირებს მეზობლებისთვის შეწუხებას.',
+        ],
+      },
+      {
+        h2: '5. მეზობლები და ამხანაგობა',
+        paragraphs: [
+          'ხმაურიანი სამუშაოები, მაგალითად დაშლა და ბურღვა, უმჯობესია შეთანხმებულ საათებში შესრულდეს. სადარბაზოს და ლიფტის დაცვა რემონტის დროს და სამუშაოს შემდეგ დალაგება მეზობლებთან კარგ ურთიერთობას ინარჩუნებს.',
+          'თუ რემონტი საერთო სისტემებს ეხება, მაგალითად სადგარ მილებს ან ფასადს, ის ამხანაგობასთან ან მეზობლებთან უნდა შეთანხმდეს.',
+        ],
+      },
+      {
+        h2: '6. რით იწყება რემონტი ვაკეში',
+        paragraphs: [
+          'BAU BILD ბინას ადგილზე ათვალიერებს: ვარკვევთ კორპუსის ტიპს, კედლების და გადახურვის მდგომარეობას, გაყვანილობას და მილებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა, და ვგეგმავთ ლოჯისტიკას უბნის თავისებურებების გათვალისწინებით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით განსხვავდება რემონტი ვაკის ძველ კორპუსში?',
+        a: 'ძველ აგურის სახლებში ხშირია მაღალი ჭერი, ხის გადახურვები და ძველი ბათქაში, საბჭოთა კორპუსებში კი შესაცვლელია გაყვანილობა და მილები. ამიტომ ყოველი რემონტი ბინის დეტალური დათვალიერებით იწყება.',
+      },
+      {
+        q: 'შეიძლება კედლის მოშლა სამზარეულოს და მისაღების გასაერთიანებლად?',
+        a: 'თუ კედელი მზიდი არ არის, შეიძლება. მზიდი კედლის შეცვლა კი მხოლოდ კონსტრუქტორის დასკვნით და საჭირო ნებართვით, რადგან თბილისი სეისმურ ზონაშია.',
+      },
+      {
+        q: 'აკეთებთ რემონტს ვაკის ახალ კომპლექსებში?',
+        a: 'დიახ, ვაკეთებთ ბინის რემონტს შავი და თეთრი კარკასიდან მზა მდგომარეობამდე, კომპლექსის შიდა წესების დაცვით.',
+      },
+      {
+        q: 'რა ღირს ბინის რემონტი ვაკეში?',
+        a: 'ფასი ბინის ფართზე, მდგომარეობაზე, სამუშაოების მოცულობაზე და მასალებზეა დამოკიდებული. ბინის ნახვის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'stairwell-renovation', 'new-build-renovation'],
+  },
 ];
 
 const en: Guide[] = [
@@ -5100,7 +5173,7 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-11-27',
-    related: ['renovating-while-living', 'common-renovation-mistakes', 'bathroom-renovation'],
+    related: ['renovation-vake', 'renovating-while-living', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[2],
@@ -8943,7 +9016,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'facade-cladding', 'electrical-rewiring'],
+    related: ['old-apartment-renovation', 'renovation-vake', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[51],
@@ -9419,6 +9492,78 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'choosing-a-plot', 'construction-supervision'],
+  },
+  {
+    slug: GUIDE_SLUGS[57],
+    metaTitle: 'Apartment Renovation in Vake: Old and New Buildings | BAU BILD',
+    metaDescription:
+      'Apartment renovation in Vake, Tbilisi: old brick and Soviet-era buildings, new complexes on the slopes, load-bearing walls, timber floors, deliveries on narrow streets and agreeing with neighbours.',
+    h1: 'Apartment renovation in Vake: how old and new buildings differ',
+    lead: 'Vake is one of Tbilisi\'s most varied districts: old brick houses with high ceilings, Soviet-era blocks and new residential complexes on the slopes stand side by side. So apartment renovation in Vake always starts by working out what kind of building it is. Here is what to consider in each case.',
+    published: '2026-12-07',
+    sections: [
+      {
+        h2: '1. Old brick houses: high ceilings and thick walls',
+        paragraphs: [
+          'Many buildings on Vake\'s older streets have thick brick walls and high ceilings. These apartments often still have timber floors and old plaster that comes away from the wall in places.',
+          'Before renovating, check the condition of the floor beams, especially under bathrooms and kitchens. High ceilings need scaffolding and more material, but they leave room to hide ventilation or lighting in the ceiling without losing the sense of height.',
+        ],
+      },
+      {
+        h2: '2. Soviet-era blocks: wiring, pipes and partitions',
+        paragraphs: [
+          'In Vake\'s Soviet-era blocks a renovation often means fully renewing an old apartment: replacing wiring and pipes, restoring ventilation and changing windows.',
+          'Many people want to join the kitchen and living room. The key is to find out which wall is load-bearing. Tbilisi is in a seismic zone, so a load-bearing wall or slab may only be changed with a structural engineer\'s report and the required permit.',
+        ],
+      },
+      {
+        h2: '3. New complexes: black and white frame',
+        paragraphs: [
+          'Upper Vake and the area around the park have many new complexes where apartments are handed over in black or white frame. Here the renovation starts from scratch: partitions, services, screed, tiling and finishes.',
+          'In a new building it is important to learn the complex\'s rules: working hours, use of the lift, waste removal and requirements for placing air-conditioning units on the facade.',
+        ],
+      },
+      {
+        h2: '4. Logistics: narrow streets and parking',
+        paragraphs: [
+          'Parking is hard on many Vake streets, and older buildings have a small lift or none at all. So deliveries and the removal of construction waste are planned in advance.',
+          'Delivering materials together and at the right time saves time and causes less disturbance to neighbours.',
+        ],
+      },
+      {
+        h2: '5. Neighbours and the building association',
+        paragraphs: [
+          'Noisy work such as demolition and drilling is best done at agreed hours. Protecting the stairwell and lift during the work and cleaning up afterwards keeps good relations with neighbours.',
+          'If the renovation affects shared systems, such as risers or the facade, it should be agreed with the building association or neighbours.',
+        ],
+      },
+      {
+        h2: '6. How a renovation in Vake starts',
+        paragraphs: [
+          'BAU BILD inspects the apartment on site: we work out the building type, the state of walls and floors, wiring and pipes. Then we prepare an estimate with works and materials listed separately and plan logistics around the district\'s particulars.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How is renovating an old Vake building different?',
+        a: 'Old brick houses often have high ceilings, timber floors and old plaster, while Soviet-era blocks need new wiring and pipes. So every renovation starts with a detailed inspection of the apartment.',
+      },
+      {
+        q: 'Can I remove a wall to join the kitchen and living room?',
+        a: 'If the wall is not load-bearing, yes. A load-bearing wall may only be changed with a structural engineer\'s report and the required permit, because Tbilisi is in a seismic zone.',
+      },
+      {
+        q: 'Do you renovate apartments in new Vake complexes?',
+        a: 'Yes, we take apartments from black or white frame to move-in ready, following the complex\'s rules.',
+      },
+      {
+        q: 'How much does an apartment renovation in Vake cost?',
+        a: 'It depends on the apartment\'s size, condition, scope of work and materials. After seeing the apartment we prepare a detailed estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'stairwell-renovation', 'new-build-renovation'],
   },
 ];
 
