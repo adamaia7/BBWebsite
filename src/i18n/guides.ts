@@ -82,6 +82,7 @@ export const GUIDE_SLUGS = [
   'fence-construction',
   'warehouse-construction',
   'renovation-vake',
+  'adding-a-floor',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2946,7 +2947,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'earthquake-resistant-house', 'house-construction-cost'],
+    related: ['adding-a-floor', 'country-house', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[33],
@@ -3189,6 +3190,13 @@ const ka: Guide[] = [
           'მზიდი კედლის მოხსნა ან ახალი სართულის დაშენება კონსტრუქტორის დასკვნის გარეშე არ შეიძლება.',
         ],
       },
+      {
+        h2: '8. სეისმომედეგობა რემონტის დროს',
+        paragraphs: [
+          'სეისმომედეგობა მხოლოდ ახალი სახლის მშენებლობის საკითხი არ არის. ბინის ან სახლის რემონტისას ხშირად სურთ კედლის მოშლა, ღიობის გაფართოება ან აივნის ოთახთან შეერთება. თუ ეს კედელი მზიდია, ასეთი ცვლილება შენობის სიმყარეს ამცირებს, მათ შორის მეზობლების ბინებისთვისაც.',
+          'ამიტომ რემონტის დაწყებამდე უნდა გაირკვეს, რომელი კედლებია მზიდი. მზიდი კედლის ან ფილის ცვლილება მხოლოდ კონსტრუქტორის დასკვნით, საჭირო გამაგრებით და ნებართვით შეიძლება. მეორე სართულის დაშენებაც იგივე პრინციპით იგეგმება: ჯერ გაანგარიშება, შემდეგ მშენებლობა.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3207,8 +3215,13 @@ const ka: Guide[] = [
         q: 'აშენებთ სეისმომედეგ სახლებს?',
         a: 'დიახ. BAU BILD სახლს კონსტრუქციული პროექტის მიხედვით აშენებს და მნიშვნელოვან ეტაპებს, მათ შორის არმირებას, ბეტონის ჩასხმამდე ამოწმებს. დაგვიკავშირდით, ვნახავთ ნაკვეთს და მოგიმზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'შეიძლება მზიდი კედლის მოშლა ბინის რემონტისას?',
+        a: 'მხოლოდ კონსტრუქტორის დასკვნით, საჭირო გამაგრებით და ნებართვით. მზიდი კედლის თვითნებური მოშლა ამცირებს მთელი შენობის სეისმომედეგობას, ამიტომ რემონტამდე ყოველთვის ვამოწმებთ, რომელი კედელია მზიდი.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-07',
     related: ['frame-vs-block-house', 'house-construction-stages', 'one-or-two-storey-house'],
   },
   {
@@ -4988,6 +5001,82 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'stairwell-renovation', 'new-build-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[58],
+    metaTitle: 'სახლის მეორე სართულის დაშენება: რა უნდა შემოწმდეს | BAU BILD',
+    metaDescription:
+      'მეორე სართულის დაშენება კერძო სახლზე: არსებული კედლების და საძირკვლის შემოწმება, კონსტრუქციული დასკვნა, ნებართვა, გამაგრება, მასალის არჩევა, კიბე, სახურავი და ინჟინერია.',
+    h1: 'სახლის მეორე სართულის დაშენება: რით იწყება და რა უნდა შემოწმდეს',
+    lead: 'როცა ოჯახს მეტი სივრცე სჭირდება, ხშირად ახალი სახლის აშენების ნაცვლად არსებულზე მეორე სართულის დაშენებას ირჩევენ. ეს ზოგავს ნაკვეთს და ეზოს, მაგრამ ძველ კედლებზე და საძირკველზე ახალ დატვირთვას ამატებს. აქ ავხსნით, როდის არის დაშენება შესაძლებელი და როგორ უნდა დაიგეგმოს.',
+    published: '2026-12-07',
+    sections: [
+      {
+        h2: '1. პირველი კითხვა: გაუძლებს თუ არა არსებული სახლი',
+        paragraphs: [
+          'დაშენების გადაწყვეტილება კონსტრუქტორის დასკვნით იწყება. ის ამოწმებს საძირკვლის ტიპს და მდგომარეობას, კედლების მასალას და სისქეს, გადახურვის ფილას და იმას, ჰქონდა თუ არა სახლს თავიდანვე მეორე სართულის გათვალისწინებით დაპროექტებული კონსტრუქცია.',
+          'თუ კედლებში ბზარებია, საძირკველი ჩამჯდარია ან გადახურვა ხისაა, დაშენებამდე საჭიროა გამაგრება, ან კონსტრუქტორი უფრო მსუბუქ გადაწყვეტას გირჩევთ.',
+        ],
+      },
+      {
+        h2: '2. სეისმურობა',
+        paragraphs: [
+          'საქართველო სეისმურ ზონაშია, ამიტომ ახალი სართული მთელ შენობაზე ზემოქმედებს და არა მხოლოდ ზედა ნაწილზე. ხშირად საჭიროა რკინაბეტონის სარტყელი არსებული კედლების თავზე, სვეტების დამატება ან კედლების გამაგრება.',
+          'დაშენებული სართული არსებულ კონსტრუქციას სწორად უნდა დაუკავშირდეს. სწორედ ეს კავშირი წყვეტს, როგორ იმუშავებს სახლი მიწისძვრის დროს.',
+        ],
+      },
+      {
+        h2: '3. ნებართვა და დოკუმენტები',
+        paragraphs: [
+          'სართულის დაშენება შენობის ცვლილებაა და, როგორც წესი, სამშენებლო ნებართვას საჭიროებს. მოთხოვნები შენობის კლასზე, ზონაზე და მუნიციპალიტეტზეა დამოკიდებული, ამიტომ ისინი მშენებლობამდე შესაბამის უწყებაში უნდა გადამოწმდეს.',
+          'პროექტი, კონსტრუქციული გაანგარიშება და ნებართვა მომავალში სახლის რეგისტრაციის და გაყიდვისთვისაც მნიშვნელოვანია.',
+        ],
+      },
+      {
+        h2: '4. მასალა: მსუბუქი თუ მასიური',
+        paragraphs: [
+          'ზედა სართულისთვის ხშირად მსუბუქ მასალას ირჩევენ, მაგალითად მსუბუქ ბლოკს ან ლითონის და ხის კარკასს, რადგან ის ნაკლებად ტვირთავს არსებულ კედლებს და საძირკველს. მასიური აგური ან ბეტონი მხოლოდ მაშინ ჯდება, როცა გაანგარიშება ამას იძლევა.',
+          'მასალის არჩევისას გასათვალისწინებელია დათბუნება და ხმის იზოლაცია სართულებს შორის, რომ ზედა სართული ზამთარში თბილი იყოს, ზაფხულში კი არ გადახურდეს.',
+        ],
+      },
+      {
+        h2: '5. სახურავი, კიბე და ინჟინერია',
+        paragraphs: [
+          'დაშენების დროს არსებული სახურავი იხსნება, ამიტომ სამუშაო მშრალ სეზონზე იგეგმება და ქვედა სართული წვიმისგან დროებით უნდა დაიფაროს.',
+          'კიბისთვის ადგილი ქვედა სართულის გეგმიდან უნდა გამოიყოს, რაც ხშირად ოთახების გადაკეთებას ნიშნავს. ელექტროობა, წყალი, კანალიზაცია და გათბობა ზედა სართულზე ახალი სიმძლავრით და მარშრუტით იგეგმება.',
+        ],
+      },
+      {
+        h2: '6. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD სახლს ადგილზე ათვალიერებს და კონსტრუქტორთან ერთად აფასებს, რამდენად შესაძლებელია დაშენება. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც გამაგრება, ახალი სართული, სახურავი და ინჟინერია ცალ-ცალკეა, და ვგეგმავთ სამუშაოს ისე, რომ ქვედა სართული მაქსიმალურად დაცული იყოს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება ნებისმიერ სახლზე მეორე სართულის დაშენება?',
+        a: 'არა. ეს დამოკიდებულია საძირკველზე, კედლებზე და გადახურვაზე. კონსტრუქტორის დასკვნა აჩვენებს, შესაძლებელია თუ არა დაშენება, საჭიროა თუ არა გამაგრება ან უფრო მსუბუქი მასალა.',
+      },
+      {
+        q: 'საჭიროა ნებართვა მეორე სართულის დაშენებაზე?',
+        a: 'როგორც წესი, დიახ, რადგან ეს შენობის ცვლილებაა. კონკრეტული მოთხოვნები მშენებლობამდე მუნიციპალიტეტში უნდა გადამოწმდეს.',
+      },
+      {
+        q: 'რა მასალა ჯობს დაშენებული სართულისთვის?',
+        a: 'ხშირად მსუბუქი მასალა, მაგალითად მსუბუქი ბლოკი ან კარკასი, რადგან ის ნაკლებად ტვირთავს არსებულ სახლს. საბოლოო არჩევანი კონსტრუქციული გაანგარიშებით კეთდება.',
+      },
+      {
+        q: 'შეიძლება სახლში ცხოვრება დაშენების დროს?',
+        a: 'ხშირად შესაძლებელია, თუ ქვედა სართული წვიმისგან და მტვრისგან დაცულია და სამუშაო სწორად არის დაგეგმილი. ეს ობიექტის ნახვის შემდეგ ერთად წყდება.',
+      },
+      {
+        q: 'რა ღირს მეორე სართულის დაშენება?',
+        a: 'ფასი ფართზე, მასალაზე, საჭირო გამაგრებაზე, სახურავზე და ინჟინერიაზეა დამოკიდებული. სახლის დათვალიერების შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['one-or-two-storey-house', 'earthquake-resistant-house', 'building-permit-tbilisi'],
   },
 ];
 
@@ -7539,7 +7628,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'earthquake-resistant-house', 'house-construction-cost'],
+    related: ['adding-a-floor', 'country-house', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[33],
@@ -9564,6 +9653,82 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'stairwell-renovation', 'new-build-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[58],
+    metaTitle: 'Adding a Second Floor to a House: What to Check | BAU BILD',
+    metaDescription:
+      'Adding a second storey to a private house: checking existing walls and foundation, structural report, permit, strengthening, choice of materials, stairs, roof and services.',
+    h1: 'Adding a second floor to a house: where to start and what to check',
+    lead: 'When a family needs more space, adding a floor to the existing house is often chosen over building a new one. It saves the plot and the yard, but it puts new load on old walls and foundations. Here is when an extra floor is possible and how to plan it.',
+    published: '2026-12-07',
+    sections: [
+      {
+        h2: '1. The first question: can the house carry it',
+        paragraphs: [
+          'The decision starts with a structural engineer report. It checks the foundation type and condition, the wall material and thickness, the floor slab, and whether the house was originally designed with a second storey in mind.',
+          'If the walls are cracked, the foundation has settled or the floor is timber, strengthening is needed first, or the engineer may recommend a lighter solution.',
+        ],
+      },
+      {
+        h2: '2. Seismic safety',
+        paragraphs: [
+          'Georgia is in a seismic zone, so a new storey affects the whole building, not just the top. A reinforced concrete ring beam on top of the existing walls, added columns or wall strengthening are often required.',
+          'The new storey must be tied properly into the existing structure. That connection decides how the house behaves in an earthquake.',
+        ],
+      },
+      {
+        h2: '3. Permit and documents',
+        paragraphs: [
+          'Adding a storey is a change to the building and usually needs a building permit. Requirements depend on the building class, zone and municipality, so check them with the relevant authority before starting.',
+          'The design, structural calculation and permit also matter later for registering or selling the house.',
+        ],
+      },
+      {
+        h2: '4. Materials: light or heavy',
+        paragraphs: [
+          'Light materials are often chosen for the upper floor, such as lightweight blocks or a steel or timber frame, because they put less load on the existing walls and foundation. Heavy brick or concrete only fits when the calculation allows it.',
+          'When choosing materials, plan insulation and sound insulation between floors so the upper storey stays warm in winter and does not overheat in summer.',
+        ],
+      },
+      {
+        h2: '5. Roof, stairs and services',
+        paragraphs: [
+          'The existing roof is removed during the work, so the job is planned for the dry season and the lower floor is temporarily protected from rain.',
+          'Space for the stairs has to come out of the ground-floor plan, which often means reworking rooms. Power, water, drainage and heating for the upper floor are planned with new capacity and routes.',
+        ],
+      },
+      {
+        h2: '6. How we work',
+        paragraphs: [
+          'BAU BILD inspects the house on site and assesses with a structural engineer whether a floor can be added. We then prepare an estimate listing strengthening, the new storey, roof and services separately, and plan the work to protect the lower floor as much as possible.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can a second floor be added to any house?',
+        a: 'No. It depends on the foundation, walls and floor slab. A structural report shows whether it is possible and whether strengthening or lighter materials are needed.',
+      },
+      {
+        q: 'Do I need a permit to add a floor?',
+        a: 'Usually yes, because it changes the building. Check the specific requirements with the municipality before building.',
+      },
+      {
+        q: 'What material is best for an added floor?',
+        a: 'Often a light material such as lightweight blocks or a frame, because it loads the existing house less. The final choice follows the structural calculation.',
+      },
+      {
+        q: 'Can we live in the house while a floor is added?',
+        a: 'Often yes, if the lower floor is protected from rain and dust and the work is planned properly. This is decided together after seeing the house.',
+      },
+      {
+        q: 'How much does adding a floor cost?',
+        a: 'It depends on area, materials, strengthening needed, roof and services. After inspecting the house we prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['one-or-two-storey-house', 'earthquake-resistant-house', 'building-permit-tbilisi'],
   },
 ];
 
