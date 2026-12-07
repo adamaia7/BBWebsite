@@ -83,6 +83,7 @@ export const GUIDE_SLUGS = [
   'warehouse-construction',
   'renovation-vake',
   'adding-a-floor',
+  'attic-conversion',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2658,6 +2659,14 @@ const ka: Guide[] = [
           'ხარჯთაღრიცხვაში და გრაფიკში ეს პირობები თავიდანვე უნდა ჩაიწეროს, რადგან ეტაპობრივ რემონტს ზოგჯერ მეტი დრო და დამატებითი დაცვითი სამუშაოები სჭირდება.',
         ],
       },
+      {
+        h2: '8. რემონტი ზამთარში, როცა ბინაში ცხოვრობთ',
+        paragraphs: [
+          'ზამთარში ბინაში ცხოვრებისას რემონტს დამატებითი სირთულე აქვს: ფანჯრების ხშირად გაღება ცივა, ბათქაში და მოჭიმვა კი გაშრობას და ვენტილაციას საჭიროებს. ამიტომ სველი სამუშაოები იმ ოთახებში იგეგმება, რომლებიც დანარჩენი ბინისგან შეიძლება გამოიყოს.',
+          'გათბობა რემონტის დროს არ უნდა გაითიშოს მთელ ბინაში. თუ რადიატორები ან გათბობის მილები იცვლება, სამუშაო ნაწილ-ნაწილ კეთდება, რომ საცხოვრებელ ოთახებში სითბო შენარჩუნდეს.',
+          'ფანჯრების შეცვლა ზამთარში შესაძლებელია, თუ თითო ფანჯარა ერთ დღეში ჩაიდგმება და ღიობი დიდხანს ღია არ დარჩება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2676,8 +2685,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ ეტაპობრივ ბინის რემონტს თბილისში?',
         a: 'დიახ. ვნახავთ ბინას, შევთანხმდებით, რომელი ოთახები და რა თანმიმდევრობით გაკეთდება, და მოგიმზადებთ ხარჯთაღრიცხვას და გრაფიკს, რომელიც თქვენს ცხოვრებას ბინაში ითვალისწინებს.',
       },
+      {
+        q: 'შეიძლება ბინის რემონტი ზამთარში, თუ ბინაში ვცხოვრობთ?',
+        a: 'შეიძლება, თუ სველი სამუშაოები ცალკე ოთახებში იგეგმება, გათბობა მთელ ბინაში არ ითიშება და ვენტილაცია კონტროლდება. ზამთრის რემონტს წინასწარ ვგეგმავთ ისე, რომ საცხოვრებელი ოთახები თბილი დარჩეს.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-07',
     related: ['renovation-timeline-factors', 'kitchen-renovation', 'bathroom-renovation'],
   },
   {
@@ -5076,7 +5090,84 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['one-or-two-storey-house', 'earthquake-resistant-house', 'building-permit-tbilisi'],
+    related: ['attic-conversion', 'one-or-two-storey-house', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[59],
+    metaTitle: 'მანსარდის მოწყობა კერძო სახლში: დათბუნება, ფანჯრები, კიბე | BAU BILD',
+    metaDescription:
+      'მანსარდის მოწყობა და სხვენის საცხოვრებლად გადაკეთება: სიმაღლე და სახურავის კონსტრუქცია, დათბუნება და ორთქლის ბარიერი, სახურავის ფანჯრები, კიბე, გათბობა და ვენტილაცია.',
+    h1: 'მანსარდის მოწყობა: როგორ ვაქციოთ სხვენი საცხოვრებელ ოთახად',
+    lead: 'ბევრ კერძო სახლში სახურავის ქვეშ სივრცე უბრალოდ სხვენია, სადაც ძველი ნივთები ინახება. სწორად მოწყობილი მანსარდა კი სრულფასოვანი საძინებელი, სამუშაო ოთახი ან საბავშვო ხდება, ახალი სართულის აშენების გარეშე. აქ ავხსნით, რა უნდა შემოწმდეს და როგორ მიმდინარეობს მანსარდის მოწყობა.',
+    published: '2026-12-07',
+    sections: [
+      {
+        h2: '1. ჯერ სიმაღლე და სახურავის კონსტრუქცია',
+        paragraphs: [
+          'პირველ რიგში უნდა გაიზომოს, რამდენი სივრცეა სრულ სიმაღლეზე და სად იწყება დახრილი ჭერი. თუ სახურავი დაბალია ან ქანობი მცირე, ოთახი ვიწრო და მოუხერხებელი გამოვა. ასეთ შემთხვევაში განიხილება სახურავის აწევა ან დაშენება.',
+          'ასევე მოწმდება სახურავის ხის კონსტრუქცია: ნივნივები, კოჭები და მათი მდგომარეობა. ძველ სახლებში ხე შეიძლება დაზიანებული იყოს ნესტით ან მწერებით და შეცვლას ან გამაგრებას საჭიროებდეს.',
+        ],
+      },
+      {
+        h2: '2. იატაკი და დატვირთვა',
+        paragraphs: [
+          'სხვენის იატაკი ხშირად მხოლოდ ქვედა ოთახების ჭერია და ხალხის, ავეჯის და ტიხრების დატვირთვაზე არ არის გათვლილი. ამიტომ კონსტრუქტორი ამოწმებს, გაუძლებს თუ არა გადახურვა ახალ დატვირთვას და საჭიროა თუ არა გამაგრება.',
+          'ხმის იზოლაცია იატაკში მნიშვნელოვანია, რომ მანსარდიდან ნაბიჯები ქვედა სართულზე არ ისმოდეს.',
+        ],
+      },
+      {
+        h2: '3. დათბუნება: მანსარდის მთავარი საკითხი',
+        paragraphs: [
+          'მანსარდა სახურავს ეხება, ამიტომ ზამთარში სწრაფად ცივდება, ზაფხულში კი ხურდება. დათბუნება სახურავის ფერდებში, ნივნივებს შორის და მათ ქვემოთ, საკმარისი სისქით უნდა მოეწყოს.',
+          'დათბუნების შიდა მხარეს საჭიროა ორთქლის ბარიერი, გარე მხარეს კი სახურავის ქვეშ ვენტილირებადი ფენა. ამ ფენების არასწორად მოწყობა კონდენსატს, ნესტს და ობს იწვევს.',
+        ],
+      },
+      {
+        h2: '4. ფანჯრები და ბუნებრივი სინათლე',
+        paragraphs: [
+          'მანსარდას სინათლე სჭირდება. გამოიყენება სახურავის ფანჯრები, რომლებიც სახურავის ფერდშია ჩასმული, ან ფრონტონის კედელში ვერტიკალური ფანჯრები. სახურავის ფანჯარა სახურავის საფართან ჰერმეტულად უნდა დაკავშირდეს, თორემ ჟონვის წყარო გახდება.',
+          'ფანჯარა ასევე ვენტილაციაა: ზაფხულში ცხელი ჰაერი მანსარდიდან სწორედ ზედა ფანჯრებით გადის.',
+        ],
+      },
+      {
+        h2: '5. კიბე',
+        paragraphs: [
+          'მანსარდაზე ასასვლელად მუდმივი, უსაფრთხო კიბეა საჭირო და არა დასაკეცი სხვენის კიბე. ადგილი ქვედა სართულზე უნდა მოიძებნოს ისე, რომ კიბის თავზე თავისუფალი სიმაღლე საკმარისი იყოს.',
+        ],
+      },
+      {
+        h2: '6. გათბობა, ელექტროობა და სველი წერტილი',
+        paragraphs: [
+          'მანსარდის გათბობა სახლის არსებულ სისტემას უერთდება ან ცალკე წყაროთი წყდება. ელექტროგაყვანილობა ახალი ხაზით იგეგმება. თუ მანსარდაზე აბაზანაც უნდა იყოს, წინასწარ უნდა გადაწყდეს წყლის და კანალიზაციის მარშრუტი და ვენტილაცია.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD სხვენს ადგილზე ათვალიერებს: ვზომავთ სიმაღლეს, ვამოწმებთ სახურავის კონსტრუქციას, იატაკს და შესასვლელს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც დათბუნება, ფანჯრები, კიბე, ინჟინერია და მოპირკეთება ცალ-ცალკეა.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'ნებისმიერ სხვენში შეიძლება მანსარდის მოწყობა?',
+        a: 'არა. მთავარია სიმაღლე, სახურავის ქანობი, ხის კონსტრუქციის მდგომარეობა და იატაკის მზიდუნარიანობა. ადგილზე შემოწმების შემდეგ ჩანს, შესაძლებელია თუ არა მოწყობა, თუ საჭიროა სახურავის აწევა.',
+      },
+      {
+        q: 'როგორ დავთბუნო მანსარდა სწორად?',
+        a: 'დათბუნება სახურავის ფერდებში საკმარისი სისქით, შიდა მხარეს ორთქლის ბარიერით და სახურავის ქვეშ ვენტილირებადი ფენით კეთდება. ეს ზამთარში სითბოს ინახავს და კონდენსატს და ობს აფერხებს.',
+      },
+      {
+        q: 'მანსარდაში ზაფხულში ცხელა. რა ვქნა?',
+        a: 'ეხმარება სქელი დათბუნება, ვენტილირებადი სახურავი, ზედა ფანჯრებით ჰაერის მოძრაობა და ფანჯრების დაჩრდილვა. თუ მანსარდა უკვე მოწყობილია, ჯერ უნდა შემოწმდეს დათბუნების მდგომარეობა.',
+      },
+      {
+        q: 'რა ღირს მანსარდის მოწყობა?',
+        a: 'ფასი ფართზე, სახურავის მდგომარეობაზე, დათბუნებაზე, ფანჯრების რაოდენობაზე, კიბეზე და ინჟინერიაზეა დამოკიდებული. ადგილზე დათვალიერების შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['adding-a-floor', 'roofing-materials', 'energy-efficient-house'],
   },
 ];
 
@@ -9728,7 +9819,84 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['one-or-two-storey-house', 'earthquake-resistant-house', 'building-permit-tbilisi'],
+    related: ['attic-conversion', 'one-or-two-storey-house', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[59],
+    metaTitle: 'Attic Conversion in a House: Insulation, Windows, Stairs | BAU BILD',
+    metaDescription:
+      'Converting an attic into a living space: headroom and roof structure, insulation and vapour barrier, roof windows, stairs, heating and ventilation.',
+    h1: 'Attic conversion: how to turn a loft into a living room',
+    lead: 'In many private houses the space under the roof is just an attic used for storage. A properly converted attic becomes a full bedroom, study or children room without building a new floor. Here is what to check and how an attic conversion works.',
+    published: '2026-12-07',
+    sections: [
+      {
+        h2: '1. Headroom and roof structure first',
+        paragraphs: [
+          'First measure how much space has full standing height and where the sloping ceiling starts. If the roof is low or shallow, the room will be narrow and awkward. In that case raising the roof or adding a storey is considered.',
+          'The timber roof structure is also checked: rafters, beams and their condition. In older houses the timber may be damaged by damp or insects and need replacing or strengthening.',
+        ],
+      },
+      {
+        h2: '2. Floor and loads',
+        paragraphs: [
+          'The attic floor is often just the ceiling of the rooms below and is not designed for people, furniture and partitions. So a structural engineer checks whether it can carry the new load and whether strengthening is needed.',
+          'Sound insulation in the floor matters so footsteps in the attic are not heard downstairs.',
+        ],
+      },
+      {
+        h2: '3. Insulation: the key issue',
+        paragraphs: [
+          'An attic sits right under the roof, so it gets cold fast in winter and hot in summer. Insulation goes into the roof slopes, between and below the rafters, at sufficient thickness.',
+          'A vapour barrier is needed on the warm side of the insulation and a ventilated layer under the roof covering. Getting these layers wrong leads to condensation, damp and mould.',
+        ],
+      },
+      {
+        h2: '4. Windows and daylight',
+        paragraphs: [
+          'An attic needs light. Roof windows set into the roof slope are used, or vertical windows in the gable wall. A roof window must be sealed properly to the roof covering or it becomes a source of leaks.',
+          'Windows are also ventilation: in summer hot air leaves the attic through the upper windows.',
+        ],
+      },
+      {
+        h2: '5. Stairs',
+        paragraphs: [
+          'A converted attic needs a permanent, safe staircase, not a folding loft ladder. Space has to be found on the floor below with enough headroom above the stairs.',
+        ],
+      },
+      {
+        h2: '6. Heating, power and bathroom',
+        paragraphs: [
+          'Attic heating connects to the existing house system or uses its own source. Wiring is planned as a new circuit. If the attic will have a bathroom, the water and drainage route and ventilation must be decided in advance.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD inspects the attic on site: we measure the headroom and check the roof structure, floor and access. We then prepare an estimate listing insulation, windows, stairs, services and finishes separately.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can any attic be converted?',
+        a: 'No. Headroom, roof pitch, the condition of the timber structure and the floor capacity all matter. An on-site check shows whether conversion is possible or the roof needs raising.',
+      },
+      {
+        q: 'How do I insulate an attic properly?',
+        a: 'Insulation goes into the roof slopes at sufficient thickness, with a vapour barrier on the inside and a ventilated layer under the roof covering. This keeps heat in during winter and prevents condensation and mould.',
+      },
+      {
+        q: 'My attic is hot in summer. What can I do?',
+        a: 'Thick insulation, a ventilated roof, airflow through upper windows and window shading all help. If the attic is already finished, check the state of the insulation first.',
+      },
+      {
+        q: 'How much does an attic conversion cost?',
+        a: 'It depends on area, roof condition, insulation, number of windows, stairs and services. We prepare an estimate after an on-site inspection.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['adding-a-floor', 'roofing-materials', 'energy-efficient-house'],
   },
 ];
 
