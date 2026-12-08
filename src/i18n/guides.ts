@@ -84,6 +84,7 @@ export const GUIDE_SLUGS = [
   'renovation-vake',
   'adding-a-floor',
   'attic-conversion',
+  'renovation-saburtalo',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1063,7 +1064,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-06',
-    related: ['stairwell-renovation', 'electrical-rewiring', 'bathroom-renovation'],
+    related: ['renovation-saburtalo', 'electrical-rewiring', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -3375,6 +3376,13 @@ const ka: Guide[] = [
           'აგარაკზეც, ისევე როგორც სხვა სახლზე, მშენებლობამდე უნდა გაარკვიოთ, რა მოთხოვნები მოქმედებს ნაკვეთზე და რა დოკუმენტებია საჭირო. მოთხოვნები ადგილისა და შენობის მიხედვით განსხვავდება, ამიტომ ეს ადგილობრივ ორგანოში ან სპეციალისტთან დააზუსტეთ.',
         ],
       },
+      {
+        h2: '8. აგარაკის მშენებლობა მთაში და ბარში',
+        paragraphs: [
+          'აგარაკი ხშირად თბილისიდან მოშორებით, მთაში ან ბარში შენდება, და კლიმატი დაპროექტებას ცვლის. მთაში მნიშვნელოვანია თოვლის დატვირთვაზე გათვლილი სახურავი, საძირკველი გრუნტის გაყინვის გათვალისწინებით და კარგი დათბუნება, თუ სახლი ზამთარშიც გამოიყენება.',
+          'ბარში და დაბლობზე მთავარი ზაფხულის სიცხეა: ჩრდილი, ვენტილაცია, ფართო სახურავის გადმოშვერა და აივნები სახლს აგრილებს. ორივე შემთხვევაში აგარაკის მშენებლობა ნაკვეთის, გზის და კომუნიკაციების შემოწმებით იწყება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3393,8 +3401,13 @@ const ka: Guide[] = [
         q: 'აშენებთ აგარაკებს თბილისის გარეთ?',
         a: 'დიახ. BAU BILD აშენებს აგარაკებს და საზაფხულო სახლებს მთელ საქართველოში. დაგვიკავშირდით, ვნახავთ ნაკვეთს და მოგიმზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რით იწყება აგარაკის მშენებლობა?',
+        a: 'ნაკვეთის და მისასვლელი გზის შემოწმებით, წყლის და ელექტროობის საკითხის გარკვევით და იმის გადაწყვეტით, სახლი მხოლოდ ზაფხულისთვისაა თუ მთელი წლისთვის. ამის შემდეგ ირჩევა კონსტრუქცია და მზადდება ხარჯთაღრიცხვა.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-08',
     related: ['garage-construction', 'choosing-a-plot', 'frame-vs-block-house'],
   },
   {
@@ -5014,7 +5027,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'stairwell-renovation', 'new-build-renovation'],
+    related: ['renovation-saburtalo', 'old-apartment-renovation', 'stairwell-renovation'],
   },
   {
     slug: GUIDE_SLUGS[58],
@@ -5168,6 +5181,83 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['adding-a-floor', 'roofing-materials', 'energy-efficient-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[60],
+    metaTitle: 'ბინის რემონტი საბურთალოზე: პანელური და ახალი კორპუსები | BAU BILD',
+    metaDescription:
+      'ბინის რემონტი საბურთალოზე: საბჭოთა პანელური და ბლოკის მრავალსართულიანები, ახალი კომპლექსები, ცივი კედლები და პანელის ნაკერები, ლოჯია, ზედა სართულები და ბინა გასაქირავებლად.',
+    h1: 'ბინის რემონტი საბურთალოზე: რა უნდა გაითვალისწინოთ',
+    lead: 'საბურთალო თბილისის ერთ-ერთი ყველაზე მჭიდროდ დასახლებული უბანია. აქ ძირითადად საბჭოთა პერიოდის მრავალსართულიანი პანელური და ბლოკის კორპუსები და ბოლო წლებში აშენებული მაღალი კომპლექსები დგას. ამიტომ ბინის რემონტი საბურთალოზე სხვა ამოცანებს აყენებს, ვიდრე ძველი უბნების აგურის სახლებში. აქ ავხსნით, რას მივაქციოთ ყურადღება.',
+    published: '2026-12-08',
+    sections: [
+      {
+        h2: '1. პანელური კორპუსი: კედლები, რომლებსაც ვერ შეეხებით',
+        paragraphs: [
+          'პანელურ კორპუსში შიდა კედლების დიდი ნაწილი მზიდი რკინაბეტონის პანელია. მათში ახალი ღიობის გაჭრა ან გაფართოება შენობის სიმყარეს ამცირებს და მხოლოდ კონსტრუქტორის დასკვნით და ნებართვით შეიძლება. გეგმარების შეცვლა ამიტომ ძირითადად არამზიდი ტიხრებით შემოიფარგლება.',
+          'პანელურ კედელში ელექტროკაბელისთვის ღრმა ღარის ამოჭრაც არ ღირს. გაყვანილობა ხშირად ჭერში, იატაკის მოჭიმვაში ან თაბაშირმუყაოს ზედაპირის მიღმა ტარდება.',
+        ],
+      },
+      {
+        h2: '2. ცივი კედლები და პანელის ნაკერები',
+        paragraphs: [
+          'ძველი პანელური კორპუსის გარე კედლები ხშირად ცივია, ხოლო პანელებს შორის ნაკერები დროთა განმავლობაში ზიანდება. შედეგად კუთხეებში ჩნდება ნესტი და ობი, განსაკუთრებით ზამთარში.',
+          'რემონტამდე ღირს შემოწმება, ხომ არ ჟონავს ნაკერი გარედან. ნაკერის შეკეთება ფასადის მხრიდან კეთდება, შიგნიდან კი ცივი კედლის დათბუნება და კარგი ვენტილაცია ეხმარება.',
+        ],
+      },
+      {
+        h2: '3. ლოჯია და აივანი',
+        paragraphs: [
+          'საბურთალოზე ბევრი ბინის ლოჯია უკვე მინით არის შემოსაზღვრული. ლოჯიის ოთახთან შეერთება პოპულარულია, მაგრამ ოთახსა და ლოჯიას შორის კედელი ან ფანჯრის ქვედა ნაწილი ხშირად მზიდია, ამიტომ ეს მხოლოდ კონსტრუქტორის დასკვნით კეთდება.',
+          'თუ ლოჯია ოთახის ნაწილი ხდება, მას დათბუნება, კარგი ფანჯრები და გათბობა სჭირდება, თორემ ცივ ზონად დარჩება.',
+        ],
+      },
+      {
+        h2: '4. ზედა სართულები: ფანჯრები, წყალი და კონდიციონერი',
+        paragraphs: [
+          'მაღალ სართულზე ფანჯრების შეცვლა და კონდიციონერის გარე ბლოკის დამონტაჟება სიმაღლეზე მუშაობას და უსაფრთხოების წესების დაცვას მოითხოვს. ზოგ კორპუსში გარე ბლოკის განთავსებაზე ამხანაგობის ან კომპლექსის წესებიც მოქმედებს.',
+          'ზედა სართულებზე წყლის წნევა ზოგჯერ დაბალია, ამიტომ სანტექნიკის არჩევისას და ზოგჯერ დამატებითი ტუმბოს საჭიროებაც უნდა შეფასდეს.',
+        ],
+      },
+      {
+        h2: '5. ახალი კომპლექსები საბურთალოზე',
+        paragraphs: [
+          'საბურთალოს ახალ მაღალ კომპლექსებში ბინა ხშირად შავ ან თეთრ კარკასში გადაიცემა. აქ რემონტი ნულიდან იწყება, და მნიშვნელოვანია დეველოპერის მიერ დატოვებული კომუნიკაციების, ფანჯრების და კედლების მდგომარეობის შემოწმება სამუშაოს დაწყებამდე.',
+        ],
+      },
+      {
+        h2: '6. რემონტი გასაქირავებელი ბინისთვის',
+        paragraphs: [
+          'საბურთალოზე, უნივერსიტეტების და ბიზნეს ცენტრების სიახლოვის გამო, ბევრი ბინა ქირავდება. გასაქირავებელი ბინის რემონტისას უპირატესობა გამძლე, ადვილად მოსავლელ და შესაცვლელ მასალებს ენიჭება: მყარი იატაკი, რეცხვადი საღებავი და მარტივი, საიმედო სანტექნიკა.',
+        ],
+      },
+      {
+        h2: '7. რით იწყება რემონტი საბურთალოზე',
+        paragraphs: [
+          'BAU BILD ბინას ადგილზე ათვალიერებს: ვარკვევთ კორპუსის ტიპს, რომელი კედლებია მზიდი, ვამოწმებთ კედლების ნესტს, ფანჯრებს, გაყვანილობას და მილებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება პანელურ კორპუსში კედლის მოშლა?',
+        a: 'პანელური კორპუსის შიდა კედლების დიდი ნაწილი მზიდია, ამიტომ მათი მოშლა ან ღიობის გაჭრა მხოლოდ კონსტრუქტორის დასკვნით და ნებართვით შეიძლება. არამზიდი ტიხრების შეცვლა კი ჩვეულებრივ შესაძლებელია.',
+      },
+      {
+        q: 'რატომ ჩნდება ობი კუთხეებში პანელურ კორპუსში?',
+        a: 'ხშირი მიზეზია ცივი გარე კედელი, დაზიანებული პანელის ნაკერი და სუსტი ვენტილაცია. საჭიროა ნაკერის შეკეთება გარედან, კედლის დათბუნება და ვენტილაციის გაუმჯობესება.',
+      },
+      {
+        q: 'შეიძლება ლოჯიის ოთახთან შეერთება?',
+        a: 'ხშირად შესაძლებელია, მაგრამ ოთახსა და ლოჯიას შორის ნაწილი შეიძლება მზიდი იყოს. ამიტომ ჯერ კონსტრუქტორის დასკვნა, შემდეგ კი ლოჯიის დათბუნება და გათბობა.',
+      },
+      {
+        q: 'რა ღირს ბინის რემონტი საბურთალოზე?',
+        a: 'ფასი ფართზე, ბინის მდგომარეობაზე, სამუშაოების მოცულობაზე და მასალებზეა დამოკიდებული. ბინის ნახვის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-vake', 'old-apartment-renovation', 'window-replacement'],
   },
 ];
 
@@ -5941,7 +6031,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['stairwell-renovation', 'electrical-rewiring', 'bathroom-renovation'],
+    related: ['renovation-saburtalo', 'electrical-rewiring', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -9743,7 +9833,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'stairwell-renovation', 'new-build-renovation'],
+    related: ['renovation-saburtalo', 'old-apartment-renovation', 'stairwell-renovation'],
   },
   {
     slug: GUIDE_SLUGS[58],
@@ -9897,6 +9987,83 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['adding-a-floor', 'roofing-materials', 'energy-efficient-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[60],
+    metaTitle: 'Apartment Renovation in Saburtalo: Panel and New Buildings | BAU BILD',
+    metaDescription:
+      'Apartment renovation in Saburtalo, Tbilisi: Soviet-era panel and block high-rises, new complexes, cold walls and panel joints, loggias, upper floors and renovating to rent.',
+    h1: 'Apartment renovation in Saburtalo: what to consider',
+    lead: 'Saburtalo is one of the most densely populated districts of Tbilisi. It is dominated by Soviet-era multi-storey panel and block buildings and by tall complexes built in recent years. So renovating an apartment in Saburtalo raises different issues than the brick houses of older districts. Here is what to watch for.',
+    published: '2026-12-08',
+    sections: [
+      {
+        h2: '1. Panel buildings: walls you cannot touch',
+        paragraphs: [
+          'In a panel building many interior walls are load-bearing reinforced concrete panels. Cutting or widening an opening in them weakens the building and is only possible with a structural engineer report and a permit. So layout changes are mostly limited to non-structural partitions.',
+          'Cutting deep chases for cables into panel walls is also a bad idea. Wiring is often run in the ceiling, in the floor screed or behind plasterboard.',
+        ],
+      },
+      {
+        h2: '2. Cold walls and panel joints',
+        paragraphs: [
+          'External walls of older panel buildings are often cold, and the joints between panels deteriorate over time. The result is damp and mould in the corners, especially in winter.',
+          'Before renovating, check whether a joint leaks from outside. Joint repair is done from the facade side, while insulating the cold wall from inside and good ventilation help indoors.',
+        ],
+      },
+      {
+        h2: '3. Loggias and balconies',
+        paragraphs: [
+          'Many Saburtalo apartments already have glazed loggias. Joining the loggia to the room is popular, but the wall or the lower part of the window between room and loggia is often load-bearing, so this is done only with an engineer report.',
+          'If the loggia becomes part of the room it needs insulation, good windows and heating, or it stays a cold zone.',
+        ],
+      },
+      {
+        h2: '4. Upper floors: windows, water and air conditioning',
+        paragraphs: [
+          'On high floors, replacing windows and mounting an outdoor air-conditioning unit means working at height under safety rules. Some buildings also have association or complex rules on where outdoor units may go.',
+          'Water pressure on upper floors is sometimes low, so this should be considered when choosing plumbing, and sometimes a booster pump is needed.',
+        ],
+      },
+      {
+        h2: '5. New complexes in Saburtalo',
+        paragraphs: [
+          'In Saburtalo new high-rise complexes apartments are often handed over in black or white frame. The renovation starts from scratch, and it is important to check the services, windows and walls left by the developer before work begins.',
+        ],
+      },
+      {
+        h2: '6. Renovating an apartment to rent',
+        paragraphs: [
+          'With universities and business centres nearby, many Saburtalo apartments are rented out. For a rental, durable, easy-to-clean and easy-to-replace materials come first: hard-wearing floors, washable paint and simple, reliable plumbing.',
+        ],
+      },
+      {
+        h2: '7. How a renovation in Saburtalo starts',
+        paragraphs: [
+          'BAU BILD inspects the apartment on site: we identify the building type and which walls are load-bearing, and check walls for damp, windows, wiring and pipes. Then we prepare an estimate with works and materials listed separately.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can I remove a wall in a panel building?',
+        a: 'Many interior walls in panel buildings are load-bearing, so removing them or cutting openings is only possible with a structural engineer report and a permit. Replacing non-structural partitions is usually fine.',
+      },
+      {
+        q: 'Why does mould appear in corners of panel flats?',
+        a: 'Common causes are a cold external wall, a damaged panel joint and weak ventilation. The joint should be repaired from outside, the wall insulated and ventilation improved.',
+      },
+      {
+        q: 'Can the loggia be joined to the room?',
+        a: 'Often yes, but the part between room and loggia may be load-bearing. So first an engineer report, then insulation and heating for the loggia.',
+      },
+      {
+        q: 'How much does an apartment renovation in Saburtalo cost?',
+        a: 'It depends on size, condition, scope of work and materials. After seeing the apartment we prepare a detailed estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-vake', 'old-apartment-renovation', 'window-replacement'],
   },
 ];
 
