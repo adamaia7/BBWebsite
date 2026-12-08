@@ -86,6 +86,7 @@ export const GUIDE_SLUGS = [
   'attic-conversion',
   'renovation-saburtalo',
   'starting-a-renovation',
+  'terrace-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2955,6 +2956,13 @@ const ka: Guide[] = [
           'ასე გადაწყვეტილება რეალურ მონაცემებს დაეფუძნება და არა ზოგად წარმოდგენას იმაზე, რომელი სახლია „იაფი“.',
         ],
       },
+      {
+        h2: '8. სახლის მშენებლობის ეტაპები ერთსართულიანი და ორსართულიანი სახლისთვის',
+        paragraphs: [
+          'ორივე ტიპის სახლის მშენებლობა ერთი და იგივე ეტაპებით მიდის: პროექტი და ნებართვა, საძირკველი, კარკასი და კედლები, სახურავი, ფასადი, ინჟინერია და შიდა სამუშაოები. განსხვავება დეტალებშია: ერთსართულიან სახლს უფრო დიდი საძირკველი და სახურავის ფართი აქვს, ორსართულიანს კი სართულშუა გადახურვა, კიბე და ზედა სართულის ინჟინერია ემატება.',
+          'ორსართულიან სახლში ზედა სართულის სველი წერტილები ქვედა სართულის სველ წერტილებზე მაღლა უნდა დაიგეგმოს, რომ მილები მოკლე და მარტივი იყოს. ეს გადაწყვეტილება პროექტის ეტაპზე მიიღება და მშენებლობას ამარტივებს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2973,8 +2981,13 @@ const ka: Guide[] = [
         q: 'აშენებთ ერთსართულიან და ორსართულიან სახლებს?',
         a: 'დიახ. BAU BILD სახლის მშენებლობას აკეთებს თბილისში და მთელ საქართველოში, პროექტიდან გასაღების ჩაბარებამდე. დაგვიკავშირდით, ვნახავთ ნაკვეთს და მოგიმზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რა თანმიმდევრობით მიდის ორსართულიანი სახლის მშენებლობა?',
+        a: 'პროექტი და ნებართვა, საძირკველი, პირველი სართულის კედლები და სართულშუა გადახურვა, მეორე სართულის კედლები, სახურავი, ფასადი, ინჟინერია და შიდა სამუშაოები. ყოველი ეტაპი წინას დასრულებისა და შემოწმების შემდეგ იწყება.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-08',
     related: ['adding-a-floor', 'country-house', 'house-construction-cost'],
   },
   {
@@ -4890,7 +4903,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['garage-construction', 'choosing-a-plot', 'country-house'],
+    related: ['garage-construction', 'terrace-construction', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[56],
@@ -5355,6 +5368,84 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'reading-an-estimate'],
+  },
+  {
+    slug: GUIDE_SLUGS[62],
+    metaTitle: 'ტერასის და ფარდულის მშენებლობა კერძო სახლთან | BAU BILD',
+    metaDescription:
+      'ტერასის და ფარდულის მშენებლობა: ღია თუ გადახურული ტერასა, საძირკველი და ბოძები, იატაკის მასალა, წყლის არინება, სახლთან მიერთება, გადახურვა და ზამთრის დატვირთვა.',
+    h1: 'ტერასის და ფარდულის მშენებლობა: რა უნდა გაითვალისწინოთ',
+    lead: 'ტერასა და ფარდული კერძო სახლს ეზოსთან აკავშირებს და მის გამოყენებას წლის დიდ ნაწილზე აფართოებს. ერთი შეხედვით მარტივი ნაგებობაა, მაგრამ არასწორი საძირკველი, წყლის არინება ან სახლთან მიერთება ხშირად ჩაჯდომას, ჟონვას და ნესტს იწვევს. აქ ავხსნით, როგორ იგეგმება ტერასის მშენებლობა.',
+    published: '2026-12-08',
+    sections: [
+      {
+        h2: '1. ღია ტერასა, გადახურული ტერასა თუ ფარდული',
+        paragraphs: [
+          'ღია ტერასა მოედანია მიწაზე ან მცირე სიმაღლეზე, გადახურვის გარეშე. გადახურული ტერასა სახლის სახურავის გაგრძელებაა ან ცალკე გადახურვა აქვს. ფარდული კი თავისუფლად მდგომი ნაგებობაა ეზოში, ხშირად მანქანის, სუფრის ან დასვენების ადგილისთვის.',
+          'არჩევანი დამოკიდებულია იმაზე, რისთვის გამოიყენებთ სივრცეს, რამდენი მზე და ქარია ეზოში და როგორ ჯდება ნაგებობა სახლის არქიტექტურაში.',
+        ],
+      },
+      {
+        h2: '2. საძირკველი და ბოძები',
+        paragraphs: [
+          'ტერასას და ფარდულს საკუთარი საძირკველი სჭირდება: ბეტონის ფილა, ლენტური საძირკველი ან ცალკეული ბოძების საძირკვლები, დატვირთვის და გრუნტის მიხედვით. ბოძების საძირკველი ყინვის სიღრმეს უნდა სცდებოდეს, რომ ზამთარში არ ამოიწიოს.',
+          'ხის ბოძები მიწას პირდაპირ არ უნდა ეხებოდეს: მათ ლითონის საყრდენზე ან ბეტონის ცოკოლზე აყენებენ, რომ ნესტისგან დაცული იყოს.',
+        ],
+      },
+      {
+        h2: '3. სახლთან მიერთება',
+        paragraphs: [
+          'როცა ტერასა სახლის კედელს ეკვრის, მიერთების კვანძი ყველაზე სუსტი ადგილია. თუ აქ ჰიდროიზოლაცია არ არის სწორად გაკეთებული, წყალი კედელში ჩადის და შიგნით ნესტს იწვევს.',
+          'ტერასის იატაკი სახლის იატაკის დონეზე ოდნავ დაბლა და სახლიდან გარეთ მცირე ქანობით უნდა იყოს, რომ წყალი კარისკენ არ მიედინებოდეს.',
+        ],
+      },
+      {
+        h2: '4. იატაკის მასალა',
+        paragraphs: [
+          'ტერასის იატაკი შეიძლება იყოს ბეტონი ფილით, ბუნებრივი ქვა, ხის ან კომპოზიტური დეკი. გარე ფილა ყინვაგამძლე და არამოლიპული უნდა იყოს. ხის დეკს რეგულარული მოვლა სჭირდება, კომპოზიტი ნაკლებ მოვლას მოითხოვს.',
+          'ნებისმიერ შემთხვევაში იატაკის ქვეშ წყლის გასვლის გზა უნდა იყოს, რომ წყალი არ დაგროვდეს.',
+        ],
+      },
+      {
+        h2: '5. გადახურვა და დატვირთვა',
+        paragraphs: [
+          'გადახურული ტერასის ან ფარდულის სახურავი თოვლის და ქარის დატვირთვას უნდა უძლებდეს, განსაკუთრებით მთიან რეგიონებში. გადახურვის მასალად ხშირად იყენებენ კრამიტს ან სახლის სახურავის მსგავს მასალას, ლითონის ფურცელს ან პოლიკარბონატს, თუ სინათლე გინდათ.',
+          'სახურავს ღარი და წყალსაწრეტი სჭირდება, რომ წყალი ტერასის კიდეზე და საძირკველთან არ ჩამოედინოს.',
+        ],
+      },
+      {
+        h2: '6. ელექტროობა და კომფორტი',
+        paragraphs: [
+          'განათება, როზეტები, ზოგჯერ გამათბობელი ან ვენტილატორი ტერასაზე წინასწარ უნდა დაიგეგმოს, რომ კაბელები იატაკის ან ბოძების მოწყობამდე გაიყვანოს. გარე ელექტრომოწყობილობა წყლისგან დაცული უნდა იყოს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD ტერასის ან ფარდულის მშენებლობას ადგილზე დათვალიერებით იწყებს: ვამოწმებთ გრუნტს, რელიეფს, წყლის მოძრაობას და სახლის კედელს. შემდეგ ვარჩევთ კონსტრუქციას და მასალას და ვამზადებთ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა საძირკველი სჭირდება ტერასას?',
+        a: 'დატვირთვაზე და გრუნტზეა დამოკიდებული: ბეტონის ფილა, ლენტური საძირკველი ან ცალკეული ბოძების საძირკვლები. მთავარია, რომ საძირკველი ყინვის სიღრმეს სცდებოდეს.',
+      },
+      {
+        q: 'რატომ ჩნდება ნესტი ტერასის მიმდებარე ოთახში?',
+        a: 'ხშირად მიზეზი სახლთან მიერთების არასწორი ჰიდროიზოლაცია ან ტერასის ქანობია, რომელიც წყალს კედლისკენ მიმართავს. ეს მშენებლობისას სწორი კვანძით და ქანობით წყდება.',
+      },
+      {
+        q: 'რა მასალა ჯობს ტერასის იატაკისთვის?',
+        a: 'ყინვაგამძლე, არამოლიპული ფილა, ბუნებრივი ქვა, ხის ან კომპოზიტური დეკი. არჩევანი გემოვნებაზე და მოვლის სურვილზეა დამოკიდებული.',
+      },
+      {
+        q: 'რა ღირს ტერასის მშენებლობა?',
+        a: 'ფასი ფართზე, საძირკველზე, იატაკის მასალაზე, გადახურვაზე და ელექტროობაზეა დამოკიდებული. ადგილზე დათვალიერების შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['country-house', 'fence-construction', 'roofing-materials'],
   },
 ];
 
@@ -9780,7 +9871,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['garage-construction', 'choosing-a-plot', 'country-house'],
+    related: ['garage-construction', 'terrace-construction', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[56],
@@ -10245,6 +10336,84 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'reading-an-estimate'],
+  },
+  {
+    slug: GUIDE_SLUGS[62],
+    metaTitle: 'Terrace and Canopy Construction for a House | BAU BILD',
+    metaDescription:
+      'Building a terrace or canopy: open or covered terrace, foundations and posts, decking materials, drainage, connection to the house, roofing and snow loads.',
+    h1: 'Terrace and canopy construction: what to consider',
+    lead: 'A terrace or canopy connects a house to its yard and extends how much of the year you can use it. It looks like a simple structure, but the wrong foundation, drainage or connection to the house often leads to settlement, leaks and damp. Here is how a terrace is planned.',
+    published: '2026-12-08',
+    sections: [
+      {
+        h2: '1. Open terrace, covered terrace or canopy',
+        paragraphs: [
+          'An open terrace is a platform on the ground or slightly raised, with no roof. A covered terrace extends the house roof or has its own. A canopy is a free-standing structure in the yard, often for a car, dining or relaxing.',
+          'The choice depends on how you will use the space, how much sun and wind the yard gets and how the structure fits the architecture of the house.',
+        ],
+      },
+      {
+        h2: '2. Foundations and posts',
+        paragraphs: [
+          'A terrace or canopy needs its own foundation: a concrete slab, a strip foundation or individual post footings, depending on load and ground. Post footings must go below frost depth so they do not heave in winter.',
+          'Timber posts must not touch the ground directly: they stand on metal brackets or a concrete plinth to keep them dry.',
+        ],
+      },
+      {
+        h2: '3. Connection to the house',
+        paragraphs: [
+          'Where a terrace meets the house wall is the weakest point. If the waterproofing there is wrong, water gets into the wall and causes damp inside.',
+          'The terrace floor should sit slightly below the house floor and slope gently away from the house so water does not run towards the door.',
+        ],
+      },
+      {
+        h2: '4. Flooring',
+        paragraphs: [
+          'A terrace floor can be tiled concrete, natural stone, timber or composite decking. Outdoor tiles must be frost-resistant and non-slip. Timber decking needs regular care; composite needs less.',
+          'In every case water needs a way out under the floor so it does not pool.',
+        ],
+      },
+      {
+        h2: '5. Roofing and loads',
+        paragraphs: [
+          'The roof of a covered terrace or canopy must carry snow and wind loads, especially in mountain regions. Common choices are tiles or a material matching the house roof, metal sheet, or polycarbonate if you want light.',
+          'The roof needs a gutter and downpipe so water does not run off the terrace edge and down to the foundation.',
+        ],
+      },
+      {
+        h2: '6. Power and comfort',
+        paragraphs: [
+          'Lighting, sockets and sometimes a heater or fan should be planned in advance so cables are laid before the floor or posts go in. Outdoor electrical fittings must be weatherproof.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD starts a terrace or canopy project with a site visit: we check the ground, terrain, water flow and the house wall. Then we choose the structure and materials and prepare an estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What foundation does a terrace need?',
+        a: 'It depends on load and ground: a concrete slab, strip foundation or individual post footings. The key is that the foundation goes below frost depth.',
+      },
+      {
+        q: 'Why is there damp in the room next to the terrace?',
+        a: 'Often the cause is poor waterproofing where the terrace meets the house, or a slope that sends water towards the wall. This is solved during construction with the right detail and fall.',
+      },
+      {
+        q: 'What is the best terrace flooring?',
+        a: 'Frost-resistant non-slip tiles, natural stone, timber or composite decking. The choice depends on taste and how much maintenance you want.',
+      },
+      {
+        q: 'How much does a terrace cost?',
+        a: 'It depends on area, foundation, flooring, roofing and electrics. After a site visit we prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['country-house', 'fence-construction', 'roofing-materials'],
   },
 ];
 
