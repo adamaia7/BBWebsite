@@ -85,6 +85,7 @@ export const GUIDE_SLUGS = [
   'adding-a-floor',
   'attic-conversion',
   'renovation-saburtalo',
+  'starting-a-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1861,7 +1862,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[20],
-    metaTitle: 'როგორ წავიკითხოთ ხარჯთაღრიცხვა: რას შევამოწმოთ ხელმოწერამდე | BAU BILD',
+    metaTitle: 'მშენებლობის და რემონტის ხარჯთაღრიცხვა: როგორ წავიკითხოთ | BAU BILD',
     metaDescription:
       'როგორ წავიკითხოთ მშენებლობის ან რემონტის ხარჯთაღრიცხვა: სამუშაოები და მასალები, ერთეულები და რაოდენობები, რა არ შედის, ცვლილებები, გადახდის ეტაპები და შედარება.',
     h1: 'როგორ წავიკითხოთ ხარჯთაღრიცხვა: რას შევამოწმოთ ხელმოწერამდე',
@@ -1911,6 +1912,13 @@ const ka: Guide[] = [
           'რა განსაზღვრავს თავად ფასს, ცალკე სტატიებში აღვწერეთ: სახლის მშენებლობის და რემონტის ხარჯთაღრიცხვაზე.',
         ],
       },
+      {
+        h2: '7. სახლის მშენებლობის და ბინის რემონტის ხარჯთაღრიცხვა: განსხვავება',
+        paragraphs: [
+          'სახლის მშენებლობის ხარჯთაღრიცხვა ეტაპებად იყოფა: მიწის სამუშაოები და საძირკველი, კარკასი და კედლები, სახურავი, ფასადი, ინჟინერია და შიდა სამუშაოები. აქ განსაკუთრებით მნიშვნელოვანია ბეტონის, არმატურის და ბლოკის რაოდენობები და ის, შედის თუ არა ფასში მიწის გატანა, ხარაჩო და დროებითი წყალი და დენი.',
+          'ბინის რემონტის ხარჯთაღრიცხვაში მთავარია ოთახების და ზედაპირების მიხედვით დაყოფა: დაშლა, ტიხრები, ელექტროობა და სანტექნიკა, ბათქაში და მოჭიმვა, ფილა, შეღებვა, იატაკი და მონტაჟი. ორივე შემთხვევაში ერთი და იგივე წესი მოქმედებს: სამუშაოები და მასალები ცალ-ცალკე, ერთეულებით და რაოდენობებით.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1929,8 +1937,13 @@ const ka: Guide[] = [
         q: 'ხარჯთაღრიცხვა უფასოა?',
         a: 'ეს კომპანიაზეა დამოკიდებული. დაგვიკავშირდით და აგიხსნით, როგორ ვამზადებთ ხარჯთაღრიცხვას თქვენი ობიექტისთვის.',
       },
+      {
+        q: 'რით განსხვავდება სახლის მშენებლობის ხარჯთაღრიცხვა რემონტის ხარჯთაღრიცხვისგან?',
+        a: 'სახლის მშენებლობის ხარჯთაღრიცხვა მშენებლობის ეტაპებად იყოფა, საძირკვლიდან სახურავამდე და ინჟინერიამდე, რემონტისა კი ოთახებად და ზედაპირებად. ორივეში სამუშაოები და მასალები ცალ-ცალკე უნდა იყოს ჩამოწერილი.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-08',
     related: ['buying-materials', 'common-construction-mistakes', 'house-construction-cost'],
   },
   {
@@ -3911,7 +3924,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['electrical-rewiring', 'renovation-timeline-factors', 'apartment-renovation'],
+    related: ['starting-a-renovation', 'electrical-rewiring', 'renovation-timeline-factors'],
   },
   {
     slug: GUIDE_SLUGS[44],
@@ -5258,6 +5271,90 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-vake', 'old-apartment-renovation', 'window-replacement'],
+  },
+  {
+    slug: GUIDE_SLUGS[61],
+    metaTitle: 'რემონტის დაწყება: პირველი ნაბიჯები სამუშაოს დაწყებამდე | BAU BILD',
+    metaDescription:
+      'რემონტის დაწყება სწორი გადაწყვეტილებებით: მიზანი, ბინის მდგომარეობის შეფასება, კოსმეტიკური თუ სრული რემონტი, ბიუჯეტი და რეზერვი, გეგმარება, ხელოსნის არჩევა და მეზობლები.',
+    h1: 'რემონტის დაწყება: რა უნდა გადაწყდეს პირველი სამუშაოს დაწყებამდე',
+    lead: 'რემონტის წარმატება დიდწილად იმაზეა დამოკიდებული, რა ხდება პირველი სამუშაოს დაწყებამდე. ბევრი ძვირი შეცდომა სწორედ იქიდან მოდის, რომ რემონტი ნათელი გეგმის გარეშე იწყება. აქ ჩამოვთვლით გადაწყვეტილებებს, რომლებიც რემონტის დაწყებამდე უნდა მიიღოთ, თანმიმდევრობით.',
+    published: '2026-12-08',
+    sections: [
+      {
+        h2: '1. განსაზღვრეთ მიზანი',
+        paragraphs: [
+          'პირველი კითხვაა, რისთვის კეთდება რემონტი: თავად ცხოვრობთ ბინაში დიდი ხნით, აპირებთ გაქირავებას თუ გაყიდვას. საკუთარი ბინისთვის ღირს ინვესტიცია ინჟინერიაში და კომფორტში, გასაქირავებლად კი გამძლე და მარტივად მოსავლელ მასალებში.',
+          'მიზანი წყვეტს მასალების დონეს, ბიუჯეტს და იმასაც, რამდენად ღრმა უნდა იყოს რემონტი.',
+        ],
+      },
+      {
+        h2: '2. შეაფასეთ ბინის მდგომარეობა',
+        paragraphs: [
+          'სანამ ფილას ან ფერს აირჩევთ, უნდა გაირკვეს, რა მდგომარეობაშია ის, რაც ზედაპირის ქვეშაა: ელექტროგაყვანილობა, წყლის და კანალიზაციის მილები, ფანჯრები, ვენტილაცია, კედლები და იატაკი. ძველ ბინაში ეს ხშირად წყვეტს, საჭიროა თუ არა სრული რემონტი.',
+          'ახალ კორპუსში შავ ან თეთრ კარკასში მნიშვნელოვანია დეველოპერის დატოვებული კომუნიკაციების და ფანჯრების შემოწმება.',
+        ],
+      },
+      {
+        h2: '3. კოსმეტიკური თუ სრული რემონტი',
+        paragraphs: [
+          'თუ ინჟინერია კარგ მდგომარეობაშია, შეიძლება საკმარისი იყოს კოსმეტიკური რემონტი: შეღებვა, იატაკის განახლება, ახალი კარები. თუ გაყვანილობა ან მილები ძველია, ზედაპირის განახლება მათ შეცვლამდე აზრს კარგავს, რადგან მოგვიანებით ახალი მოპირკეთების დანგრევა მოგიწევთ.',
+        ],
+      },
+      {
+        h2: '4. ბიუჯეტი და რეზერვი',
+        paragraphs: [
+          'ბიუჯეტი რეალისტურად უნდა დაიგეგმოს და მასში გათვალისწინებული იყოს რეზერვი გაუთვალისწინებელი სამუშაოებისთვის, რომლებიც ხშირად ძველი ზედაპირის მოხსნის შემდეგ ჩნდება.',
+          'ზუსტ ღირებულებას დეტალური ხარჯთაღრიცხვა აჩვენებს, სადაც სამუშაოები და მასალები ცალ-ცალკეა ჩამოწერილი.',
+        ],
+      },
+      {
+        h2: '5. გეგმარება და დეტალები წინასწარ',
+        paragraphs: [
+          'ავეჯის, სამზარეულოს, ტექნიკის და განათების განლაგება რემონტის დაწყებამდე უნდა გადაწყდეს, რადგან მასზეა დამოკიდებული როზეტების, ჩამრთველების, წყლის და კანალიზაციის წერტილების ადგილი.',
+          'რაც მეტი გადაწყვეტილებაა მიღებული ნახაზზე, მით ნაკლები ცვლილება იქნება სამუშაოს დროს, და მით ნაკლები დამატებითი ხარჯი.',
+        ],
+      },
+      {
+        h2: '6. ვინ გააკეთებს რემონტს',
+        paragraphs: [
+          'შეგიძლიათ ცალკეული ხელოსნები მოიწვიოთ ან ერთ კომპანიას მიანდოთ სრული ციკლი. ცალკეული ხელოსნების შემთხვევაში კოორდინაცია და თანმიმდევრობა თქვენზეა, კომპანიის შემთხვევაში კი ერთი პასუხისმგებელია მთელ სამუშაოზე.',
+          'ნებისმიერ შემთხვევაში ღირს წერილობითი შეთანხმება, სადაც სამუშაოები, მასალები, ეტაპები და ჩაბარების წესი წერია.',
+        ],
+      },
+      {
+        h2: '7. მეზობლები, ამხანაგობა და ცხოვრება რემონტის დროს',
+        paragraphs: [
+          'კორპუსში რემონტის დაწყებამდე ღირს ამხანაგობის და მეზობლების ინფორმირება, განსაკუთრებით თუ სამუშაო საერთო სისტემებს ეხება. ასევე უნდა გადაწყდეს, დარჩებით თუ არა ბინაში რემონტის დროს, რაც სამუშაოების დაგეგმვას ცვლის.',
+        ],
+      },
+      {
+        h2: '8. როგორ ვიწყებთ ჩვენ',
+        paragraphs: [
+          'BAU BILD რემონტს ბინის დათვალიერებით იწყებს: ვამოწმებთ ინჟინერიას და ზედაპირებს, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. სამუშაო გეგმისა და ხარჯთაღრიცხვის შეთანხმების შემდეგ იწყება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით უნდა დავიწყოთ რემონტი?',
+        a: 'მიზნის განსაზღვრით და ბინის მდგომარეობის შეფასებით: გაყვანილობა, მილები, ფანჯრები და კედლები. ამის შემდეგ წყდება, კოსმეტიკური რემონტია საჭირო თუ სრული, და მზადდება ხარჯთაღრიცხვა.',
+      },
+      {
+        q: 'რა უნდა გადაწყდეს რემონტის დაწყებამდე?',
+        a: 'ავეჯის, სამზარეულოს, ტექნიკის და განათების განლაგება, რადგან მასზეა დამოკიდებული ელექტრო და სანტექნიკური წერტილები. ასევე ბიუჯეტი რეზერვით და ის, ვინ შეასრულებს სამუშაოს.',
+      },
+      {
+        q: 'საჭიროა თუ არა რეზერვი რემონტის ბიუჯეტში?',
+        a: 'დიახ. ძველი ზედაპირების მოხსნის შემდეგ ხშირად ჩნდება სამუშაო, რომელიც წინასწარ არ ჩანდა, ამიტომ ბიუჯეტში რეზერვი უნდა იყოს.',
+      },
+      {
+        q: 'აკეთებთ ბინის რემონტს თბილისში დასაწყისიდან ბოლომდე?',
+        a: 'დიახ. ვიწყებთ დათვალიერებით და ხარჯთაღრიცხვით და ვასრულებთ ყველა სამუშაოს, დაშლიდან საბოლოო მონტაჟამდე, თბილისში და საქართველოს სხვა ქალაქებში.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'reading-an-estimate'],
   },
 ];
 
@@ -8717,7 +8814,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['electrical-rewiring', 'renovation-timeline-factors', 'apartment-renovation'],
+    related: ['starting-a-renovation', 'electrical-rewiring', 'renovation-timeline-factors'],
   },
   {
     slug: GUIDE_SLUGS[44],
@@ -10064,6 +10161,90 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-vake', 'old-apartment-renovation', 'window-replacement'],
+  },
+  {
+    slug: GUIDE_SLUGS[61],
+    metaTitle: 'Starting a Renovation: First Steps Before Work Begins | BAU BILD',
+    metaDescription:
+      'Starting a renovation with the right decisions: goal, assessing the apartment, cosmetic or full renovation, budget and reserve, layout, choosing who does the work and neighbours.',
+    h1: 'Starting a renovation: what to decide before work begins',
+    lead: 'Much of a renovation success depends on what happens before the first job starts. Many costly mistakes come from starting without a clear plan. Here are the decisions to make before a renovation begins, in order.',
+    published: '2026-12-08',
+    sections: [
+      {
+        h2: '1. Define the goal',
+        paragraphs: [
+          'The first question is what the renovation is for: living there long term, renting out or selling. For your own home it pays to invest in services and comfort, for a rental in durable, easy-care materials.',
+          'The goal decides the level of materials, the budget and how deep the renovation should go.',
+        ],
+      },
+      {
+        h2: '2. Assess the apartment',
+        paragraphs: [
+          'Before choosing tiles or colours, find out the condition of what is under the surface: wiring, water and drainage pipes, windows, ventilation, walls and floors. In an old apartment this often decides whether a full renovation is needed.',
+          'In a new building in black or white frame, check the services and windows left by the developer.',
+        ],
+      },
+      {
+        h2: '3. Cosmetic or full renovation',
+        paragraphs: [
+          'If the services are in good condition, a cosmetic renovation may be enough: painting, new flooring, new doors. If the wiring or pipes are old, renewing surfaces before replacing them makes little sense, because you will have to break the new finishes later.',
+        ],
+      },
+      {
+        h2: '4. Budget and reserve',
+        paragraphs: [
+          'Plan a realistic budget with a reserve for unforeseen work, which often appears once old surfaces are removed.',
+          'The exact cost comes from a detailed estimate listing works and materials separately.',
+        ],
+      },
+      {
+        h2: '5. Layout and details in advance',
+        paragraphs: [
+          'Decide the placement of furniture, kitchen, appliances and lighting before the renovation starts, because sockets, switches, water and drainage points depend on it.',
+          'The more decisions are made on paper, the fewer changes during the work, and the fewer extra costs.',
+        ],
+      },
+      {
+        h2: '6. Who will do the work',
+        paragraphs: [
+          'You can hire individual tradespeople or give the whole cycle to one company. With individual trades, coordination and sequencing are on you; with a company one party is responsible for all the work.',
+          'Either way, a written agreement listing works, materials, stages and handover is worth having.',
+        ],
+      },
+      {
+        h2: '7. Neighbours, building association and living there',
+        paragraphs: [
+          'Before starting in an apartment block, inform the building association and neighbours, especially if the work affects shared systems. Also decide whether you will stay in the apartment during the work, which changes how it is planned.',
+        ],
+      },
+      {
+        h2: '8. How we start',
+        paragraphs: [
+          'BAU BILD starts a renovation with a site visit: we check the services and surfaces, listen to your goal and prepare a detailed estimate. Work begins once the plan and estimate are agreed.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where should a renovation start?',
+        a: 'With defining the goal and assessing the apartment: wiring, pipes, windows and walls. Then you decide between a cosmetic and a full renovation and an estimate is prepared.',
+      },
+      {
+        q: 'What should be decided before renovating?',
+        a: 'The placement of furniture, kitchen, appliances and lighting, because electrical and plumbing points depend on it. Also the budget with a reserve and who will do the work.',
+      },
+      {
+        q: 'Do I need a reserve in a renovation budget?',
+        a: 'Yes. Once old surfaces come off, work that was not visible beforehand often appears, so the budget needs a reserve.',
+      },
+      {
+        q: 'Do you handle apartment renovations in Tbilisi from start to finish?',
+        a: 'Yes. We start with a site visit and estimate and carry out all the work, from demolition to final fitting, in Tbilisi and other cities in Georgia.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'reading-an-estimate'],
   },
 ];
 
