@@ -87,6 +87,7 @@ export const GUIDE_SLUGS = [
   'renovation-saburtalo',
   'starting-a-renovation',
   'terrace-construction',
+  'renovation-didi-digomi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -5283,7 +5284,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-vake', 'old-apartment-renovation', 'window-replacement'],
+    related: ['renovation-vake', 'renovation-didi-digomi', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[61],
@@ -5446,6 +5447,81 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['country-house', 'fence-construction', 'roofing-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[63],
+    metaTitle: 'ბინის რემონტი დიდ დიღომში და ლისზე: ახალი კომპლექსები | BAU BILD',
+    metaDescription:
+      'ბინის რემონტი დიდ დიღომში და ლისის ტბის მიდამოებში: ახალი კომპლექსები შავ, თეთრ და მწვანე კარკასში, ახალი კორპუსის ჯდომა, ბეტონის ტენიანობა, ქარი და ფანჯრები, კერძო სახლები ფერდობზე.',
+    h1: 'ბინის რემონტი დიდ დიღომში და ლისზე: რა უნდა გაითვალისწინოთ ახალ კომპლექსში',
+    lead: 'დიდი დიღომი და ლისის ტბის მიდამოები თბილისის სწრაფად მზარდი უბნებია. აქ ბინების უმეტესობა ბოლო წლებში აშენებულ კომპლექსებშია და მეპატრონეს შავ, თეთრ ან მწვანე კარკასში გადაეცემა. ამიტომ რემონტი აქ ძველი ბინის განახლება კი არა, ხშირად ნულიდან მოწყობაა. აქ ავხსნით, რა არის მნიშვნელოვანი ახალ კორპუსში.',
+    published: '2026-12-09',
+    sections: [
+      {
+        h2: '1. შავი, თეთრი თუ მწვანე კარკასი',
+        paragraphs: [
+          'შავ კარკასში ბინას მხოლოდ კედლები და ფილები აქვს, ხშირად ფანჯრებითაც. თეთრ კარკასში უკვე გაკეთებულია ბათქაში, მოჭიმვა და ინჟინერიის ნაწილი. მწვანე კარკასში ბინა თითქმის მზადაა და საბოლოო მოპირკეთებას საჭიროებს.',
+          'ნებისმიერ შემთხვევაში დეველოპერის მიერ შესრულებული სამუშაო რემონტამდე უნდა შემოწმდეს: ბათქაშის და მოჭიმვის სისწორე, ელექტრო და სანტექნიკური წერტილები, ფანჯრები და მათი მონტაჟი. ნაკლის აღმოჩენა მოპირკეთებამდე გაცილებით იაფია.',
+        ],
+      },
+      {
+        h2: '2. ახალი კორპუსი ჯდება',
+        paragraphs: [
+          'ახალი შენობა პირველ წლებში ჯდება და ბეტონი შრება. ამიტომ ახალ კორპუსში კედლებზე და კუთხეებში შეიძლება წვრილი ბზარები გამოჩნდეს. ამის გათვალისწინებით ტიხრების და ჭერის მიერთების ადგილებში დრეკადი ნაკერები და სადემპფერო ლენტი გამოიყენება, ხოლო ძვირი დეკორატიული მოპირკეთება ზოგჯერ მოგვიანებით კეთდება.',
+        ],
+      },
+      {
+        h2: '3. ბეტონის ტენიანობა',
+        paragraphs: [
+          'ახალ კორპუსში მონოლითური კედლები და ფილები დიდხანს ინარჩუნებს ტენს. თუ იატაკი, განსაკუთრებით ლამინატი ან პარკეტი, ჯერ კიდევ სველ მოჭიმვაზე დაიგება, ის შეიძლება დაიბეროს. ამიტომ მოჭიმვის ტენიანობა დაგებამდე მოწმდება, ხოლო ზამთარში გაშრობას გათბობა და ვენტილაცია ეხმარება.',
+        ],
+      },
+      {
+        h2: '4. ქარი, მზე და ფანჯრები',
+        paragraphs: [
+          'დიდ დიღომში და ლისის მაღლობზე ბევრი კორპუსი ღია, ქარიან ადგილზეა. ფანჯრების ხარისხი და მათი მონტაჟი აქ განსაკუთრებით მნიშვნელოვანია, რომ ზამთარში ქარმა არ დაუბეროს და ფერდებზე ნესტი არ გაჩნდეს.',
+          'სამხრეთის მხარეს მზიან ბინებში ზაფხულში ჩრდილი და კონდიცირება წინასწარ უნდა დაიგეგმოს, მათ შორის კონდიციონერის გარე ბლოკის ადგილი კომპლექსის წესების მიხედვით.',
+        ],
+      },
+      {
+        h2: '5. კომპლექსის წესები',
+        paragraphs: [
+          'ახალ კომპლექსებს ხშირად აქვს საკუთარი წესები: სამუშაო საათები, ლიფტის დაცვა და გამოყენება, მასალის მიტანა და ნარჩენების გატანა, ფასადზე ცვლილებების აკრძალვა. ეს წესები რემონტის დაწყებამდე უნდა გაირკვეს და გრაფიკში აისახოს.',
+        ],
+      },
+      {
+        h2: '6. კერძო სახლები ლისზე და დიღმის ფერდობებზე',
+        paragraphs: [
+          'ლისის ტბის გარშემო და დიღმის ფერდობებზე კერძო სახლებიც შენდება. აქ სახლის რემონტს ან მშენებლობას ემატება ფერდობზე მუშაობის საკითხები: საყრდენი კედლები, დრენაჟი და წყლის არინება.',
+        ],
+      },
+      {
+        h2: '7. რით იწყება რემონტი',
+        paragraphs: [
+          'BAU BILD ბინას ადგილზე ათვალიერებს: ვამოწმებთ კარკასის მდგომარეობას, დეველოპერის სამუშაოს ხარისხს, ფანჯრებს და ინჟინერიის წერტილებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა შევამოწმო ახალ ბინაში რემონტამდე?',
+        a: 'ბათქაშის და მოჭიმვის სისწორე, ელექტრო და სანტექნიკური წერტილების ადგილი, ფანჯრები და მათი მონტაჟი. ნაკლის აღმოჩენა და გასწორება მოპირკეთებამდე გაცილებით იაფია.',
+      },
+      {
+        q: 'რატომ ჩნდება ბზარები ახალ კორპუსში?',
+        a: 'ახალი შენობა პირველ წლებში ჯდება და ბეტონი შრება, რაც წვრილ ბზარებს იწვევს. ამის გათვალისწინებით მიერთების ადგილებში დრეკადი ნაკერები და სადემპფერო ლენტი გამოიყენება.',
+      },
+      {
+        q: 'როდის შეიძლება ლამინატის ან პარკეტის დაგება ახალ ბინაში?',
+        a: 'მას შემდეგ, რაც მოჭიმვა საკმარისად გაშრება. ტენიანობა დაგებამდე მოწმდება, რომ იატაკი მოგვიანებით არ დაიბეროს.',
+      },
+      {
+        q: 'რა ღირს ბინის რემონტი დიდ დიღომში?',
+        a: 'ფასი ფართზე, კარკასის ტიპზე, სამუშაოების მოცულობაზე და მასალებზეა დამოკიდებული. ბინის ნახვის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-saburtalo', 'new-build-renovation', 'black-white-green-frame'],
   },
 ];
 
@@ -10251,7 +10327,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-vake', 'old-apartment-renovation', 'window-replacement'],
+    related: ['renovation-vake', 'renovation-didi-digomi', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[61],
@@ -10414,6 +10490,81 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['country-house', 'fence-construction', 'roofing-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[63],
+    metaTitle: 'Apartment Renovation in Didi Dighomi and Lisi: New Complexes | BAU BILD',
+    metaDescription:
+      'Apartment renovation in Didi Dighomi and around Lisi Lake: new complexes in black, white and green frame, settling, concrete moisture, wind and windows, private houses on slopes.',
+    h1: 'Apartment renovation in Didi Dighomi and Lisi: what to consider in a new complex',
+    lead: 'Didi Dighomi and the area around Lisi Lake are among the fastest-growing parts of Tbilisi. Most apartments here are in recently built complexes and are handed over in black, white or green frame. So renovation here is often not updating an old flat but fitting out from scratch. Here is what matters in a new building.',
+    published: '2026-12-09',
+    sections: [
+      {
+        h2: '1. Black, white or green frame',
+        paragraphs: [
+          'In black frame an apartment has only walls and slabs, often with windows. In white frame plaster, screed and part of the services are done. In green frame the apartment is nearly ready and needs final finishes.',
+          'In every case check the developer work before renovating: plaster and screed flatness, electrical and plumbing points, windows and their installation. Finding defects before finishing is far cheaper.',
+        ],
+      },
+      {
+        h2: '2. New buildings settle',
+        paragraphs: [
+          'A new building settles and the concrete dries during its first years. Fine cracks can appear on walls and in corners. To allow for this, flexible joints and isolation tape are used where partitions meet ceilings, and expensive decorative finishes are sometimes done later.',
+        ],
+      },
+      {
+        h2: '3. Concrete moisture',
+        paragraphs: [
+          'In a new building monolithic walls and slabs hold moisture for a long time. If flooring, especially laminate or parquet, is laid on a screed that is still wet, it can swell. So screed moisture is checked before laying, and in winter heating and ventilation help it dry.',
+        ],
+      },
+      {
+        h2: '4. Wind, sun and windows',
+        paragraphs: [
+          'In Didi Dighomi and on the Lisi heights many buildings stand in open, windy places. Window quality and installation matter a lot here so wind does not blow through in winter and damp does not form at the reveals.',
+          'In sunny south-facing apartments, plan shading and air conditioning in advance, including where the outdoor unit may go under the complex rules.',
+        ],
+      },
+      {
+        h2: '5. Complex rules',
+        paragraphs: [
+          'New complexes often have their own rules: working hours, lift protection and use, deliveries and waste removal, bans on facade changes. Find these out before the renovation starts and build them into the schedule.',
+        ],
+      },
+      {
+        h2: '6. Private houses around Lisi and the Dighomi slopes',
+        paragraphs: [
+          'Private houses are also built around Lisi Lake and on the Dighomi slopes. Here renovation or construction adds slope work: retaining walls, drainage and water management.',
+        ],
+      },
+      {
+        h2: '7. How a renovation starts',
+        paragraphs: [
+          'BAU BILD inspects the apartment on site: we check the frame condition, the quality of the developer work, windows and service points. Then we prepare an estimate with works and materials listed separately.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I check in a new apartment before renovating?',
+        a: 'Plaster and screed flatness, the position of electrical and plumbing points, and the windows and their installation. Finding and fixing defects before finishing is far cheaper.',
+      },
+      {
+        q: 'Why do cracks appear in a new building?',
+        a: 'A new building settles and the concrete dries in its first years, causing fine cracks. Flexible joints and isolation tape are used at junctions to allow for this.',
+      },
+      {
+        q: 'When can laminate or parquet be laid in a new apartment?',
+        a: 'Once the screed has dried enough. Moisture is checked before laying so the floor does not swell later.',
+      },
+      {
+        q: 'How much does an apartment renovation in Didi Dighomi cost?',
+        a: 'It depends on size, frame type, scope of work and materials. After seeing the apartment we prepare a detailed estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-saburtalo', 'new-build-renovation', 'black-white-green-frame'],
   },
 ];
 
