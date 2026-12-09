@@ -88,6 +88,7 @@ export const GUIDE_SLUGS = [
   'starting-a-renovation',
   'terrace-construction',
   'renovation-didi-digomi',
+  'house-drainage',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2233,6 +2234,13 @@ const ka: Guide[] = [
           'ზამთრის ბოლოს გრუნტის კვლევა და ნაკვეთის მომზადებაც შეიძლება, თუ ამინდი იძლევა საშუალებას.',
         ],
       },
+      {
+        h2: '8. ზამთარში რემონტი და შიდა სამუშაოები',
+        paragraphs: [
+          'როცა შენობა დახურულია და გათბობა მუშაობს, ზამთარი შიდა სამუშაოებისთვის კარგი დროა: ტიხრები, ელექტროობა და სანტექნიკა, თაბაშირმუყაო, ფილა და შეღებვა. ბინის რემონტი ზამთარშიც ჩვეულებრივ მიმდინარეობს, თუ ოთახებში ტემპერატურა სველი სამუშაოებისთვის საკმარისია და ვენტილაცია კონტროლდება.',
+          'ზამთარში მნიშვნელოვანია, რომ ბათქაში და მოჭიმვა არ გაიყინოს და ძალიან სწრაფადაც არ გაშრეს გამათბობლებისგან. ამიტომ სითბო თანაბრად ნაწილდება, ფანჯრები კი მოკლე დროით იღება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2251,8 +2259,13 @@ const ka: Guide[] = [
         q: 'როგორ დავიცვათ დაუსრულებელი სახლი ზამთარში?',
         a: 'დაფარეთ კედლები და გადახურვა, გაიყვანეთ წყალი, მასალები მშრალად შეინახეთ და დაცალეთ წყლის მილები. გაზაფხულზე სამუშაოს განახლებამდე ობიექტი დაათვალიერეთ.',
       },
+      {
+        q: 'რომელი სამუშაოები ჯობს ზამთარში?',
+        a: 'შიდა სამუშაოები დახურულ, გამთბარ შენობაში: ტიხრები, ინჟინერია, თაბაშირმუყაო, ფილა და შეღებვა. გარე სველი სამუშაოები, მაგალითად ფასადის ბათქაში, უმჯობესია თბილ სეზონზე გადავიდეს.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-09',
     related: ['house-construction-stages', 'roof-repair', 'house-construction-cost'],
   },
   {
@@ -4747,7 +4760,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-on-slope', 'house-design', 'one-or-two-storey-house'],
+    related: ['house-drainage', 'house-on-slope', 'one-or-two-storey-house'],
   },
   {
     slug: GUIDE_SLUGS[54],
@@ -5522,6 +5535,82 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-saburtalo', 'new-build-renovation', 'black-white-green-frame'],
+  },
+  {
+    slug: GUIDE_SLUGS[64],
+    metaTitle: 'სახლის დრენაჟი და წვიმის წყლის არინება | BAU BILD',
+    metaDescription:
+      'სახლის დრენაჟი და წყალარინება: ღარები და წყალსაწრეტები, შემოსავლელი ბეტონის ზოლი, ზედაპირული და ღრმა დრენაჟი, საძირკვლის ჰიდროიზოლაცია, ფერდობი და ეზოს ქანობი.',
+    h1: 'სახლის დრენაჟი და წვიმის წყლის არინება: როგორ დავიცვათ საძირკველი',
+    lead: 'წყალი სახლის ყველაზე დიდი მტერია: ის ასველებს საძირკველს და კედლებს, იწვევს ნესტს სარდაფში და პირველ სართულზე, ზამთარში კი ყინვით აზიანებს ბეტონს. სწორი წყალარინება და დრენაჟი სახლის მშენებლობის ნაწილი უნდა იყოს და არა მოგვიანებით დამატებული. აქ ავხსნით, როგორ მუშაობს ეს სისტემა.',
+    published: '2026-12-09',
+    sections: [
+      {
+        h2: '1. ჯერ სახურავის წყალი',
+        paragraphs: [
+          'სახურავიდან წყალი ღარებით და წყალსაწრეტი მილებით უნდა ჩამოვიდეს და საძირკვლიდან მოშორებით გავიდეს. თუ წყალსაწრეტი პირდაპირ კედლის ძირში ცლის წყალს, ყველაზე კარგი ჰიდროიზოლაციაც ვერ უშველის.',
+          'წყალსაწრეტის ბოლოში წყალი ან მიწისქვეშა მილით გაიყვანება წყალშემკრებ ჭაში ან კანალიზაციის სისტემაში, სადაც ეს დაშვებულია, ან ეზოს ისეთ ადგილზე, საიდანაც სახლისკენ არ დაბრუნდება.',
+        ],
+      },
+      {
+        h2: '2. ეზოს ქანობი და შემოსავლელი ზოლი',
+        paragraphs: [
+          'სახლის გარშემო მიწა სახლიდან გარეთ უნდა იყოს დახრილი. სახლის პერიმეტრზე ბეტონის ან ფილის შემოსავლელი ზოლი, ქანობით გარეთ, წვიმის წყალს კედლის ძირიდან აშორებს.',
+          'შემოსავლელი ზოლი და კედელი ერთმანეთთან ჰერმეტულად უნდა იყოს მიერთებული, თორემ წყალი ნაპრალში ჩადის.',
+        ],
+      },
+      {
+        h2: '3. ზედაპირული დრენაჟი',
+        paragraphs: [
+          'ზედაპირული დრენაჟი წვიმის წყალს ეზოს ზედაპირიდან აგროვებს: ღარებით, ცხაურებით და წერტილოვანი წყალმიმღებებით. ის განსაკუთრებით საჭიროა ბეტონით ან ფილით დაფარულ ეზოში, ავტოფარეხის შესასვლელთან და ტერასის კიდეზე.',
+        ],
+      },
+      {
+        h2: '4. ღრმა დრენაჟი საძირკვლის გარშემო',
+        paragraphs: [
+          'ღრმა დრენაჟი გრუნტის წყალს აგროვებს და საძირკვლიდან აშორებს. ის კეთდება საძირკვლის გარშემო, ხრეშში ჩადებული პერფორირებული მილით, გეოტექსტილით და ქანობით წყალშემკრები ჭისკენ.',
+          'ღრმა დრენაჟი განსაკუთრებით მნიშვნელოვანია, თუ სახლს სარდაფი აქვს, გრუნტი თიხიანია ან გრუნტის წყალი მაღლაა. მისი საჭიროება გრუნტის კვლევით დგინდება.',
+        ],
+      },
+      {
+        h2: '5. საძირკვლის ჰიდროიზოლაცია',
+        paragraphs: [
+          'დრენაჟი და ჰიდროიზოლაცია ერთმანეთს ავსებს: დრენაჟი წყალს აშორებს, ჰიდროიზოლაცია კი კედელს იცავს იმ წყლისგან, რომელიც მაინც მიაღწევს. საძირკვლის და სარდაფის კედლების ჰიდროიზოლაცია მშენებლობის დროს, უკუჩაყრამდე კეთდება, რადგან მოგვიანებით მისი გაკეთება გაცილებით რთულია.',
+        ],
+      },
+      {
+        h2: '6. ფერდობზე მდგარი სახლი',
+        paragraphs: [
+          'ფერდობზე წყალი ზემოდან სახლისკენ მოედინება. ამიტომ სახლის ზედა მხარეს საჭიროა წყლის გადამჭრელი არხი ან დრენაჟი, რომელიც წყალს სახლის გვერდით გაატარებს. საყრდენ კედლებსაც უკან დრენაჟი სჭირდება, რომ წყლის წნევამ არ დააზიანოს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD სახლის მშენებლობისას წყალარინებას და დრენაჟს თავიდანვე გეგმავს, ნაკვეთის რელიეფის და გრუნტის მიხედვით. არსებულ სახლზე კი ჯერ ვადგენთ, საიდან მოდის წყალი, და შემდეგ ვთავაზობთ გამოსავალს: ღარების შეკეთებიდან დრენაჟის მოწყობამდე.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რატომ არის სარდაფში ან პირველ სართულზე ნესტი?',
+        a: 'ხშირი მიზეზებია წყალსაწრეტი, რომელიც კედლის ძირში ცლის წყალს, ეზოს ქანობი სახლისკენ, შემოსავლელი ზოლის არარსებობა ან დაზიანებული ჰიდროიზოლაცია. ჯერ უნდა დადგინდეს, საიდან მოდის წყალი.',
+      },
+      {
+        q: 'საჭიროა თუ არა დრენაჟი ყველა სახლისთვის?',
+        a: 'ზედაპირული წყალარინება და შემოსავლელი ზოლი ყველა სახლს სჭირდება. ღრმა დრენაჟი კი მაშინ, როცა სახლს სარდაფი აქვს, გრუნტი თიხიანია, გრუნტის წყალი მაღლაა ან სახლი ფერდობზეა.',
+      },
+      {
+        q: 'შეიძლება დრენაჟის მოწყობა უკვე აშენებულ სახლზე?',
+        a: 'დიახ, თუმცა ეს მოითხოვს საძირკვლის გარშემო მიწის გათხრას. ხშირად ამავე დროს საძირკვლის ჰიდროიზოლაციაც ახლდება.',
+      },
+      {
+        q: 'რა ღირს სახლის დრენაჟი?',
+        a: 'ფასი სახლის პერიმეტრზე, დრენაჟის სიღრმეზე, გრუნტზე და წყლის გაყვანის მანძილზეა დამოკიდებული. ადგილზე დათვალიერების შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'basement-construction', 'terrace-construction'],
   },
 ];
 
@@ -9790,7 +9879,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-on-slope', 'house-design', 'one-or-two-storey-house'],
+    related: ['house-drainage', 'house-on-slope', 'one-or-two-storey-house'],
   },
   {
     slug: GUIDE_SLUGS[54],
@@ -10565,6 +10654,82 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-saburtalo', 'new-build-renovation', 'black-white-green-frame'],
+  },
+  {
+    slug: GUIDE_SLUGS[64],
+    metaTitle: 'House Drainage and Rainwater Management | BAU BILD',
+    metaDescription:
+      'House drainage and rainwater management: gutters and downpipes, a paved apron, surface and deep drainage, foundation waterproofing, slopes and yard gradients.',
+    h1: 'House drainage and rainwater: how to protect the foundation',
+    lead: 'Water is the biggest enemy of a house: it soaks foundations and walls, causes damp in basements and ground floors, and in winter frost damages concrete. Proper rainwater management and drainage should be part of building a house, not something added later. Here is how the system works.',
+    published: '2026-12-09',
+    sections: [
+      {
+        h2: '1. Roof water first',
+        paragraphs: [
+          'Water from the roof should come down through gutters and downpipes and be led away from the foundation. If a downpipe empties right at the base of the wall, even the best waterproofing cannot help.',
+          'At the bottom of the downpipe water goes through an underground pipe to a soakaway or drainage system where that is allowed, or to a part of the yard from which it will not flow back to the house.',
+        ],
+      },
+      {
+        h2: '2. Yard slope and apron',
+        paragraphs: [
+          'Ground around the house should slope away from it. A concrete or paved apron around the perimeter, sloping outwards, keeps rainwater off the base of the wall.',
+          'The apron must be sealed to the wall, or water gets into the gap.',
+        ],
+      },
+      {
+        h2: '3. Surface drainage',
+        paragraphs: [
+          'Surface drainage collects rainwater from the yard: channel drains, grates and point inlets. It is especially needed in paved yards, at garage entrances and at the edge of terraces.',
+        ],
+      },
+      {
+        h2: '4. Deep drainage around the foundation',
+        paragraphs: [
+          'Deep drainage collects groundwater and leads it away from the foundation. It is laid around the foundation as a perforated pipe in gravel, wrapped in geotextile and sloping to a collection chamber.',
+          'Deep drainage matters most if the house has a basement, the soil is clay or the water table is high. The need is established by a soil survey.',
+        ],
+      },
+      {
+        h2: '5. Foundation waterproofing',
+        paragraphs: [
+          'Drainage and waterproofing work together: drainage removes water, waterproofing protects the wall from water that still reaches it. Foundation and basement wall waterproofing is done during construction, before backfilling, because doing it later is much harder.',
+        ],
+      },
+      {
+        h2: '6. Houses on slopes',
+        paragraphs: [
+          'On a slope water flows down towards the house. So the uphill side needs an interceptor channel or drain that takes water around the house. Retaining walls also need drainage behind them so water pressure does not damage them.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'When building a house BAU BILD plans rainwater management and drainage from the start, based on the terrain and soil. On an existing house we first find where the water comes from, then propose a fix, from repairing gutters to installing drainage.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Why is there damp in the basement or ground floor?',
+        a: 'Common causes are a downpipe emptying at the base of the wall, a yard sloping towards the house, no apron, or damaged waterproofing. First find where the water comes from.',
+      },
+      {
+        q: 'Does every house need drainage?',
+        a: 'Every house needs surface water management and an apron. Deep drainage is needed when there is a basement, clay soil, a high water table or the house is on a slope.',
+      },
+      {
+        q: 'Can drainage be added to an existing house?',
+        a: 'Yes, though it means digging around the foundation. Foundation waterproofing is often renewed at the same time.',
+      },
+      {
+        q: 'How much does house drainage cost?',
+        a: 'It depends on the house perimeter, drain depth, soil and how far the water must be led. We prepare an estimate after a site visit.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'basement-construction', 'terrace-construction'],
   },
 ];
 
