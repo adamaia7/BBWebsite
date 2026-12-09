@@ -89,6 +89,7 @@ export const GUIDE_SLUGS = [
   'terrace-construction',
   'renovation-didi-digomi',
   'house-drainage',
+  'clinic-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1862,6 +1863,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'commercial-construction',
+    related: ['clinic-renovation', 'commercial-fit-out', 'office-renovation'],
   },
   {
     slug: GUIDE_SLUGS[20],
@@ -2074,6 +2076,13 @@ const ka: Guide[] = [
           'თუ სახლი ძირითადად ზაფხულის აგარაკია, შეიძლება უფრო მარტივი სისტემები შეირჩეს, მაგრამ კონსტრუქცია, სახურავი და ჰიდროიზოლაცია ერთნაირად საიმედო უნდა იყოს. ზამთარში ცარიელ სახლში მილების გაყინვისგან დაცვაც წინასწარ უნდა დაიგეგმოს.',
         ],
       },
+      {
+        h2: '7. ნაკვეთის შემოწმება ყიდვამდე',
+        paragraphs: [
+          'მცხეთაში ნაკვეთის ყიდვამდე კარგია, გადაამოწმოთ მისი ფუნქციური ზონა, მისასვლელი გზა და კომუნიკაციების (წყალი, დენი, გაზი) მიყვანის შესაძლებლობა.',
+          'გრუნტის კვლევა და ტოპოგრაფიული აზომვა ადრეულ ეტაპზევე გაჩვენებთ, რა ტიპის საძირკველი დაგჭირდებათ და სად ჯობს სახლის განთავსება ნაკვეთზე.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2092,8 +2101,13 @@ const ka: Guide[] = [
         q: 'რით იწყება სახლის მშენებლობა მცხეთაში?',
         a: 'ნაკვეთის დათვალიერებით და მისი მონაცემების შეგროვებით, შემდეგ პროექტით, ნებართვით და ხარჯთაღრიცხვით. ამის შემდეგ იწყება მიწის სამუშაოები და საძირკველი.',
       },
+      {
+        q: 'რა დოკუმენტები მჭირდება მცხეთაში სახლის მშენებლობის დასაწყებად?',
+        a: 'როგორც წესი, საკადასტრო ამონაწერი, ტოპოგრაფიული აზომვა, პროექტი და მუნიციპალიტეტის მიერ გაცემული მშენებლობის ნებართვა. ისტორიულ ზონაში შეიძლება დამატებითი შეთანხმება დაგჭირდეთ.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-09',
     related: ['house-construction-telavi', 'house-design', 'construction-renovation-rustavi'],
   },
   {
@@ -5612,6 +5626,75 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['house-on-slope', 'basement-construction', 'terrace-construction'],
   },
+  {
+    slug: GUIDE_SLUGS[65],
+    metaTitle: 'სამედიცინო კლინიკის რემონტი: ზონირება და სისუფთავე',
+    metaDescription:
+      'კლინიკის ან კაბინეტის რემონტი თბილისში: ზონირება, ჰიგიენური ზედაპირები, ვენტილაცია, ელექტრობა და ნებართვების მომზადება. BauBild — კომერციული რემონტი.',
+    h1: 'სამედიცინო კლინიკის რემონტი: ზონირება და სისუფთავე',
+    lead: 'კლინიკის, სტომატოლოგიური ან სადიაგნოსტიკო კაბინეტის რემონტი ჩვეულებრივი ოფისისგან განსხვავდება: აქ ყველა ზედაპირი ხშირად ირეცხება, პაციენტებისა და პერსონალის ნაკადები ცალკე უნდა იყოს, ხოლო ტექნიკური სისტემები მოწყობილობის მოთხოვნებს უნდა ერგებოდეს.',
+    published: '2026-12-09',
+    sections: [
+      {
+        h2: '1. ზონირება: პაციენტი, პერსონალი, ტექნიკა',
+        paragraphs: [
+          'დაგეგმარება იწყება ნაკადებით: მოსაცდელი და რეგისტრაცია, კაბინეტები, სტერილიზაციის ან დამხმარე ოთახი, პერსონალის სივრცე და სველი წერტილები.',
+          'სუფთა და ბინძური ნაკადები ერთმანეთს არ უნდა კვეთდეს. ამიტომ დერეფნებისა და კარების მდებარეობა წინასწარ, ექიმთან ერთად ვარკვევთ.',
+        ],
+      },
+      {
+        h2: '2. ჰიგიენური ზედაპირები',
+        paragraphs: [
+          'კედლებზე გამოიყენება ადვილად სარეცხი საღებავი ან პანელები, იატაკზე კი ერთიანი, ნაკერებისგან თავისუფალი საფარი, რომელიც კედელზე ოდნავ ადის.',
+          'კუთხეები და შეერთებები ისე კეთდება, რომ ჭუჭყი არ დაგროვდეს და დასუფთავება მარტივი იყოს.',
+        ],
+      },
+      {
+        h2: '3. ვენტილაცია და ჰაერი',
+        paragraphs: [
+          'სამედიცინო სივრცეში ჰაერის ცვლა განსაკუთრებით მნიშვნელოვანია. ვენტილაციის სქემა რემონტის დასაწყისშივე უნდა დაიგეგმოს, ჭერის მოწყობამდე.',
+          'ცალკეულ ოთახებს, მაგალითად სტერილიზაციის ოთახს, შეიძლება საკუთარი გამწოვი სჭირდებოდეს.',
+        ],
+      },
+      {
+        h2: '4. ელექტრობა და აპარატურა',
+        paragraphs: [
+          'სამედიცინო აპარატურას ხშირად ცალკე ხაზი, დამიწება და სტაბილური კვება სჭირდება. მოწყობილობის ტექნიკურ მოთხოვნებს მწარმოებლის დოკუმენტაციიდან ვიღებთ.',
+          'როზეტების, განათებისა და სუსტი დენების წერტილები კაბინეტის ავეჯისა და სავარძლის განლაგებით განისაზღვრება.',
+        ],
+      },
+      {
+        h2: '5. წყალი და კანალიზაცია',
+        paragraphs: [
+          'ხელსაბანები ყველა კაბინეტში, სტომატოლოგიურ სავარძელთან კი წყლისა და დრენაჟის მიყვანა იატაკის მოწყობამდე უნდა გაკეთდეს.',
+          'მილების მარშრუტი ისე იგეგმება, რომ მომავალში შეკეთება ადვილი იყოს.',
+        ],
+      },
+      {
+        h2: '6. ნებართვები და დოკუმენტაცია',
+        paragraphs: [
+          'სამედიცინო საქმიანობას საკუთარი ლიცენზირების მოთხოვნები აქვს. რემონტამდე კარგია, კლინიკამ ეს მოთხოვნები გადაამოწმოს და პროექტში ჩავდოთ.',
+          'ჩვენ ვამზადებთ გეგმას და ხარჯთაღრიცხვას ამ მოთხოვნების გათვალისწინებით, რომ შემდეგ გადაკეთება არ დაგჭირდეთ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აკეთებთ სტომატოლოგიური კაბინეტის რემონტს?',
+        a: 'დიახ. ვაწყობთ ზონირებას, წყალს, დრენაჟს, ელექტრობასა და ზედაპირებს სავარძლისა და აპარატურის მოთხოვნების მიხედვით.',
+      },
+      {
+        q: 'რა საფარია კარგი კლინიკის იატაკისთვის?',
+        a: 'ერთიანი, ნაკერებისგან თავისუფალი და ადვილად სარეცხი საფარი, მაგალითად კომერციული ვინილი, რომელიც კედელზე ოდნავ ადის.',
+      },
+      {
+        q: 'შეიძლება კლინიკის რემონტი ეტაპობრივად, მუშაობის შეუჩერებლად?',
+        a: 'ხშირად კი. სამუშაოებს ზონებად ვყოფთ და მტვრიან ეტაპებს ისე ვგეგმავთ, რომ პაციენტების მიღებას ხელი არ შეუშალოს.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['pharmacy-fit-out', 'office-renovation', 'commercial-fit-out'],
+  },
 ];
 
 const en: Guide[] = [
@@ -7125,6 +7208,7 @@ const en: Guide[] = [
       },
     ],
     service: 'commercial-construction',
+    related: ['clinic-renovation', 'commercial-fit-out', 'office-renovation'],
   },
   {
     slug: GUIDE_SLUGS[20],
@@ -10730,6 +10814,75 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-on-slope', 'basement-construction', 'terrace-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[65],
+    metaTitle: 'Medical Clinic Renovation: Zoning and Hygiene',
+    metaDescription:
+      'Clinic or medical office renovation in Tbilisi: zoning, hygienic surfaces, ventilation, electrics and permit preparation. BauBild commercial renovation.',
+    h1: 'Medical Clinic Renovation: Zoning and Hygiene',
+    lead: 'Renovating a clinic, dental office or diagnostic room is different from an ordinary office: every surface is cleaned often, patient and staff flows should be separate, and the building systems must match the equipment.',
+    published: '2026-12-09',
+    sections: [
+      {
+        h2: '1. Zoning: patients, staff, equipment',
+        paragraphs: [
+          'Planning starts with flows: waiting area and reception, treatment rooms, a sterilisation or utility room, staff space and washrooms.',
+          'Clean and dirty flows should not cross, so we agree corridor and door positions with the doctor in advance.',
+        ],
+      },
+      {
+        h2: '2. Hygienic surfaces',
+        paragraphs: [
+          'Walls get washable paint or panels, and floors get a continuous, seamless covering that turns up slightly onto the wall.',
+          'Corners and joints are detailed so dirt does not collect and cleaning stays simple.',
+        ],
+      },
+      {
+        h2: '3. Ventilation and air',
+        paragraphs: [
+          'Air exchange matters a lot in a medical space. The ventilation layout should be planned at the start, before the ceiling goes in.',
+          'Individual rooms, such as a sterilisation room, may need their own extract.',
+        ],
+      },
+      {
+        h2: '4. Electrics and equipment',
+        paragraphs: [
+          'Medical equipment often needs a dedicated circuit, earthing and a stable supply. We take the requirements from the manufacturer documentation.',
+          'Socket, lighting and low-voltage points follow the layout of the furniture and the treatment chair.',
+        ],
+      },
+      {
+        h2: '5. Water and drainage',
+        paragraphs: [
+          'Hand basins go in every treatment room, and water and drainage to a dental chair must be run before the floor is laid.',
+          'Pipe routes are planned so future repairs are easy.',
+        ],
+      },
+      {
+        h2: '6. Permits and documents',
+        paragraphs: [
+          'Medical practice has its own licensing requirements. Before the renovation, the clinic should check them so we can build them into the design.',
+          'We prepare the plan and the estimate with those requirements in mind, so nothing has to be redone later.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you renovate dental offices?',
+        a: 'Yes. We handle zoning, water, drainage, electrics and surfaces according to the chair and equipment requirements.',
+      },
+      {
+        q: 'Which flooring suits a clinic?',
+        a: 'A continuous, seamless, easy-to-wash covering such as commercial vinyl that turns up slightly onto the wall.',
+      },
+      {
+        q: 'Can a clinic be renovated in stages without closing?',
+        a: 'Often, yes. We split the work into zones and schedule the dusty stages so they do not disrupt patient appointments.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['pharmacy-fit-out', 'office-renovation', 'commercial-fit-out'],
   },
 ];
 
