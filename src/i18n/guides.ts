@@ -90,6 +90,7 @@ export const GUIDE_SLUGS = [
   'renovation-didi-digomi',
   'house-drainage',
   'clinic-renovation',
+  'renovation-isani-samgori',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -473,7 +474,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[3],
-    metaTitle: 'შავი, თეთრი და მწვანე კარკასი: რას ნიშნავს და რა რემონტი სჭირდება | BAU BILD',
+    metaTitle: 'შავი, თეთრი და მწვანე კარკასი: ბინა და კერძო სახლის მშენებლობა | BAU BILD',
     metaDescription:
       'რას ნიშნავს შავი, თეთრი და მწვანე კარკასი ახალ აშენებულ ბინაში, რა შედის თითოეულში და რა სამუშაოები რჩება ბინის საცხოვრებლად მოსამზადებლად.',
     h1: 'შავი, თეთრი და მწვანე კარკასი: რას ნიშნავს და რა რემონტი სჭირდება',
@@ -522,6 +523,14 @@ const ka: Guide[] = [
           'თბილისში ახალ კორპუსებში ბინების უმეტესობა შავ ან თეთრ კარკასში იყიდება, ამიტომ ბინის რემონტი ხშირად სწორედ კარკასის დონის შეფასებით იწყება.',
         ],
       },
+      {
+        h2: '7. კერძო სახლის მშენებლობა თეთრ კარკასამდე',
+        paragraphs: [
+          'იგივე ტერმინები კერძო სახლის მშენებლობაშიც გამოიყენება. სახლი თეთრ კარკასში ჩვეულებრივ ნიშნავს, რომ დგას კონსტრუქცია და სახურავი, ჩასმულია ფანჯრები და გარე კარი, გაკეთებულია შიდა ტიხრები, ლესვა, მოჭიმვა და ინჟინერიის ძირითადი გაყვანილობა.',
+          'კერძო სახლში ამას ემატება ის, რაც ბინაში დეველოპერის საქმეა: ფასადი, სახურავის წყალარინება, ეზოსთან კავშირი და კომუნიკაციების მიყვანა ნაკვეთამდე. ამიტომ ხელშეკრულებაში თითოეული მათგანი ცალკე უნდა ეწეროს, რომ გაუგებრობა არ მოხდეს.',
+          'თეთრ კარკასამდე აშენებული სახლი შემდეგ ეტაპობრივად შეიძლება დასრულდეს: ჯერ ოთახები, რომლებშიც ცხოვრებას პირველ რიგში აპირებთ, შემდეგ დანარჩენი.',
+        ],
+      },
     ],
     faq: [
       {
@@ -544,9 +553,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ რემონტს შავი კარკასიდან ბოლომდე?',
         a: 'დიახ. BAU BILD ბინას შავი ან თეთრი კარკასიდან მზა ინტერიერამდე ერთი გუნდით ამზადებს.',
       },
+      {
+        q: 'რა შედის კერძო სახლის მშენებლობაში თეთრ კარკასამდე?',
+        a: 'ჩვეულებრივ კონსტრუქცია, სახურავი, ფანჯრები და გარე კარი, შიდა ტიხრები, ლესვა, მოჭიმვა და ინჟინერიის ძირითადი გაყვანილობა. ფასადი და ეზოს სამუშაოები ხშირად ცალკე თანხმდება, ამიტომ ყველაფერი ხელშეკრულებაში უნდა ჩაიწეროს.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-01',
+    updated: '2026-12-10',
     related: ['new-build-renovation', 'apartment-renovation', 'cosmetic-vs-full-renovation'],
   },
   {
@@ -5548,7 +5561,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-saburtalo', 'new-build-renovation', 'black-white-green-frame'],
+    related: ['renovation-isani-samgori', 'renovation-saburtalo', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[64],
@@ -5694,6 +5707,75 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['pharmacy-fit-out', 'office-renovation', 'commercial-fit-out'],
+  },
+  {
+    slug: GUIDE_SLUGS[66],
+    metaTitle: 'ბინის რემონტი ისანსა და სამგორში: საბჭოთა კორპუსები',
+    metaDescription:
+      'ბინის რემონტი ისანსა და სამგორში: პანელური და ბლოკის კორპუსები, ძველი ინჟინერია, თბოიზოლაცია და მზიდი კედლები. BauBild — რემონტი თბილისში.',
+    h1: 'ბინის რემონტი ისანსა და სამგორში: საბჭოთა კორპუსები',
+    lead: 'ისნისა და სამგორის რაიონებში, ვარკეთილში, ვაზისუბანსა და ნავთლუღის მიმდებარედ, ბინების დიდი ნაწილი საბჭოთა პერიოდის პანელურ და ბლოკის კორპუსებშია. ასეთი ბინის რემონტს თავისი წესები აქვს: რა შეიძლება შეიცვალოს, რა უნდა დარჩეს და სად იმალება ყველაზე ხშირი პრობლემები.',
+    published: '2026-12-10',
+    sections: [
+      {
+        h2: '1. რა ტიპის კორპუსებია ისანსა და სამგორში',
+        paragraphs: [
+          'რაიონში ბევრია ხუთ და ცხრასართულიანი პანელური კორპუსი, ასევე ბლოკისა და აგურის შენობები და მათ შორის ახალი მშენებლობები. რემონტის დაგეგმვა იწყება იმის გარკვევით, რომელ ტიპში ცხოვრობთ.',
+          'პანელურ კორპუსში კედლების დიდი ნაწილი მზიდია, ამიტომ დაგეგმარების შეცვლის შესაძლებლობა ბლოკის ან მონოლითურ შენობასთან შედარებით უფრო შეზღუდულია.',
+        ],
+      },
+      {
+        h2: '2. მზიდი პანელები და გადაკეთება',
+        paragraphs: [
+          'პანელურ სახლში მზიდ კედელში ღიობის გაჭრა ან მისი მოშლა შენობის მდგრადობას ეხება და კონსტრუქტორის დასკვნისა და ნებართვის გარეშე არ კეთდება.',
+          'ხშირად უკეთესი გამოსავალია, დაგეგმარება მსუბუქი ტიხრების ფარგლებში შეიცვალოს: სამზარეულოსა და მისაღების გაერთიანება იქ, სადაც კედელი მზიდი არ არის, ან ავეჯით ზონირება.',
+        ],
+      },
+      {
+        h2: '3. პანელების ნაკერები, სიცივე და ნესტი',
+        paragraphs: [
+          'საბჭოთა პანელურ კორპუსებში ხშირი პრობლემაა გარე პანელების ნაკერებიდან სიცივე და ტენი, რაც კუთხეებში ობს იწვევს.',
+          'რემონტამდე კარგია, გარე კედლების მდგომარეობა შემოწმდეს. შიდა თბოიზოლაცია სწორი ორთქლიზოლაციით და კარგი ფანჯრებით ბინას თბილს ხდის, მაგრამ ფართს ოდნავ ამცირებს, ამიტომ ფენის სისქე წინასწარ ირჩევა.',
+        ],
+      },
+      {
+        h2: '4. ძველი ელექტროობა და მილები',
+        paragraphs: [
+          'ამ კორპუსებში ბინის შიდა გაყვანილობა ხშირად თავდაპირველია. სრული რემონტისას ელექტროობის ახლით შეცვლა და დამიწების მოწყობა უსაფრთხოების საკითხია.',
+          'წყლისა და კანალიზაციის საერთო დგარები მეზობლებთან არის საერთო. მათი შეცვლა ან მიერთება ამხანაგობასთან და მეზობლებთან შეთანხმებით ხდება.',
+        ],
+      },
+      {
+        h2: '5. აივნები და ლოჯიები',
+        paragraphs: [
+          'ბევრ ბინაში აივანი უკვე შემინულია ან ოთახს არის მიერთებული. რემონტამდე ღირს შემოწმება, რა მდგომარეობაშია აივნის ფილა და მოაჯირი.',
+          'აივნის ოთახთან შეერთება ან მასზე მძიმე კონსტრუქციის დამატება ისევ კონსტრუქტორის საკითხია.',
+        ],
+      },
+      {
+        h2: '6. სადარბაზო, ლიფტი და მასალის მიტანა',
+        paragraphs: [
+          'ძველ კორპუსში მასალის მიტანა და ნაგვის გატანა წინასწარ უნდა დაიგეგმოს: ლიფტის ზომა, კიბის სიგანე და მეზობლებისთვის ხმაურიანი სამუშაოების დრო.',
+          'ასეთი დეტალების წინასწარ მოგვარება რემონტს უფრო მშვიდს ხდის და მეზობლებთან ურთიერთობას იცავს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'მუშაობთ ისანში, ვარკეთილსა და სამგორში?',
+        a: 'დიახ, ვმუშაობთ თბილისის ყველა რაიონში, მათ შორის ისანში, სამგორში, ვარკეთილსა და ვაზისუბანში.',
+      },
+      {
+        q: 'შეიძლება პანელურ კორპუსში კედლის მოშლა?',
+        a: 'მზიდი პანელის მოშლა ან მასში ღიობის გაჭრა კონსტრუქტორის დასკვნისა და ნებართვის გარეშე არ შეიძლება. არამზიდი ტიხრების შეცვლა ჩვეულებრივ შესაძლებელია.',
+      },
+      {
+        q: 'როგორ მოვიშოროთ ობი კუთხეებში?',
+        a: 'ჯერ უნდა დადგინდეს მიზეზი: პანელის ნაკერი, ცივი ხიდი თუ ვენტილაციის ნაკლებობა. შემდეგ კეთდება დამუშავება, თბოიზოლაცია და ვენტილაციის გაუმჯობესება.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'stairwell-renovation', 'renovation-didi-digomi'],
   },
 ];
 
@@ -10737,7 +10819,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-saburtalo', 'new-build-renovation', 'black-white-green-frame'],
+    related: ['renovation-isani-samgori', 'renovation-saburtalo', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[64],
@@ -10883,6 +10965,75 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['pharmacy-fit-out', 'office-renovation', 'commercial-fit-out'],
+  },
+  {
+    slug: GUIDE_SLUGS[66],
+    metaTitle: 'Apartment Renovation in Isani and Samgori: Soviet-Era Blocks',
+    metaDescription:
+      'Apartment renovation in Isani and Samgori, Tbilisi: panel and block buildings, old wiring and pipes, insulation and load-bearing walls. BauBild renovation in Tbilisi.',
+    h1: 'Apartment Renovation in Isani and Samgori: Soviet-Era Blocks',
+    lead: 'In the Isani and Samgori districts, including Varketili, Vazisubani and the area around Navtlughi, many apartments are in Soviet-era panel and block buildings. Renovating them has its own rules: what can change, what must stay and where the usual problems hide.',
+    published: '2026-12-10',
+    sections: [
+      {
+        h2: '1. Building types in Isani and Samgori',
+        paragraphs: [
+          'The districts have many five- and nine-storey panel blocks, plus block and brick buildings and some new construction. Planning starts by knowing which type you live in.',
+          'In a panel block many walls are load-bearing, so changing the layout is more limited than in a block or monolithic building.',
+        ],
+      },
+      {
+        h2: '2. Load-bearing panels and layout changes',
+        paragraphs: [
+          'Cutting an opening in a load-bearing panel or removing it affects the stability of the building and is not done without a structural engineer report and a permit.',
+          'Often the better route is to change the layout within light partitions: joining the kitchen and living room where the wall is not load-bearing, or zoning with furniture.',
+        ],
+      },
+      {
+        h2: '3. Panel joints, cold and damp',
+        paragraphs: [
+          'A common problem in Soviet panel blocks is cold and moisture coming through the joints of the outer panels, which leads to mould in the corners.',
+          'Before renovating, check the condition of the outer walls. Interior insulation with a proper vapour barrier and good windows makes the flat warmer, but it takes a little floor area, so the layer thickness is chosen in advance.',
+        ],
+      },
+      {
+        h2: '4. Old wiring and pipes',
+        paragraphs: [
+          'In these buildings the wiring inside the flat is often original. In a full renovation, replacing the electrics and adding earthing is a safety matter.',
+          'Shared water and sewer risers are common with the neighbours. Replacing or connecting to them is agreed with the building association and neighbours.',
+        ],
+      },
+      {
+        h2: '5. Balconies and loggias',
+        paragraphs: [
+          'Many flats already have a glazed balcony or one joined to a room. Before renovating, check the condition of the balcony slab and railing.',
+          'Joining a balcony to a room or adding a heavy structure to it is again a question for a structural engineer.',
+        ],
+      },
+      {
+        h2: '6. Stairwell, lift and deliveries',
+        paragraphs: [
+          'In an older block, deliveries and waste removal should be planned in advance: the lift size, the stair width and the hours for noisy work.',
+          'Sorting out these details early makes the renovation calmer and keeps good relations with the neighbours.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you work in Isani, Varketili and Samgori?',
+        a: 'Yes, we work in every district of Tbilisi, including Isani, Samgori, Varketili and Vazisubani.',
+      },
+      {
+        q: 'Can a wall be removed in a panel block?',
+        a: 'A load-bearing panel cannot be removed or cut without a structural engineer report and a permit. Non-load-bearing partitions can usually be changed.',
+      },
+      {
+        q: 'How do I deal with mould in the corners?',
+        a: 'First find the cause: a panel joint, a cold bridge or poor ventilation. Then comes treatment, insulation and better ventilation.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'stairwell-renovation', 'renovation-didi-digomi'],
   },
 ];
 
