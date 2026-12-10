@@ -91,6 +91,7 @@ export const GUIDE_SLUGS = [
   'house-drainage',
   'clinic-renovation',
   'renovation-isani-samgori',
+  'construction-contract',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -659,7 +660,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-02',
-    related: ['construction-supervision', 'reading-an-estimate', 'house-construction-stages'],
+    related: ['construction-contract', 'construction-supervision', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[5],
@@ -1324,6 +1325,14 @@ const ka: Guide[] = [
           'BAU BILD რემონტის ხარჯთაღრიცხვას ეტაპებად ამზადებს და დამკვეთთან ერთად განიხილავს, სად შეიძლება ბიუჯეტის ოპტიმიზაცია ხარისხის დაკარგვის გარეშე.',
         ],
       },
+      {
+        h2: '10. რატომ განსხვავდება რემონტის ფასები კომპანიებს შორის',
+        paragraphs: [
+          'ერთი და იმავე ბინისთვის სხვადასხვა კომპანიის შეთავაზება ხშირად განსხვავდება. მიზეზი იშვიათად არის მხოლოდ ხელობის ფასი: ერთ ხარჯთაღრიცხვაში შეიძლება შედიოდეს ძველის დემონტაჟი, ნაგვის გატანა და მასალა, მეორეში კი არა.',
+          'რემონტის ფასების შესადარებლად შეთავაზებები ერთ ფორმატში უნდა მოიყვანოთ: ერთნაირი სამუშაოების სია, მოცულობა და მასალის კლასი. მხოლოდ ამის შემდეგ ჩანს, რომელი შეთავაზებაა რეალურად იაფი.',
+          'ძალიან დაბალი ფასი ხშირად ნიშნავს, რომ რაღაც სამუშაო ხარჯთაღრიცხვაში არ ჩანს და მოგვიანებით დაემატება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1350,9 +1359,13 @@ const ka: Guide[] = [
         q: 'რაში არ ღირს რემონტის დროს დაზოგვა?',
         a: 'ელექტროგაყვანილობაში, წყლის და კანალიზაციის მილებში, ჰიდროიზოლაციასა და ფანჯრებში. ამ სამუშაოების ხელახლა გაკეთება ახალი მოპირკეთების დაზიანებას ნიშნავს, ამიტომ ისინი თავიდანვე ხარისხიანად უნდა გაკეთდეს.',
       },
+      {
+        q: 'როგორ შევადარო რემონტის ფასები სხვადასხვა კომპანიისგან?',
+        a: 'სთხოვეთ ყველას დეტალური ხარჯთაღრიცხვა ერთნაირი სამუშაოების სიით და მასალის კლასით. შემდეგ შეადარეთ პუნქტები ერთმანეთს და არა მხოლოდ საბოლოო ჯამი.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-05',
+    updated: '2026-12-10',
     related: ['buying-materials', 'cosmetic-vs-full-renovation', 'office-renovation'],
   },
   {
@@ -5777,6 +5790,75 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'stairwell-renovation', 'renovation-didi-digomi'],
   },
+  {
+    slug: GUIDE_SLUGS[67],
+    metaTitle: 'ხელშეკრულება სამშენებლო კომპანიასთან: რა უნდა ეწეროს',
+    metaDescription:
+      'რა უნდა ეწეროს მშენებლობის ან რემონტის ხელშეკრულებაში: სამუშაოს მოცულობა, ხარჯთაღრიცხვა, მასალები, ეტაპები და გადახდა, ცვლილებები, ჩაბარება და გარანტია.',
+    h1: 'ხელშეკრულება სამშენებლო კომპანიასთან: რა უნდა ეწეროს',
+    lead: 'მშენებლობის ან რემონტის დაწყებამდე წერილობითი ხელშეკრულება ორივე მხარეს იცავს. კარგად შედგენილი ხელშეკრულება წინასწარ პასუხობს კითხვებს, რომლებიც სამუშაოს დროს აუცილებლად გაჩნდება: რა შედის ფასში, ვინ ყიდულობს მასალას, რა ხდება ცვლილებისას და როგორ ბარდება სამუშაო.',
+    published: '2026-12-10',
+    sections: [
+      {
+        h2: '1. მხარეები და ობიექტი',
+        paragraphs: [
+          'ხელშეკრულებაში მკაფიოდ უნდა ეწეროს, ვინ არის დამკვეთი და ვინ შემსრულებელი, ასევე ობიექტის მისამართი და აღწერა: ბინა, კერძო სახლი თუ კომერციული ფართი.',
+          'თუ სამუშაო ნებართვას საჭიროებს, ღირს ჩაწერა, ვინ ამზადებს და ვინ წარადგენს დოკუმენტებს.',
+        ],
+      },
+      {
+        h2: '2. სამუშაოს მოცულობა და ხარჯთაღრიცხვა',
+        paragraphs: [
+          'ყველაზე მნიშვნელოვანი ნაწილი არის ის, თუ კონკრეტულად რა სამუშაო სრულდება. ამიტომ დეტალური ხარჯთაღრიცხვა ხელშეკრულების დანართად უნდა იყოს მიბმული.',
+          'ზოგადი ფორმულირება, მაგალითად „სრული რემონტი“, ადვილად იწვევს გაუგებრობას. სჯობს, თითოეული სამუშაო და მისი მოცულობა ცალკე ეწეროს.',
+        ],
+      },
+      {
+        h2: '3. მასალები: ვინ ყიდულობს და რომელს',
+        paragraphs: [
+          'ხელშეკრულებაში უნდა ჩანდეს, მასალას შემსრულებელი ყიდულობს თუ დამკვეთი, და რა კლასის ან რომელი მწარმოებლის მასალაზეა საუბარი.',
+          'თუ მასალის არჩევა მოგვიანებით ხდება, ღირს შეთანხმება, როგორ შეთანხმდება არჩევანი და როგორ აისახება ის ფასზე.',
+        ],
+      },
+      {
+        h2: '4. ეტაპები, გრაფიკი და გადახდა',
+        paragraphs: [
+          'სამუშაო ეტაპებად იყოფა და გადახდაც ჩვეულებრივ ეტაპებს მიჰყვება: ეტაპი სრულდება, მოწმდება და შემდეგ იხდება. ეს ორივე მხარისთვის გამჭვირვალეა.',
+          'გრაფიკში კარგია ჩაიწეროს, რა ხდება, თუ დაგვიანება ამინდის, მასალის მიწოდების ან დამკვეთის მხრიდან ცვლილების გამოა.',
+        ],
+      },
+      {
+        h2: '5. ცვლილებები სამუშაოს დროს',
+        paragraphs: [
+          'მშენებლობისა და რემონტის დროს ცვლილებები ჩვეულებრივი ამბავია. მთავარია, ყოველი ცვლილება წერილობით შეთანხმდეს და დაფიქსირდეს, როგორ მოქმედებს ის ფასსა და ვადაზე.',
+          'ასე თავიდან აიცილებთ სიტუაციას, როცა სამუშაოს ბოლოს ჯამი მოულოდნელად იზრდება.',
+        ],
+      },
+      {
+        h2: '6. ჩაბარება, გარანტია და დავები',
+        paragraphs: [
+          'ხელშეკრულებამ უნდა თქვას, როგორ ხდება სამუშაოს ჩაბარება: ერთობლივი დათვალიერება, შენიშვნების სია და მათი გამოსწორება.',
+          'ასევე ღირს ჩაწერა, რა გარანტია ვრცელდება შესრულებულ სამუშაოზე და როგორ წყდება უთანხმოება. იურიდიულად რთულ შემთხვევაში ხელშეკრულება იურისტმაც გადახედოს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'სავალდებულოა წერილობითი ხელშეკრულება რემონტზე?',
+        a: 'ყველა შემთხვევაში წერილობითი ხელშეკრულება გირჩევთ, მცირე რემონტზეც. ის ორივე მხარეს იცავს და გაუგებრობას ამცირებს.',
+      },
+      {
+        q: 'რა უნდა დაერთოს ხელშეკრულებას?',
+        a: 'როგორც წესი, დეტალური ხარჯთაღრიცხვა, სამუშაოების გრაფიკი და, თუ არსებობს, პროექტი ან დიზაინი.',
+      },
+      {
+        q: 'რა ხდება, თუ სამუშაოს დროს რამის შეცვლა მინდა?',
+        a: 'ცვლილება წერილობით თანხმდება, მასში კი ჩანს, როგორ მოქმედებს ის ფასსა და ვადაზე. შემდეგ სამუშაო ახალი შეთანხმებით გრძელდება.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['choose-construction-company', 'reading-an-estimate', 'construction-supervision'],
+  },
 ];
 
 const en: Guide[] = [
@@ -6188,7 +6270,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['construction-supervision', 'reading-an-estimate', 'house-construction-stages'],
+    related: ['construction-contract', 'construction-supervision', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[5],
@@ -11034,6 +11116,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'stairwell-renovation', 'renovation-didi-digomi'],
+  },
+  {
+    slug: GUIDE_SLUGS[67],
+    metaTitle: 'Contract with a Construction Company: What It Should Say',
+    metaDescription:
+      'What a construction or renovation contract should cover: scope of work, estimate, materials, stages and payment, changes, handover and warranty.',
+    h1: 'Contract with a Construction Company: What It Should Say',
+    lead: 'Before construction or renovation starts, a written contract protects both sides. A well-drafted contract answers in advance the questions that always come up during the work: what the price includes, who buys materials, what happens with changes and how the work is handed over.',
+    published: '2026-12-10',
+    sections: [
+      {
+        h2: '1. Parties and the property',
+        paragraphs: [
+          'The contract should clearly name the client and the contractor, and give the address and description of the property: a flat, a private house or a commercial space.',
+          'If the work needs a permit, it is worth stating who prepares and submits the documents.',
+        ],
+      },
+      {
+        h2: '2. Scope of work and estimate',
+        paragraphs: [
+          'The most important part is exactly what work is done. A detailed estimate should be attached to the contract as an annex.',
+          'Vague wording such as “full renovation” easily leads to misunderstandings. It is better to list each task and its quantity separately.',
+        ],
+      },
+      {
+        h2: '3. Materials: who buys them and which ones',
+        paragraphs: [
+          'The contract should show whether the contractor or the client buys materials, and which grade or manufacturer is meant.',
+          'If materials are chosen later, agree how the choice is approved and how it affects the price.',
+        ],
+      },
+      {
+        h2: '4. Stages, schedule and payment',
+        paragraphs: [
+          'The work is split into stages and payment usually follows them: a stage is finished, checked and then paid. This is transparent for both sides.',
+          'The schedule should say what happens if there is a delay because of weather, material deliveries or changes requested by the client.',
+        ],
+      },
+      {
+        h2: '5. Changes during the work',
+        paragraphs: [
+          'Changes are normal during construction and renovation. The key is that every change is agreed in writing, stating how it affects the price and the schedule.',
+          'This avoids a total that suddenly grows at the end of the job.',
+        ],
+      },
+      {
+        h2: '6. Handover, warranty and disputes',
+        paragraphs: [
+          'The contract should say how the work is handed over: a joint inspection, a snag list and the fixing of those items.',
+          'It is also worth stating what warranty covers the work and how disagreements are resolved. In legally complex cases, have a lawyer review the contract too.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is a written contract needed for a renovation?',
+        a: 'We recommend a written contract in every case, even for a small renovation. It protects both sides and reduces misunderstandings.',
+      },
+      {
+        q: 'What should be attached to the contract?',
+        a: 'Usually a detailed estimate, a work schedule and, if there is one, the design or project drawings.',
+      },
+      {
+        q: 'What happens if I want to change something during the work?',
+        a: 'The change is agreed in writing, showing how it affects the price and schedule. The work then continues under the new agreement.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['choose-construction-company', 'reading-an-estimate', 'construction-supervision'],
   },
 ];
 
