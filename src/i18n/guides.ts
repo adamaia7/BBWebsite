@@ -92,6 +92,7 @@ export const GUIDE_SLUGS = [
   'clinic-renovation',
   'renovation-isani-samgori',
   'construction-contract',
+  'renovation-handover-checklist',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -318,6 +319,14 @@ const ka: Guide[] = [
           'BAU BILD ბინის რემონტის გეგმას ორივე ვარიანტისთვის ამზადებს და ხარჯთაღრიცხვას ეტაპებად ყოფს, რომ თქვენთვის მოსახერხებელი გზა აირჩიოთ.',
         ],
       },
+      {
+        h2: '9. ბინების რემონტი ახალ და ძველ კორპუსებში',
+        paragraphs: [
+          'ბინების რემონტი განსხვავებულად იწყება იმის მიხედვით, სად მდებარეობს ბინა. ახალ კორპუსში, შავ ან თეთრ კარკასში, სამუშაო ხშირად ტიხრებით, ინჟინერიით და მოჭიმვით იწყება.',
+          'ძველ კორპუსში ჯერ დემონტაჟი და შემოწმებაა: ძველი გაყვანილობა, მილები, კედლების მდგომარეობა და ნესტი. ამიტომ ერთი და იმავე ზომის ორი ბინის რემონტი შეიძლება სრულიად სხვა სამუშაოებს მოიცავდეს.',
+          'თუ ერთდროულად რამდენიმე ბინის რემონტს გეგმავთ, მაგალითად გასაქირავებლად, ერთიანი მასალები და გადაწყვეტილებები შეკვეთასა და შემდგომ მოვლას ამარტივებს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -356,9 +365,13 @@ const ka: Guide[] = [
         q: 'რა უნდა გავაკეთო ბინის რემონტის დაწყებამდე?',
         a: 'გადაწყვიტეთ, რა გინდათ შეცვალოთ, მოამზადეთ გეგმა ან დიზაინი, მიიღეთ ხარჯთაღრიცხვა და შეატყობინეთ მეზობლებს. ამის შემდეგ შედგება სამუშაოების გრაფიკი და იწყება რემონტი.',
       },
+      {
+        q: 'აკეთებთ რამდენიმე ბინის რემონტს ერთდროულად?',
+        a: 'დიახ. რამდენიმე ბინისთვის ვამზადებთ ერთიან გეგმას და ხარჯთაღრიცხვას, ხოლო თითოეული ბინის მდგომარეობას ცალკე ვამოწმებთ.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-04',
+    updated: '2026-12-10',
     related: ['renovation-vake', 'renovating-while-living', 'bathroom-renovation'],
   },
   {
@@ -5857,7 +5870,76 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['choose-construction-company', 'reading-an-estimate', 'construction-supervision'],
+    related: ['renovation-handover-checklist', 'choose-construction-company', 'reading-an-estimate'],
+  },
+  {
+    slug: GUIDE_SLUGS[68],
+    metaTitle: 'რემონტის ჩაბარება: შემოწმების სია სამუშაოს მიღებისას',
+    metaDescription:
+      'რემონტის ჩაბარება ნაბიჯ-ნაბიჯ: კედლები და ჭერი, იატაკი და ფილა, ელექტროობა, სანტექნიკა, ფანჯრები და კარები, დოკუმენტები და შენიშვნების სია.',
+    h1: 'რემონტის ჩაბარება: შემოწმების სია სამუშაოს მიღებისას',
+    lead: 'რემონტის ბოლო ეტაპი ჩაბარებაა. ამ დროს ჩანს ის ხარვეზები, რომელთა გასწორებაც ახლა მარტივია, ავეჯის შეტანისა და ბინაში ცხოვრების დაწყების შემდეგ კი ბევრად რთული. ქვემოთ მოცემული სია დაგეხმარებათ, სამუშაო მშვიდად და თანმიმდევრულად მიიღოთ.',
+    published: '2026-12-10',
+    sections: [
+      {
+        h2: '1. როგორ მოვემზადოთ ჩაბარებისთვის',
+        paragraphs: [
+          'ჩაბარება დღის შუქზე დანიშნეთ და დაათვალიერეთ ბინა, რომელშიც ჯერ ავეჯი არ დგას. თან იქონიეთ ხელშეკრულება, ხარჯთაღრიცხვა და შეთანხმებული ცვლილებების სია.',
+          'სასარგებლოა სანათი, დონე ან სწორი ლარტყა და ტელეფონი ფოტოებისთვის. ყველა შენიშვნა ჩაწერეთ და დანომრეთ.',
+        ],
+      },
+      {
+        h2: '2. კედლები, ჭერი და შეღებვა',
+        paragraphs: [
+          'შეამოწმეთ კედლების სისწორე ლარტყით და გვერდითი შუქით: ტალღები, ბზარები, ლაქები და შეღებვის კვალი ასე უკეთ ჩანს.',
+          'კუთხეები, ფერდოები და კარ-ფანჯრების პერიმეტრი სუფთად უნდა იყოს დამუშავებული.',
+        ],
+      },
+      {
+        h2: '3. იატაკი და ფილა',
+        paragraphs: [
+          'ფილაზე დააკაკუნეთ: ყრუ ხმა შეიძლება მის ქვეშ სიცარიელეზე მიუთითებდეს. ნაკერები თანაბარი სიგანის და სუფთა უნდა იყოს.',
+          'ლამინატი ან პარკეტი არ უნდა ჭრიალებდეს და ნაპირებთან უნდა დარჩეს საჭირო ღრეჩო, რომელსაც პლინტუსი ფარავს.',
+        ],
+      },
+      {
+        h2: '4. ელექტროობა',
+        paragraphs: [
+          'ჩართეთ ყველა სანათი და შეამოწმეთ ყველა როზეტი. ფარში ავტომატები ხელმოწერილი უნდა იყოს, რომ იცოდეთ, რომელი ხაზი რომელ ოთახს ეკუთვნის.',
+          'სველ წერტილებთან დაცვის მოწყობილობის არსებობა და დამიწება ცალკე იკითხეთ.',
+        ],
+      },
+      {
+        h2: '5. სანტექნიკა და სველი წერტილები',
+        paragraphs: [
+          'გახსენით ყველა ონკანი, გაუშვით წყალი აბაზანაში და შხაპში და დააკვირდით, რა სისწრაფით ჩადის. შეამოწმეთ, ხომ არ ჟონავს მილების შეერთებები ნიჟარის ქვეშ.',
+          'შხაპის ზონაში იატაკი ტრაპისკენ უნდა იყოს დახრილი, ხოლო სილიკონის ნაკერები უწყვეტი.',
+        ],
+      },
+      {
+        h2: '6. ფანჯრები, კარები და დოკუმენტები',
+        paragraphs: [
+          'ყველა კარი და ფანჯარა თავისუფლად უნდა იღებოდეს და იკეტებოდეს, ზედმეტი ძალის გარეშე.',
+          'ბოლოს მოითხოვეთ ის, რაც მომავალში დაგჭირდებათ: ფარული მილებისა და კაბელების ფოტოები ან სქემა, მასალებისა და ტექნიკის გარანტიები და შესრულებული სამუშაოს აქტი. შენიშვნების სიაზე კი შეთანხმდით, როდის გასწორდება თითოეული.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა გავაკეთო, თუ ჩაბარებისას ხარვეზი ვიპოვე?',
+        a: 'ჩაწერეთ და გადაიღეთ თითოეული შენიშვნა, შემდეგ კი შემსრულებელთან ერთად შეათანხმეთ მათი გასწორება. სამუშაოს საბოლოოდ მიღება სჯობს მას შემდეგ, რაც შენიშვნები გასწორდება.',
+      },
+      {
+        q: 'რატომ მჭირდება ფარული მილებისა და კაბელების ფოტოები?',
+        a: 'როცა კედელში თარო ან ტექნიკა მაგრდება, ფოტოები და სქემა გაჩვენებთ, სად არ უნდა გაბურღოთ. ისინი შეკეთებისასაც გამოგადგებათ.',
+      },
+      {
+        q: 'ჩაბარებას ბოლოს ვაკეთებთ თუ ეტაპებადაც?',
+        a: 'უმჯობესია ორივე: ფარული სამუშაოები, მაგალითად ელექტროობა, სანტექნიკა და ჰიდროიზოლაცია, მათ დაფარვამდე მოწმდება, ბოლოს კი მთელი ბინა ერთად.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['construction-contract', 'renovation-sequence', 'common-renovation-mistakes'],
   },
 ];
 
@@ -11184,7 +11266,76 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['choose-construction-company', 'reading-an-estimate', 'construction-supervision'],
+    related: ['renovation-handover-checklist', 'choose-construction-company', 'reading-an-estimate'],
+  },
+  {
+    slug: GUIDE_SLUGS[68],
+    metaTitle: 'Renovation Handover: A Checklist for Accepting the Work',
+    metaDescription:
+      'Renovation handover step by step: walls and ceilings, floors and tiles, electrics, plumbing, windows and doors, documents and the snag list.',
+    h1: 'Renovation Handover: A Checklist for Accepting the Work',
+    lead: 'Handover is the last stage of a renovation. This is when defects are still easy to fix, while after the furniture arrives and you move in they become much harder. The checklist below helps you accept the work calmly and in order.',
+    published: '2026-12-10',
+    sections: [
+      {
+        h2: '1. How to prepare for handover',
+        paragraphs: [
+          'Schedule the handover in daylight and inspect the flat before any furniture is in. Bring the contract, the estimate and the list of agreed changes.',
+          'A torch, a level or straight edge and a phone for photos are useful. Write down and number every remark.',
+        ],
+      },
+      {
+        h2: '2. Walls, ceilings and paint',
+        paragraphs: [
+          'Check the walls with a straight edge and side light: waves, cracks, stains and roller marks show up better that way.',
+          'Corners, reveals and the edges around doors and windows should be finished cleanly.',
+        ],
+      },
+      {
+        h2: '3. Floors and tiles',
+        paragraphs: [
+          'Tap the tiles: a hollow sound can mean a void underneath. Grout lines should be even in width and clean.',
+          'Laminate or parquet should not creak, and the expansion gap at the edges should be covered by the skirting.',
+        ],
+      },
+      {
+        h2: '4. Electrics',
+        paragraphs: [
+          'Switch on every light and test every socket. The breakers in the panel should be labelled so you know which circuit serves which room.',
+          'Ask separately about residual-current protection near wet areas and about earthing.',
+        ],
+      },
+      {
+        h2: '5. Plumbing and wet areas',
+        paragraphs: [
+          'Open every tap, run water in the bath and shower and watch how fast it drains. Check the pipe joints under the sink for leaks.',
+          'In the shower area the floor should slope to the drain, and silicone joints should be continuous.',
+        ],
+      },
+      {
+        h2: '6. Windows, doors and documents',
+        paragraphs: [
+          'Every door and window should open and close freely, without extra force.',
+          'Finally, ask for what you will need later: photos or a plan of hidden pipes and cables, warranties for materials and appliances and the completion certificate. Agree when each item on the snag list will be fixed.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What do I do if I find a defect at handover?',
+        a: 'Write down and photograph each remark, then agree with the contractor how it will be fixed. It is better to accept the work finally once the remarks are fixed.',
+      },
+      {
+        q: 'Why do I need photos of hidden pipes and cables?',
+        a: 'When you fix a shelf or an appliance to the wall, photos and a plan show where not to drill. They also help with future repairs.',
+      },
+      {
+        q: 'Is handover done at the end or in stages?',
+        a: 'Ideally both: hidden work such as electrics, plumbing and waterproofing is checked before it is covered, and at the end the whole flat is checked together.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['construction-contract', 'renovation-sequence', 'common-renovation-mistakes'],
   },
 ];
 
