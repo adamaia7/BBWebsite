@@ -93,6 +93,7 @@ export const GUIDE_SLUGS = [
   'renovation-isani-samgori',
   'construction-contract',
   'renovation-handover-checklist',
+  'renovation-gldani-nadzaladevi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1726,6 +1727,13 @@ const ka: Guide[] = [
           'ამიტომ ზუსტი ფასისთვის საჭიროა ობიექტის ნახვა და ხარჯთაღრიცხვა, სადაც სამუშაოები ითვლება თავისი ერთეულით: კედლები და ჭერი კვადრატულ მეტრზე, პლინტუსი გრძივ მეტრზე, როზეტები და სანტექნიკა ცალობით.',
         ],
       },
+      {
+        h2: '8. რემონტი კვადრატულობით: იატაკის ფართი თუ ზედაპირის ფართი',
+        paragraphs: [
+          'როცა რემონტს კვადრატულობით ითვლიან, მნიშვნელოვანია, რომელ კვადრატულ მეტრზეა საუბარი. ბინის საერთო ფართი იატაკის ფართია, მაგრამ შეღებვა, ბათქაში და ფილა კედლების ზედაპირით ითვლება, რომელიც ხშირად იატაკის ფართზე ბევრად მეტია.',
+          'ამიტომ ერთი და იმავე ბინისთვის „კვადრატულობით“ მიცემული ფასი შეიძლება სხვადასხვა რამეს ნიშნავდეს. სანდო ხარჯთაღრიცხვაში თითოეული სამუშაო თავისი ერთეულით ითვლება: იატაკი, კედლები და ჭერი ცალკე, ხოლო ზოგი სამუშაო, მაგალითად წერტილები ან კარები, ცალობით.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1752,9 +1760,13 @@ const ka: Guide[] = [
         q: 'რატომ განსხვავდება რემონტის ფასი კვადრატულობით სხვადასხვა ბინაში?',
         a: 'იმიტომ, რომ ერთი და იგივე ფართის ბინებში სამუშაოს მოცულობა განსხვავებულია: ერთგან საკმარისია შეღებვა და იატაკის შეცვლა, მეორეგან კი საჭიროა ელექტროობის, მილების, ბათქაშის და მოჭიმვის სრული შეცვლა. ამიტომ ზუსტ ფასს ბინის ნახვის შემდეგ შედგენილი ხარჯთაღრიცხვა იძლევა.',
       },
+      {
+        q: 'რემონტი კვადრატულობით იატაკის ფართით ითვლება თუ კედლების?',
+        a: 'ორივე გამოიყენება. ზოგადი შეფასება ხშირად ბინის ფართით კეთდება, ზუსტი ხარჯთაღრიცხვა კი თითოეულ სამუშაოს თავისი ზედაპირით ან ცალობით ითვლის.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-04',
+    updated: '2026-12-11',
     related: ['renovation-timeline-factors', 'renovation-cost-factors', 'common-renovation-mistakes'],
   },
   {
@@ -5801,7 +5813,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'stairwell-renovation', 'renovation-didi-digomi'],
+    related: ['renovation-gldani-nadzaladevi', 'old-apartment-renovation', 'renovation-didi-digomi'],
   },
   {
     slug: GUIDE_SLUGS[67],
@@ -5940,6 +5952,75 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['construction-contract', 'renovation-sequence', 'common-renovation-mistakes'],
+  },
+  {
+    slug: GUIDE_SLUGS[69],
+    metaTitle: 'ბინის რემონტი გლდანსა და ნაძალადევში: მაღალსართულიანი კორპუსები',
+    metaDescription:
+      'ბინის რემონტი გლდანსა და ნაძალადევში: მაღალი სართულები, წყლის წნევა, ბოლო სართულის სახურავი, ფანჯრები და ქარი, ლიფტით მასალის მიტანა. BauBild — რემონტი თბილისში.',
+    h1: 'ბინის რემონტი გლდანსა და ნაძალადევში: მაღალსართულიანი კორპუსები',
+    lead: 'გლდანისა და ნაძალადევის რაიონებში, გლდანის მიკრორაიონებში, ლოტკინსა და ნაძალადევის ძველ ქუჩებში, ბინების დიდი ნაწილი მრავალსართულიან კორპუსებშია. მაღალ სართულზე რემონტს თავისი საკითხები აქვს: წყლის წნევა, ბოლო სართულის სახურავი, ქარი ფანჯრებზე და მასალის მიტანა ლიფტით.',
+    published: '2026-12-11',
+    sections: [
+      {
+        h2: '1. რა ტიპის შენობებია გლდანსა და ნაძალადევში',
+        paragraphs: [
+          'გლდანის მიკრორაიონებში ჭარბობს საბჭოთა პერიოდის ცხრა და მეტსართულიანი კორპუსები. ნაძალადევში მათ გვერდით გვხვდება ძველი აგურის შენობებიც და ახალი მშენებლობებიც.',
+          'შენობის ტიპი განსაზღვრავს, რა შეიძლება შეიცვალოს ბინის შიგნით და რას უნდა მიაქციოთ ყურადღება რემონტამდე.',
+        ],
+      },
+      {
+        h2: '2. წყლის წნევა მაღალ სართულებზე',
+        paragraphs: [
+          'მაღალ სართულებზე წყლის წნევა ხშირად დაბალი ან არასტაბილურია. ეს გავლენას ახდენს შხაპის, სარეცხი მანქანისა და წყლის გამაცხელებლის არჩევანზე.',
+          'რემონტამდე ღირს წნევის შემოწმება სხვადასხვა დროს. თუ საჭიროა, ბინაში შეიძლება დაიგეგმოს ავზი ან ტუმბო, რომლის ადგილიც წინასწარ უნდა გამოიყოს.',
+        ],
+      },
+      {
+        h2: '3. ბოლო სართული და სახურავი',
+        paragraphs: [
+          'ბოლო სართულზე მცხოვრებთათვის მთავარი რისკი სახურავიდან ჩამოსული წყალია. სანამ ჭერს გააკეთებთ, დარწმუნდით, რომ სახურავი არ ჟონავს და ძველი ლაქები მშრალია.',
+          'სახურავის შეკეთება ჩვეულებრივ ამხანაგობასთან ერთად წყდება, რადგან ის მთელი შენობის საერთო ნაწილია.',
+        ],
+      },
+      {
+        h2: '4. ფანჯრები, ქარი და სითბო',
+        paragraphs: [
+          'მაღალ სართულზე ქარი ძლიერია, ამიტომ ფანჯრების ხარისხი და მათი სწორი მონტაჟი სითბოსა და ხმაურზე პირდაპირ აისახება.',
+          'ფანჯრის შეცვლისას ყურადღება მიაქციეთ ფერდოებისა და ღიობის პერიმეტრის დამუშავებას, რომ სიცივე და ტენი კიდეებიდან არ შემოვიდეს.',
+        ],
+      },
+      {
+        h2: '5. ლიფტი, მასალა და ნარჩენები',
+        paragraphs: [
+          'მრავალსართულიან კორპუსში მასალის აზიდვა და ნარჩენების ჩამოტანა ლიფტის ზომაზე და მის მდგომარეობაზეა დამოკიდებული. დიდი ფილები, კარები და აბაზანა წინასწარ იზომება.',
+          'ღირს მეზობლებთან და ამხანაგობასთან შეთანხმება, როდის შეიძლება ლიფტის დიდი ტვირთისთვის გამოყენება და ხმაურიანი სამუშაოები.',
+        ],
+      },
+      {
+        h2: '6. საერთო დგარები და ელექტროობა',
+        paragraphs: [
+          'წყლისა და კანალიზაციის დგარები მთელ შენობაზე გადის. მათთან მიერთება ან მათი შეცვლა მეზობლებთან შეთანხმებით კეთდება, რომ ქვედა სართულებზე პრობლემა არ შეიქმნას.',
+          'ძველი ელექტროგაყვანილობა სრული რემონტისას ახლით იცვლება, ფარში კი ხაზები ოთახების მიხედვით იყოფა.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'მუშაობთ გლდანსა და ნაძალადევში?',
+        a: 'დიახ, ვმუშაობთ თბილისის ყველა რაიონში, მათ შორის გლდანში, ნაძალადევსა და ლოტკინზე.',
+      },
+      {
+        q: 'რა გავაკეთო, თუ მაღალ სართულზე წყლის წნევა დაბალია?',
+        a: 'ჯერ წნევა სხვადასხვა დროს შეამოწმეთ. თუ ის მუდმივად დაბალია, რემონტის გეგმაში შეიძლება ავზის ან ტუმბოს ადგილი გამოიყოს.',
+      },
+      {
+        q: 'ბოლო სართულზე რემონტამდე რა უნდა შევამოწმო?',
+        a: 'სახურავის მდგომარეობა და ჭერზე ძველი ლაქები. ჭერის სამუშაოები სჯობს მხოლოდ მას შემდეგ, რაც დარწმუნდებით, რომ სახურავი აღარ ჟონავს.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-isani-samgori', 'roof-leak', 'window-replacement'],
   },
 ];
 
@@ -11197,7 +11278,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'stairwell-renovation', 'renovation-didi-digomi'],
+    related: ['renovation-gldani-nadzaladevi', 'old-apartment-renovation', 'renovation-didi-digomi'],
   },
   {
     slug: GUIDE_SLUGS[67],
@@ -11336,6 +11417,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['construction-contract', 'renovation-sequence', 'common-renovation-mistakes'],
+  },
+  {
+    slug: GUIDE_SLUGS[69],
+    metaTitle: 'Apartment Renovation in Gldani and Nadzaladevi: High-Rise Blocks',
+    metaDescription:
+      'Apartment renovation in Gldani and Nadzaladevi, Tbilisi: upper floors, water pressure, the top-floor roof, windows and wind, deliveries by lift. BauBild renovation in Tbilisi.',
+    h1: 'Apartment Renovation in Gldani and Nadzaladevi: High-Rise Blocks',
+    lead: 'In the Gldani and Nadzaladevi districts, including the Gldani microdistricts, Lotkini and the older streets of Nadzaladevi, many flats are in multi-storey blocks. Renovating high up has its own issues: water pressure, the roof above the top floor, wind on the windows and getting materials up by lift.',
+    published: '2026-12-11',
+    sections: [
+      {
+        h2: '1. Building types in Gldani and Nadzaladevi',
+        paragraphs: [
+          'The Gldani microdistricts are dominated by Soviet-era blocks of nine or more storeys. In Nadzaladevi, older brick buildings and new construction stand alongside them.',
+          'The building type decides what can change inside the flat and what to check before renovating.',
+        ],
+      },
+      {
+        h2: '2. Water pressure on upper floors',
+        paragraphs: [
+          'On upper floors water pressure is often low or unstable. This affects the choice of shower, washing machine and water heater.',
+          'Before renovating, check the pressure at different times. If needed, a tank or pump can be planned in the flat, with space set aside for it in advance.',
+        ],
+      },
+      {
+        h2: '3. The top floor and the roof',
+        paragraphs: [
+          'For top-floor flats the main risk is water coming through the roof. Before doing the ceiling, make sure the roof does not leak and old stains are dry.',
+          'Roof repairs are usually decided together with the building association, because the roof is a shared part of the whole building.',
+        ],
+      },
+      {
+        h2: '4. Windows, wind and warmth',
+        paragraphs: [
+          'Wind is stronger on high floors, so the quality of windows and their correct installation directly affect warmth and noise.',
+          'When replacing windows, pay attention to the reveals and the edges of the opening so that cold and moisture do not get in around the frame.',
+        ],
+      },
+      {
+        h2: '5. Lift, materials and waste',
+        paragraphs: [
+          'In a high-rise block, getting materials up and waste down depends on the size and condition of the lift. Large tiles, doors and a bathtub are measured in advance.',
+          'It is worth agreeing with neighbours and the building association when the lift can be used for large loads and when noisy work is allowed.',
+        ],
+      },
+      {
+        h2: '6. Shared risers and electrics',
+        paragraphs: [
+          'Water and sewer risers run through the whole building. Connecting to them or replacing them is agreed with neighbours so that lower floors are not affected.',
+          'In a full renovation the old wiring is replaced, and the circuits in the panel are split by room.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you work in Gldani and Nadzaladevi?',
+        a: 'Yes, we work in every district of Tbilisi, including Gldani, Nadzaladevi and Lotkini.',
+      },
+      {
+        q: 'What if water pressure is low on a high floor?',
+        a: 'First check the pressure at different times. If it stays low, space for a tank or pump can be planned in the renovation.',
+      },
+      {
+        q: 'What should I check before renovating a top-floor flat?',
+        a: 'The condition of the roof and any old stains on the ceiling. Ceiling work is best done only once you are sure the roof no longer leaks.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-isani-samgori', 'roof-leak', 'window-replacement'],
   },
 ];
 
