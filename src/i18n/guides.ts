@@ -94,6 +94,7 @@ export const GUIDE_SLUGS = [
   'construction-contract',
   'renovation-handover-checklist',
   'renovation-gldani-nadzaladevi',
+  'bathroom-waterproofing',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2507,7 +2508,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-06',
-    related: ['kitchen-renovation', 'apartment-renovation', 'old-apartment-renovation'],
+    related: ['bathroom-waterproofing', 'kitchen-renovation', 'renovation-sequence'],
   },
   {
     slug: GUIDE_SLUGS[27],
@@ -6022,6 +6023,75 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['renovation-isani-samgori', 'roof-leak', 'window-replacement'],
   },
+  {
+    slug: GUIDE_SLUGS[70],
+    metaTitle: 'სააბაზანოს ჰიდროიზოლაცია რემონტისას: სად, როგორ და როდის',
+    metaDescription:
+      'სააბაზანოს ჰიდროიზოლაცია ბინის რემონტისას: რომელი ზედაპირები იფარება, კუთხეები და მილების გასასვლელები, შხაპის ზონა, შემოწმება ფილის დაგებამდე.',
+    h1: 'სააბაზანოს ჰიდროიზოლაცია რემონტისას: სად, როგორ და როდის',
+    lead: 'აბაზანის რემონტში ჰიდროიზოლაცია ის ფენაა, რომელიც ფილის ქვეშ იმალება და ქვედა მეზობელს და თქვენს კედლებს წყლისგან იცავს. მისი გამოტოვება ან ნაჩქარევად გაკეთება ერთ-ერთი ყველაზე ძვირად ღირებული შეცდომაა, რადგან ხარვეზი მხოლოდ ფილის მოხსნით სწორდება.',
+    published: '2026-12-11',
+    sections: [
+      {
+        h2: '1. რატომ არის ჰიდროიზოლაცია აუცილებელი',
+        paragraphs: [
+          'ფილა და ნაკერები წყალს სრულად არ აკავებს. დროთა განმავლობაში ტენი ნაკერებიდან ჩადის და თუ მის ქვეშ დამცავი ფენა არ არის, ის იატაკსა და კედლებში იჟღინთება.',
+          'მრავალბინიან კორპუსში ეს განსაკუთრებით მნიშვნელოვანია: ჟონვა ჯერ ქვედა მეზობლის ჭერზე ჩანს.',
+        ],
+      },
+      {
+        h2: '2. რომელი ზედაპირები იფარება',
+        paragraphs: [
+          'აბაზანის მთელი იატაკი იფარება და ჰიდროიზოლაცია კედელზეც ადის, რომ წყალი კუთხიდან არ გაიპაროს.',
+          'შხაპისა და აბაზანის ზონაში კედლები უფრო მაღლა იფარება, იქ, სადაც წყალი პირდაპირ ხვდება.',
+        ],
+      },
+      {
+        h2: '3. კუთხეები, ნაკერები და მილები',
+        paragraphs: [
+          'ყველაზე სუსტი ადგილებია კედლისა და იატაკის შეერთება, კუთხეები და მილების გასასვლელები. ამ ადგილებში სპეციალური ლენტები და მანჟეტები გამოიყენება.',
+          'ტრაპის ირგვლივ ჰიდროიზოლაცია მასთან მჭიდროდ უნდა იყოს დაკავშირებული, თორემ წყალი მის კიდეზე გაჟონავს.',
+        ],
+      },
+      {
+        h2: '4. შხაპის ზონა და დახრილობა',
+        paragraphs: [
+          'ღია შხაპის ზონაში იატაკი ტრაპისკენ უნდა იყოს დახრილი. დახრილობა მოჭიმვის ეტაპზე კეთდება, ჰიდროიზოლაცია კი მის ზემოთ იგება.',
+          'თუ დახრილობა არასწორია, წყალი ჩერდება და ნაკერებში ჩადის, რაც ჰიდროიზოლაციას დამატებით ტვირთავს.',
+        ],
+      },
+      {
+        h2: '5. როდის კეთდება და როგორ მოწმდება',
+        paragraphs: [
+          'ჰიდროიზოლაცია კეთდება მილების გაყვანისა და მოჭიმვის შემდეგ და ფილის დაგებამდე. საჭიროა, რომ ის მწარმოებლის მითითებით სრულად გაშრეს.',
+          'ფილის დაგებამდე ღირს შემოწმება: იატაკზე წყლის დასხმა და დაკვირვება, ხომ არ ჩანს ტენი ქვემოთ ან კიდეებზე. ეს ფარული სამუშაოა, ამიტომ ფოტოები და შემოწმება სწორედ ამ დროს უნდა მოხდეს.',
+        ],
+      },
+      {
+        h2: '6. სამზარეულო, აივანი და სხვა სველი წერტილები',
+        paragraphs: [
+          'ჰიდროიზოლაცია მხოლოდ აბაზანას არ ეხება. სარეცხი მანქანის ადგილი, ღია აივანი და ზოგჯერ სამზარეულოს ნიჟარის ზონაც დაცვას საჭიროებს.',
+          'რემონტის დაგეგმვისას ღირს ჩამოწეროთ ყველა ადგილი, სადაც წყალი შეიძლება იატაკზე მოხვდეს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა ხდება, თუ ჰიდროიზოლაცია არ გაკეთდა?',
+        a: 'ტენი დროთა განმავლობაში ნაკერებიდან ჩადის, ჩნდება ობი, ზიანდება იატაკი და ჟონვა ქვედა მეზობელთან ჩნდება. გასწორება ჩვეულებრივ ფილის მოხსნას მოითხოვს.',
+      },
+      {
+        q: 'რამდენად მაღლა უნდა ავიდეს ჰიდროიზოლაცია კედელზე?',
+        a: 'მთელ იატაკზე ის კედელზე ოდნავ ადის, ხოლო შხაპისა და აბაზანის ზონაში უფრო მაღლა, იქამდე, სადაც წყალი პირდაპირ ხვდება.',
+      },
+      {
+        q: 'როგორ შევამოწმო ჰიდროიზოლაცია ფილის დაგებამდე?',
+        a: 'ზედაპირი სრულად უნდა გაშრეს, შემდეგ კი შეიძლება წყლით შემოწმება. ეს ეტაპი გადაიღეთ ფოტოზე, რადგან ფილის შემდეგ აღარ ჩანს.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-renovation', 'renovation-handover-checklist', 'renovation-sequence'],
+  },
 ];
 
 const en: Guide[] = [
@@ -8079,7 +8149,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['kitchen-renovation', 'apartment-renovation', 'old-apartment-renovation'],
+    related: ['bathroom-waterproofing', 'kitchen-renovation', 'renovation-sequence'],
   },
   {
     slug: GUIDE_SLUGS[27],
@@ -11486,6 +11556,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-isani-samgori', 'roof-leak', 'window-replacement'],
+  },
+  {
+    slug: GUIDE_SLUGS[70],
+    metaTitle: 'Bathroom Waterproofing During Renovation: Where, How and When',
+    metaDescription:
+      'Bathroom waterproofing in an apartment renovation: which surfaces are covered, corners and pipe penetrations, the shower area and testing before tiling.',
+    h1: 'Bathroom Waterproofing During Renovation: Where, How and When',
+    lead: 'In a bathroom renovation, waterproofing is the layer hidden under the tiles that protects the neighbour below and your own walls from water. Skipping it or rushing it is one of the most expensive mistakes, because a defect can only be fixed by removing the tiles.',
+    published: '2026-12-11',
+    sections: [
+      {
+        h2: '1. Why waterproofing is essential',
+        paragraphs: [
+          'Tiles and grout do not fully hold back water. Over time moisture seeps through the joints, and without a protective layer beneath it soaks into the floor and walls.',
+          'In an apartment block this matters even more: a leak shows first on the ceiling of the neighbour below.',
+        ],
+      },
+      {
+        h2: '2. Which surfaces are covered',
+        paragraphs: [
+          'The whole bathroom floor is covered, and the waterproofing turns up onto the walls so water cannot escape at the edges.',
+          'In the shower and bath area the walls are covered higher, where water hits them directly.',
+        ],
+      },
+      {
+        h2: '3. Corners, joints and pipes',
+        paragraphs: [
+          'The weakest points are the wall-floor junction, the corners and pipe penetrations. Special tapes and collars are used there.',
+          'Around the floor drain, the waterproofing must be tightly connected to it, otherwise water leaks at its edge.',
+        ],
+      },
+      {
+        h2: '4. Shower area and falls',
+        paragraphs: [
+          'In a walk-in shower the floor must fall towards the drain. The fall is formed in the screed, and the waterproofing goes on top.',
+          'If the fall is wrong, water pools and seeps into the grout, putting extra load on the waterproofing.',
+        ],
+      },
+      {
+        h2: '5. When it is done and how it is checked',
+        paragraphs: [
+          'Waterproofing goes on after the pipes and screed and before tiling. It must cure fully according to the manufacturer instructions.',
+          'Before tiling it is worth testing: pour water on the floor and check for moisture below or at the edges. This is hidden work, so photos and checks should happen at exactly this stage.',
+        ],
+      },
+      {
+        h2: '6. Kitchen, balcony and other wet areas',
+        paragraphs: [
+          'Waterproofing is not only for the bathroom. The washing machine spot, an open balcony and sometimes the area around the kitchen sink also need protection.',
+          'When planning the renovation, list every place where water can reach the floor.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What happens if waterproofing is skipped?',
+        a: 'Over time moisture seeps through the joints, mould appears, the floor is damaged and leaks show up at the neighbour below. Fixing it usually means removing the tiles.',
+      },
+      {
+        q: 'How high should waterproofing go up the wall?',
+        a: 'Across the whole floor it turns up slightly onto the walls, and in the shower and bath area it goes higher, up to where water hits directly.',
+      },
+      {
+        q: 'How do I check waterproofing before tiling?',
+        a: 'The surface must cure fully, and then it can be tested with water. Photograph this stage, because it is hidden once the tiles are laid.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-renovation', 'renovation-handover-checklist', 'renovation-sequence'],
   },
 ];
 
