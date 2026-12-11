@@ -95,6 +95,7 @@ export const GUIDE_SLUGS = [
   'renovation-handover-checklist',
   'renovation-gldani-nadzaladevi',
   'bathroom-waterproofing',
+  'balcony-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -214,6 +215,13 @@ const ka: Guide[] = [
           'BAU BILD სახლის მშენებლობის ხარჯთაღრიცხვას ეტაპებად ამზადებს, სამუშაოებით და მასალებით ცალ-ცალკე, რომ დამკვეთმა ბიუჯეტი და გრაფიკი წინასწარ დაგეგმოს.',
         ],
       },
+      {
+        h2: '12. ხარჯთაღრიცხვის შემოწმება ყოველი ეტაპის ბოლოს',
+        paragraphs: [
+          'სახლის მშენებლობის ხარჯთაღრიცხვა მხოლოდ დასაწყისში არ გჭირდებათ. ყოველი ეტაპის, მაგალითად საძირკვლის, შავი და თეთრი კარკასის, დასრულებისას ღირს შესრულებული სამუშაოს შედარება ხარჯთაღრიცხვის პუნქტებთან.',
+          'ასე ადრევე ჩანს, სად შეიცვალა მოცულობა ან მასალა და რა გავლენა აქვს ამას შემდეგ ეტაპებზე. ცვლილებები წერილობით უნდა შეთანხმდეს, რომ მშენებლობის ბოლოს გაურკვეველი დამატებები არ დაგხვდეთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -252,9 +260,13 @@ const ka: Guide[] = [
         q: 'რა შედის სახლის მშენებლობის ხარჯთაღრიცხვაში?',
         a: 'ხარჯთაღრიცხვაში ეტაპების მიხედვით იწერება სამუშაოები და მასალები: მიწის სამუშაოები და საძირკველი, კედლები და გადახურვა, სახურავი, ფანჯრები, ინჟინერია და მოპირკეთება. ასე მარტივია შედარება და კონტროლი.',
       },
+      {
+        q: 'როგორ ვაკონტროლო სახლის მშენებლობის ხარჯები ეტაპებზე?',
+        a: 'ყოველი ეტაპის ბოლოს შეადარეთ შესრულებული სამუშაო ხარჯთაღრიცხვას, ხოლო ნებისმიერი ცვლილება წერილობით შეათანხმეთ, მასზე ფასისა და ვადის გავლენის მითითებით.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-04',
+    updated: '2026-12-11',
     related: ['house-construction-mtskheta', 'house-design', 'house-construction-cost'],
   },
   {
@@ -5814,7 +5826,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-gldani-nadzaladevi', 'old-apartment-renovation', 'renovation-didi-digomi'],
+    related: ['renovation-gldani-nadzaladevi', 'balcony-renovation', 'renovation-didi-digomi'],
   },
   {
     slug: GUIDE_SLUGS[67],
@@ -6091,6 +6103,75 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bathroom-renovation', 'renovation-handover-checklist', 'renovation-sequence'],
+  },
+  {
+    slug: GUIDE_SLUGS[71],
+    metaTitle: 'აივნის და ლოჯიის რემონტი და შეერთება ოთახთან',
+    metaDescription:
+      'აივნის და ლოჯიის რემონტი: ფილისა და მოაჯირის შემოწმება, შემინვა, თბოიზოლაცია, ღია აივნის ჰიდროიზოლაცია და ოთახთან შეერთების წესები.',
+    h1: 'აივნის და ლოჯიის რემონტი და შეერთება ოთახთან',
+    lead: 'თბილისის ბევრ ბინაში აივანი ან ლოჯია ყველაზე ნაკლებად მოვლილი ნაწილია: ძველი ფილა, ჟანგიანი მოაჯირი, არასწორი შემინვა. ამავე დროს ის დამატებითი სივრცეა, რომელიც სწორი რემონტით თბილ და გამოსაყენებელ ოთახად შეიძლება იქცეს.',
+    published: '2026-12-11',
+    sections: [
+      {
+        h2: '1. აივანი თუ ლოჯია: რა განსხვავებაა',
+        paragraphs: [
+          'აივანი შენობის კედლიდან გამოწეული ფილაა, ლოჯია კი შენობის მოცულობაში ჩაშენებული სივრცე, რომელსაც გვერდებზე კედლები აქვს.',
+          'ეს განსხვავება მნიშვნელოვანია: ლოჯია ჩვეულებრივ უფრო მყარია და დატვირთვას უკეთ იტანს, აივნის ფილაზე კი მძიმე კონსტრუქციის დამატება სიფრთხილეს მოითხოვს.',
+        ],
+      },
+      {
+        h2: '2. ფილისა და მოაჯირის შემოწმება',
+        paragraphs: [
+          'რემონტამდე შეამოწმეთ ფილის ქვედა მხარე და კიდეები: ჩამოცვენილი ბეტონი, გაშიშვლებული არმატურა და ბზარები იმის ნიშანია, რომ ჯერ კონსტრუქცია უნდა გამაგრდეს.',
+          'მოაჯირი მყარად უნდა იყოს დამაგრებული. თუ მასზე შემინვას აპირებთ, ის დამატებით წონას და ქარის დატვირთვას იღებს.',
+        ],
+      },
+      {
+        h2: '3. შემინვა',
+        paragraphs: [
+          'შემინვა შეიძლება იყოს ცივი, რომელიც მხოლოდ წვიმისა და ქარისგან იცავს, ან თბილი, რომელიც აივანს ოთახის ნაწილად აქცევს.',
+          'შენობის ფასადზე ცვლილებები ზოგჯერ შეთანხმებას საჭიროებს, ამიტომ კარგია წინასწარ გაარკვიოთ ამხანაგობის ან მუნიციპალიტეტის მოთხოვნები.',
+        ],
+      },
+      {
+        h2: '4. თბოიზოლაცია და იატაკი',
+        paragraphs: [
+          'თბილი აივნისთვის იზოლირდება იატაკი, ჭერი და გარე კედლები, სწორი ორთქლიზოლაციით, რომ კონდენსატი და ობი არ გაჩნდეს.',
+          'იატაკის დონე ხშირად ოთახის დონეს უთანაბრდება, რაც სივრცეს ერთიანს ხდის.',
+        ],
+      },
+      {
+        h2: '5. ღია აივნის ჰიდროიზოლაცია',
+        paragraphs: [
+          'თუ აივანი ღია რჩება, მთავარია, რომ წყალი ფილაში არ ჩაიჟონოს. ზედაპირს სჭირდება დახრილობა გარე კიდისკენ, ჰიდროიზოლაცია და ყინვაგამძლე ფილა.',
+          'კიდეზე წყლის გადამყვანი ნაწილი იცავს ფილის ქვედა მხარეს და ქვედა აივანს სველი ლაქებისგან.',
+        ],
+      },
+      {
+        h2: '6. შეერთება ოთახთან',
+        paragraphs: [
+          'ოთახსა და აივანს შორის კედლის ნაწილი ხშირად მზიდია. მისი მოშლა ან ფანჯარა-კარის ბლოკის ქვეშ კედლის ჩამოჭრა კონსტრუქტორის დასკვნისა და საჭირო ნებართვის გარეშე არ კეთდება.',
+          'ხშირად უფრო მარტივი გამოსავალია ფანჯრისა და კარის ბლოკის მოხსნა და ფართო გასასვლელის მოწყობა იქ, სადაც კედელი არ ეხება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება აივანი ოთახს შევუერთო?',
+        a: 'ხშირად კი, მაგრამ კედელი აივანსა და ოთახს შორის შეიძლება მზიდი იყოს. ამიტომ ჯერ კონსტრუქტორი აფასებს, შემდეგ კი საჭიროების შემთხვევაში ნებართვა მზადდება.',
+      },
+      {
+        q: 'რა ჯობს, ცივი თუ თბილი შემინვა?',
+        a: 'თუ აივანს მხოლოდ წვიმისა და ქარისგან დაცვა სჭირდება, ცივი შემინვაც საკმარისია. თუ მისი ოთახად გამოყენება გინდათ, საჭიროა თბილი შემინვა და თბოიზოლაცია.',
+      },
+      {
+        q: 'რა უნდა შევამოწმო ძველ აივანზე რემონტამდე?',
+        a: 'ფილის ქვედა მხარე და კიდეები, არმატურა, ბზარები და მოაჯირის სიმყარე. თუ კონსტრუქცია დაზიანებულია, ჯერ მისი გამაგრება ხდება.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['window-replacement', 'bathroom-waterproofing', 'renovation-isani-samgori'],
   },
 ];
 
@@ -11348,7 +11429,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-gldani-nadzaladevi', 'old-apartment-renovation', 'renovation-didi-digomi'],
+    related: ['renovation-gldani-nadzaladevi', 'balcony-renovation', 'renovation-didi-digomi'],
   },
   {
     slug: GUIDE_SLUGS[67],
@@ -11625,6 +11706,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bathroom-renovation', 'renovation-handover-checklist', 'renovation-sequence'],
+  },
+  {
+    slug: GUIDE_SLUGS[71],
+    metaTitle: 'Balcony and Loggia Renovation and Joining It to a Room',
+    metaDescription:
+      'Balcony and loggia renovation: checking the slab and railing, glazing, insulation, waterproofing an open balcony and the rules for joining it to a room.',
+    h1: 'Balcony and Loggia Renovation and Joining It to a Room',
+    lead: 'In many Tbilisi flats the balcony or loggia is the most neglected part: old slab, rusty railing, poor glazing. At the same time it is extra space that the right renovation can turn into a warm, usable room.',
+    published: '2026-12-11',
+    sections: [
+      {
+        h2: '1. Balcony or loggia: the difference',
+        paragraphs: [
+          'A balcony is a slab projecting from the building wall, while a loggia is a space set into the building volume with walls on the sides.',
+          'The difference matters: a loggia is usually sturdier and takes load better, while adding heavy construction to a balcony slab needs caution.',
+        ],
+      },
+      {
+        h2: '2. Checking the slab and railing',
+        paragraphs: [
+          'Before renovating, check the underside and edges of the slab: spalling concrete, exposed reinforcement and cracks mean the structure must be repaired first.',
+          'The railing must be firmly fixed. If you plan to glaze on top of it, it takes extra weight and wind load.',
+        ],
+      },
+      {
+        h2: '3. Glazing',
+        paragraphs: [
+          'Glazing can be cold, protecting only from rain and wind, or warm, turning the balcony into part of the room.',
+          'Changes to the building facade sometimes need approval, so it is good to check the requirements of the building association or the municipality in advance.',
+        ],
+      },
+      {
+        h2: '4. Insulation and floor',
+        paragraphs: [
+          'For a warm balcony the floor, ceiling and outer walls are insulated, with a proper vapour barrier so condensation and mould do not appear.',
+          'The floor level is often raised to match the room, which makes the space feel continuous.',
+        ],
+      },
+      {
+        h2: '5. Waterproofing an open balcony',
+        paragraphs: [
+          'If the balcony stays open, the key is to keep water out of the slab. The surface needs a fall towards the outer edge, waterproofing and frost-resistant tiles.',
+          'A drip edge protects the underside of the slab and the balcony below from wet stains.',
+        ],
+      },
+      {
+        h2: '6. Joining it to a room',
+        paragraphs: [
+          'The wall section between the room and the balcony is often load-bearing. Removing it or cutting away the wall under the window-door unit is not done without a structural engineer report and the necessary permit.',
+          'Often the simpler option is to remove the window and door unit and create a wide opening where the wall is not touched.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can I join the balcony to a room?',
+        a: 'Often yes, but the wall between them may be load-bearing. A structural engineer assesses it first, and a permit is prepared if needed.',
+      },
+      {
+        q: 'Which is better, cold or warm glazing?',
+        a: 'If the balcony only needs protection from rain and wind, cold glazing is enough. If you want to use it as a room, you need warm glazing and insulation.',
+      },
+      {
+        q: 'What should I check on an old balcony before renovating?',
+        a: 'The underside and edges of the slab, the reinforcement, cracks and how firm the railing is. If the structure is damaged, it is repaired first.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['window-replacement', 'bathroom-waterproofing', 'renovation-isani-samgori'],
   },
 ];
 
