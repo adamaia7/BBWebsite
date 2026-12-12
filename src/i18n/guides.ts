@@ -96,6 +96,7 @@ export const GUIDE_SLUGS = [
   'renovation-gldani-nadzaladevi',
   'bathroom-waterproofing',
   'balcony-renovation',
+  'house-construction-borjomi-bakuriani',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2344,7 +2345,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-09',
-    related: ['house-construction-stages', 'roof-repair', 'house-construction-cost'],
+    related: ['house-construction-borjomi-bakuriani', 'house-construction-stages', 'roof-repair'],
   },
   {
     slug: GUIDE_SLUGS[25],
@@ -6173,6 +6174,75 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['window-replacement', 'bathroom-waterproofing', 'renovation-isani-samgori'],
   },
+  {
+    slug: GUIDE_SLUGS[72],
+    metaTitle: 'სახლის მშენებლობა ბაკურიანსა და ბორჯომში: მთის კლიმატი',
+    metaDescription:
+      'სახლის მშენებლობა ბაკურიანსა და ბორჯომში: თოვლის დატვირთვა სახურავზე, გაყინვის სიღრმე, თბოიზოლაცია, მოკლე სამშენებლო სეზონი და ფერდობები. BauBild — სახლის მშენებლობა საქართველოში.',
+    h1: 'სახლის მშენებლობა ბაკურიანსა და ბორჯომში: მთის კლიმატი',
+    lead: 'ბორჯომის ხეობასა და ბაკურიანში სახლი, აგარაკი ან საოჯახო სასტუმრო განსხვავებულ პირობებში შენდება, ვიდრე თბილისში: ზამთარი გრძელი და თოვლიანია, ზაფხული კი მოკლე. ამიტომ პროექტი, მასალები და სამუშაოების გრაფიკი ამ კლიმატს უნდა მოერგოს.',
+    published: '2026-12-12',
+    sections: [
+      {
+        h2: '1. თოვლი და სახურავი',
+        paragraphs: [
+          'მთაში სახურავი მნიშვნელოვან თოვლის დატვირთვას იღებს. კონსტრუქცია, ნივნივების კვეთი და ბიჯი ამ დატვირთვაზე უნდა გაიანგარიშოს.',
+          'სახურავის ფორმა ისე იგეგმება, რომ თოვლი შესასვლელზე, ტერასაზე ან მანქანის სადგომზე არ ჩამოვიდეს. ხშირად საჭიროა თოვლის შემაკავებლებიც.',
+        ],
+      },
+      {
+        h2: '2. საძირკველი და გაყინვის სიღრმე',
+        paragraphs: [
+          'ცივ კლიმატში გრუნტი უფრო ღრმად იყინება, ამიტომ საძირკვლის ძირი გაყინვის დონეზე ქვემოთ უნდა იყოს, რომ ზამთარში არ ამოიწიოს.',
+          'ფერდობზე, რაც ბორჯომის ხეობაში ხშირია, გრუნტის კვლევა და წყლის არინება საძირკვლის დაგეგმვის ნაწილია.',
+        ],
+      },
+      {
+        h2: '3. თბოიზოლაცია და გათბობა',
+        paragraphs: [
+          'მთის სახლში თბოიზოლაცია მთავარი ხარჯის დაზოგვის საშუალებაა. კედლები, სახურავი და იატაკი იზოლირდება, ფანჯრები კი სითბოს კარგად უნდა ინახავდეს.',
+          'გათბობის სისტემა იმის მიხედვით ირჩევა, რამდენად მუდმივად ცხოვრობთ სახლში: მუდმივ საცხოვრებელს და მხოლოდ სეზონზე გამოყენებულ სახლს სხვადასხვა გადაწყვეტა სჭირდება.',
+        ],
+      },
+      {
+        h2: '4. მოკლე სამშენებლო სეზონი',
+        paragraphs: [
+          'მთაში გარე სამუშაოების სეზონი უფრო მოკლეა. ამიტომ მიზანია, ზამთრამდე სახლი დაიხუროს და ფანჯრები ჩაისვას, რომ შიდა სამუშაოები ზამთარშიც გაგრძელდეს.',
+          'მასალის მიწოდება და მისასვლელი გზა ზამთარში რთულდება, რაც გრაფიკის დაგეგმვისას უნდა გავითვალისწინოთ.',
+        ],
+      },
+      {
+        h2: '5. მასალები და არქიტექტურა',
+        paragraphs: [
+          'ბაკურიანისთვის დამახასიათებელია ხის და ქვის ელემენტები. ხე სასიამოვნო და თბილია, მაგრამ ტენისგან და ყინვისგან დაცვას საჭიროებს.',
+          'ფასადის მასალები ყინვაგამძლე უნდა იყოს, ხოლო ცოკოლი თოვლსა და წყალს უნდა უძლებდეს.',
+        ],
+      },
+      {
+        h2: '6. სახლი ცხოვრებისთვის თუ გასაქირავებლად',
+        paragraphs: [
+          'ბევრი აქ საოჯახო სასტუმროს ან გასაქირავებელ სახლს აშენებს. ასეთ შემთხვევაში დაგეგმარებაში მნიშვნელოვანია ცალკე შესასვლელები, სველი წერტილები თითოეულ ოთახთან და გამძლე მოპირკეთება.',
+          'მშენებლობამდე კარგია გაარკვიოთ ნაკვეთის ფუნქციური ზონა და ადგილობრივი მოთხოვნები, რადგან კურორტულ ზონებს შეიძლება დამატებითი პირობები ჰქონდეს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'აშენებთ სახლს ბაკურიანსა და ბორჯომში?',
+        a: 'დიახ, ვმუშაობთ საქართველოს სხვადასხვა რეგიონში, მათ შორის ბორჯომის ხეობასა და ბაკურიანში.',
+      },
+      {
+        q: 'რით განსხვავდება სახლის მშენებლობა მთაში?',
+        a: 'მთავარია თოვლის დატვირთვა სახურავზე, საძირკვლის სიღრმე გაყინვის გამო, ძლიერი თბოიზოლაცია და მოკლე სამშენებლო სეზონის გათვალისწინება.',
+      },
+      {
+        q: 'შეიძლება ზამთარში მშენებლობის გაგრძელება?',
+        a: 'გარე სამუშაოები ზამთარში რთულდება, მაგრამ თუ სახლი ზამთრამდე დაიხურა და ფანჯრები ჩაისვა, შიდა სამუშაოები შეიძლება გაგრძელდეს.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['winter-construction', 'energy-efficient-house', 'house-on-slope'],
+  },
 ];
 
 const en: Guide[] = [
@@ -8067,7 +8137,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'roof-repair', 'house-construction-cost'],
+    related: ['house-construction-borjomi-bakuriani', 'house-construction-stages', 'roof-repair'],
   },
   {
     slug: GUIDE_SLUGS[25],
@@ -11775,6 +11845,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['window-replacement', 'bathroom-waterproofing', 'renovation-isani-samgori'],
+  },
+  {
+    slug: GUIDE_SLUGS[72],
+    metaTitle: 'House Construction in Bakuriani and Borjomi: Mountain Climate',
+    metaDescription:
+      'House construction in Bakuriani and Borjomi: snow load on the roof, frost depth, insulation, a short building season and slopes. BauBild house construction in Georgia.',
+    h1: 'House Construction in Bakuriani and Borjomi: Mountain Climate',
+    lead: 'In the Borjomi valley and Bakuriani, a house, holiday home or guesthouse is built in different conditions than in Tbilisi: winters are long and snowy and summers short. The design, materials and work schedule must fit this climate.',
+    published: '2026-12-12',
+    sections: [
+      {
+        h2: '1. Snow and the roof',
+        paragraphs: [
+          'In the mountains the roof carries a significant snow load. The structure, rafter size and spacing must be designed for that load.',
+          'The roof shape is planned so snow does not slide onto the entrance, terrace or parking. Snow guards are often needed too.',
+        ],
+      },
+      {
+        h2: '2. Foundations and frost depth',
+        paragraphs: [
+          'In a cold climate the ground freezes deeper, so the foundation base must sit below the frost line so it does not heave in winter.',
+          'On a slope, which is common in the Borjomi valley, soil investigation and drainage are part of planning the foundation.',
+        ],
+      },
+      {
+        h2: '3. Insulation and heating',
+        paragraphs: [
+          'In a mountain house, insulation is the main way to save on running costs. Walls, roof and floor are insulated, and windows must hold heat well.',
+          'The heating system depends on how permanently you live in the house: a year-round home and a seasonal house need different solutions.',
+        ],
+      },
+      {
+        h2: '4. A short building season',
+        paragraphs: [
+          'In the mountains the season for outdoor work is shorter. The aim is to get the roof on and windows in before winter so interior work can continue through the cold months.',
+          'Material deliveries and access roads get harder in winter, which must be built into the schedule.',
+        ],
+      },
+      {
+        h2: '5. Materials and architecture',
+        paragraphs: [
+          'Wood and stone elements are typical of Bakuriani. Wood is pleasant and warm but needs protection from moisture and frost.',
+          'Facade materials must be frost-resistant, and the plinth must withstand snow and water.',
+        ],
+      },
+      {
+        h2: '6. A home to live in or to rent out',
+        paragraphs: [
+          'Many people here build a guesthouse or a house to rent. In that case the layout needs separate entrances, a bathroom for each room and durable finishes.',
+          'Before building, check the zoning of the plot and local requirements, because resort areas may have additional conditions.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you build houses in Bakuriani and Borjomi?',
+        a: 'Yes, we work in different regions of Georgia, including the Borjomi valley and Bakuriani.',
+      },
+      {
+        q: 'How is building in the mountains different?',
+        a: 'The key points are snow load on the roof, foundation depth because of frost, strong insulation and planning around a short building season.',
+      },
+      {
+        q: 'Can construction continue in winter?',
+        a: 'Outdoor work gets difficult in winter, but if the house is roofed and the windows are in before winter, interior work can continue.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['winter-construction', 'energy-efficient-house', 'house-on-slope'],
   },
 ];
 
