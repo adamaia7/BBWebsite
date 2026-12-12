@@ -97,6 +97,7 @@ export const GUIDE_SLUGS = [
   'bathroom-waterproofing',
   'balcony-renovation',
   'house-construction-borjomi-bakuriani',
+  'underfloor-heating',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3235,6 +3236,13 @@ const ka: Guide[] = [
           'BAU BILD სახლის რემონტს სრულად აკეთებს: სახურავიდან და ფასადიდან შიდა ინჟინერიამდე და მოპირკეთებამდე.',
         ],
       },
+      {
+        h2: '10. სახლის რემონტი ეტაპებად',
+        paragraphs: [
+          'ძველი კერძო სახლის რემონტი ხშირად ერთბაშად არ კეთდება. თუ ბიუჯეტი შეზღუდულია, პირველ რიგში ის სამუშაოები კეთდება, რომლებიც სახლს იცავს: სახურავი, წყლის არინება, ნესტის მიზეზების მოგვარება და ელექტროობის უსაფრთხოება.',
+          'შემდეგ მოდის გათბობა და თბოიზოლაცია, ბოლოს კი შიდა მოპირკეთება ოთახების მიხედვით. ასე თითოეული ეტაპი შემდეგს არ აზიანებს და უკვე გაკეთებული სამუშაოს თავიდან გაკეთება არ გიწევთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3261,10 +3269,14 @@ const ka: Guide[] = [
         q: 'აკეთებთ სახლის რემონტს თბილისში და რეგიონებში?',
         a: 'დიახ. BAU BILD აკეთებს კერძო სახლების და ბინების რემონტს თბილისში და მთელ საქართველოში, ასევე სახურავის და ფასადის სამუშაოებს. დაგვიკავშირდით, ვნახავთ სახლს და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'შეიძლება სახლის რემონტი ეტაპებად გავაკეთოთ?',
+        a: 'დიახ. ჯერ კეთდება ის, რაც სახლს იცავს: სახურავი, წყლის არინება, ნესტი და ელექტროობა. შემდეგ გათბობა და თბოიზოლაცია, ბოლოს კი ოთახების მოპირკეთება.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-03',
-    related: ['old-apartment-renovation', 'roof-repair', 'energy-efficient-house'],
+    updated: '2026-12-12',
+    related: ['underfloor-heating', 'energy-efficient-house', 'roof-repair'],
   },
   {
     slug: GUIDE_SLUGS[35],
@@ -6243,6 +6255,75 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['winter-construction', 'energy-efficient-house', 'house-on-slope'],
   },
+  {
+    slug: GUIDE_SLUGS[73],
+    metaTitle: 'თბილი იატაკი რემონტისას: წყლის თუ ელექტრო',
+    metaDescription:
+      'თბილი იატაკი ბინის ან სახლის რემონტისას: წყლის და ელექტრო სისტემის განსხვავება, იატაკის სიმაღლე, საფარის არჩევა, თბოიზოლაცია და რემონტის თანმიმდევრობა.',
+    h1: 'თბილი იატაკი რემონტისას: წყლის თუ ელექტრო',
+    lead: 'თბილი იატაკი კომფორტულია და ოთახს თანაბრად ათბობს, მაგრამ მისი მოწყობა რემონტის დასაწყისშივე უნდა გადაწყდეს: ის იატაკის სიმაღლეს, მოჭიმვას და საფარის არჩევანს ცვლის. ქვემოთ განვიხილავთ ორ ძირითად ტიპს და იმას, რა უნდა იცოდეთ დაწყებამდე.',
+    published: '2026-12-12',
+    sections: [
+      {
+        h2: '1. წყლის თბილი იატაკი',
+        paragraphs: [
+          'წყლის სისტემაში მილებში თბილი წყალი მოძრაობს, რომელსაც ქვაბი ათბობს. ის კარგად ერგება მთელი ბინის ან სახლის გათბობას და ხშირად რადიატორებს ცვლის ან ავსებს.',
+          'წყლის სისტემას სჭირდება კოლექტორი, სწორად დაბალანსებული კონტურები და მოჭიმვის საკმარისი სისქე. მრავალბინიან კორპუსში ცენტრალურ გათბობასთან მიერთება ჩვეულებრივ არ ხდება.',
+        ],
+      },
+      {
+        h2: '2. ელექტრო თბილი იატაკი',
+        paragraphs: [
+          'ელექტრო სისტემა არის კაბელი ან თხელი ფირფიტა იატაკის საფარის ქვეშ. მისი მოწყობა მარტივია და იატაკს ნაკლებად ამაღლებს, ამიტომ ხშირად აბაზანასა და სამზარეულოში გამოიყენება.',
+          'ელექტრო თბილ იატაკს სჭირდება ცალკე ხაზი ფარიდან, დაცვის მოწყობილობა და თერმოსტატი. სველ ოთახებში ეს უსაფრთხოების საკითხია.',
+        ],
+      },
+      {
+        h2: '3. იატაკის სიმაღლე და თბოიზოლაცია',
+        paragraphs: [
+          'თბილი იატაკი მოჭიმვასთან ერთად იატაკს ამაღლებს. ეს უნდა გავითვალისწინოთ კარების, ზღურბლებისა და მეზობელი ოთახების დონეებთან.',
+          'სისტემის ქვეშ თბოიზოლაცია აუცილებელია, განსაკუთრებით პირველ სართულზე ან სარდაფის თავზე. მის გარეშე სითბოს ნაწილი ქვევით მიდის.',
+        ],
+      },
+      {
+        h2: '4. რომელი საფარი ერგება',
+        paragraphs: [
+          'ფილა და კერამოგრანიტი სითბოს საუკეთესოდ ატარებს. ლამინატი და პარკეტიც შეიძლება, თუ მწარმოებელი თბილ იატაკზე გამოყენებას უშვებს.',
+          'ავეჯი, რომელიც იატაკს მთლიანად ფარავს, მაგალითად სამზარეულოს კარადები, სითბოს ბლოკავს. ამიტომ კონტურები ავეჯის განლაგების მიხედვით იგეგმება.',
+        ],
+      },
+      {
+        h2: '5. რემონტის თანმიმდევრობა',
+        paragraphs: [
+          'თბილი იატაკი იგება ტიხრების, ელექტროობისა და სანტექნიკის შემდეგ, მოჭიმვამდე ან მასთან ერთად. მოჭიმვა სრულად უნდა გაშრეს, სანამ სისტემას სრული სიმძლავრით ჩართავთ.',
+          'ფარული სამუშაოა, ამიტომ კონტურების ფოტოები და სქემა შეინახეთ: ისინი დაგჭირდებათ, თუ მომავალში იატაკში რამის დამაგრება მოგიწევთ.',
+        ],
+      },
+      {
+        h2: '6. რა ჯობს თქვენთვის',
+        paragraphs: [
+          'თუ მთელი სახლის გათბობა გინდათ და გაქვთ ქვაბი, წყლის სისტემა ხშირად უკეთესი არჩევანია. თუ კომფორტი გჭირდებათ ცალკეულ ოთახებში, მაგალითად აბაზანაში, ელექტრო სისტემა მარტივი გამოსავალია.',
+          'საბოლოო გადაწყვეტილება ოთახების ზომაზე, თბოიზოლაციაზე და გათბობის არსებულ სისტემაზეა დამოკიდებული.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი თბილი იატაკი ჯობს ბინაში?',
+        a: 'მთელი ბინის გათბობისთვის, თუ ინდივიდუალური ქვაბი გაქვთ, ხშირად წყლის სისტემა ირჩევა. ცალკეული ოთახებისთვის, მაგალითად აბაზანისთვის, ელექტრო სისტემა უფრო მარტივია.',
+      },
+      {
+        q: 'შეიძლება თბილი იატაკი ლამინატის ქვეშ?',
+        a: 'კი, თუ ლამინატის მწარმოებელი თბილ იატაკზე გამოყენებას უშვებს. ფილა და კერამოგრანიტი სითბოს უკეთ ატარებს.',
+      },
+      {
+        q: 'რამდენად ამაღლებს თბილი იატაკი იატაკს?',
+        a: 'ეს სისტემის ტიპზეა დამოკიდებული: წყლის სისტემა მოჭიმვასთან ერთად მეტ სიმაღლეს იკავებს, ელექტრო კი ნაკლებს. ეს წინასწარ უნდა გავითვალისწინოთ კარებისა და ზღურბლების დონეებთან.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-renovation', 'house-interior-renovation', 'energy-efficient-house'],
+  },
 ];
 
 const en: Guide[] = [
@@ -8960,7 +9041,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'roof-repair', 'energy-efficient-house'],
+    related: ['underfloor-heating', 'energy-efficient-house', 'roof-repair'],
   },
   {
     slug: GUIDE_SLUGS[35],
@@ -11914,6 +11995,75 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['winter-construction', 'energy-efficient-house', 'house-on-slope'],
+  },
+  {
+    slug: GUIDE_SLUGS[73],
+    metaTitle: 'Underfloor Heating in a Renovation: Water or Electric',
+    metaDescription:
+      'Underfloor heating in a flat or house renovation: water vs electric systems, floor height, choosing the floor finish, insulation and the order of work.',
+    h1: 'Underfloor Heating in a Renovation: Water or Electric',
+    lead: 'Underfloor heating is comfortable and heats a room evenly, but it must be decided at the start of a renovation: it changes the floor height, the screed and the choice of floor finish. Below we look at the two main types and what to know before starting.',
+    published: '2026-12-12',
+    sections: [
+      {
+        h2: '1. Water underfloor heating',
+        paragraphs: [
+          'In a water system, warm water from a boiler flows through pipes. It suits heating a whole flat or house and often replaces or supplements radiators.',
+          'A water system needs a manifold, properly balanced loops and enough screed thickness. In an apartment block it is usually not connected to central heating.',
+        ],
+      },
+      {
+        h2: '2. Electric underfloor heating',
+        paragraphs: [
+          'An electric system is a cable or thin mat under the floor finish. It is simple to install and raises the floor less, so it is often used in bathrooms and kitchens.',
+          'Electric underfloor heating needs its own circuit from the panel, residual-current protection and a thermostat. In wet rooms this is a safety matter.',
+        ],
+      },
+      {
+        h2: '3. Floor height and insulation',
+        paragraphs: [
+          'Underfloor heating together with the screed raises the floor. This must be planned against doors, thresholds and the levels of neighbouring rooms.',
+          'Insulation under the system is essential, especially on the ground floor or above a basement. Without it part of the heat goes downwards.',
+        ],
+      },
+      {
+        h2: '4. Which floor finish works',
+        paragraphs: [
+          'Tile and porcelain conduct heat best. Laminate and parquet also work if the manufacturer allows use over underfloor heating.',
+          'Furniture that fully covers the floor, such as kitchen units, blocks the heat. So the loops are planned around the furniture layout.',
+        ],
+      },
+      {
+        h2: '5. Order of work',
+        paragraphs: [
+          'Underfloor heating goes in after partitions, electrics and plumbing, before or together with the screed. The screed must dry fully before the system runs at full power.',
+          'It is hidden work, so keep photos and a plan of the loops: you will need them if you ever have to fix something into the floor.',
+        ],
+      },
+      {
+        h2: '6. Which is right for you',
+        paragraphs: [
+          'If you want to heat the whole house and have a boiler, a water system is often the better choice. If you want comfort in particular rooms, such as the bathroom, an electric system is the simple option.',
+          'The final decision depends on room sizes, insulation and the existing heating system.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which underfloor heating is better in a flat?',
+        a: 'For heating the whole flat with an individual boiler, a water system is often chosen. For individual rooms such as the bathroom, an electric system is simpler.',
+      },
+      {
+        q: 'Can underfloor heating go under laminate?',
+        a: 'Yes, if the laminate manufacturer allows use over underfloor heating. Tile and porcelain conduct heat better.',
+      },
+      {
+        q: 'How much does underfloor heating raise the floor?',
+        a: 'It depends on the type: a water system with its screed takes more height, an electric one less. This must be planned against door and threshold levels.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-renovation', 'house-interior-renovation', 'energy-efficient-house'],
   },
 ];
 
