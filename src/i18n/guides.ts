@@ -98,6 +98,7 @@ export const GUIDE_SLUGS = [
   'balcony-renovation',
   'house-construction-borjomi-bakuriani',
   'underfloor-heating',
+  'construction-warranty',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -4022,6 +4023,13 @@ const ka: Guide[] = [
           'BAU BILD რემონტს გეგმავს ეტაპობრივად და ყოველი ეტაპის ბოლოს ამოწმებს შესრულებულ სამუშაოს, სანამ შემდეგზე გადავა.',
         ],
       },
+      {
+        h2: '10. სად ჯდება ფანჯრები და თბილი იატაკი',
+        paragraphs: [
+          'ფანჯრების შეცვლა ჯობს დაშლის შემდეგ და ბათქაშამდე გაკეთდეს: ასე ფერდები და კედლის კიდეები ერთ ეტაპზე სწორდება და ახალი ბათქაში არ ზიანდება.',
+          'თბილი იატაკი, თუ გეგმაშია, ინჟინერიის შემდეგ და მოჭიმვამდე იგება. ის იატაკის დონეს ცვლის, ამიტომ კარების და ზღურბლების სიმაღლე ბინის რემონტის დაწყებამდე უნდა გადაწყდეს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -4040,8 +4048,13 @@ const ka: Guide[] = [
         q: 'რატომ უნდა გაშრეს მოჭიმვა?',
         a: 'თუ მოჭიმვაზე ნაადრევად დაიგება იატაკი, ტენი ქვემოთ ჩაიკეტება და შეიძლება საფარი დააზიანოს. შრობის დრო მასალაზე, სისქეზე და ოთახის პირობებზეა დამოკიდებული.',
       },
+      {
+        q: 'ბინის რემონტისას ფანჯრები როდის იცვლება?',
+        a: 'ჩვეულებრივ დაშლის შემდეგ და ბათქაშამდე, რომ ფერდები და კედლები ერთ ეტაპზე გასწორდეს და ახალი ბათქაში არ დაზიანდეს.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-12',
     related: ['starting-a-renovation', 'electrical-rewiring', 'renovation-timeline-factors'],
   },
   {
@@ -5908,7 +5921,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['renovation-handover-checklist', 'choose-construction-company', 'reading-an-estimate'],
+    related: ['construction-warranty', 'renovation-handover-checklist', 'choose-construction-company'],
   },
   {
     slug: GUIDE_SLUGS[68],
@@ -6323,6 +6336,75 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bathroom-renovation', 'house-interior-renovation', 'energy-efficient-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[74],
+    metaTitle: 'გარანტია რემონტზე და მშენებლობაზე: რა უნდა იცოდეთ',
+    metaDescription:
+      'გარანტია რემონტსა და მშენებლობაზე: რას ფარავს, რა არ ითვლება გარანტიულ შემთხვევად, როგორ ჩაიწეროს ხელშეკრულებაში და რა დოკუმენტები შეინახოთ ჩაბარების შემდეგ.',
+    h1: 'გარანტია რემონტზე და მშენებლობაზე: რა უნდა იცოდეთ',
+    lead: 'რემონტი ან მშენებლობა ჩაბარებით არ მთავრდება: ზოგი ხარვეზი მხოლოდ რამდენიმე თვის შემდეგ ჩანს. ამიტომ მნიშვნელოვანია, წინასწარ იცოდეთ, რას მოიცავს გარანტია, როგორ ჩაიწეროს ის ხელშეკრულებაში და რა გააკეთოთ, თუ პრობლემა გამოჩნდა.',
+    published: '2026-12-12',
+    sections: [
+      {
+        h2: '1. რა არის გარანტია სამშენებლო სამუშაოზე',
+        paragraphs: [
+          'გარანტია არის შემსრულებლის ვალდებულება, გამოასწოროს ის ხარვეზები, რომლებიც სამუშაოს ხარისხს უკავშირდება და ჩაბარების შემდეგ გამოჩნდა. ის სამუშაოს ეხება და არა მასალის ნორმალურ ცვეთას ან შემკვეთის მიერ მიყენებულ დაზიანებას.',
+          'მასალებსა და მოწყობილობებს, მაგალითად ქვაბს, ონკანს ან ფანჯრის მექანიზმს, ხშირად ცალკე, მწარმოებლის გარანტია აქვს. კარგია, ორივე ერთმანეთისგან განასხვავოთ.',
+        ],
+      },
+      {
+        h2: '2. რას ფარავს ჩვეულებრივ',
+        paragraphs: [
+          'გარანტია ჩვეულებრივ მოიცავს ფილის აშრევებას ან გაბზარვას არასწორი დაგების გამო, ჟონვას სანტექნიკის შეერთებებიდან, ჰიდროიზოლაციის დარღვევას, ბათქაშის აშრევებას და ელექტროობის არასწორ მონტაჟს.',
+          'მშენებლობაში ეს შეიძლება იყოს სახურავის ჟონვა, ნესტი არასწორი ჰიდროიზოლაციის გამო ან ბზარები, რომლებიც სამუშაოს ხარისხს უკავშირდება.',
+        ],
+      },
+      {
+        h2: '3. რა არ ითვლება გარანტიულ შემთხვევად',
+        paragraphs: [
+          'ნორმალური ცვეთა, შემკვეთის ან მესამე პირის მიერ მიყენებული დაზიანება, მეზობლისგან წამოსული წყალი და ცვლილებები, რომლებიც სხვა ხელოსანმა გააკეთა, ჩვეულებრივ გარანტიით არ იფარება.',
+          'ასევე მნიშვნელოვანია ექსპლუატაციის წესები: მაგალითად, ახალ მოჭიმვაზე ან ბათქაშზე დროზე ადრე დატვირთვა ან ოთახის განიავების გარეშე დატოვება შეიძლება ხარვეზის მიზეზი გახდეს.',
+        ],
+      },
+      {
+        h2: '4. როგორ ჩაიწეროს ხელშეკრულებაში',
+        paragraphs: [
+          'ხელშეკრულებაში უნდა ეწეროს, რომელ სამუშაოებზე ვრცელდება გარანტია, რა ვადით, როგორ აცნობებთ პრობლემას და რა დროში უნდა მოვიდეს შემსრულებელი მის შესაფასებლად.',
+          'ზოგადი ფრაზა „გარანტია ყველაფერზე“ დავის დროს ცოტას გეხმარებათ. ჯობს, სამუშაოთა ჩამონათვალი და პირობები კონკრეტული იყოს. გარანტიის ვადები სამუშაოს ტიპის მიხედვით შეიძლება განსხვავდებოდეს და ისინი შემსრულებელთან წინასწარ უნდა შეთანხმდეს.',
+        ],
+      },
+      {
+        h2: '5. რა დოკუმენტები შეინახოთ',
+        paragraphs: [
+          'შეინახეთ ხელშეკრულება, ხარჯთაღრიცხვა, ჩაბარების აქტი, მასალების ჩეკები და მწარმოებლის გარანტიის ფურცლები.',
+          'ძალიან სასარგებლოა ფარული სამუშაოების ფოტოები: მილები, კაბელები და ჰიდროიზოლაცია, სანამ კედელი ან იატაკი დაიხურება. ისინი გვეხმარება პრობლემის მიზეზის სწრაფად პოვნაში და ზედმეტი ნგრევის თავიდან აცილებაში.',
+        ],
+      },
+      {
+        h2: '6. რა გააკეთოთ, თუ ხარვეზი გამოჩნდა',
+        paragraphs: [
+          'პრობლემა გადაიღეთ და შემსრულებელს წერილობით აცნობეთ, მაგალითად მესიჯით ან მეილით, რომ თარიღი დარჩეს. თავად ნუ დაიწყებთ შეკეთებას და ნურც სხვა ხელოსანს მოიწვევთ შეფასებამდე: ამან შეიძლება გარანტია გააუქმოს.',
+          'თუ ხარვეზი ჟონვაა ან უსაფრთხოებას ეხება, ჯერ წყალი ან დენი გათიშეთ და შემდეგ დაუკავშირდით შემსრულებელს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რას ფარავს გარანტია რემონტზე?',
+        a: 'ჩვეულებრივ იმ ხარვეზებს, რომლებიც სამუშაოს ხარისხს უკავშირდება: ფილის აშრევება, ჟონვა შეერთებებიდან, ჰიდროიზოლაციის დარღვევა, ბათქაშის აშრევება. ნორმალური ცვეთა და შემკვეთის მიერ მიყენებული დაზიანება არ იფარება.',
+      },
+      {
+        q: 'როგორ ჩავწეროთ გარანტია ხელშეკრულებაში?',
+        a: 'მიუთითეთ, რომელ სამუშაოებზე ვრცელდება, რა ვადით, როგორ აცნობებთ პრობლემას და რა დროში მოვა შემსრულებელი შესაფასებლად.',
+      },
+      {
+        q: 'რა ვქნა, თუ რემონტის შემდეგ ხარვეზი გამოჩნდა?',
+        a: 'გადაიღეთ, შემსრულებელს წერილობით აცნობეთ და შეფასებამდე თავად ნუ შეაკეთებთ. ჟონვის ან ელექტროობის პრობლემისას ჯერ წყალი ან დენი გათიშეთ.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['construction-contract', 'renovation-handover-checklist', 'choose-construction-company'],
   },
 ];
 
@@ -11649,7 +11731,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['renovation-handover-checklist', 'choose-construction-company', 'reading-an-estimate'],
+    related: ['construction-warranty', 'renovation-handover-checklist', 'choose-construction-company'],
   },
   {
     slug: GUIDE_SLUGS[68],
@@ -12064,6 +12146,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bathroom-renovation', 'house-interior-renovation', 'energy-efficient-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[74],
+    metaTitle: 'Warranty on Renovation and Construction Work: What to Know',
+    metaDescription:
+      'Warranty on renovation and construction work: what it covers, what is not a warranty case, how to write it into the contract and which documents to keep after handover.',
+    h1: 'Warranty on Renovation and Construction Work: What to Know',
+    lead: 'A renovation or build does not end at handover: some defects only appear months later. So it matters to know in advance what a warranty covers, how to write it into the contract and what to do if a problem appears.',
+    published: '2026-12-12',
+    sections: [
+      {
+        h2: '1. What a warranty on building work is',
+        paragraphs: [
+          'A warranty is the contractor’s obligation to fix defects linked to the quality of the work that appear after handover. It covers the work, not normal wear of materials or damage caused by the client.',
+          'Materials and equipment such as a boiler, tap or window mechanism often carry a separate manufacturer’s warranty. It helps to keep the two apart.',
+        ],
+      },
+      {
+        h2: '2. What it usually covers',
+        paragraphs: [
+          'A warranty usually covers tiles lifting or cracking because of poor laying, leaks from plumbing joints, failed waterproofing, plaster coming away and incorrect electrical installation.',
+          'In construction it can be a roof leak, damp caused by poor waterproofing, or cracks linked to the quality of the work.',
+        ],
+      },
+      {
+        h2: '3. What is not a warranty case',
+        paragraphs: [
+          'Normal wear, damage caused by the client or a third party, water from a neighbour and changes made by another tradesperson are usually not covered.',
+          'Use matters too: loading a new screed or plaster too early, or leaving a room without ventilation, can itself cause a defect.',
+        ],
+      },
+      {
+        h2: '4. How to write it into the contract',
+        paragraphs: [
+          'The contract should state which works the warranty covers, for how long, how you report a problem and how soon the contractor must come to assess it.',
+          'A general phrase like "warranty on everything" helps little in a dispute. A specific list of works and conditions is better. Warranty periods can differ by type of work and should be agreed with the contractor in advance.',
+        ],
+      },
+      {
+        h2: '5. Which documents to keep',
+        paragraphs: [
+          'Keep the contract, the estimate, the handover record, receipts for materials and manufacturers’ warranty cards.',
+          'Photos of hidden work are very useful: pipes, cables and waterproofing before the wall or floor is closed. They help find the cause of a problem quickly and avoid needless demolition.',
+        ],
+      },
+      {
+        h2: '6. What to do if a defect appears',
+        paragraphs: [
+          'Photograph the problem and notify the contractor in writing, for example by message or email, so the date is recorded. Do not start repairs yourself or bring in another tradesperson before the assessment: this can void the warranty.',
+          'If the defect is a leak or a safety issue, first shut off the water or power, then contact the contractor.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What does a renovation warranty cover?',
+        a: 'Usually defects linked to the quality of the work: tiles lifting, leaks from joints, failed waterproofing, plaster coming away. Normal wear and damage caused by the client are not covered.',
+      },
+      {
+        q: 'How should a warranty be written into the contract?',
+        a: 'State which works it covers, for how long, how you report a problem and how soon the contractor will come to assess it.',
+      },
+      {
+        q: 'What should I do if a defect appears after renovation?',
+        a: 'Photograph it, notify the contractor in writing and do not repair it yourself before the assessment. With a leak or electrical problem, first shut off the water or power.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['construction-contract', 'renovation-handover-checklist', 'choose-construction-company'],
   },
 ];
 
