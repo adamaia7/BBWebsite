@@ -99,6 +99,7 @@ export const GUIDE_SLUGS = [
   'house-construction-borjomi-bakuriani',
   'underfloor-heating',
   'construction-warranty',
+  'house-project-explanatory-note',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1661,6 +1662,13 @@ const ka: Guide[] = [
           'BAU BILD გეხმარებათ ნაკვეთის შეფასებაში, დაპროექტებასა და ხარჯთაღრიცხვაში და მშენებლობას დამტკიცებული პროექტის მიხედვით აწარმოებს. ნებართვასთან დაკავშირებულ კონკრეტულ საკითხებზე კი ჯობს, მერიას ან იურისტს მიმართოთ.',
         ],
       },
+      {
+        h2: '8. რატომ შეიძლება განაცხადი დაბრუნდეს',
+        paragraphs: [
+          'ნებართვის განაცხადი ხშირად ბრუნდება არასრული ან ურთიერთშეუსაბამო დოკუმენტების გამო: მაგალითად, როცა ნახაზები და ტექსტური ნაწილი ერთმანეთს არ ემთხვევა, ან პროექტი განაშენიანების პირობებს სცდება.',
+          'ასევე ხშირი მიზეზია ნაკვეთის საზღვრების ან სტატუსის გაურკვევლობა. ამიტომ სახლის მშენებლობის დაგეგმვისას ჯობს, ჯერ ნაკვეთის დოკუმენტები მოწესრიგდეს და შემდეგ დაიწყოს დაპროექტება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1679,8 +1687,13 @@ const ka: Guide[] = [
         q: 'ვინ ამზადებს ნებართვისთვის საჭირო პროექტს?',
         a: 'არქიტექტორი და კონსტრუქტორი. პროექტი უნდა ითვალისწინებდეს განაშენიანების პირობებს და სეისმურ მოთხოვნებს.',
       },
+      {
+        q: 'რატომ შეიძლება მშენებლობის ნებართვის განაცხადი დაბრუნდეს?',
+        a: 'ხშირად არასრული ან შეუსაბამო დოკუმენტების გამო: ნახაზები და ტექსტური ნაწილი ერთმანეთს არ ემთხვევა, პროექტი განაშენიანების პირობებს სცდება ან ნაკვეთის საზღვრები გაურკვეველია.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-13',
     related: ['choosing-a-plot', 'house-design', 'house-construction-stages'],
   },
   {
@@ -3083,7 +3096,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-08',
-    related: ['adding-a-floor', 'country-house', 'house-construction-cost'],
+    related: ['house-project-explanatory-note', 'adding-a-floor', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[33],
@@ -6406,6 +6419,75 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['construction-contract', 'renovation-handover-checklist', 'choose-construction-company'],
   },
+  {
+    slug: GUIDE_SLUGS[75],
+    metaTitle: 'განმარტებითი ბარათი სახლის პროექტში: რა წერია მასში',
+    metaDescription:
+      'განმარტებითი ბარათი ერთ ან ორსართულიანი სახლის პროექტში: რა ინფორმაციას შეიცავს, ვინ ამზადებს, როგორ უკავშირდება ნახაზებს და ნებართვას, და რატომ სჭირდება მშენებლობას.',
+    h1: 'განმარტებითი ბარათი სახლის პროექტში: რა წერია მასში და რატომ სჭირდება მშენებლობას',
+    lead: 'სახლის პროექტი მხოლოდ ნახაზებისგან არ შედგება. მას ახლავს ტექსტური ნაწილი, რომელსაც ხშირად განმარტებით ბარათს უწოდებენ. ის მოკლედ და გასაგებად აღწერს, რა შენდება, სად და როგორ. ქვემოთ განვიხილავთ, რა წერია ასეთ დოკუმენტში ერთ ან ორსართულიანი სახლისთვის და რატომ არის ის მნიშვნელოვანი როგორც ნებართვისთვის, ისე თავად მშენებლობისთვის.',
+    published: '2026-12-13',
+    sections: [
+      {
+        h2: '1. რა არის განმარტებითი ბარათი',
+        paragraphs: [
+          'განმარტებითი ბარათი არის პროექტის ტექსტური ნაწილი, რომელიც ნახაზებს ხსნის და ავსებს. ნახაზი აჩვენებს ზომებს და ფორმას, ბარათი კი ხსნის გადაწყვეტილებებს: რა დანიშნულების შენობაა, როგორი კონსტრუქციით შენდება და რა სისტემები ექნება.',
+          'მას ჩვეულებრივ პროექტის ავტორი, არქიტექტორი ან ინჟინერი ამზადებს. ზუსტი შინაარსი და ფორმა დამოკიდებულია მოქმედ წესებზე და პროექტის სტადიაზე, ამიტომ მის მომზადებას პროფესიონალს ანდობენ.',
+        ],
+      },
+      {
+        h2: '2. ზოგადი ინფორმაცია ობიექტზე',
+        paragraphs: [
+          'პირველ ნაწილში ჩვეულებრივ აღწერილია ნაკვეთი და შენობა: მისამართი ან ადგილმდებარეობა, დანიშნულება, მაგალითად ერთბინიანი საცხოვრებელი სახლი, სართულიანობა და ძირითადი ფართობები.',
+          'აქვე შეიძლება იყოს მოკლე აღწერა იმისა, როგორ არის შენობა ნაკვეთზე განთავსებული, საიდან არის შესასვლელი და როგორ უკავშირდება რელიეფს.',
+        ],
+      },
+      {
+        h2: '3. არქიტექტურული გადაწყვეტა',
+        paragraphs: [
+          'ეს ნაწილი აღწერს გეგმარებას: რა სივრცეებია თითოეულ სართულზე, სად არის კიბე, როგორია სახურავის ტიპი და ფასადის მასალები.',
+          'ორსართულიანი სახლისთვის აქ განსაკუთრებით მნიშვნელოვანია, როგორ არის განაწილებული საცხოვრებელი და დამხმარე სივრცეები სართულებს შორის და როგორ უკავშირდება ისინი ერთმანეთს.',
+        ],
+      },
+      {
+        h2: '4. კონსტრუქციული გადაწყვეტა',
+        paragraphs: [
+          'კონსტრუქციული ნაწილი აღწერს საძირკვლის ტიპს, მზიდ სისტემას, მაგალითად რკინაბეტონის კარკასს ან მზიდ კედლებს, გადახურვებს და სახურავის კონსტრუქციას.',
+          'საქართველოში სეისმურობის გათვალისწინება აუცილებელია, ამიტომ ეს ნაწილი კონსტრუქტორის გაანგარიშებას ეყრდნობა. ორსართულიან სახლზე დატვირთვები მეტია, რაც საძირკველსა და კარკასზე აისახება.',
+        ],
+      },
+      {
+        h2: '5. საინჟინრო სისტემები და მასალები',
+        paragraphs: [
+          'ბარათში ხშირად მოკლედ არის აღწერილი წყალმომარაგება, კანალიზაცია, ელექტრომომარაგება, გათბობა და ვენტილაცია, ასევე ძირითადი მასალები: კედლის ბლოკი, თბოიზოლაცია, სახურავის საფარი.',
+          'ეს ინფორმაცია მშენებელს ეხმარება, ხარჯთაღრიცხვა და სამუშაოების თანმიმდევრობა სწორად დაგეგმოს.',
+        ],
+      },
+      {
+        h2: '6. რატომ სჭირდება ის მშენებლობას',
+        paragraphs: [
+          'ნებართვის გარდა, კარგად დაწერილი განმარტებითი ბარათი მშენებლობის დროს საერთო ენაა შემკვეთს, პროექტის ავტორსა და მშენებელს შორის. როცა გადაწყვეტილებები წერილობით არის ჩამოყალიბებული, ნაკლები გაუგებრობა და ნაკლები ცვლილებაა სამუშაოს დროს.',
+          'თუ მშენებლობისას პროექტში რამე იცვლება, ჯობს, ცვლილება პროექტის ავტორთან შეთანხმდეს და დოკუმენტაციაშიც აისახოს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა არის განმარტებითი ბარათი სახლის პროექტში?',
+        a: 'ეს არის პროექტის ტექსტური ნაწილი, რომელიც ნახაზებს ხსნის: აღწერს ობიექტს, არქიტექტურულ და კონსტრუქციულ გადაწყვეტას, საინჟინრო სისტემებს და ძირითად მასალებს.',
+      },
+      {
+        q: 'ვინ ამზადებს განმარტებით ბარათს?',
+        a: 'ჩვეულებრივ პროექტის ავტორი, არქიტექტორი ან ინჟინერი, პროექტის დანარჩენ ნაწილთან ერთად.',
+      },
+      {
+        q: 'სჭირდება თუ არა ორსართულიან სახლს განმარტებითი ბარათი?',
+        a: 'ის ჩვეულებრივ პროექტის ნაწილია, განსაკუთრებით როცა ნებართვა საჭიროა. ზუსტი მოთხოვნები მოქმედ წესებზეა დამოკიდებული, ამიტომ ჯობს, ეს პროექტის ავტორთან დააზუსტოთ.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['building-permit-tbilisi', 'house-design', 'one-or-two-storey-house'],
+  },
 ];
 
 const en: Guide[] = [
@@ -8957,7 +9039,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['adding-a-floor', 'country-house', 'house-construction-cost'],
+    related: ['house-project-explanatory-note', 'adding-a-floor', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[33],
@@ -12215,6 +12297,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['construction-contract', 'renovation-handover-checklist', 'choose-construction-company'],
+  },
+  {
+    slug: GUIDE_SLUGS[75],
+    metaTitle: 'The Explanatory Note in a House Project: What It Contains',
+    metaDescription:
+      'The explanatory note in a one- or two-storey house project: what it contains, who prepares it, how it relates to the drawings and the permit, and why construction needs it.',
+    h1: 'The Explanatory Note in a House Project: What It Contains and Why Construction Needs It',
+    lead: 'A house project is not only drawings. It comes with a written part, often called the explanatory note. It briefly and clearly describes what is being built, where and how. Below we look at what such a document contains for a one- or two-storey house and why it matters both for the permit and for the build itself.',
+    published: '2026-12-13',
+    sections: [
+      {
+        h2: '1. What an explanatory note is',
+        paragraphs: [
+          'The explanatory note is the written part of a project that explains and complements the drawings. A drawing shows sizes and shapes; the note explains the decisions: what the building is for, what structure it uses and which systems it will have.',
+          'It is usually prepared by the project author, an architect or engineer. The exact content and format depend on the rules in force and the project stage, so it is left to a professional.',
+        ],
+      },
+      {
+        h2: '2. General information on the building',
+        paragraphs: [
+          'The first part usually describes the plot and the building: address or location, purpose such as a single-family house, number of storeys and main areas.',
+          'It may also briefly describe how the building sits on the plot, where the entrance is and how it relates to the terrain.',
+        ],
+      },
+      {
+        h2: '3. Architectural solution',
+        paragraphs: [
+          'This part describes the layout: which spaces are on each floor, where the stairs are, the roof type and facade materials.',
+          'For a two-storey house it matters especially how living and service spaces are split between floors and how they connect.',
+        ],
+      },
+      {
+        h2: '4. Structural solution',
+        paragraphs: [
+          'The structural part describes the foundation type, the load-bearing system such as a reinforced concrete frame or load-bearing walls, the floor slabs and the roof structure.',
+          'In Georgia seismic design is essential, so this part relies on the structural engineer’s calculations. A two-storey house carries more load, which affects the foundation and frame.',
+        ],
+      },
+      {
+        h2: '5. Building services and materials',
+        paragraphs: [
+          'The note often briefly describes water supply, drainage, electricity, heating and ventilation, as well as the main materials: wall blocks, insulation, roofing.',
+          'This information helps the builder plan the estimate and the order of work correctly.',
+        ],
+      },
+      {
+        h2: '6. Why construction needs it',
+        paragraphs: [
+          'Beyond the permit, a well-written explanatory note is a shared language between the client, the project author and the builder during construction. When decisions are written down there are fewer misunderstandings and fewer changes on site.',
+          'If something in the project changes during construction, it is best agreed with the project author and reflected in the documents.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What is the explanatory note in a house project?',
+        a: 'It is the written part of the project that explains the drawings: it describes the building, the architectural and structural solution, building services and main materials.',
+      },
+      {
+        q: 'Who prepares the explanatory note?',
+        a: 'Usually the project author, an architect or engineer, together with the rest of the project.',
+      },
+      {
+        q: 'Does a two-storey house need an explanatory note?',
+        a: 'It is usually part of the project, especially when a permit is required. Exact requirements depend on the rules in force, so it is best to confirm with the project author.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['building-permit-tbilisi', 'house-design', 'one-or-two-storey-house'],
   },
 ];
 
