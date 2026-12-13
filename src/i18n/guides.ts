@@ -100,6 +100,7 @@ export const GUIDE_SLUGS = [
   'underfloor-heating',
   'construction-warranty',
   'house-project-explanatory-note',
+  'renovation-vera-mtatsminda',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -981,6 +982,13 @@ const ka: Guide[] = [
           'BAU BILD ეხმარება დამკვეთს პროექტის მომზადებაში და შემდეგ ასრულებს სახლის მშენებლობას ერთი გუნდით, პროექტიდან ჩაბარებამდე.',
         ],
       },
+      {
+        h2: '9. ნახაზები და ტექსტური ნაწილი',
+        paragraphs: [
+          'სახლის პროექტი ნახაზებთან ერთად ტექსტურ ნაწილსაც შეიცავს, რომელსაც ხშირად განმარტებით ბარათს უწოდებენ. ის ხსნის, რა დანიშნულების შენობაა, როგორი კონსტრუქციით შენდება და რა სისტემები ექნება.',
+          'სახლის მშენებლობის კომპანიისთვის ეს ინფორმაცია ხარჯთაღრიცხვისა და სამუშაოების თანმიმდევრობის დაგეგმვის საფუძველია. რაც უფრო მკაფიოა პროექტი, მით ნაკლები ცვლილებაა მშენებლობის დროს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1007,10 +1015,14 @@ const ka: Guide[] = [
         q: 'რა ღირს სახლის დაპროექტება?',
         a: 'ეს დამოკიდებულია სახლის ფართზე, სირთულესა და პროექტის ნაწილებზე, რომლებიც გჭირდებათ. ფასი ინდივიდუალურია, ამიტომ დაგვიკავშირდით და დეტალებს ერთად განვიხილავთ.',
       },
+      {
+        q: 'რა არის სახლის პროექტის ტექსტური ნაწილი?',
+        a: 'ეს არის ნაწილი, რომელიც ნახაზებს ხსნის: აღწერს შენობის დანიშნულებას, კონსტრუქციას, საინჟინრო სისტემებს და ძირითად მასალებს. მას ხშირად განმარტებით ბარათს უწოდებენ.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-01',
-    related: ['one-or-two-storey-house', 'choosing-a-plot', 'building-permit-tbilisi'],
+    updated: '2026-12-13',
+    related: ['house-project-explanatory-note', 'one-or-two-storey-house', 'building-permit-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[9],
@@ -5184,7 +5196,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-saburtalo', 'old-apartment-renovation', 'stairwell-renovation'],
+    related: ['renovation-vera-mtatsminda', 'renovation-saburtalo', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[58],
@@ -6488,6 +6500,75 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['building-permit-tbilisi', 'house-design', 'one-or-two-storey-house'],
   },
+  {
+    slug: GUIDE_SLUGS[76],
+    metaTitle: 'ბინის რემონტი ვერაზე და მთაწმინდაზე: ისტორიული შენობები',
+    metaDescription:
+      'ბინის რემონტი ვერასა და მთაწმინდაზე: ძველი აგურის სახლები, ხის გადახურვები, იტალიური ეზოები, ნესტი, ფასადი და რა უნდა შემოწმდეს რემონტის დაწყებამდე.',
+    h1: 'ბინის რემონტი ვერაზე და მთაწმინდაზე: ისტორიული შენობების თავისებურებები',
+    lead: 'ვერა და მთაწმინდა თბილისის ძველი უბნებია, სადაც ბევრი ბინა მეცხრამეტე და მეოცე საუკუნის დასაწყისის აგურის სახლებშია. ასეთ შენობაში რემონტი ახალ კორპუსში რემონტისგან განსხვავდება: აქ ჯერ შენობის მდგომარეობა უნდა გავიგოთ და მხოლოდ შემდეგ დავგეგმოთ მოპირკეთება.',
+    published: '2026-12-13',
+    sections: [
+      {
+        h2: '1. ხის გადახურვები და იატაკი',
+        paragraphs: [
+          'ძველ სახლებში სართულშუა გადახურვა ხშირად ხის კოჭებზეა. რემონტის დაწყებამდე მნიშვნელოვანია მათი მდგომარეობის შემოწმება: ლპობა, ჩაღუნვა ან ძველი ჟონვის კვალი.',
+          'ხის გადახურვაზე მძიმე მოჭიმვა ან დიდი ფილა დამატებით დატვირთვას იძლევა. ამიტომ იატაკის კონსტრუქცია ინჟინერთან ერთად ირჩევა: ზოგჯერ ჯობს მსუბუქი ფენები ან კოჭების გაძლიერება.',
+        ],
+      },
+      {
+        h2: '2. აგურის კედლები და ბათქაში',
+        paragraphs: [
+          'სქელი აგურის კედლები სითბოს კარგად ინახავს, მაგრამ ძველ ბათქაშს ხშირად ნესტი და მარილები აქვს. ცემენტის მკვრივი ბათქაში ასეთ კედელზე ნესტს შიგნით იჭერს.',
+          'ისტორიულ შენობაში ხშირად უკეთ მუშაობს სუნთქვადი ბათქაში, მაგალითად კირზე დამზადებული. ზუსტი გადაწყვეტა კედლის მდგომარეობაზეა დამოკიდებული.',
+        ],
+      },
+      {
+        h2: '3. იტალიური ეზოები და საერთო ქსელები',
+        paragraphs: [
+          'ვერასა და მთაწმინდაზე ბევრი ბინა იტალიურ ეზოზე გადის, სადაც კიბე, აივანი და ზოგჯერ კომუნიკაციებიც საერთოა. წყალი, კანალიზაცია და ელექტროობა შეიძლება მეზობლის ბინის გავლით მოდიოდეს.',
+          'ამიტომ ახალი სანტექნიკისა და ელექტროობის დაგეგმვამდე ჯობს, გავარკვიოთ, სად გადის მილები და კაბელები და რა ეხება მხოლოდ თქვენს ბინას.',
+        ],
+      },
+      {
+        h2: '4. ნახევარსარდაფი და ნესტი',
+        paragraphs: [
+          'ფერდობზე აშენებულ სახლებში პირველი სართული ან ნახევარსარდაფი ხშირად გრუნტს ეკვრის. ნესტი აქ ჩვეულებრივი პრობლემაა და მოპირკეთებამდე უნდა მოგვარდეს.',
+          'საჭიროა წყლის არინების, ჰიდროიზოლაციის და ვენტილაციის შემოწმება. ნესტის მიზეზის მოუგვარებლად ახალი რემონტი მალე დაზიანდება.',
+        ],
+      },
+      {
+        h2: '5. ფასადი, აივნები და ფანჯრები',
+        paragraphs: [
+          'ხის აივნები და ძველი ფანჯრები უბნის იერსახის ნაწილია. მათი შეცვლა ან ფასადზე ცვლილება ზოგ შემთხვევაში შეთანხმებას მოითხოვს, განსაკუთრებით ისტორიულ ზონაში. ამიტომ ფასადზე სამუშაოს დაწყებამდე ჯობს, ეს წინასწარ დააზუსტოთ.',
+          'ბინის შიგნით რემონტი ჩვეულებრივ ასეთ შეზღუდვებს არ ეხება, მაგრამ მზიდი კედლების ცვლილება ყოველთვის ინჟინრის დასკვნას მოითხოვს.',
+        ],
+      },
+      {
+        h2: '6. ლოჯისტიკა ძველ უბანში',
+        paragraphs: [
+          'ვიწრო, დაქანებული ქუჩები და კიბეები მასალის მიტანას და ნარჩენების გატანას ართულებს. ეს წინასწარ უნდა დაიგეგმოს, რომ სამუშაო არ შეფერხდეს.',
+          'მეზობლებთან კარგი ურთიერთობა აქ განსაკუთრებით მნიშვნელოვანია: ხმაურიანი სამუშაოები და საერთო სივრცის გამოყენება წინასწარ უნდა შეთანხმდეს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა შემოწმდეს ძველ სახლში რემონტამდე?',
+        a: 'ხის გადახურვების მდგომარეობა, კედლების ნესტი, ძველი ელექტროგაყვანილობა და მილები, ასევე ის, რომელი ქსელები გადის მეზობლის ბინის გავლით.',
+      },
+      {
+        q: 'შეიძლება ხის გადახურვაზე ფილის დაგება?',
+        a: 'შესაძლებელია, მაგრამ ჯერ ინჟინერმა უნდა შეაფასოს კოჭების მდგომარეობა და დატვირთვა. ზოგჯერ საჭიროა მსუბუქი ფენები ან გადახურვის გაძლიერება.',
+      },
+      {
+        q: 'სჭირდება თუ არა ისტორიულ შენობაში რემონტს შეთანხმება?',
+        a: 'ბინის შიდა რემონტი ჩვეულებრივ არა, მაგრამ ფასადზე, აივნებზე ან მზიდ კონსტრუქციებზე ცვლილება შეიძლება შეთანხმებას მოითხოვდეს. ჯობს, ეს წინასწარ დააზუსტოთ.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'renovation-vake', 'stairwell-renovation'],
+  },
 ];
 
 const en: Guide[] = [
@@ -7185,7 +7266,7 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-11-24',
-    related: ['one-or-two-storey-house', 'choosing-a-plot', 'building-permit-tbilisi'],
+    related: ['house-project-explanatory-note', 'one-or-two-storey-house', 'building-permit-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[9],
@@ -11063,7 +11144,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-saburtalo', 'old-apartment-renovation', 'stairwell-renovation'],
+    related: ['renovation-vera-mtatsminda', 'renovation-saburtalo', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[58],
@@ -12366,6 +12447,75 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['building-permit-tbilisi', 'house-design', 'one-or-two-storey-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[76],
+    metaTitle: 'Apartment Renovation in Vera and Mtatsminda: Historic Buildings',
+    metaDescription:
+      'Apartment renovation in Tbilisi’s Vera and Mtatsminda: old brick houses, timber floors, Italian courtyards, damp, facades and what to check before starting.',
+    h1: 'Apartment Renovation in Vera and Mtatsminda: Working With Historic Buildings',
+    lead: 'Vera and Mtatsminda are old Tbilisi districts where many flats are in brick houses from the nineteenth and early twentieth century. Renovating in such a building differs from a new block: first you need to understand the condition of the building, and only then plan the finishes.',
+    published: '2026-12-13',
+    sections: [
+      {
+        h2: '1. Timber floors and joists',
+        paragraphs: [
+          'In old houses the floors between storeys often sit on timber joists. Before starting it is important to check their condition: rot, sagging or traces of old leaks.',
+          'A heavy screed or large tiles add load to a timber floor. So the floor build-up is chosen with an engineer: sometimes lighter layers or strengthening the joists is better.',
+        ],
+      },
+      {
+        h2: '2. Brick walls and plaster',
+        paragraphs: [
+          'Thick brick walls hold heat well, but old plaster often carries damp and salts. A dense cement plaster on such a wall traps the moisture inside.',
+          'In historic buildings a breathable plaster, for example lime-based, often works better. The exact solution depends on the wall’s condition.',
+        ],
+      },
+      {
+        h2: '3. Italian courtyards and shared services',
+        paragraphs: [
+          'In Vera and Mtatsminda many flats open onto an Italian courtyard where stairs, balconies and sometimes services are shared. Water, drainage and electricity may run through a neighbour’s flat.',
+          'So before planning new plumbing and electrics it is worth finding out where pipes and cables run and what belongs to your flat alone.',
+        ],
+      },
+      {
+        h2: '4. Semi-basements and damp',
+        paragraphs: [
+          'In houses built on slopes the ground floor or semi-basement often sits against the soil. Damp is a common problem here and must be fixed before finishing.',
+          'Drainage, waterproofing and ventilation need checking. If the cause of damp is not fixed, a new renovation is soon damaged.',
+        ],
+      },
+      {
+        h2: '5. Facade, balconies and windows',
+        paragraphs: [
+          'Timber balconies and old windows are part of the district’s character. Replacing them or changing the facade may in some cases need approval, especially in a historic zone, so check this before any facade work.',
+          'Interior renovation usually is not affected by such limits, but changing load-bearing walls always needs an engineer’s assessment.',
+        ],
+      },
+      {
+        h2: '6. Logistics in an old district',
+        paragraphs: [
+          'Narrow, sloping streets and stairs make delivering materials and removing waste harder. This must be planned in advance so work is not held up.',
+          'Good relations with neighbours matter especially here: noisy work and use of shared space should be agreed in advance.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should be checked in an old house before renovation?',
+        a: 'The condition of timber floors, damp in the walls, old wiring and pipes, and which services run through a neighbour’s flat.',
+      },
+      {
+        q: 'Can tiles be laid on a timber floor?',
+        a: 'Yes, but first an engineer should assess the joists and the load. Sometimes lighter layers or strengthening the floor is needed.',
+      },
+      {
+        q: 'Does renovation in a historic building need approval?',
+        a: 'Interior renovation usually does not, but changes to the facade, balconies or load-bearing structure may. It is best to check in advance.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'renovation-vake', 'stairwell-renovation'],
   },
 ];
 
