@@ -101,6 +101,7 @@ export const GUIDE_SLUGS = [
   'construction-warranty',
   'house-project-explanatory-note',
   'renovation-vera-mtatsminda',
+  'renovation-for-rent',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2280,7 +2281,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['black-white-green-frame', 'apartment-renovation', 'reading-an-estimate'],
+    related: ['renovation-for-rent', 'black-white-green-frame', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[24],
@@ -3796,6 +3797,13 @@ const ka: Guide[] = [
           'რეგულარული ინფორმაცია სამუშაოს მიმდინარეობაზე და წინასწარ შეთანხმებული ცვლილებები ვადის დაცვის საუკეთესო საშუალებაა.',
         ],
       },
+      {
+        h2: '8. ფარული სამუშაოების შემოწმება ეტაპებს შორის',
+        paragraphs: [
+          'ბინის რემონტისას ვადის დიდი ნაწილი იკარგება მაშინ, როცა უკვე დახურული სამუშაო თავიდან უნდა გაიხსნას. ამიტომ ელექტროობა, მილები და ჰიდროიზოლაცია ჯობს შემოწმდეს და გადაიღოს, სანამ კედელი, იატაკი ან ფილა დაიხურება.',
+          'ასეთი შემოწმება ცოტა დროს მოითხოვს, მაგრამ შემდეგ ეტაპზე ნგრევას და ხელახალ სამუშაოს გვარიდებს. ეს ერთ-ერთი ყველაზე მარტივი გზაა, რემონტი დაგეგმილ ვადაში დასრულდეს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3814,8 +3822,13 @@ const ka: Guide[] = [
         q: 'ზამთარში რემონტი უფრო დიდხანს გრძელდება?',
         a: 'შეიძლება, თუ ფართი არ თბება. გათბობის ან დროებითი გამათბობლების შემთხვევაში შიდა სამუშაოების უმეტესობა ზამთარშიც ნორმალურად მიმდინარეობს.',
       },
+      {
+        q: 'როგორ ავიცილოთ თავიდან რემონტის გაჭიანურება?',
+        a: 'წინასწარ შეარჩიეთ მასალები, ნუ შეცვლით გადაწყვეტილებებს სამუშაოს დროს და ფარული სამუშაოები შეამოწმეთ, სანამ დაიხურება. ასე ხელახალი სამუშაო აღარ დაგჭირდებათ.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-13',
     related: ['renovation-sequence', 'renovating-while-living', 'cosmetic-vs-full-renovation'],
   },
   {
@@ -6569,6 +6582,75 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'renovation-vake', 'stairwell-renovation'],
   },
+  {
+    slug: GUIDE_SLUGS[77],
+    metaTitle: 'ბინის რემონტი გასაქირავებლად: რა გავითვალისწინოთ',
+    metaDescription:
+      'ბინის რემონტი გასაქირავებლად თბილისში: გამძლე მასალები, ნეიტრალური დიზაინი, სამზარეულო და აბაზანა, ავეჯი და ტექნიკა, მარტივი მოვლა და ბიუჯეტის სწორი განაწილება.',
+    h1: 'ბინის რემონტი გასაქირავებლად: როგორ გავაკეთოთ გამძლე და მოსახერხებელი',
+    lead: 'გასაქირავებელი ბინის რემონტი სხვანაირად იგეგმება, ვიდრე საკუთარი საცხოვრებლის. აქ მთავარია, ბინა ბევრ მოიჯარეს გაუძლოს, ადვილად მოვლადი იყოს და მრავალ ადამიანს მოეწონოს. ქვემოთ განვიხილავთ, რაზე ღირს თანხის დახარჯვა და სად შეიძლება დაზოგვა ხარისხის დაკარგვის გარეშე.',
+    published: '2026-12-13',
+    sections: [
+      {
+        h2: '1. დაიწყეთ იმით, ვისთვის აქირავებთ',
+        paragraphs: [
+          'გრძელვადიანი ქირა და მოკლევადიანი ქირა სხვადასხვა მოთხოვნას აყენებს. ოჯახს მეტი შესანახი სივრცე და მოსახერხებელი სამზარეულო სჭირდება, მოკლევადიან სტუმარს კი კომფორტული საძინებელი, კარგი აბაზანა და სწრაფი ინტერნეტი.',
+          'ეს გადაწყვეტილება რემონტის დაწყებამდე უნდა მიიღოთ, რადგან ის გეგმარებას, ავეჯს და მასალებს განსაზღვრავს.',
+        ],
+      },
+      {
+        h2: '2. გამძლე მასალები',
+        paragraphs: [
+          'იატაკისთვის ჯობს კერამოგრანიტი ან მაღალი კლასის ცვეთამედეგი ლამინატი. კედლებზე კარგია გასარეცხი საღებავი, რომელიც ლაქებს უძლებს და ადვილად ახლდება.',
+          'ძალიან ნაზი ან ძვირი მასალა გასაქირავებელ ბინაში ხშირად სწრაფად ზიანდება და მისი აღდგენა ძნელია. საშუალო და სანდო ხარისხი აქ საუკეთესო არჩევანია.',
+        ],
+      },
+      {
+        h2: '3. ნეიტრალური და ადვილად განახლებადი დიზაინი',
+        paragraphs: [
+          'ნეიტრალური ფერები უფრო მეტ ადამიანს მოსწონს და ფოტოებზეც უკეთ ჩანს. ხასიათი შეიძლება ტექსტილით, სანათებით და დეკორით შეიცვალოს, რომელთა გამოცვლაც ადვილია.',
+          'ერთი და იგივე ფერი და მასალა მთელ ბინაში მოვლას და შეკეთებას ამარტივებს: დაზიანებისას ზუსტად იგივეს პოვნა ადვილია.',
+        ],
+      },
+      {
+        h2: '4. სამზარეულო და აბაზანა',
+        paragraphs: [
+          'სამზარეულოსა და აბაზანაზე მოიჯარეები ყველაზე მეტ ყურადღებას აქცევენ. აქ ღირს ხარისხიან სანტექნიკაში, კარგ ჰიდროიზოლაციაში და გამძლე სამუშაო ზედაპირში ინვესტიცია.',
+          'ვენტილაცია აუცილებელია: მის გარეშე აბაზანაში ობი ჩნდება, რაც ბინის რეპუტაციას და მდგომარეობას აზიანებს.',
+        ],
+      },
+      {
+        h2: '5. ელექტროობა, ინტერნეტი და ტექნიკა',
+        paragraphs: [
+          'საკმარისი როზეტები სამზარეულოში, საძინებელსა და სამუშაო ადგილთან ბევრ პრობლემას აგარიდებთ. ინტერნეტის როუტერისთვის ადგილი რემონტის დროსვე დაგეგმეთ.',
+          'ტექნიკა ჯობს სანდო, მარტივი მართვის და ადვილად შესაკეთებელი იყოს. ინსტრუქციები და გარანტიის ფურცლები ერთ ადგილას შეინახეთ.',
+        ],
+      },
+      {
+        h2: '6. მოვლა მოიჯარეებს შორის',
+        paragraphs: [
+          'გასაქირავებელ ბინას პერიოდული მოვლა სჭირდება: კედლების განახლება, სილიკონის გამოცვლა, ონკანების შემოწმება. თუ რემონტისას დარჩენილ საღებავს და ფილას შეინახავთ, ეს სამუშაო მარტივი იქნება.',
+          'კარგად გაკეთებული რემონტი გასაქირავებელ ბინაში ნაკლებ ზარს და ნაკლებ გაუთვალისწინებელ ხარჯს ნიშნავს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი იატაკი ჯობს გასაქირავებელ ბინაში?',
+        a: 'ცვეთამედეგი კერამოგრანიტი ან მაღალი კლასის ლამინატი. ისინი დატვირთვას უძლებს და ადვილად ირეცხება.',
+      },
+      {
+        q: 'რა ფერებში გავაკეთოთ გასაქირავებელი ბინის რემონტი?',
+        a: 'ნეიტრალურ ფერებში, რომლებიც მეტ ადამიანს მოსწონს. ხასიათი შეიძლება ტექსტილით და დეკორით შეიცვალოს.',
+      },
+      {
+        q: 'სად არ ღირს დაზოგვა გასაქირავებელი ბინის რემონტისას?',
+        a: 'სანტექნიკაზე, ჰიდროიზოლაციაზე, ელექტროგაყვანილობაზე და ვენტილაციაზე. ამ სამუშაოების ხარვეზი მოგვიანებით ყველაზე მეტ პრობლემას ქმნის.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-for-foreign-buyers', 'cosmetic-vs-full-renovation', 'buying-materials'],
+  },
 ];
 
 const en: Guide[] = [
@@ -8383,7 +8465,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['black-white-green-frame', 'apartment-renovation', 'building-in-georgia-foreigner'],
+    related: ['renovation-for-rent', 'black-white-green-frame', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[24],
@@ -12516,6 +12598,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'renovation-vake', 'stairwell-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[77],
+    metaTitle: 'Renovating an Apartment to Rent Out: What to Consider',
+    metaDescription:
+      'Renovating an apartment to rent out in Tbilisi: durable materials, neutral design, kitchen and bathroom, furniture and appliances, easy upkeep and where the budget matters.',
+    h1: 'Renovating an Apartment to Rent Out: Durable and Practical',
+    lead: 'Renovating a rental flat is planned differently from your own home. The point is that it survives many tenants, is easy to look after and appeals to many people. Below we look at where it is worth spending and where you can save without losing quality.',
+    published: '2026-12-13',
+    sections: [
+      {
+        h2: '1. Start with who you are renting to',
+        paragraphs: [
+          'Long-term and short-term rentals have different needs. A family needs more storage and a practical kitchen; a short-stay guest needs a comfortable bedroom, a good bathroom and fast internet.',
+          'Make this decision before the renovation starts, because it shapes the layout, furniture and materials.',
+        ],
+      },
+      {
+        h2: '2. Durable materials',
+        paragraphs: [
+          'For floors, porcelain tile or a high-grade wear-resistant laminate is a good choice. On walls, washable paint resists marks and is easy to refresh.',
+          'Very delicate or expensive materials are often damaged quickly in a rental and are hard to restore. Mid-range, reliable quality is the best choice here.',
+        ],
+      },
+      {
+        h2: '3. Neutral, easy-to-refresh design',
+        paragraphs: [
+          'Neutral colours appeal to more people and look better in photos. Character can come from textiles, lights and decor, which are easy to change.',
+          'Using the same colour and materials throughout makes upkeep and repairs simpler: when something is damaged, finding an exact match is easy.',
+        ],
+      },
+      {
+        h2: '4. Kitchen and bathroom',
+        paragraphs: [
+          'Tenants pay most attention to the kitchen and bathroom. Good plumbing fixtures, proper waterproofing and a durable worktop are worth the investment.',
+          'Ventilation is essential: without it mould appears in the bathroom, harming both the flat’s condition and its reputation.',
+        ],
+      },
+      {
+        h2: '5. Electrics, internet and appliances',
+        paragraphs: [
+          'Enough sockets in the kitchen, bedroom and at a work spot saves many problems. Plan a place for the internet router during the renovation.',
+          'Appliances should be reliable, simple to use and easy to repair. Keep manuals and warranty cards in one place.',
+        ],
+      },
+      {
+        h2: '6. Upkeep between tenants',
+        paragraphs: [
+          'A rental needs periodic upkeep: repainting walls, replacing silicone, checking taps. If you keep leftover paint and tiles from the renovation, this work is easy.',
+          'A well-done renovation in a rental means fewer calls and fewer unexpected costs.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which flooring is best for a rental flat?',
+        a: 'Wear-resistant porcelain tile or a high-grade laminate. They stand up to heavy use and are easy to clean.',
+      },
+      {
+        q: 'What colours suit a rental renovation?',
+        a: 'Neutral colours that appeal to more people. Character can be added with textiles and decor.',
+      },
+      {
+        q: 'Where should you not save when renovating a rental?',
+        a: 'On plumbing, waterproofing, wiring and ventilation. Faults in these cause the most problems later.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-for-foreign-buyers', 'cosmetic-vs-full-renovation', 'buying-materials'],
   },
 ];
 
