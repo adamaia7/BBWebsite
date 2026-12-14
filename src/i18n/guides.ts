@@ -102,6 +102,7 @@ export const GUIDE_SLUGS = [
   'house-project-explanatory-note',
   'renovation-vera-mtatsminda',
   'renovation-for-rent',
+  'wall-leveling',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -4093,7 +4094,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-12',
-    related: ['starting-a-renovation', 'electrical-rewiring', 'renovation-timeline-factors'],
+    related: ['wall-leveling', 'starting-a-renovation', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[44],
@@ -5503,6 +5504,13 @@ const ka: Guide[] = [
           'BAU BILD რემონტს ბინის დათვალიერებით იწყებს: ვამოწმებთ ინჟინერიას და ზედაპირებს, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. სამუშაო გეგმისა და ხარჯთაღრიცხვის შეთანხმების შემდეგ იწყება.',
         ],
       },
+      {
+        h2: '9. რა უნდა იყოს მზად რემონტის დაწყების დღეს',
+        paragraphs: [
+          'ბინის რემონტის დაწყებამდე კარგია, რომ მზად იყოს გეგმა როზეტებით, განათებით და სანტექნიკის წერტილებით, შეთანხმებული ხარჯთაღრიცხვა და პირველი ეტაპების მასალები. ასე ხელოსნები პირველივე დღიდან ლოდინის გარეშე მუშაობენ.',
+          'ასევე წინასწარ უნდა გადაწყდეს, სად ინახება მასალა, როგორ გაიტანება ნარჩენები და ვის მიმართავს ბრიგადა კითხვების შემთხვევაში. ეს პატარა დეტალები რემონტის დაწყებას გაცილებით მშვიდს ხდის.',
+        ],
+      },
     ],
     faq: [
       {
@@ -5521,8 +5529,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ ბინის რემონტს თბილისში დასაწყისიდან ბოლომდე?',
         a: 'დიახ. ვიწყებთ დათვალიერებით და ხარჯთაღრიცხვით და ვასრულებთ ყველა სამუშაოს, დაშლიდან საბოლოო მონტაჟამდე, თბილისში და საქართველოს სხვა ქალაქებში.',
       },
+      {
+        q: 'რა უნდა მოვამზადო რემონტის დაწყების დღისთვის?',
+        a: 'გეგმა როზეტებით, განათებით და სანტექნიკის წერტილებით, შეთანხმებული ხარჯთაღრიცხვა, პირველი ეტაპების მასალები და გადაწყვეტილება, სად ინახება მასალა და როგორ გაიტანება ნარჩენები.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-14',
     related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'reading-an-estimate'],
   },
   {
@@ -6650,6 +6663,75 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-for-foreign-buyers', 'cosmetic-vs-full-renovation', 'buying-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[78],
+    metaTitle: 'კედლების გასწორება რემონტისას: ბათქაში თუ თაბაშირმუყაო',
+    metaDescription:
+      'კედლების გასწორება ბინის რემონტისას: ბათქაში მაიაკებზე, თაბაშირმუყაო, შპაკლი, სველი ოთახები, ფართზე გავლენა და რა სჭირდება შეღებვას და ფილას.',
+    h1: 'კედლების გასწორება რემონტისას: ბათქაში თუ თაბაშირმუყაო',
+    lead: 'სწორი კედელი ბინის რემონტის საფუძველია: მასზეა დამოკიდებული, როგორ დაჯდება საღებავი, ფილა, კარადები და სამზარეულო. კედლის გასწორების რამდენიმე გზა არსებობს და თითოეულს თავისი ადგილი აქვს. ქვემოთ განვიხილავთ, როდის რომელი ჯობს.',
+    published: '2026-12-14',
+    sections: [
+      {
+        h2: '1. რატომ არის მნიშვნელოვანი სწორი კედელი',
+        paragraphs: [
+          'მრუდე კედელზე საღებავი ყველა უსწორმასწორობას აჩენს, განსაკუთრებით გვერდითი განათებისას. ფილის დაგებისას კი ფილებს შორის ნაკერები უსწორდება და კუთხეები არ ემთხვევა.',
+          'სამზარეულოს კარადებს, ჩაშენებულ ავეჯს და კარის ჩარჩოებს სწორი ზედაპირი და სწორი კუთხეები სჭირდებათ. ამიტომ კედლის გასწორება რემონტის ერთ-ერთი ყველაზე მნიშვნელოვანი ეტაპია.',
+        ],
+      },
+      {
+        h2: '2. ბათქაში მაიაკებზე',
+        paragraphs: [
+          'ბათქაში ყველაზე გავრცელებული მეთოდია. კედელზე ჯერ მაიაკები, ანუ ლითონის მიმმართველი პროფილები, დონეზე მაგრდება, შემდეგ კი მათ შორის ბათქაში ისხმება და წესით სწორდება.',
+          'თაბაშირის ბათქაში მშრალი ოთახებისთვის კარგია და გლუვ ზედაპირს იძლევა. ცემენტის ან ცემენტ-კირის ბათქაში უფრო მდგრადია ტენის მიმართ და ხშირად სველ ოთახებში და ფილის ქვეშ გამოიყენება.',
+        ],
+      },
+      {
+        h2: '3. თაბაშირმუყაო',
+        paragraphs: [
+          'თაბაშირმუყაოთი გასწორება ორნაირად ხდება: ლითონის პროფილებზე ან სპეციალურ წებოზე პირდაპირ კედელზე. ეს მეთოდი სწრაფია და ძალიან მრუდე კედლის შემთხვევაში ბათქაშის სქელ ფენას ცვლის.',
+          'პროფილებზე თაბაშირმუყაო ოთახს ცოტა ფართს აკლებს, მაგრამ მის უკან შეიძლება კაბელები, მილები ან თბოიზოლაცია განთავსდეს. სველ ოთახში ტენგამძლე ფილა გამოიყენება.',
+        ],
+      },
+      {
+        h2: '4. შპაკლი და საბოლოო ზედაპირი',
+        paragraphs: [
+          'შპაკლი კედელს არ ასწორებს დიდ უსწორმასწორობაზე: ის საბოლოო, გლუვი ფენაა ბათქაშის ან თაბაშირმუყაოს თავზე. მისი სისქე მცირეა და მისი ხარისხი შეღებვის შედეგში ჩანს.',
+          'საღებავის ქვეშ შპაკლი რამდენიმე ფენად იგება და იხეხება. ფილის ან შპალერის ქვეშ ზედაპირის მოთხოვნები სხვაა, ამიტომ მასალა წინასწარ უნდა ვიცოდეთ.',
+        ],
+      },
+      {
+        h2: '5. რომელი ავირჩიოთ',
+        paragraphs: [
+          'ბათქაში ჯობს, როცა კედელი მყარია, უსწორმასწორობა ზომიერია და გინდათ მყარი, მკვრივი ზედაპირი, რომელზეც თაროები და მძიმე ნივთები ადვილად მაგრდება.',
+          'თაბაშირმუყაო ჯობს, როცა კედელი ძალიან მრუდეა, როცა მის უკან კომუნიკაციების გატარება ან თბოიზოლაცია გჭირდებათ, ან როცა სველი სამუშაოების შემცირება გინდათ. ხშირად ერთ ბინაში ორივე მეთოდი გამოიყენება.',
+        ],
+      },
+      {
+        h2: '6. შრობა და თანმიმდევრობა',
+        paragraphs: [
+          'ბათქაში ელექტროობის და სანტექნიკის შემდეგ კეთდება, რადგან კაბელები და მილები კედელში უნდა ჩაიმალოს. შემდეგ ეტაპზე გადასვლამდე ბათქაში საკმარისად უნდა გაშრეს: ნაჩქარევი შეღებვა ან ფილის დაგება ბზარებს და აშრევებას იწვევს.',
+          'შრობას ამოკლებს კარგი ვენტილაცია, მაგრამ ზედმეტი სიცხე ან ორპირი ქარი ზედაპირს ზიანს აყენებს. ამიტომ ზამთარში და ზაფხულში პირობები განსხვავებულად იგეგმება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა ჯობს კედლის გასასწორებლად, ბათქაში თუ თაბაშირმუყაო?',
+        a: 'ზომიერად მრუდე და მყარი კედლისთვის ხშირად ბათქაში ჯობს. ძალიან მრუდე კედლისთვის, ან როცა კედლის უკან კომუნიკაციები ან თბოიზოლაცია გჭირდებათ, თაბაშირმუყაო უფრო მოსახერხებელია.',
+      },
+      {
+        q: 'სჭირდება თუ არა ახალ კორპუსში კედლის გასწორება?',
+        a: 'ხშირად კი. თეთრ კარკასშიც კი კედლები ყოველთვის საკმარისად სწორი არ არის შეღებვისთვის ან ფილისთვის, ამიტომ მათ რემონტამდე ამოწმებენ.',
+      },
+      {
+        q: 'რით განსხვავდება შპაკლი ბათქაშისგან?',
+        a: 'ბათქაში კედელს ასწორებს, შპაკლი კი თხელი საბოლოო ფენაა, რომელიც ზედაპირს შეღებვისთვის გლუვს ხდის.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'old-apartment-renovation'],
   },
 ];
 
@@ -10110,7 +10192,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['starting-a-renovation', 'electrical-rewiring', 'renovation-timeline-factors'],
+    related: ['wall-leveling', 'starting-a-renovation', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[44],
@@ -12667,6 +12749,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-for-foreign-buyers', 'cosmetic-vs-full-renovation', 'buying-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[78],
+    metaTitle: 'Wall Levelling in a Renovation: Plaster or Plasterboard',
+    metaDescription:
+      'Levelling walls in an apartment renovation: plaster on guide beads, plasterboard, skim coat, wet rooms, effect on floor area and what paint and tiles need.',
+    h1: 'Wall Levelling in a Renovation: Plaster or Plasterboard',
+    lead: 'Straight walls are the basis of a flat renovation: paint, tiles, cabinets and the kitchen all depend on them. There are several ways to level a wall and each has its place. Below we look at when each one fits.',
+    published: '2026-12-14',
+    sections: [
+      {
+        h2: '1. Why straight walls matter',
+        paragraphs: [
+          'Paint shows every unevenness on a crooked wall, especially under side light. With tiles, joints wander and corners do not meet.',
+          'Kitchen units, built-in furniture and door frames need straight surfaces and true corners. That is why wall levelling is one of the most important stages of a renovation.',
+        ],
+      },
+      {
+        h2: '2. Plaster on guide beads',
+        paragraphs: [
+          'Plaster is the most common method. Metal guide beads are fixed level on the wall first, then plaster is applied between them and screeded flat.',
+          'Gypsum plaster suits dry rooms and gives a smooth surface. Cement or cement-lime plaster copes better with moisture and is often used in wet rooms and under tiles.',
+        ],
+      },
+      {
+        h2: '3. Plasterboard',
+        paragraphs: [
+          'Plasterboard can be fixed in two ways: on metal studs or directly to the wall with adhesive. It is fast and replaces a thick plaster layer on very crooked walls.',
+          'On studs it takes a little floor area, but cables, pipes or insulation can go behind it. In wet rooms moisture-resistant board is used.',
+        ],
+      },
+      {
+        h2: '4. Skim coat and final surface',
+        paragraphs: [
+          'Skim coat does not level large unevenness: it is the final smooth layer over plaster or plasterboard. It is thin, and its quality shows in the paint finish.',
+          'Under paint it goes on in several coats and is sanded. Under tiles or wallpaper the surface requirements differ, so the finish must be known in advance.',
+        ],
+      },
+      {
+        h2: '5. Which to choose',
+        paragraphs: [
+          'Plaster is better when the wall is solid, unevenness is moderate and you want a firm, dense surface that easily takes shelves and heavy fixings.',
+          'Plasterboard is better when the wall is very crooked, when you need services or insulation behind it, or when you want less wet work. Often both methods are used in one flat.',
+        ],
+      },
+      {
+        h2: '6. Drying and order of work',
+        paragraphs: [
+          'Plastering comes after electrics and plumbing, because cables and pipes must be hidden in the wall. Before the next stage the plaster must dry enough: painting or tiling too early causes cracks and delamination.',
+          'Good ventilation speeds drying, but excess heat or strong draughts damage the surface. So conditions are planned differently in winter and summer.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which is better for levelling walls, plaster or plasterboard?',
+        a: 'For moderately crooked, solid walls plaster is often better. For very crooked walls, or when you need services or insulation behind the wall, plasterboard is more convenient.',
+      },
+      {
+        q: 'Do walls in a new building need levelling?',
+        a: 'Often yes. Even in a white frame the walls are not always straight enough for paint or tiles, so they are checked before renovation.',
+      },
+      {
+        q: 'How is skim coat different from plaster?',
+        a: 'Plaster levels the wall; skim coat is a thin final layer that makes the surface smooth for painting.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'old-apartment-renovation'],
   },
 ];
 
