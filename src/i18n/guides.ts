@@ -103,6 +103,7 @@ export const GUIDE_SLUGS = [
   'renovation-vera-mtatsminda',
   'renovation-for-rent',
   'wall-leveling',
+  'renovation-chughureti-didube',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -5420,6 +5421,13 @@ const ka: Guide[] = [
           'BAU BILD ბინას ადგილზე ათვალიერებს: ვარკვევთ კორპუსის ტიპს, რომელი კედლებია მზიდი, ვამოწმებთ კედლების ნესტს, ფანჯრებს, გაყვანილობას და მილებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
         ],
       },
+      {
+        h2: '8. ხმაური გამზირებზე: ფანჯრები და ხმის იზოლაცია',
+        paragraphs: [
+          'საბურთალოს ბევრი კორპუსი ვაჟა-ფშაველასა და სხვა დიდი გამზირების გასწვრივ დგას. ასეთ ბინაში რემონტისას ფანჯრების ხარისხს, მათ სწორ მონტაჟს და ნაპრალების შევსებას განსაკუთრებული მნიშვნელობა აქვს.',
+          'პანელურ კორპუსში ხმა ხშირად მეზობლებისგანაც მოდის, ამიტომ საჭიროების შემთხვევაში საზიარო კედელზე ან ჭერზე ხმის იზოლაციის ფენაც შეიძლება დაემატოს. ეს წინასწარ უნდა დაიგეგმოს, რადგან ოთახის ფართს ცოტათი ამცირებს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -5438,9 +5446,14 @@ const ka: Guide[] = [
         q: 'რა ღირს ბინის რემონტი საბურთალოზე?',
         a: 'ფასი ფართზე, ბინის მდგომარეობაზე, სამუშაოების მოცულობაზე და მასალებზეა დამოკიდებული. ბინის ნახვის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'როგორ შევამციროთ ხმაური საბურთალოს ბინაში რემონტისას?',
+        a: 'ხარისხიანი ფანჯრებით და სწორი მონტაჟით, ხოლო მეზობლის ხმაურის შემთხვევაში საზიარო კედელზე ან ჭერზე ხმის იზოლაციის ფენით.',
+      },
     ],
     service: 'renovation-interior',
-    related: ['renovation-vake', 'renovation-didi-digomi', 'old-apartment-renovation'],
+    updated: '2026-12-14',
+    related: ['renovation-for-rent', 'renovation-vake', 'renovation-didi-digomi'],
   },
   {
     slug: GUIDE_SLUGS[61],
@@ -6593,7 +6606,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'renovation-vake', 'stairwell-renovation'],
+    related: ['renovation-chughureti-didube', 'old-apartment-renovation', 'renovation-vake'],
   },
   {
     slug: GUIDE_SLUGS[77],
@@ -6732,6 +6745,75 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'old-apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[79],
+    metaTitle: 'ბინის რემონტი ჩუღურეთსა და დიდუბეში',
+    metaDescription:
+      'ბინის რემონტი ჩუღურეთსა და დიდუბეში: ძველი სახლები აღმაშენებლის გამზირზე, საბჭოთა კორპუსები, ქუჩის ხმაური, პირველი სართულები და რემონტის დაგეგმვა.',
+    h1: 'ბინის რემონტი ჩუღურეთსა და დიდუბეში: ძველი სახლები და საბჭოთა კორპუსები',
+    lead: 'ჩუღურეთი და დიდუბე ერთმანეთის გვერდით მდებარე, მაგრამ ძალიან განსხვავებული უბნებია. ჩუღურეთში ბევრი ძველი სახლია აღმაშენებლის გამზირისა და მიმდებარე ქუჩების გასწვრივ, დიდუბეში კი ძირითადად საბჭოთა პერიოდის კორპუსებია. ამიტომ ბინის რემონტიც აქ შენობის ტიპის მიხედვით იგეგმება.',
+    published: '2026-12-14',
+    sections: [
+      {
+        h2: '1. ძველი სახლები ჩუღურეთში',
+        paragraphs: [
+          'ჩუღურეთის ძველ სახლებში ხშირად სქელი აგურის კედლები, მაღალი ჭერი და ხის გადახურვებია. ასეთ ბინაში რემონტის დაწყებამდე ჯერ კონსტრუქციის მდგომარეობა უნდა შემოწმდეს: გადახურვები, კედლების ნესტი და ძველი გაყვანილობა.',
+          'მაღალი ჭერი სივრცის მოწყობის დამატებით შესაძლებლობას იძლევა, მაგალითად შესანახ სივრცეს ზემოთ, მაგრამ გათბობის დაგეგმვაც მეტ ყურადღებას მოითხოვს.',
+        ],
+      },
+      {
+        h2: '2. საბჭოთა კორპუსები დიდუბეში',
+        paragraphs: [
+          'დიდუბის კორპუსებში ბინები ხშირად კომპაქტურია, ტიხრები თხელი, ხოლო ძველი მილები და ელექტროგაყვანილობა სრულ განახლებას საჭიროებს. სრული რემონტისას ჯობს, ეს ყველაფერი ერთად შეიცვალოს.',
+          'მზიდი კედლების ცვლილება ასეთ შენობებში შეზღუდულია, ამიტომ გეგმარების შეცვლამდე ინჟინრის დასკვნაა საჭირო.',
+        ],
+      },
+      {
+        h2: '3. ქუჩის ხმაური და ფანჯრები',
+        paragraphs: [
+          'აღმაშენებლის გამზირი, წერეთლის გამზირი და რკინიგზასთან ახლოს მდებარე ქუჩები ხმაურიანია. ასეთ ბინაში ფანჯრების ხარისხი და მათი სწორი მონტაჟი რემონტის ერთ-ერთი მთავარი საკითხია.',
+          'ხმის იზოლაციისთვის მნიშვნელოვანია როგორც მინაპაკეტი, ისე ფანჯრის ირგვლივ ნაპრალების სწორი შევსება. ხმაურიან მხარეს საძინებლის დაგეგმვა ჯობს თავიდან ავიცილოთ, თუ გეგმარება ამის საშუალებას იძლევა.',
+        ],
+      },
+      {
+        h2: '4. პირველი სართულები და კომერციული ფართი',
+        paragraphs: [
+          'ორივე უბანში ბევრი პირველი სართული მაღაზიად, კაფედ ან ოფისად გამოიყენება. თუ ბინას კომერციულ ფართად აკეთებთ, ინჟინერია, შესასვლელი და ხელმისაწვდომობა სხვანაირად იგეგმება.',
+          'ასეთი ცვლილება შეიძლება შეთანხმებას მოითხოვდეს, ამიტომ ჯობს, ეს საკითხი რემონტის დაწყებამდე გაარკვიოთ.',
+        ],
+      },
+      {
+        h2: '5. ლოჯისტიკა და მეზობლები',
+        paragraphs: [
+          'ჩუღურეთის ვიწრო ქუჩებზე და დიდუბის მჭიდრო ეზოებში მასალის მიტანა და ნარჩენების გატანა წინასწარ უნდა დაიგეგმოს. ძველ სახლებში ხშირად ლიფტი არ არის.',
+          'ხმაურიან სამუშაოებზე მეზობლებთან და ამხანაგობასთან შეთანხმება რემონტს მშვიდად წარმართავს.',
+        ],
+      },
+      {
+        h2: '6. რით იწყება რემონტი',
+        paragraphs: [
+          'ჯერ ბინის მდგომარეობა ფასდება: კონსტრუქცია, ნესტი, ელექტროობა და მილები. შემდეგ კეთდება გეგმა და ხარჯთაღრიცხვა, და მხოლოდ ამის მერე იწყება დაშლა და სამუშაოები.',
+          'ასეთი თანმიმდევრობა განსაკუთრებით მნიშვნელოვანია ძველ შენობებში, სადაც დაშლისას მოულოდნელი პრობლემები ხშირად ჩნდება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა განსხვავებაა ჩუღურეთსა და დიდუბეში ბინის რემონტს შორის?',
+        a: 'ჩუღურეთში ბევრი ძველი აგურის სახლია ხის გადახურვებით, დიდუბეში კი ძირითადად საბჭოთა კორპუსებია. პირველ შემთხვევაში კონსტრუქციის შემოწმებაა მთავარი, მეორეში კი ინჟინერიის სრული განახლება.',
+      },
+      {
+        q: 'როგორ შევამციროთ ქუჩის ხმაური ბინაში?',
+        a: 'ხარისხიანი ფანჯრებით და მათი სწორი მონტაჟით, ნაპრალების კარგი შევსებით, და თუ შესაძლებელია, საძინებლის ხმაურიან მხარეს არ განთავსებით.',
+      },
+      {
+        q: 'შეიძლება პირველი სართულის ბინა კომერციულ ფართად გადავაკეთო?',
+        a: 'ხშირად შესაძლებელია, მაგრამ ეს შეიძლება შეთანხმებას მოითხოვდეს და ინჟინერია სხვანაირად იგეგმება. ჯობს, ეს რემონტამდე დააზუსტოთ.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-gldani-nadzaladevi', 'renovation-vera-mtatsminda', 'window-replacement'],
   },
 ];
 
@@ -11538,7 +11620,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-vake', 'renovation-didi-digomi', 'old-apartment-renovation'],
+    related: ['renovation-for-rent', 'renovation-vake', 'renovation-didi-digomi'],
   },
   {
     slug: GUIDE_SLUGS[61],
@@ -12679,7 +12761,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'renovation-vake', 'stairwell-renovation'],
+    related: ['renovation-chughureti-didube', 'old-apartment-renovation', 'renovation-vake'],
   },
   {
     slug: GUIDE_SLUGS[77],
@@ -12818,6 +12900,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'old-apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[79],
+    metaTitle: 'Apartment Renovation in Chughureti and Didube',
+    metaDescription:
+      'Apartment renovation in Tbilisi’s Chughureti and Didube: old houses on Aghmashenebeli Avenue, Soviet blocks, street noise, ground floors and planning the work.',
+    h1: 'Apartment Renovation in Chughureti and Didube: Old Houses and Soviet Blocks',
+    lead: 'Chughureti and Didube sit side by side but are very different districts. Chughureti has many old houses along Aghmashenebeli Avenue and nearby streets, while Didube is mostly Soviet-era blocks. So apartment renovation here is planned according to the building type.',
+    published: '2026-12-14',
+    sections: [
+      {
+        h2: '1. Old houses in Chughureti',
+        paragraphs: [
+          'Old houses in Chughureti often have thick brick walls, high ceilings and timber floors. Before renovating such a flat, check the structure first: floors, damp in the walls and old wiring.',
+          'High ceilings give extra room to work with, for example storage above, but heating also needs more careful planning.',
+        ],
+      },
+      {
+        h2: '2. Soviet blocks in Didube',
+        paragraphs: [
+          'In Didube blocks flats are often compact, partitions are thin, and old pipes and wiring need full replacement. In a full renovation it is best to replace all of this together.',
+          'Changes to load-bearing walls are limited in such buildings, so an engineer’s assessment is needed before changing the layout.',
+        ],
+      },
+      {
+        h2: '3. Street noise and windows',
+        paragraphs: [
+          'Aghmashenebeli Avenue, Tsereteli Avenue and streets near the railway are noisy. In such flats the quality and correct installation of windows is one of the key renovation issues.',
+          'For sound insulation both the glazing unit and properly sealed gaps around the frame matter. If the layout allows, avoid putting the bedroom on the noisy side.',
+        ],
+      },
+      {
+        h2: '4. Ground floors and commercial space',
+        paragraphs: [
+          'In both districts many ground floors are used as shops, cafes or offices. If you are converting a flat into commercial space, services, entrance and accessibility are planned differently.',
+          'Such a change may need approval, so it is best to check before starting the renovation.',
+        ],
+      },
+      {
+        h2: '5. Logistics and neighbours',
+        paragraphs: [
+          'On Chughureti’s narrow streets and in Didube’s tight courtyards, delivering materials and removing waste must be planned ahead. Old houses often have no lift.',
+          'Agreeing noisy work with neighbours and the building association keeps the renovation running smoothly.',
+        ],
+      },
+      {
+        h2: '6. Where renovation starts',
+        paragraphs: [
+          'First the flat’s condition is assessed: structure, damp, electrics and pipes. Then a plan and estimate are prepared, and only after that do demolition and work begin.',
+          'This order matters especially in old buildings, where unexpected problems often appear during demolition.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How does renovation differ between Chughureti and Didube?',
+        a: 'Chughureti has many old brick houses with timber floors; Didube is mostly Soviet blocks. In the first case checking the structure is key, in the second a full renewal of services.',
+      },
+      {
+        q: 'How can street noise in a flat be reduced?',
+        a: 'With good windows and correct installation, well-sealed gaps, and, where possible, not placing the bedroom on the noisy side.',
+      },
+      {
+        q: 'Can a ground-floor flat be converted to commercial space?',
+        a: 'Often yes, but it may need approval and the services are planned differently. Check this before renovating.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-gldani-nadzaladevi', 'renovation-vera-mtatsminda', 'window-replacement'],
   },
 ];
 
