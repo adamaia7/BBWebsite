@@ -104,6 +104,7 @@ export const GUIDE_SLUGS = [
   'renovation-for-rent',
   'wall-leveling',
   'renovation-chughureti-didube',
+  'floor-screed',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1100,6 +1101,13 @@ const ka: Guide[] = [
           'BAU BILD ძველი ბინის რემონტის დაწყებამდე ნესტის წყაროებს ამოწმებს და მის აღმოფხვრას ხარჯთაღრიცხვაში ცალკე სამუშაოდ წერს.',
         ],
       },
+      {
+        h2: '10. რა შეიძლება შევინარჩუნოთ ძველ ბინაში',
+        paragraphs: [
+          'ძველი ბინის რემონტი ყოველთვის ყველაფრის გამოცვლას არ ნიშნავს. მასიური ხის კარები, ძველი პარკეტი ან ხარისხიანი თუჯის რადიატორები ხშირად შეიძლება აღდგეს და ბინას ხასიათი შეუნარჩუნოს.',
+          'თუმცა ის, რაც უსაფრთხოებას ეხება, ჯობს შეიცვალოს: ძველი ელექტროგაყვანილობა, ცვეთილი მილები და დაზიანებული ჰიდროიზოლაცია. სწორი ბალანსი ძველი ბინის რემონტისას ბიუჯეტსაც ზოგავს და შედეგსაც აუმჯობესებს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1126,10 +1134,14 @@ const ka: Guide[] = [
         q: 'როგორ მოვიშორო ობი ძველ ბინაში რემონტისას?',
         a: 'ჯერ უნდა აღმოიფხვრას ნესტის მიზეზი, შემდეგ დაზიანებული ბათქაში მოიხსნას, კედელი გაშრეს და ანტისეპტიკით დამუშავდეს. ბოლოს საჭიროა ვენტილაციის აღდგენა და, თუ კედელი ცივია, მისი დათბუნება.',
       },
+      {
+        q: 'რა შეიძლება დარჩეს ძველი ბინის რემონტისას?',
+        a: 'ხშირად აღდგება მასიური ხის კარები, ძველი პარკეტი და ხარისხიანი რადიატორები. ელექტროგაყვანილობა, ძველი მილები და დაზიანებული ჰიდროიზოლაცია კი ჯობს შეიცვალოს.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-06',
-    related: ['renovation-saburtalo', 'electrical-rewiring', 'bathroom-renovation'],
+    updated: '2026-12-14',
+    related: ['floor-screed', 'wall-leveling', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -6815,6 +6827,75 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['renovation-gldani-nadzaladevi', 'renovation-vera-mtatsminda', 'window-replacement'],
   },
+  {
+    slug: GUIDE_SLUGS[80],
+    metaTitle: 'იატაკის მოჭიმვა რემონტისას: სახეები, შრობა და ფილის დაგება',
+    metaDescription:
+      'იატაკის მოჭიმვა ბინის რემონტისას: ცემენტის, ნახევრად მშრალი, თვითმოსწორებადი და მშრალი მოჭიმვა, ხმის იზოლაცია, შრობა და მოჭიმვაზე ფილის ან ლამინატის დაგება.',
+    h1: 'იატაკის მოჭიმვა რემონტისას: სახეები, შრობა და ფილის დაგება',
+    lead: 'მოჭიმვა იატაკის საფუძველია: ის ასწორებს ფილას, ამზადებს ზედაპირს საფარისთვის და ხშირად თავის თავში მალავს თბილ იატაკს ან ხმის იზოლაციას. ცუდად გაკეთებული მოჭიმვა კი მოგვიანებით ბზარებით, ხმაურით და აშრევებული ფილით ვლინდება. ქვემოთ განვიხილავთ მოჭიმვის ძირითად სახეებს და იმას, რას მივაქციოთ ყურადღება.',
+    published: '2026-12-14',
+    sections: [
+      {
+        h2: '1. რისთვის არის მოჭიმვა',
+        paragraphs: [
+          'მოჭიმვა გადახურვის უსწორმასწორობას ასწორებს და ერთ დონეზე აყვანს მთელი ბინის იატაკს, რომ ოთახებს შორის ზღურბლები არ დარჩეს.',
+          'მის ქვეშ ან შიგნით შეიძლება განთავსდეს თბოიზოლაცია, ხმის იზოლაცია, მილები ან თბილი იატაკი. ამიტომ მოჭიმვის სისქე და შემადგენლობა ამ ფენების მიხედვით იგეგმება.',
+        ],
+      },
+      {
+        h2: '2. ცემენტ-ქვიშის და ნახევრად მშრალი მოჭიმვა',
+        paragraphs: [
+          'კლასიკური ცემენტ-ქვიშის მოჭიმვა მყარი და გამძლეა, მაგრამ მას შრობისთვის საკმაო დრო სჭირდება. ნახევრად მშრალი მოჭიმვა ნაკლებ წყალს შეიცავს, ამიტომ ნაკლებად იბზარება და უფრო მალე შრება.',
+          'ორივე შემთხვევაში მოჭიმვა მაიაკებზე იგება და დონეზე მოწმდება, ხოლო ბზარების თავიდან ასაცილებლად ხშირად არმირების ბადე ან ფიბრა გამოიყენება.',
+        ],
+      },
+      {
+        h2: '3. თვითმოსწორებადი ნარევი და მშრალი მოჭიმვა',
+        paragraphs: [
+          'თვითმოსწორებადი ნარევი თხელ ფენად ისხმება და ძალიან სწორ ზედაპირს იძლევა. ის ხშირად საბოლოო ფენაა ცემენტის მოჭიმვის თავზე, ლამინატის ან ვინილის ქვეშ.',
+          'მშრალი მოჭიმვა ფხვიერი შემავსებლისა და ფილებისგან შედგება. ის მსუბუქია და სველ პროცესებს არ საჭიროებს, ამიტომ ზოგჯერ ძველ სახლებში ხის გადახურვაზე ირჩევენ. სველ ოთახებში მას განსაკუთრებული დაცვა სჭირდება.',
+        ],
+      },
+      {
+        h2: '4. ხმის იზოლაცია და მოცურავე მოჭიმვა',
+        paragraphs: [
+          'კორპუსში ნაბიჯების ხმა ქვედა მეზობლამდე გადახურვის გავლით აღწევს. ამის შესამცირებლად მოჭიმვის ქვეშ ხმის იზოლაციის ფენა იგება, ხოლო კედლებთან დემპფერული ლენტი, რომ მოჭიმვა კედელს არ ეხებოდეს.',
+          'ასეთ მოჭიმვას მოცურავეს უწოდებენ. ის ხმის გავრცელებას ამცირებს და ბზარების რისკსაც ამცირებს.',
+        ],
+      },
+      {
+        h2: '5. შრობა და საფარის დაგება',
+        paragraphs: [
+          'ფილა, პარკეტი ან ლამინატი მხოლოდ საკმარისად გამშრალ მოჭიმვაზე იგება. ნესტიან მოჭიმვაზე ხის საფარი იბერება, ფილა კი შეიძლება აიშალოს. ამიტომ დაგებამდე მოჭიმვის ტენიანობა მოწმდება.',
+          'შრობის დრო დამოკიდებულია მოჭიმვის ტიპზე, სისქეზე, ტემპერატურასა და ვენტილაციაზე. ნაჩქარევი შრობა, მაგალითად ძლიერი გათბობით, ბზარებს იწვევს.',
+        ],
+      },
+      {
+        h2: '6. ფილის დაგება მოჭიმვაზე',
+        paragraphs: [
+          'ფილისთვის მოჭიმვა უნდა იყოს სწორი, მყარი და მტვრისგან გაწმენდილი. დაგებამდე ზედაპირი გრუნტდება, ხოლო სველ ოთახებში ჯერ ჰიდროიზოლაცია კეთდება.',
+          'დიდ ფილას განსაკუთრებით სწორი საფუძველი სჭირდება: მცირე უსწორმასწორობაც კი ფილებს შორის საფეხურს და ფილის ქვეშ სიცარიელეს წარმოქმნის.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი მოჭიმვა ჯობს ბინაში?',
+        a: 'ხშირად ცემენტ-ქვიშის ან ნახევრად მშრალი მოჭიმვა, საჭიროების შემთხვევაში თვითმოსწორებადი ნარევის ფენით. ხის გადახურვაზე ზოგჯერ მშრალი მოჭიმვა ირჩევა. არჩევანი იატაკის მდგომარეობაზე და საფარზეა დამოკიდებული.',
+      },
+      {
+        q: 'როდის შეიძლება მოჭიმვაზე ლამინატის ან პარკეტის დაგება?',
+        a: 'როცა მოჭიმვა საკმარისად გაშრება და მისი ტენიანობა შემოწმდება. ნესტიან მოჭიმვაზე ხის საფარი იბერება.',
+      },
+      {
+        q: 'როგორ შევამციროთ ნაბიჯების ხმა ქვედა მეზობლისთვის?',
+        a: 'მოცურავე მოჭიმვით: მოჭიმვის ქვეშ ხმის იზოლაციის ფენით და კედლებთან დემპფერული ლენტით.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['wall-leveling', 'underfloor-heating', 'renovation-sequence'],
+  },
 ];
 
 const en: Guide[] = [
@@ -7587,7 +7668,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-saburtalo', 'electrical-rewiring', 'bathroom-renovation'],
+    related: ['floor-screed', 'wall-leveling', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -12969,6 +13050,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-gldani-nadzaladevi', 'renovation-vera-mtatsminda', 'window-replacement'],
+  },
+  {
+    slug: GUIDE_SLUGS[80],
+    metaTitle: 'Floor Screed in a Renovation: Types, Drying and Laying Tiles',
+    metaDescription:
+      'Floor screed in an apartment renovation: sand-cement, semi-dry, self-levelling and dry screed, sound insulation, drying and laying tiles or laminate on screed.',
+    h1: 'Floor Screed in a Renovation: Types, Drying and Laying Tiles',
+    lead: 'Screed is the base of the floor: it levels the slab, prepares the surface for the finish and often hides underfloor heating or sound insulation. Poor screed shows up later as cracks, noise and loose tiles. Below we look at the main types of screed and what to watch for.',
+    published: '2026-12-14',
+    sections: [
+      {
+        h2: '1. What screed is for',
+        paragraphs: [
+          'Screed levels out the slab and brings the whole flat’s floor to one level, so no thresholds remain between rooms.',
+          'Insulation, sound insulation, pipes or underfloor heating can go under or within it. So screed thickness and make-up are planned around these layers.',
+        ],
+      },
+      {
+        h2: '2. Sand-cement and semi-dry screed',
+        paragraphs: [
+          'Classic sand-cement screed is strong and durable but needs considerable drying time. Semi-dry screed contains less water, so it cracks less and dries faster.',
+          'In both cases the screed is laid on guide rails and checked for level; mesh or fibre is often added to prevent cracking.',
+        ],
+      },
+      {
+        h2: '3. Self-levelling compound and dry screed',
+        paragraphs: [
+          'Self-levelling compound is poured in a thin layer and gives a very flat surface. It is often the final layer over cement screed, under laminate or vinyl.',
+          'Dry screed consists of loose fill and boards. It is light and needs no wet work, so it is sometimes chosen over timber floors in old houses. In wet rooms it needs special protection.',
+        ],
+      },
+      {
+        h2: '4. Sound insulation and floating screed',
+        paragraphs: [
+          'In a block of flats, footstep noise travels to the neighbour below through the slab. To reduce it, a sound insulation layer goes under the screed, with edge tape at the walls so the screed does not touch them.',
+          'This is called a floating screed. It reduces sound transmission and also lowers the risk of cracks.',
+        ],
+      },
+      {
+        h2: '5. Drying and laying the finish',
+        paragraphs: [
+          'Tiles, parquet or laminate go only on sufficiently dry screed. On damp screed timber finishes swell and tiles may come loose, so moisture is checked before laying.',
+          'Drying time depends on the screed type, thickness, temperature and ventilation. Rushed drying, for example with strong heating, causes cracks.',
+        ],
+      },
+      {
+        h2: '6. Laying tiles on screed',
+        paragraphs: [
+          'For tiles the screed must be flat, firm and free of dust. The surface is primed before laying, and in wet rooms waterproofing comes first.',
+          'Large tiles need an especially flat base: even small unevenness creates lippage between tiles and voids under them.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which screed is best in a flat?',
+        a: 'Often sand-cement or semi-dry screed, with a self-levelling layer if needed. On timber floors dry screed is sometimes chosen. The choice depends on the floor condition and the finish.',
+      },
+      {
+        q: 'When can laminate or parquet go on screed?',
+        a: 'Once the screed has dried enough and its moisture has been checked. On damp screed timber finishes swell.',
+      },
+      {
+        q: 'How can footstep noise to the neighbour below be reduced?',
+        a: 'With a floating screed: a sound insulation layer under the screed and edge tape at the walls.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['wall-leveling', 'underfloor-heating', 'renovation-sequence'],
   },
 ];
 
