@@ -107,6 +107,7 @@ export const GUIDE_SLUGS = [
   'floor-screed',
   'house-construction-marneuli',
   'kids-room-renovation',
+  'guesthouse-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2731,6 +2732,13 @@ const ka: Guide[] = [
           'ყველა მნიშვნელოვანი გადაწყვეტილება პროექტის ეტაპზე მიიღეთ. თუ ცვლილება მაინც საჭიროა, ჯერ წერილობით შეათანხმეთ მისი გავლენა ხარჯზე და გრაფიკზე.',
         ],
       },
+      {
+        h2: '9. კომუნიკაციების დაგეგმვის გადადება',
+        paragraphs: [
+          'ხშირი შეცდომაა, როცა ელექტროენერგიის, წყლის, კანალიზაციის და გაზის მიერთებაზე ფიქრი მშენებლობის ბოლოსთვის გადადის. მიერთების პირობები და საჭირო სიმძლავრე სახლის მშენებლობის დაწყებამდე უნდა გაირკვეს, რადგან შეიძლება გავლენა იქონიოს პროექტზე და გრაფიკზე.',
+          'შიდა ქსელებიც წინასწარ დაგეგმეთ: სად გაივლის მილები და კაბელები, სად იქნება ქვაბი და ფარი. როცა ეს კედლების აშენებისას არ არის გათვალისწინებული, მოგვიანებით ახალი ღარების გაჭრა და დამატებითი სამუშაო გარდაუვალი ხდება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2749,8 +2757,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ სახლის მშენებლობას თბილისში და რეგიონებში?',
         a: 'დიახ. ვაშენებთ კერძო სახლებს და აგარაკებს თბილისში და მთელ საქართველოში, საძირკვლიდან გასაღების ჩაბარებამდე. დაგვიკავშირდით, ვნახავთ ნაკვეთს ან პროექტს და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'როდის უნდა დავგეგმოთ კომუნიკაციების მიერთება სახლის მშენებლობისას?',
+        a: 'მშენებლობის დაწყებამდე: მიერთების პირობები და სიმძლავრე პროექტზე და გრაფიკზე მოქმედებს, ხოლო შიდა ქსელები კედლების აშენებისას უნდა იყოს გათვალისწინებული.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-15',
     related: ['construction-supervision', 'choose-construction-company', 'house-construction-cost'],
   },
   {
@@ -6366,7 +6379,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['winter-construction', 'energy-efficient-house', 'house-on-slope'],
+    related: ['guesthouse-construction', 'winter-construction', 'house-on-slope'],
   },
   {
     slug: GUIDE_SLUGS[73],
@@ -7057,6 +7070,93 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['electrical-rewiring', 'floor-screed', 'apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[83],
+    metaTitle: 'საოჯახო სასტუმროს მშენებლობა: დაგეგმვა და ეტაპები',
+    metaDescription:
+      'საოჯახო სასტუმროს მშენებლობა: კონცეფცია და ადგილი, ნომრების დაგეგმარება, სველი წერტილები, ხმის იზოლაცია, ცხელი წყალი და გათბობა, უსაფრთხოება და გამძლე მასალები.',
+    h1: 'საოჯახო სასტუმროს მშენებლობა: როგორ დავგეგმოთ სახლი სტუმრებისთვის',
+    lead: 'საოჯახო სასტუმრო ერთდროულად სახლიც არის და ბიზნესიც. ის ჩვეულებრივ საცხოვრებელ სახლზე ბევრად ინტენსიურად გამოიყენება: ნომრებში სტუმრები ხშირად იცვლებიან, ცხელი წყალი და გათბობა ერთდროულად ბევრს სჭირდება, ხმა კი არავის უნდა აწუხებდეს. ამიტომ მისი მშენებლობა სხვანაირ დაგეგმვას მოითხოვს.',
+    published: '2026-12-15',
+    sections: [
+      {
+        h2: '1. კონცეფცია და ადგილი',
+        paragraphs: [
+          'დაწყებამდე განსაზღვრეთ, ვისთვის აშენებთ: მთის კურორტზე სტუმარი ზამთარში თბილ, მშრალ სივრცეს და ინვენტარის შესანახ ადგილს ეძებს, ზღვასთან ზაფხულში გაგრილება და ტერასაა მთავარი, ქალაქში კი ხმის იზოლაცია და მოხერხებული მისასვლელი.',
+          'ეს გადაწყვეტილება განსაზღვრავს ნომრების რაოდენობას და ზომას, საერთო სივრცეებს, გათბობა-გაგრილების სისტემას და იმას, რამდენად ინტენსიური იქნება შენობის გამოყენება წლის განმავლობაში.',
+        ],
+      },
+      {
+        h2: '2. ნაკვეთი, ფუნქცია და ნებართვა',
+        paragraphs: [
+          'სასტუმროდ გამოყენებული შენობა უკვე კომერციული ფუნქციაა. პროექტირებამდე გაარკვიეთ, რა ფუნქცია და განაშენიანების რა პირობები მოქმედებს ნაკვეთზე, და ნებართვის საკითხი შესაბამის მუნიციპალიტეტთან დააზუსტეთ.',
+          'შეამოწმეთ, რა კომუნიკაციებია ხელმისაწვდომი: ელექტროენერგიის სიმძლავრე, წყალი, კანალიზაცია და გაზი. სასტუმროს ჩვეულებრივ სახლზე მეტი სჭირდება და ეს თავიდანვე უნდა ჩაიდოს პროექტში.',
+        ],
+      },
+      {
+        h2: '3. ნომრების დაგეგმარება',
+        paragraphs: [
+          'სტუმრები დღეს თითქმის ყოველთვის ელიან, რომ ნომერს საკუთარი სააბაზანო ჰქონდეს. ამიტომ სველი წერტილები ჯობს სართულებზე ერთმანეთის თავზე განლაგდეს: ასე წყალსადენი და კანალიზაციის ხაზები მოკლე და მარტივად მოსავლელი იქნება.',
+          'ნომრებს შორის კედლები და სართულშუა გადახურვა ხმის იზოლაციით უნდა მოეწყოს. ჩვეულებრივი სახლისთვის მისაღები ხმა სასტუმროში სტუმრის უკმაყოფილების ყველაზე ხშირი მიზეზია.',
+        ],
+      },
+      {
+        h2: '4. ცხელი წყალი, გათბობა და ვენტილაცია',
+        paragraphs: [
+          'დილით რამდენიმე სტუმარი ერთდროულად იღებს შხაპს, ამიტომ ცხელი წყლის სისტემა პიკურ მოთხოვნაზე უნდა გაითვალოს და არა საშუალოზე. ეს საკითხი ინჟინერთან ერთად დაგეგმეთ.',
+          'გათბობა და გაგრილება ჯობს ზონებად იმართებოდეს, რომ ცარიელი ნომრები ტყუილად არ თბებოდეს. სააბაზანოებს სჭირდება კარგი გამწოვი ვენტილაცია, რომ ნესტი და ობი არ გაჩნდეს.',
+        ],
+      },
+      {
+        h2: '5. უსაფრთხოება',
+        paragraphs: [
+          'სასტუმროში ბევრი ადამიანი ცხოვრობს, რომლებიც შენობას არ იცნობენ. ამიტომ მნიშვნელოვანია ხანძარსაწინააღმდეგო ზომები, ევაკუაციის გზები, განათებული კიბეები და მყარი მოაჯირები. კონკრეტული მოთხოვნები დააზუსტეთ პროექტირებისას სპეციალისტთან.',
+          'მთიან და სეისმურ რეგიონებში კონსტრუქცია განსაკუთრებით ყურადღებით უნდა გაითვალოს, რადგან კომერციული შენობა მეტ ადამიანს იტევს.',
+        ],
+      },
+      {
+        h2: '6. საერთო სივრცეები და მომსახურება',
+        paragraphs: [
+          'ნომრების გარდა დაგეგმეთ ის სივრცეები, რომლებიც სტუმარს არ ჩანს, მაგრამ სასტუმროს მუშაობისთვის აუცილებელია: სამრეცხაო, თეთრეულის და საწმენდი საშუალებების საწყობი, ტექნიკური ოთახი.',
+          'თუ საუზმეს ან კვებას გეგმავთ, სამზარეულოს და სასადილო სივრცის ადგილი, ვენტილაცია და კომუნიკაციები თავიდანვე უნდა ჩაიდოს პროექტში. არ დაგავიწყდეთ პარკინგი და ბარგის მოხერხებული მისასვლელი.',
+        ],
+      },
+      {
+        h2: '7. გამძლე და ადვილად მოსავლელი მასალები',
+        paragraphs: [
+          'სასტუმროს იატაკი, კედლები და სველი წერტილები ჩვეულებრივ სახლზე ბევრად სწრაფად ცვდება. აირჩიეთ ცვეთამედეგი იატაკი, გასარეცხი საღებავი და ფილა, რომელიც ადვილად იწმინდება.',
+          'კარგია, თუ ნომრებში ერთნაირი მასალები და დეტალები გამოიყენება: დაზიანებული ელემენტის შეცვლა მარტივია და მარაგის შენახვაც ადვილდება.',
+        ],
+      },
+      {
+        h2: '8. ეტაპობრივი მშენებლობა',
+        paragraphs: [
+          'ბევრი საოჯახო სასტუმრო ეტაპობრივად იზრდება. თუ გაფართოებას გეგმავთ, საძირკველი, კონსტრუქცია და კომუნიკაციები ისე დაგეგმეთ, რომ მომავალში სართულის ან ფლიგელის დამატება შესაძლებელი იყოს.',
+          'მშენებლობის გრაფიკი სეზონთან დააკავშირეთ: ჯობს, რომ ძირითადი სამუშაოები სეზონის დაწყებამდე დასრულდეს და შენობა სტუმრების მიღებამდე გაშრეს და გამოიცადოს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით განსხვავდება საოჯახო სასტუმროს მშენებლობა ჩვეულებრივი სახლისგან?',
+        a: 'სასტუმრო უფრო ინტენსიურად გამოიყენება: მეტი სველი წერტილი, მეტი ცხელი წყალი, უკეთესი ხმის იზოლაცია, უსაფრთხოების მეტი ზომა და გამძლე მასალები სჭირდება.',
+      },
+      {
+        q: 'სჭირდება საოჯახო სასტუმროს ცალკე ნებართვა?',
+        a: 'სასტუმრო კომერციული ფუნქციაა, ამიტომ ნაკვეთის ფუნქცია და ნებართვის პირობები პროექტირებამდე უნდა დაზუსტდეს შესაბამის მუნიციპალიტეტთან.',
+      },
+      {
+        q: 'როგორ დავგეგმოთ ნომრების სააბაზანოები?',
+        a: 'ჯობს სველი წერტილები სართულებზე ერთმანეთის თავზე განლაგდეს, კარგი ვენტილაციით და ცხელი წყლის სისტემით, რომელიც პიკურ მოთხოვნაზეა გათვლილი.',
+      },
+      {
+        q: 'აშენებთ საოჯახო სასტუმროს თბილისის გარეთ?',
+        a: 'დიახ. ვმუშაობთ კომერციულ და საცხოვრებელ მშენებლობაზე თბილისში და მთელ საქართველოში. დაგვიკავშირდით, ვნახავთ ნაკვეთს ან პროექტს.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['house-construction-borjomi-bakuriani', 'building-permit-tbilisi', 'restaurant-renovation'],
   },
 ];
 
@@ -12728,7 +12828,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['winter-construction', 'energy-efficient-house', 'house-on-slope'],
+    related: ['guesthouse-construction', 'winter-construction', 'house-on-slope'],
   },
   {
     slug: GUIDE_SLUGS[73],
@@ -13419,6 +13519,93 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['electrical-rewiring', 'floor-screed', 'apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[83],
+    metaTitle: 'Guesthouse Construction in Georgia: Planning and Stages',
+    metaDescription:
+      'Building a guesthouse: concept and location, room layout, en-suite bathrooms, sound insulation, hot water and heating, safety and hard-wearing materials.',
+    h1: 'Guesthouse Construction: How to Plan a House for Guests',
+    lead: 'A guesthouse is a home and a business at once. It is used far more intensively than an ordinary house: guests change often, many people need hot water and heating at the same time, and noise must not disturb anyone. So building one calls for different planning.',
+    published: '2026-12-15',
+    sections: [
+      {
+        h2: '1. Concept and location',
+        paragraphs: [
+          'Before you start, decide who you are building for: at a mountain resort guests want a warm, dry space and somewhere to store gear in winter; by the sea, cooling and a terrace matter most in summer; in the city, sound insulation and easy access.',
+          'This decision shapes the number and size of rooms, the shared spaces, the heating and cooling system and how intensively the building will be used through the year.',
+        ],
+      },
+      {
+        h2: '2. Plot, use and permit',
+        paragraphs: [
+          'A building used as a guesthouse is a commercial use. Before design, find out which use and development conditions apply to the plot, and confirm the permit question with the relevant municipality.',
+          'Check which utilities are available: electrical capacity, water, sewerage and gas. A guesthouse needs more than an ordinary home, and this must be built into the design from the start.',
+        ],
+      },
+      {
+        h2: '3. Room layout',
+        paragraphs: [
+          'Guests today almost always expect their own bathroom. So it is best to stack bathrooms above one another on each floor: water and drain lines stay short and easy to maintain.',
+          'Walls between rooms and the floors between storeys should have sound insulation. Noise that is acceptable in a family home is the most common source of guest complaints.',
+        ],
+      },
+      {
+        h2: '4. Hot water, heating and ventilation',
+        paragraphs: [
+          'In the morning several guests shower at once, so the hot water system should be sized for peak demand, not the average. Plan this with an engineer.',
+          'Heating and cooling are best controlled by zone so empty rooms are not heated for nothing. Bathrooms need good extract ventilation to prevent damp and mould.',
+        ],
+      },
+      {
+        h2: '5. Safety',
+        paragraphs: [
+          'A guesthouse houses many people who do not know the building. Fire safety measures, escape routes, lit stairs and solid railings matter. Confirm the specific requirements with a specialist during design.',
+          'In mountain and seismic regions the structure needs particularly careful design, as a commercial building holds more people.',
+        ],
+      },
+      {
+        h2: '6. Shared and service spaces',
+        paragraphs: [
+          'Besides the rooms, plan the spaces guests don’t see but the guesthouse can’t run without: a laundry, storage for linen and cleaning supplies, a plant room.',
+          'If you plan to serve breakfast or meals, the kitchen and dining area, ventilation and services must be in the design from the start. Don’t forget parking and easy luggage access.',
+        ],
+      },
+      {
+        h2: '7. Hard-wearing, easy-care materials',
+        paragraphs: [
+          'Guesthouse floors, walls and bathrooms wear much faster than in a home. Choose wear-resistant flooring, washable paint and tiles that are easy to clean.',
+          'Using the same materials and details across rooms helps: replacing a damaged element is simple and keeping spares is easier.',
+        ],
+      },
+      {
+        h2: '8. Building in stages',
+        paragraphs: [
+          'Many guesthouses grow in stages. If you plan to expand, design the foundation, structure and services so a floor or wing can be added later.',
+          'Tie the build schedule to the season: main works are best finished before the season starts, so the building can dry out and be tested before guests arrive.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How is building a guesthouse different from building a house?',
+        a: 'A guesthouse is used more intensively: it needs more bathrooms, more hot water, better sound insulation, more safety measures and hard-wearing materials.',
+      },
+      {
+        q: 'Does a guesthouse need a separate permit?',
+        a: 'A guesthouse is a commercial use, so the plot’s permitted use and permit conditions should be confirmed with the relevant municipality before design.',
+      },
+      {
+        q: 'How should guest bathrooms be planned?',
+        a: 'Stack bathrooms above one another, with good ventilation and a hot water system sized for peak demand.',
+      },
+      {
+        q: 'Do you build guesthouses outside Tbilisi?',
+        a: 'Yes. We work on commercial and residential construction in Tbilisi and across Georgia. Contact us and we will look at your plot or project.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['house-construction-borjomi-bakuriani', 'building-permit-tbilisi', 'restaurant-renovation'],
   },
 ];
 
