@@ -106,6 +106,7 @@ export const GUIDE_SLUGS = [
   'renovation-chughureti-didube',
   'floor-screed',
   'house-construction-marneuli',
+  'kids-room-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2911,6 +2912,13 @@ const ka: Guide[] = [
           'BAU BILD სამზარეულოს რემონტს ბინის რემონტის ნაწილად ან ცალკე აკეთებს და ავეჯის მწარმოებელთან ზომებს რემონტის დაწყებამდე ათანხმებს.',
         ],
       },
+      {
+        h2: '9. სამზარეულოსა და მისაღების გაერთიანება',
+        paragraphs: [
+          'ბინის რემონტისას ბევრი სამზარეულოს მისაღებთან გაერთიანებას გეგმავს. ამის დაწყებამდე უნდა გაირკვეს, არის თუ არა მათ შორის კედელი მზიდი: მზიდი კედლის ცვლილება მხოლოდ ინჟინრის დასკვნით და საჭიროების შემთხვევაში შეთანხმებით ხდება.',
+          'გაზის ქურის შემთხვევაში ღია სამზარეულოს მოწყობას უსაფრთხოების მოთხოვნები აქვს, ამიტომ ეს საკითხი გაზის მომწოდებელთან და სპეციალისტთან უნდა დაზუსტდეს. ღია სივრცეში ძლიერი გამწოვი და ზონების სწორი განათება კიდევ უფრო მნიშვნელოვანი ხდება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2933,9 +2941,13 @@ const ka: Guide[] = [
         q: 'როდის შევუკვეთო სამზარეულოს ავეჯი რემონტის დროს?',
         a: 'ავეჯის პროექტი რემონტის დაწყებამდე უნდა გქონდეთ, რომ წყლის, ელექტროობის და გამწოვის წერტილები სწორად განლაგდეს. ზუსტი ზომები კი კედლების და იატაკის დასრულების შემდეგ იზომება.',
       },
+      {
+        q: 'შეიძლება სამზარეულოს მისაღებთან გაერთიანება რემონტისას?',
+        a: 'ხშირად კი, მაგრამ ჯერ უნდა შემოწმდეს, არის თუ არა კედელი მზიდი, ხოლო გაზის ქურის შემთხვევაში უსაფრთხოების მოთხოვნები სპეციალისტთან დაზუსტდეს.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-05',
+    updated: '2026-12-15',
     related: ['new-build-renovation', 'apartment-renovation', 'bathroom-renovation'],
   },
   {
@@ -3032,7 +3044,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-03',
-    related: ['renovation-construction-batumi', 'black-white-green-frame', 'apartment-renovation'],
+    related: ['kids-room-renovation', 'black-white-green-frame', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[32],
@@ -6977,6 +6989,75 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['country-house', 'choosing-a-plot', 'house-construction-cost'],
   },
+  {
+    slug: GUIDE_SLUGS[82],
+    metaTitle: 'საბავშვო ოთახის რემონტი: უსაფრთხოება და მასალები',
+    metaDescription:
+      'საბავშვო ოთახის რემონტი: უსაფრთხო ელექტროობა და როზეტები, გასარეცხი საღებავი, იატაკი, ხმის იზოლაცია, განათება, შესანახი სივრცე და ოთახი, რომელიც ბავშვთან ერთად იზრდება.',
+    h1: 'საბავშვო ოთახის რემონტი: უსაფრთხოება, მასალები და მოქნილი გეგმა',
+    lead: 'საბავშვო ოთახი ბინის ყველაზე სწრაფად ცვალებადი სივრცეა: ჩვილის ოთახი რამდენიმე წელიწადში სათამაშოდ, შემდეგ კი მოსწავლის ოთახად იქცევა. ამიტომ მისი რემონტი ისე უნდა დაიგეგმოს, რომ უსაფრთხო იყოს და ადვილად შეიცვალოს. ქვემოთ განვიხილავთ, რას მივაქციოთ ყურადღება.',
+    published: '2026-12-15',
+    sections: [
+      {
+        h2: '1. ელექტროობა და უსაფრთხოება',
+        paragraphs: [
+          'საბავშვო ოთახში როზეტები ჯობს დამცავი ფარდებით იყოს და ისე განთავსდეს, რომ ავეჯის უკან გაგრძელების კაბელები არ დაგჭირდეთ. ელექტროხაზი დაცვის მოწყობილობით უნდა იყოს აღჭურვილი.',
+          'მომავალზეც იფიქრეთ: საწერ მაგიდასთან, საწოლთან და ტელევიზორის ან კომპიუტერის ადგილას როზეტები და ინტერნეტის წერტილი წინასწარ დაგეგმეთ.',
+        ],
+      },
+      {
+        h2: '2. კედლები და საღებავი',
+        paragraphs: [
+          'ბავშვის ოთახში კედლები ხშირად იხატება და ისვრება, ამიტომ გასარეცხი, ცვეთამედეგი საღებავი საუკეთესო არჩევანია. ასეთი კედელი ადვილად იწმინდება და საჭიროების შემთხვევაში მარტივად ახლდება.',
+          'შეარჩიეთ მასალები, რომლებსაც მწარმოებელი შიდა სივრცისთვის და საცხოვრებელი ოთახებისთვის ურჩევს, და რემონტის შემდეგ ოთახი კარგად განიავეთ.',
+        ],
+      },
+      {
+        h2: '3. იატაკი',
+        paragraphs: [
+          'საბავშვო ოთახის იატაკი თბილი, რბილი ფეხქვეშ და ადვილად მოსავლელი უნდა იყოს. ხშირად ირჩევენ ლამინატს, პარკეტს ან ვინილს, ზემოდან კი თამაშისთვის ხალიჩას ან რბილ საფარს.',
+          'თუ ოთახის ქვეშ მეზობელი ცხოვრობს, მოჭიმვის ქვეშ ხმის იზოლაციის ფენა ნაბიჯებისა და თამაშის ხმას ამცირებს.',
+        ],
+      },
+      {
+        h2: '4. განათება',
+        paragraphs: [
+          'ზოგადი განათების გარდა, საბავშვო ოთახს სჭირდება რბილი ღამის შუქი და კარგი სამუშაო განათება საწერ მაგიდასთან. ჩამრთველი ბავშვისთვის მისაწვდომ სიმაღლეზე დამოუკიდებლობას უწყობს ხელს.',
+          'ფანჯრის ფარდები ან ჟალუზები, რომლებიც ოთახს ბნელს ხდის, ბავშვის დღის ძილს ეხმარება.',
+        ],
+      },
+      {
+        h2: '5. შესანახი სივრცე და ავეჯი',
+        paragraphs: [
+          'ჩაშენებული კარადა და დაბალი თაროები ოთახს წესრიგში ინახავს და ბავშვს საკუთარი ნივთების მოვლას ასწავლის. მაღალი ავეჯი აუცილებლად კედელზე უნდა დამაგრდეს, რომ არ გადმოვარდეს.',
+          'ამიტომ რემონტის დროსვე იფიქრეთ, სად დადგება კარადა და თაროები, რომ კედელში საკმარისად მყარი დამაგრების ადგილი იყოს.',
+        ],
+      },
+      {
+        h2: '6. ოთახი, რომელიც ბავშვთან ერთად იზრდება',
+        paragraphs: [
+          'ნეიტრალური ფონი, რომელზეც დეკორი, ფარდები და ავეჯი ადვილად იცვლება, ოთახს წლების განმავლობაში აქტუალურს ინახავს. ძვირი და ძნელად შესაცვლელი თემატური მოპირკეთება მალე ძველდება.',
+          'თუ ორი ბავშვი ერთ ოთახში ცხოვრობს, წინასწარ დაგეგმეთ, როგორ შეიძლება ოთახის მომავალში ზონებად ან ორ ოთახად გაყოფა.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა საღებავი ჯობს საბავშვო ოთახისთვის?',
+        a: 'გასარეცხი, ცვეთამედეგი საღებავი, რომელსაც მწარმოებელი საცხოვრებელი ოთახებისთვის ურჩევს. ის ადვილად იწმინდება და მარტივად ახლდება.',
+      },
+      {
+        q: 'როგორ გავხადოთ საბავშვო ოთახი უსაფრთხო?',
+        a: 'დამცავი როზეტებით, დაცვის მოწყობილობით ელექტროხაზზე, კედელზე დამაგრებული მაღალი ავეჯით და მასალებით, რომლებიც საცხოვრებელი სივრცისთვისაა განკუთვნილი.',
+      },
+      {
+        q: 'რომელი იატაკი ჯობს საბავშვო ოთახში?',
+        a: 'თბილი და ადვილად მოსავლელი საფარი, მაგალითად ლამინატი, პარკეტი ან ვინილი, ზემოდან რბილი ხალიჩით თამაშისთვის.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['electrical-rewiring', 'floor-screed', 'apartment-renovation'],
+  },
 ];
 
 const en: Guide[] = [
@@ -9448,7 +9529,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-batumi', 'black-white-green-frame', 'apartment-renovation'],
+    related: ['kids-room-renovation', 'black-white-green-frame', 'apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[32],
@@ -13269,6 +13350,75 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['country-house', 'choosing-a-plot', 'house-construction-cost'],
+  },
+  {
+    slug: GUIDE_SLUGS[82],
+    metaTitle: 'Kids’ Room Renovation: Safety and Materials',
+    metaDescription:
+      'Renovating a children’s room: safe electrics and sockets, washable paint, flooring, sound insulation, lighting, storage and a room that grows with the child.',
+    h1: 'Kids’ Room Renovation: Safety, Materials and a Flexible Plan',
+    lead: 'A child’s room is the fastest-changing space in a flat: a nursery becomes a playroom within a few years, then a student’s room. So its renovation should be planned to be safe and easy to change. Below we look at what to watch for.',
+    published: '2026-12-15',
+    sections: [
+      {
+        h2: '1. Electrics and safety',
+        paragraphs: [
+          'In a child’s room sockets are best fitted with safety shutters and placed so you do not need extension leads behind furniture. The circuit should have residual-current protection.',
+          'Think ahead too: plan sockets and a data point at the desk, by the bed and where a TV or computer will go.',
+        ],
+      },
+      {
+        h2: '2. Walls and paint',
+        paragraphs: [
+          'Children’s room walls get drawn on and scuffed, so washable, wear-resistant paint is the best choice. Such walls clean easily and are simple to refresh.',
+          'Choose materials the manufacturer recommends for interior living spaces, and ventilate the room well after the renovation.',
+        ],
+      },
+      {
+        h2: '3. Flooring',
+        paragraphs: [
+          'A kids’ room floor should be warm, soft underfoot and easy to clean. Laminate, parquet or vinyl are common, with a rug or soft mat on top for play.',
+          'If a neighbour lives below, a sound insulation layer under the screed reduces footstep and play noise.',
+        ],
+      },
+      {
+        h2: '4. Lighting',
+        paragraphs: [
+          'Besides general lighting, a child’s room needs a soft night light and good task light at the desk. A switch within the child’s reach encourages independence.',
+          'Blackout curtains or blinds help with daytime naps.',
+        ],
+      },
+      {
+        h2: '5. Storage and furniture',
+        paragraphs: [
+          'Built-in wardrobes and low shelves keep the room tidy and teach the child to look after their things. Tall furniture must be fixed to the wall so it cannot tip over.',
+          'So decide during the renovation where wardrobes and shelves will go, so the wall has solid fixing points.',
+        ],
+      },
+      {
+        h2: '6. A room that grows with the child',
+        paragraphs: [
+          'A neutral backdrop where decor, curtains and furniture are easy to change keeps the room relevant for years. Expensive, hard-to-change themed finishes date quickly.',
+          'If two children share a room, plan in advance how it could later be split into zones or two rooms.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which paint is best for a kids’ room?',
+        a: 'A washable, wear-resistant paint that the manufacturer recommends for living spaces. It cleans easily and is simple to refresh.',
+      },
+      {
+        q: 'How do you make a kids’ room safe?',
+        a: 'With shuttered sockets, residual-current protection on the circuit, tall furniture fixed to the wall, and materials intended for living spaces.',
+      },
+      {
+        q: 'Which flooring suits a kids’ room?',
+        a: 'A warm, easy-to-clean finish such as laminate, parquet or vinyl, with a soft rug on top for play.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['electrical-rewiring', 'floor-screed', 'apartment-renovation'],
   },
 ];
 
