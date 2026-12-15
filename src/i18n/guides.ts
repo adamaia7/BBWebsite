@@ -105,6 +105,7 @@ export const GUIDE_SLUGS = [
   'wall-leveling',
   'renovation-chughureti-didube',
   'floor-screed',
+  'house-construction-marneuli',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3555,6 +3556,13 @@ const ka: Guide[] = [
           'ბარში და დაბლობზე მთავარი ზაფხულის სიცხეა: ჩრდილი, ვენტილაცია, ფართო სახურავის გადმოშვერა და აივნები სახლს აგრილებს. ორივე შემთხვევაში აგარაკის მშენებლობა ნაკვეთის, გზის და კომუნიკაციების შემოწმებით იწყება.',
         ],
       },
+      {
+        h2: '9. აგარაკის მომზადება ზამთრისთვის',
+        paragraphs: [
+          'თუ აგარაკში ზამთარში არ ცხოვრობთ, სახლი სეზონის ბოლოს სწორად უნდა მომზადდეს. წყლის მილები უნდა დაიცალოს ან გათბობა მინიმალურ რეჟიმზე დარჩეს, რომ გაყინვამ მილები არ დააზიანოს.',
+          'ასევე მნიშვნელოვანია ვენტილაცია: დახურულ, გაუთბობელ სახლში ნესტი გროვდება. ამიტომ აგარაკის მშენებლობისას ჯობს, წინასწარ დაიგეგმოს წყლის სისტემის დაცლის წერტილები და სავენტილაციო ხვრელები.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3577,10 +3585,14 @@ const ka: Guide[] = [
         q: 'რით იწყება აგარაკის მშენებლობა?',
         a: 'ნაკვეთის და მისასვლელი გზის შემოწმებით, წყლის და ელექტროობის საკითხის გარკვევით და იმის გადაწყვეტით, სახლი მხოლოდ ზაფხულისთვისაა თუ მთელი წლისთვის. ამის შემდეგ ირჩევა კონსტრუქცია და მზადდება ხარჯთაღრიცხვა.',
       },
+      {
+        q: 'როგორ მოვამზადოთ აგარაკი ზამთრისთვის?',
+        a: 'დაცალეთ წყლის მილები ან დატოვეთ გათბობა მინიმალურ რეჟიმზე, და უზრუნველყავით ვენტილაცია, რომ ნესტი არ დაგროვდეს. ეს ყველაფერი აგარაკის მშენებლობისას წინასწარ უნდა დაიგეგმოს.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-08',
-    related: ['garage-construction', 'choosing-a-plot', 'frame-vs-block-house'],
+    updated: '2026-12-15',
+    related: ['house-construction-marneuli', 'garage-construction', 'choosing-a-plot'],
   },
   {
     slug: GUIDE_SLUGS[38],
@@ -6896,6 +6908,75 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['wall-leveling', 'underfloor-heating', 'renovation-sequence'],
   },
+  {
+    slug: GUIDE_SLUGS[81],
+    metaTitle: 'სახლის მშენებლობა მარნეულსა და ქვემო ქართლში',
+    metaDescription:
+      'სახლის მშენებლობა მარნეულში, ბოლნისსა და ქვემო ქართლის სოფლებში: ცხელი ზაფხული, ქარი, თიხნარი გრუნტი, წყალი, დიდი ეზოები და დამხმარე ნაგებობები.',
+    h1: 'სახლის მშენებლობა მარნეულსა და ქვემო ქართლში: ბარის კლიმატი და დიდი ნაკვეთები',
+    lead: 'ქვემო ქართლი, მარნეულით, ბოლნისითა და გარდაბნის მიდამოებით, თბილისთან ახლოს მდებარე ბარის რეგიონია. აქ ნაკვეთები ხშირად დიდია, ზაფხული ცხელი და მშრალი, ზამთარი კი ქარიანი. ამიტომ სახლის მშენებლობა აქ სხვა საკითხებს აყენებს წინ, ვიდრე მთაში ან ზღვისპირეთში.',
+    published: '2026-12-15',
+    sections: [
+      {
+        h2: '1. ცხელი ზაფხული: დაჩრდილვა და ვენტილაცია',
+        paragraphs: [
+          'ზაფხულის სიცხე ქვემო ქართლში სახლის დაგეგმვის ერთ-ერთი მთავარი ფაქტორია. ღია ტერასა, სახურავის გამოწეული კიდე და ფანჯრების სწორი ორიენტაცია სახლს ზედმეტი გადახურებისგან იცავს.',
+          'კარგი თბოიზოლაცია მხოლოდ ზამთრისთვის არ არის: ის ზაფხულში სიგრილესაც ინახავს. ოთახების ჯვარედინი განიავება კი კონდიციონერზე დამოკიდებულებას ამცირებს.',
+        ],
+      },
+      {
+        h2: '2. ქარი და ზამთარი',
+        paragraphs: [
+          'ბარში ქარი თავისუფლად მოძრაობს, ამიტომ ზამთარი უფრო ცივად იგრძნობა, ვიდრე ტემპერატურა აჩვენებს. ფანჯრების და კარების მჭიდრო მონტაჟი და სახურავის საიმედო დამაგრება აქ განსაკუთრებით მნიშვნელოვანია.',
+          'შესასვლელის ქარისგან დაცულ მხარეს განთავსება და ტამბური ზამთარში სითბოს კარგავს ნაკლებად.',
+        ],
+      },
+      {
+        h2: '3. გრუნტი და საძირკველი',
+        paragraphs: [
+          'ქვემო ქართლის ბევრ ადგილას თიხნარი გრუნტია, რომელიც ტენიანობის ცვლილებისას შეიძლება ფართოვდებოდეს და იკუმშებოდეს. ამიტომ საძირკველი გრუნტის კვლევის საფუძველზე უნდა დაპროექტდეს და არა „როგორც ყოველთვის“.',
+          'მორწყვის არხებთან და დაბალ ადგილებში გრუნტის წყლის დონეც შეიძლება ცვალებადი იყოს. ეს გავლენას ახდენს სარდაფის მოწყობაზე და ჰიდროიზოლაციაზე.',
+        ],
+      },
+      {
+        h2: '4. წყალი და კომუნიკაციები',
+        paragraphs: [
+          'სოფლად ცენტრალური წყალმომარაგება და კანალიზაცია ყოველთვის არ არის. ასეთ დროს საჭიროა ჭა ან ჭაბურღილი და ადგილობრივი გამწმენდი სისტემა, რომლებიც ნაკვეთის გეგმაში წინასწარ უნდა განთავსდეს.',
+          'ელექტროობისა და გაზის მიერთების შესაძლებლობა ნაკვეთის შეძენამდე ჯობს გაირკვეს, რადგან ეს მშენებლობის გრაფიკსა და ბიუჯეტზე გავლენას ახდენს.',
+        ],
+      },
+      {
+        h2: '5. დიდი ეზო და დამხმარე ნაგებობები',
+        paragraphs: [
+          'ქვემო ქართლში სახლთან ერთად ხშირად შენდება საწყობი, ავტოფარეხი, სათბური ან სამეურნეო ნაგებობა. მათი განლაგება მთავარ სახლთან ერთად უნდა დაიგეგმოს, რომ ეზო მოსახერხებელი იყოს და მომავალში გაფართოება შესაძლებელი დარჩეს.',
+          'მყარი ბილიკები და წყლის არინება ეზოში ტალახს და გუბეებს ამცირებს, განსაკუთრებით წვიმიან სეზონში.',
+        ],
+      },
+      {
+        h2: '6. სიახლოვე თბილისთან',
+        paragraphs: [
+          'მარნეულისა და გარდაბნის მიდამოები თბილისთან ახლოსაა, ამიტომ ბევრი აქ მუდმივი საცხოვრებლის ან აგარაკის აშენებას გეგმავს. მასალის მიწოდება და ბრიგადის მისვლა აქ შედარებით მარტივია.',
+          'სეისმურობის გათვალისწინება აქაც აუცილებელია: კონსტრუქცია ინჟინრის გაანგარიშებით უნდა შეირჩეს, განსაკუთრებით ორსართულიანი სახლისთვის.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რას მივაქციოთ ყურადღება სახლის მშენებლობისას მარნეულში?',
+        a: 'ზაფხულის სიცხეს და დაჩრდილვას, ზამთრის ქარს, გრუნტის კვლევას საძირკვლისთვის, და წყლისა და კანალიზაციის მოგვარებას, თუ ცენტრალური ქსელი არ არის.',
+      },
+      {
+        q: 'სჭირდება თუ არა ქვემო ქართლში გრუნტის კვლევა?',
+        a: 'დიახ. ბევრ ადგილას თიხნარი გრუნტია, რომელიც ტენიანობის ცვლილებას რეაგირებს, ამიტომ საძირკველი კვლევის საფუძველზე უნდა დაპროექტდეს.',
+      },
+      {
+        q: 'აშენებთ სახლებს მარნეულსა და ქვემო ქართლში?',
+        a: 'ჩვენ ვმუშაობთ მთელ საქართველოში. დაგვიკავშირდით და ნაკვეთისა და პროექტის მიხედვით განვიხილავთ სამუშაოს.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['country-house', 'choosing-a-plot', 'house-construction-cost'],
+  },
 ];
 
 const en: Guide[] = [
@@ -9852,7 +9933,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['garage-construction', 'choosing-a-plot', 'frame-vs-block-house'],
+    related: ['house-construction-marneuli', 'garage-construction', 'choosing-a-plot'],
   },
   {
     slug: GUIDE_SLUGS[38],
@@ -13119,6 +13200,75 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['wall-leveling', 'underfloor-heating', 'renovation-sequence'],
+  },
+  {
+    slug: GUIDE_SLUGS[81],
+    metaTitle: 'House Construction in Marneuli and Kvemo Kartli',
+    metaDescription:
+      'Building a house in Marneuli, Bolnisi and Kvemo Kartli villages: hot summers, wind, clay soils, water supply, large plots and outbuildings.',
+    h1: 'House Construction in Marneuli and Kvemo Kartli: Lowland Climate and Large Plots',
+    lead: 'Kvemo Kartli, with Marneuli, Bolnisi and the Gardabani area, is a lowland region close to Tbilisi. Plots here are often large, summers hot and dry, and winters windy. So building a house here raises different issues than in the mountains or on the coast.',
+    published: '2026-12-15',
+    sections: [
+      {
+        h2: '1. Hot summers: shading and ventilation',
+        paragraphs: [
+          'Summer heat is one of the main factors in planning a house in Kvemo Kartli. An open terrace, deep roof overhangs and correct window orientation protect the house from overheating.',
+          'Good insulation is not only for winter: it keeps the house cool in summer too. Cross-ventilation reduces reliance on air conditioning.',
+        ],
+      },
+      {
+        h2: '2. Wind and winter',
+        paragraphs: [
+          'On the plain the wind moves freely, so winter feels colder than the temperature suggests. Tight installation of windows and doors and secure roof fixing matter especially here.',
+          'Placing the entrance on the sheltered side and adding a vestibule reduces heat loss in winter.',
+        ],
+      },
+      {
+        h2: '3. Soil and foundations',
+        paragraphs: [
+          'Much of Kvemo Kartli has clay soils that can swell and shrink as moisture changes. So the foundation should be designed from a soil survey, not "as always".',
+          'Near irrigation canals and in low areas the groundwater level can also vary. This affects basements and waterproofing.',
+        ],
+      },
+      {
+        h2: '4. Water and services',
+        paragraphs: [
+          'In villages central water and sewerage are not always available. Then a well or borehole and a local treatment system are needed, placed in the site plan from the start.',
+          'It is best to check electricity and gas connection options before buying the plot, as they affect the schedule and budget.',
+        ],
+      },
+      {
+        h2: '5. Large yards and outbuildings',
+        paragraphs: [
+          'In Kvemo Kartli a storehouse, garage, greenhouse or farm building is often built along with the house. Their layout should be planned together with the main house so the yard works well and future extension stays possible.',
+          'Hard paths and yard drainage reduce mud and puddles, especially in the rainy season.',
+        ],
+      },
+      {
+        h2: '6. Close to Tbilisi',
+        paragraphs: [
+          'The Marneuli and Gardabani areas are close to Tbilisi, so many plan a permanent home or country house here. Material delivery and crew access are relatively easy.',
+          'Seismic design is essential here too: the structure should be chosen from an engineer’s calculation, especially for a two-storey house.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should you consider when building a house in Marneuli?',
+        a: 'Summer heat and shading, winter wind, a soil survey for the foundation, and water and sewerage where there is no central network.',
+      },
+      {
+        q: 'Is a soil survey needed in Kvemo Kartli?',
+        a: 'Yes. Many areas have clay soils that react to moisture changes, so foundations should be designed from a survey.',
+      },
+      {
+        q: 'Do you build houses in Marneuli and Kvemo Kartli?',
+        a: 'We work across Georgia. Contact us and we will discuss the work based on your plot and project.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['country-house', 'choosing-a-plot', 'house-construction-cost'],
   },
 ];
 
