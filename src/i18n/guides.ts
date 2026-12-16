@@ -108,6 +108,7 @@ export const GUIDE_SLUGS = [
   'house-construction-marneuli',
   'kids-room-renovation',
   'guesthouse-construction',
+  'saving-on-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -473,6 +474,13 @@ const ka: Guide[] = [
           'ამიტომ სახლის მშენებლობის ხარჯთაღრიცხვა ყოველთვის კონკრეტული ნაკვეთის და კონკრეტული პროექტის მიხედვით მზადდება. BAU BILD ხარჯთაღრიცხვას ნაკვეთის დათვალიერების შემდეგ ადგენს, ეტაპებად და სამუშაოებად დაყოფილს.',
         ],
       },
+      {
+        h2: '10. ცვლილებები და დამატებითი სამუშაოები ხარჯთაღრიცხვაში',
+        paragraphs: [
+          'სახლის მშენებლობის ხარჯთაღრიცხვა ცოცხალი დოკუმენტია: თუ მშენებლობის დროს დამკვეთი გეგმას ცვლის ან გრუნტი მოულოდნელ სამუშაოს მოითხოვს, ხარჯთაღრიცხვაც უნდა განახლდეს. მთავარია, რომ ყოველი ცვლილება სამუშაოს დაწყებამდე წერილობით შეთანხმდეს, ფასით და გავლენით გრაფიკზე.',
+          'ასე დამკვეთმა ყოველთვის იცის, რამდენი დაიხარჯა და რა დარჩა, ხოლო მშენებლობის ბოლოს მოულოდნელი თანხა აღარ ჩნდება. როგორ შეიძლება ბიუჯეტის თავიდანვე სწორად დაზოგვა, წაიკითხეთ ჩვენს სტატიაში სახლის მშენებლობაზე დაზოგვის შესახებ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -507,10 +515,14 @@ const ka: Guide[] = [
         q: 'როდის შეიძლება ზუსტი ხარჯთაღრიცხვის მიღება სახლის მშენებლობაზე?',
         a: 'ზუსტი ხარჯთაღრიცხვისთვის საჭიროა პროექტი და ნაკვეთის დათვალიერება, იდეალურად გრუნტის კვლევის შედეგებიც. მანამდე შესაძლებელია მხოლოდ მიახლოებითი შეფასება.',
       },
+      {
+        q: 'რა ხდება, თუ მშენებლობის დროს ხარჯთაღრიცხვა იცვლება?',
+        a: 'ცვლილება ან დამატებითი სამუშაო დაწყებამდე წერილობით უნდა შეთანხმდეს, ფასით და გავლენით გრაფიკზე, რომ მშენებლობის ბოლოს მოულოდნელი თანხა არ გაჩნდეს.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-05',
-    related: ['winter-construction', 'reading-an-estimate', 'house-construction-stages'],
+    updated: '2026-12-16',
+    related: ['saving-on-construction', 'reading-an-estimate', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[3],
@@ -7158,6 +7170,93 @@ const ka: Guide[] = [
     service: 'commercial-construction',
     related: ['house-construction-borjomi-bakuriani', 'building-permit-tbilisi', 'restaurant-renovation'],
   },
+  {
+    slug: GUIDE_SLUGS[84],
+    metaTitle: 'სახლის მშენებლობა: როგორ დავზოგოთ ხარისხის დაკარგვის გარეშე',
+    metaDescription:
+      'როგორ დავზოგოთ სახლის მშენებლობაზე: მარტივი ფორმა, დროული გადაწყვეტილებები, ხარჯთაღრიცხვების სწორი შედარება, ეტაპობრივი მოპირკეთება და სად არ ღირს დაზოგვა.',
+    h1: 'სახლის მშენებლობა: როგორ დავზოგოთ ბიუჯეტი ხარისხის დაკარგვის გარეშე',
+    lead: 'სახლის მშენებლობაზე დაზოგვა შესაძლებელია, მაგრამ მხოლოდ მაშინ, როცა იცით, სად იზოგება ფული და სად იქცევა დაზოგვა მომავალ ხარჯად. ყველაზე დიდი ეკონომია პროექტირებისა და დაგეგმვის ეტაპზე ხდება, არა მშენებლობის დროს. ქვემოთ განვიხილავთ, როგორ შევამციროთ ხარჯი სახლის საიმედოობის შენარჩუნებით.',
+    published: '2026-12-16',
+    sections: [
+      {
+        h2: '1. მარტივი ფორმა და კომპაქტური გეგმა',
+        paragraphs: [
+          'სახლის ფორმა ბიუჯეტზე პირდაპირ მოქმედებს. რაც მეტი კუთხე, შვერილი და რთული სახურავია, მით მეტია ფასადის ფართობი, მასალა და სამუშაო. კომპაქტური, მარტივი მოცულობის სახლი უფრო იაფად შენდება და ზამთარში ნაკლებ სითბოს კარგავს.',
+          'ფართის სწორი განაწილებაც მნიშვნელოვანია: დერეფნები და გამოუყენებელი კუთხეები ფართს ზრდის, მაგრამ სარგებელს არ მატებს. კარგად დაგეგმილი გეგმა იმავე კომფორტს ნაკლებ ფართზე იძლევა.',
+        ],
+      },
+      {
+        h2: '2. გადაწყვეტილებები მშენებლობის დაწყებამდე',
+        paragraphs: [
+          'მშენებლობის დროს გეგმის შეცვლა ერთ-ერთი ყველაზე ძვირი რამაა: უკვე აშენებულის დანგრევა, ახალი მასალა და დაკარგული დრო. რაც უფრო მეტი გადაწყვეტილება მიიღება პროექტის ეტაპზე, მით ნაკლები იქნება მოულოდნელი ხარჯი.',
+          'წინასწარ გადაწყვიტეთ ოთახების განლაგება, სველი წერტილების ადგილი, გათბობის სისტემა და ფანჯრების ზომები. სველი წერტილების ერთად დაჯგუფება მილების სიგრძეს და სამუშაოს ამცირებს.',
+        ],
+      },
+      {
+        h2: '3. ხარჯთაღრიცხვების სწორი შედარება',
+        paragraphs: [
+          'ყველაზე დაბალი ფასი ყოველთვის ყველაზე იაფი არ არის. სხვადასხვა სამშენებლო კომპანიის შეთავაზება მხოლოდ მაშინ შეიძლება შედარდეს, როცა ერთნაირ სამუშაოს და მასალებს მოიცავს.',
+          'შეამოწმეთ, რა არ შედის ფასში: მიწის სამუშაოები, ნარჩენების გატანა, კომუნიკაციების მიერთება, ხარაჩოები. დეტალური ხარჯთაღრიცხვა, სადაც სამუშაო და მასალა ცალ-ცალკეა, მოგვიანებით „დამატებით ხარჯებს“ ამცირებს.',
+        ],
+      },
+      {
+        h2: '4. სად არ ღირს დაზოგვა',
+        paragraphs: [
+          'არის ნაწილები, რომლებზეც დაზოგვა მოგვიანებით რამდენჯერმე უფრო ძვირი ჯდება: გრუნტის კვლევა, საძირკველი, კონსტრუქცია და სეისმური გამაგრება, სახურავი, ჰიდროიზოლაცია და ელექტროგაყვანილობა. ეს ყველაფერი კედლებში და მიწაში იმალება და მისი გასწორება აშენებული სახლის დაზიანებას მოითხოვს.',
+          'ასევე არ ღირს ზედამხედველობაზე დაზოგვა: ფარული სამუშაოების დაფარვამდე შემოწმება შეცდომებს მაშინ აჩენს, როცა მათი გასწორება ჯერ კიდევ მარტივია.',
+        ],
+      },
+      {
+        h2: '5. ეტაპობრივი მოპირკეთება',
+        paragraphs: [
+          'თუ ბიუჯეტი შეზღუდულია, ჯობს კონსტრუქცია, სახურავი, ფასადი და ინჟინერია ხარისხიანად დასრულდეს, ხოლო ზოგიერთი მოპირკეთება მოგვიანებით გაკეთდეს. სახლი შეიძლება თეთრ კარკასამდე აშენდეს და ოთახები ეტაპობრივად დასრულდეს.',
+          'მთავარია, რომ ყველა ფარული სამუშაო, როგორიცაა მილები, კაბელები და იზოლაცია, თავიდანვე სრულად გაკეთდეს. მოგვიანებით ამის დამატება კედლების ხელახლა გახსნას ნიშნავს.',
+        ],
+      },
+      {
+        h2: '6. ენერგოეფექტურობა, როგორც გრძელვადიანი დაზოგვა',
+        paragraphs: [
+          'კარგი თბოიზოლაცია, ხარისხიანი ფანჯრები და სწორად შერჩეული გათბობა მშენებლობისას ბიუჯეტს ზრდის, მაგრამ ყოველ ზამთარს ზოგავს გათბობაზე. ამიტომ ამ ნაწილზე დაზოგვა ხშირად მოჩვენებითია.',
+          'ბიუჯეტის დაგეგმვისას ერთად შეაფასეთ მშენებლობის ხარჯი და სახლის შენახვის ხარჯი მომდევნო წლებში.',
+        ],
+      },
+      {
+        h2: '7. მასალები და მიწოდება',
+        paragraphs: [
+          'ერთნაირი, სტანდარტული ზომის მასალები ნაკლებ ნარჩენს და ჭრას იძლევა. ძვირი, იმპორტული მასალა ყოველთვის საჭირო არ არის: ხშირად ადგილობრივი, კარგად შემოწმებული ალტერნატივა იმავე შედეგს იძლევა.',
+          'მასალების დროული შეკვეთა და მიწოდების დაგეგმვა ობიექტზე მოცდენას ამცირებს, მოცდენა კი ბრიგადის დროს და ფულს ხარჯავს.',
+        ],
+      },
+      {
+        h2: '8. რეზერვი და გაუთვალისწინებელი ხარჯები',
+        paragraphs: [
+          'დაზოგვის ერთ-ერთი საუკეთესო გზა სწორი დაგეგმვაა, რაც ბიუჯეტში რეზერვის დატოვებასაც გულისხმობს. გრუნტი, ამინდი ან მასალის ფასის ცვლილება შეიძლება გეგმა შეცვალოს, და რეზერვი საშუალებას გაძლევთ, ამ დროს ხარისხზე არ დათმოთ.',
+          'ხელშეკრულებაში ჩაწერეთ, როგორ ფორმდება დამატებითი სამუშაოები და ცვლილებები, რომ ყოველი ახალი ხარჯი წინასწარ შეთანხმდეს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'სად შეიძლება სახლის მშენებლობაზე დაზოგვა?',
+        a: 'ყველაზე მეტი იზოგება პროექტირების ეტაპზე: მარტივი ფორმით, კომპაქტური გეგმით, დროული გადაწყვეტილებებით და ხარჯთაღრიცხვების სწორი შედარებით.',
+      },
+      {
+        q: 'რაზე არ ღირს დაზოგვა სახლის მშენებლობისას?',
+        a: 'საძირკველზე, კონსტრუქციაზე, სახურავზე, ჰიდროიზოლაციაზე, ელექტროგაყვანილობაზე და ზედამხედველობაზე. მათი შეცდომის გასწორება მოგვიანებით ბევრად ძვირი ჯდება.',
+      },
+      {
+        q: 'შეიძლება სახლი ეტაპობრივად ავაშენო?',
+        a: 'დიახ. ხშირად კონსტრუქცია, სახურავი, ფასადი და ინჟინერია ერთად სრულდება, მოპირკეთება კი ეტაპობრივად. ფარული სამუშაოები თავიდანვე სრულად უნდა გაკეთდეს.',
+      },
+      {
+        q: 'დაგეხმარებით ბიუჯეტის ოპტიმიზაციაში?',
+        a: 'დიახ. ხარჯთაღრიცხვის მომზადებისას გაჩვენებთ, რომელ ნაწილზე შეიძლება დაზოგვა და სად სჯობს ხარისხის შენარჩუნება. დაგვიკავშირდით, ვნახავთ ნაკვეთს ან პროექტს.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-cost', 'one-or-two-storey-house', 'common-construction-mistakes'],
+  },
 ];
 
 const en: Guide[] = [
@@ -7426,7 +7525,7 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-11-24',
-    related: ['winter-construction', 'reading-an-estimate', 'house-construction-stages'],
+    related: ['saving-on-construction', 'reading-an-estimate', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[3],
@@ -13606,6 +13705,93 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['house-construction-borjomi-bakuriani', 'building-permit-tbilisi', 'restaurant-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[84],
+    metaTitle: 'House Construction: How to Save Without Losing Quality',
+    metaDescription:
+      'How to save on building a house: a simple form, early decisions, comparing estimates properly, finishing in stages, and where saving is a false economy.',
+    h1: 'House Construction: How to Save on the Budget Without Losing Quality',
+    lead: 'You can save on building a house, but only if you know where money is truly saved and where a saving becomes a future cost. The biggest savings come at the design and planning stage, not during construction. Below we look at how to cut costs while keeping the house reliable.',
+    published: '2026-12-16',
+    sections: [
+      {
+        h2: '1. A simple form and compact plan',
+        paragraphs: [
+          'A house’s shape affects the budget directly. More corners, projections and a complex roof mean more facade area, material and labour. A compact, simple volume is cheaper to build and loses less heat in winter.',
+          'Using floor area well matters too: corridors and unused corners add area but no value. A well-planned layout gives the same comfort on less floor area.',
+        ],
+      },
+      {
+        h2: '2. Decisions before construction starts',
+        paragraphs: [
+          'Changing the plan mid-build is one of the most expensive things you can do: demolishing what is built, new material and lost time. The more decisions you make at design stage, the fewer surprise costs.',
+          'Decide the room layout, bathroom positions, heating system and window sizes in advance. Grouping wet areas together shortens pipe runs and reduces work.',
+        ],
+      },
+      {
+        h2: '3. Comparing estimates properly',
+        paragraphs: [
+          'The lowest price is not always the cheapest. Offers from different construction companies can only be compared when they cover the same works and materials.',
+          'Check what is not included: earthworks, waste removal, utility connections, scaffolding. A detailed estimate that lists labour and materials separately reduces “extra costs” later.',
+        ],
+      },
+      {
+        h2: '4. Where saving is a false economy',
+        paragraphs: [
+          'Some parts cost many times more later if you save on them now: the soil survey, foundation, structure and seismic reinforcement, roof, waterproofing and electrical wiring. All of these hide in walls and in the ground, and fixing them means damaging the finished house.',
+          'Nor is it worth saving on supervision: checking hidden works before they are covered catches mistakes while they are still easy to fix.',
+        ],
+      },
+      {
+        h2: '5. Finishing in stages',
+        paragraphs: [
+          'On a tight budget it is better to finish the structure, roof, facade and services to a good standard and leave some finishes for later. A house can be built to white frame and rooms completed step by step.',
+          'The key is that all hidden work, such as pipes, cables and insulation, is done fully from the start. Adding it later means opening up walls again.',
+        ],
+      },
+      {
+        h2: '6. Energy efficiency as a long-term saving',
+        paragraphs: [
+          'Good insulation, quality windows and the right heating raise the build budget but save on heating every winter. Cutting back here is often a false economy.',
+          'When budgeting, weigh the build cost together with the cost of running the house in the years that follow.',
+        ],
+      },
+      {
+        h2: '7. Materials and delivery',
+        paragraphs: [
+          'Consistent, standard-size materials mean less waste and cutting. Expensive imported material is not always needed: a well-proven local alternative often gives the same result.',
+          'Ordering materials on time and planning deliveries reduces downtime on site, and downtime costs crew time and money.',
+        ],
+      },
+      {
+        h2: '8. A reserve for the unexpected',
+        paragraphs: [
+          'One of the best ways to save is to plan properly, which includes keeping a reserve in the budget. Soil, weather or a change in material prices can alter the plan, and a reserve lets you avoid compromising on quality when that happens.',
+          'Write into the contract how extra works and changes are agreed, so every new cost is approved in advance.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where can you save on building a house?',
+        a: 'Most is saved at the design stage: a simple form, a compact plan, early decisions and comparing estimates properly.',
+      },
+      {
+        q: 'What should you not save on when building a house?',
+        a: 'The foundation, structure, roof, waterproofing, electrical wiring and supervision. Fixing mistakes there costs far more later.',
+      },
+      {
+        q: 'Can I build a house in stages?',
+        a: 'Yes. Often the structure, roof, facade and services are completed together and finishes follow in stages. Hidden works must be done fully from the start.',
+      },
+      {
+        q: 'Can you help optimise the budget?',
+        a: 'Yes. When preparing the estimate we show where savings are possible and where quality is worth keeping. Contact us and we will look at your plot or project.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-cost', 'one-or-two-storey-house', 'common-construction-mistakes'],
   },
 ];
 
