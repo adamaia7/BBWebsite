@@ -109,6 +109,7 @@ export const GUIDE_SLUGS = [
   'kids-room-renovation',
   'guesthouse-construction',
   'saving-on-construction',
+  'bedroom-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -4379,6 +4380,13 @@ const ka: Guide[] = [
           'ელექტრო სამუშაო კვალიფიციურმა ელექტრიკოსმა უნდა შეასრულოს. BAU BILD ელექტროგაყვანილობას რემონტის საერთო გეგმაში აერთიანებს: წერტილები ავეჯთან ერთად იგეგმება, ხაზები კი დაფარვამდე მოწმდება.',
         ],
       },
+      {
+        h2: '8. ძველი ალუმინის გაყვანილობა',
+        paragraphs: [
+          'ბევრ ძველ კორპუსში ბინის გაყვანილობა ალუმინის სადენით არის გაკეთებული. ალუმინი სპილენძზე უფრო მყიფეა, შეერთებებში დროთა განმავლობაში თბება და იჟანგება, და თანამედროვე ტექნიკის დატვირთვას ცუდად უძლებს.',
+          'ამიტომ ძველი ბინის რემონტისას, როცა კედლები მაინც იხსნება, გაყვანილობის სრული შეცვლა სპილენძის სადენით და ახალი ელექტროფარით ჩვეულებრივ ყველაზე გონივრული გადაწყვეტაა. ალუმინის და სპილენძის სადენის პირდაპირ შეერთება არ შეიძლება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -4397,8 +4405,13 @@ const ka: Guide[] = [
         q: 'შეიძლება გაყვანილობის ნაწილობრივ შეცვლა?',
         a: 'შეიძლება, თუ არსებული ნაწილი კარგ მდგომარეობაშია. თუმცა ძველი და ახალი ხაზების შეერთება ფრთხილად უნდა შეფასდეს.',
       },
+      {
+        q: 'უნდა შევცვალო ალუმინის გაყვანილობა ძველ ბინაში?',
+        a: 'ძველი ბინის რემონტისას, როცა კედლები მაინც იხსნება, ალუმინის სადენის სრული შეცვლა სპილენძით და ახალი ფარით ჩვეულებრივ საუკეთესო გადაწყვეტაა.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-16',
     related: ['old-apartment-renovation', 'renovation-sequence', 'kitchen-renovation'],
   },
   {
@@ -7081,7 +7094,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['electrical-rewiring', 'floor-screed', 'apartment-renovation'],
+    related: ['bedroom-renovation', 'electrical-rewiring', 'floor-screed'],
   },
   {
     slug: GUIDE_SLUGS[83],
@@ -7256,6 +7269,86 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-cost', 'one-or-two-storey-house', 'common-construction-mistakes'],
+  },
+  {
+    slug: GUIDE_SLUGS[85],
+    metaTitle: 'საძინებლის რემონტი: განათება, სიჩუმე და შესანახი სივრცე',
+    metaDescription:
+      'საძინებლის რემონტი: ხმის იზოლაცია და ფანჯრები, განათება და ჩამრთველები, როზეტები საწოლთან, ჩაშენებული კარადა, იატაკი, კედლების ფერი და ვენტილაცია.',
+    h1: 'საძინებლის რემონტი: როგორ შევქმნათ მშვიდი და მოხერხებული ოთახი',
+    lead: 'საძინებელი ბინის ყველაზე პირადი ოთახია, და მისი რემონტის მთავარი მიზანი კარგი დასვენებაა. აქ განსაკუთრებით მნიშვნელოვანია სიჩუმე, სწორი განათება, კომფორტული ტემპერატურა და საკმარისი შესანახი სივრცე. ქვემოთ განვიხილავთ, რა უნდა დაიგეგმოს საძინებლის რემონტამდე.',
+    published: '2026-12-16',
+    sections: [
+      {
+        h2: '1. სიჩუმე: ფანჯრები და ხმის იზოლაცია',
+        paragraphs: [
+          'თუ საძინებელი ქუჩისკენ ან სადარბაზოსკენ არის, ხმაურის მთავარი წყარო ხშირად ფანჯარაა. ხარისხიანი მინაპაკეტი და სწორი მონტაჟი ოთახს ბევრად მშვიდს ხდის.',
+          'მეზობელთან საერთო კედელზე დამატებითი ხმის იზოლაციის ფენა შეიძლება მოეწყოს, თუმცა ის ოთახის ფართს ოდნავ ამცირებს. ეს გადაწყვეტილება კედლების მოსწორებამდე უნდა მიიღოთ.',
+        ],
+      },
+      {
+        h2: '2. განათება და ჩამრთველები',
+        paragraphs: [
+          'საძინებელს სჭირდება რამდენიმე სახის შუქი: ზოგადი, რბილი საწოლთან და კარადის განათება. ზოგადი შუქის გამორთვა საწოლიდანაც მოსახერხებელია, ამიტომ ჩამრთველები ორ ადგილას დაგეგმეთ: კართან და საწოლთან.',
+          'თბილი ტონის, ჩამქრალი განათება ძილისწინა საათებისთვის უკეთესია, ვიდრე ძლიერი თეთრი შუქი.',
+        ],
+      },
+      {
+        h2: '3. როზეტები და ელექტროობა',
+        paragraphs: [
+          'როზეტები საწოლის ორივე მხარეს ტელეფონის დასამუხტად და ღამის ნათურისთვის თითქმის აუცილებელია. ასევე დაგეგმეთ წერტილები ტელევიზორისთვის, სამუშაო მაგიდისთვის და კონდიციონერისთვის.',
+          'საწოლის და ავეჯის ადგილი ელექტროსამუშაოებამდე უნდა გადაწყდეს, რომ როზეტები ავეჯის უკან არ აღმოჩნდეს.',
+        ],
+      },
+      {
+        h2: '4. ჩაშენებული კარადა და შესანახი სივრცე',
+        paragraphs: [
+          'ჩაშენებული კარადა ჭერამდე სივრცეს მაქსიმალურად იყენებს და ოთახს მოწესრიგებულს ხდის. ამისთვის კედელი და ჭერი სწორი უნდა იყოს, ხოლო კარადის ადგილას კედელი მყარი დამაგრებისთვის მომზადდეს.',
+          'თუ ბინაში ცალკე გასახდელი ოთახის მოწყობის საშუალებაა, ის საძინებელს ავეჯისგან ათავისუფლებს. ასეთ ოთახს ვენტილაცია და განათება სჭირდება.',
+        ],
+      },
+      {
+        h2: '5. იატაკი',
+        paragraphs: [
+          'საძინებელში ხშირად ირჩევენ თბილ, ფეხქვეშ სასიამოვნო საფარს: პარკეტს, ლამინატს ან ვინილს. ხმის შემცირებისთვის მოჭიმვის ან საფარის ქვეშ იზოლაციის ფენა ქვედა მეზობლისთვისაც სასარგებლოა.',
+          'იატაკის დაგებამდე მოჭიმვა სწორი და მშრალი უნდა იყოს, თორემ საფარი დროთა განმავლობაში ჭრიალს ან დეფორმაციას იწყებს.',
+        ],
+      },
+      {
+        h2: '6. კედლები, ფერი და ფარდები',
+        paragraphs: [
+          'საძინებლისთვის მშვიდი, ჩამქრალი ფერები ჯობს. მატ საღებავზე ნაკლები ანარეკლია და ოთახი უფრო მყუდროდ გამოიყურება.',
+          'ფარდების ან ჟალუზების ადგილი, კარნიზის დამაგრება და შესაძლოა ჭერში ჩამალული ფარდის ღარი რემონტის დროსვე დაგეგმეთ. მუქი ფარდა დილის შუქს აკავებს და ძილს აუმჯობესებს.',
+        ],
+      },
+      {
+        h2: '7. ტემპერატურა და ვენტილაცია',
+        paragraphs: [
+          'ძილისთვის კომფორტული, არც ცხელი და არც ცივი ოთახი საჭიროა. გათბობის რადიატორი ან იატაკის გათბობა და კონდიციონერი ისე უნდა განთავსდეს, რომ ჰაერის ნაკადი პირდაპირ საწოლზე არ მიდიოდეს.',
+          'დახურულ საძინებელს ნიავი სჭირდება. თუ ფანჯრის ხშირად გაღება ხმაურის გამო რთულია, განიხილეთ ვენტილაციის გადაწყვეტა სპეციალისტთან.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით დავიწყოთ საძინებლის რემონტი?',
+        a: 'საწოლის, კარადის და ავეჯის ადგილის განსაზღვრით. მის მიხედვით იგეგმება როზეტები, ჩამრთველები, განათება და ხმის იზოლაცია.',
+      },
+      {
+        q: 'როგორ შევამციროთ ხმაური საძინებელში?',
+        a: 'ხარისხიანი ფანჯრით, საერთო კედელზე ხმის იზოლაციის ფენით და იატაკის საფარის ქვეშ იზოლაციით.',
+      },
+      {
+        q: 'რა განათება ჯობს საძინებელში?',
+        a: 'რამდენიმე წყარო: ზოგადი შუქი, რბილი განათება საწოლთან და კარადის შუქი, ჩამრთველებით კართან და საწოლთან.',
+      },
+      {
+        q: 'აკეთებთ ცალკე ოთახის რემონტს?',
+        a: 'დიახ. ვაკეთებთ როგორც მთელი ბინის, ისე ცალკეული ოთახის რემონტს. დაგვიკავშირდით, ვნახავთ ბინას და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['kids-room-renovation', 'electrical-rewiring', 'wall-leveling'],
   },
 ];
 
@@ -13617,7 +13710,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['electrical-rewiring', 'floor-screed', 'apartment-renovation'],
+    related: ['bedroom-renovation', 'electrical-rewiring', 'floor-screed'],
   },
   {
     slug: GUIDE_SLUGS[83],
@@ -13792,6 +13885,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-cost', 'one-or-two-storey-house', 'common-construction-mistakes'],
+  },
+  {
+    slug: GUIDE_SLUGS[85],
+    metaTitle: 'Bedroom Renovation: Lighting, Quiet and Storage',
+    metaDescription:
+      'Renovating a bedroom: sound insulation and windows, lighting and switches, sockets by the bed, built-in wardrobes, flooring, wall colour and ventilation.',
+    h1: 'Bedroom Renovation: How to Create a Calm, Practical Room',
+    lead: 'The bedroom is the most private room in a flat, and the main aim of its renovation is good rest. Quiet, the right lighting, a comfortable temperature and enough storage matter most here. Below we look at what to plan before a bedroom renovation.',
+    published: '2026-12-16',
+    sections: [
+      {
+        h2: '1. Quiet: windows and sound insulation',
+        paragraphs: [
+          'If the bedroom faces the street or stairwell, the main source of noise is often the window. A quality glazing unit and correct installation make the room much quieter.',
+          'An extra sound insulation layer can be added on a wall shared with a neighbour, though it takes a little floor area. Decide on this before the walls are levelled.',
+        ],
+      },
+      {
+        h2: '2. Lighting and switches',
+        paragraphs: [
+          'A bedroom needs several kinds of light: general, soft light by the bed and wardrobe lighting. It is handy to switch the main light off from the bed, so plan switches in two places: by the door and by the bed.',
+          'Warm-toned, dimmable lighting suits the hours before sleep better than strong white light.',
+        ],
+      },
+      {
+        h2: '3. Sockets and electrics',
+        paragraphs: [
+          'Sockets on both sides of the bed, for charging a phone and a bedside lamp, are almost essential. Also plan points for a TV, a desk and an air conditioner.',
+          'Decide where the bed and furniture go before the electrical work, so sockets don’t end up behind furniture.',
+        ],
+      },
+      {
+        h2: '4. Built-in wardrobes and storage',
+        paragraphs: [
+          'A built-in wardrobe up to the ceiling makes the most of the space and keeps the room tidy. Walls and ceiling must be straight for this, and the wall where the wardrobe goes prepared for solid fixing.',
+          'If the flat allows a separate walk-in wardrobe, it frees the bedroom of furniture. Such a room needs ventilation and lighting.',
+        ],
+      },
+      {
+        h2: '5. Flooring',
+        paragraphs: [
+          'Bedrooms often get a warm finish that is pleasant underfoot: parquet, laminate or vinyl. An insulation layer under the screed or the finish reduces noise, which also helps the neighbour below.',
+          'Before laying the floor the screed must be level and dry, or the finish will start to creak or deform over time.',
+        ],
+      },
+      {
+        h2: '6. Walls, colour and curtains',
+        paragraphs: [
+          'Calm, muted colours suit a bedroom. Matt paint reflects less light and makes the room look cosier.',
+          'Plan curtain or blind positions, rail fixings and perhaps a curtain track recessed into the ceiling during the renovation. Blackout curtains hold back the morning light and improve sleep.',
+        ],
+      },
+      {
+        h2: '7. Temperature and ventilation',
+        paragraphs: [
+          'Sleep needs a comfortable room, neither hot nor cold. Radiators or underfloor heating and the air conditioner should be placed so the airflow does not blow directly onto the bed.',
+          'A closed bedroom needs fresh air. If opening the window often is difficult because of noise, discuss a ventilation solution with a specialist.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where do you start a bedroom renovation?',
+        a: 'By deciding where the bed, wardrobe and furniture go. Sockets, switches, lighting and sound insulation are planned around that.',
+      },
+      {
+        q: 'How can you reduce noise in a bedroom?',
+        a: 'With a quality window, a sound insulation layer on the shared wall and insulation under the floor finish.',
+      },
+      {
+        q: 'What lighting works best in a bedroom?',
+        a: 'Several sources: general light, soft light by the bed and wardrobe lighting, with switches by the door and the bed.',
+      },
+      {
+        q: 'Do you renovate single rooms?',
+        a: 'Yes. We renovate whole flats as well as individual rooms. Contact us and we will look at the flat and prepare an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['kids-room-renovation', 'electrical-rewiring', 'wall-leveling'],
   },
 ];
 
