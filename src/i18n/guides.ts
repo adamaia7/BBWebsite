@@ -110,6 +110,7 @@ export const GUIDE_SLUGS = [
   'guesthouse-construction',
   'saving-on-construction',
   'bedroom-renovation',
+  'construction-waste',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3528,7 +3529,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['apartment-renovation', 'reading-an-estimate', 'renovation-cost-factors'],
+    related: ['construction-waste', 'reading-an-estimate', 'renovation-cost-factors'],
   },
   {
     slug: GUIDE_SLUGS[37],
@@ -6112,6 +6113,13 @@ const ka: Guide[] = [
           'ბოლოს მოითხოვეთ ის, რაც მომავალში დაგჭირდებათ: ფარული მილებისა და კაბელების ფოტოები ან სქემა, მასალებისა და ტექნიკის გარანტიები და შესრულებული სამუშაოს აქტი. შენიშვნების სიაზე კი შეთანხმდით, როდის გასწორდება თითოეული.',
         ],
       },
+      {
+        h2: '7. საბოლოო დასუფთავება და საერთო სივრცეები',
+        paragraphs: [
+          'რემონტის ჩაბარებამდე ბინა სრულად უნდა გასუფთავდეს: სამშენებლო მტვერი, საღებავის და წებოს ლაქები, ნარჩენი და შეფუთვა. მტვრიან ოთახში ზედაპირის ხარვეზები ძნელად ჩანს, ამიტომ შემოწმება მხოლოდ სუფთა ბინაში აქვს აზრი.',
+          'ასევე შეამოწმეთ სადარბაზო, ლიფტი და კიბე: რემონტის კვალი საერთო სივრცეში არ უნდა დარჩეს. რა უნდა გააკეთოს ამისთვის სამშენებლო კომპანიამ, წინასწარ ხელშეკრულებაში ჩაწერეთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -6126,8 +6134,13 @@ const ka: Guide[] = [
         q: 'ჩაბარებას ბოლოს ვაკეთებთ თუ ეტაპებადაც?',
         a: 'უმჯობესია ორივე: ფარული სამუშაოები, მაგალითად ელექტროობა, სანტექნიკა და ჰიდროიზოლაცია, მათ დაფარვამდე მოწმდება, ბოლოს კი მთელი ბინა ერთად.',
       },
+      {
+        q: 'უნდა გასუფთავდეს ბინა რემონტის ჩაბარებამდე?',
+        a: 'დიახ. ბინა და საერთო სივრცეები სუფთა უნდა ჩაბარდეს, რადგან მტვრიან ოთახში ზედაპირის ხარვეზები ძნელად ჩანს. დასუფთავების პასუხისმგებლობა ხელშეკრულებაში იწერება.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-16',
     related: ['construction-contract', 'renovation-sequence', 'common-renovation-mistakes'],
   },
   {
@@ -7349,6 +7362,79 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['kids-room-renovation', 'electrical-rewiring', 'wall-leveling'],
+  },
+  {
+    slug: GUIDE_SLUGS[86],
+    metaTitle: 'სამშენებლო ნარჩენების გატანა რემონტისას: როგორ დავგეგმოთ',
+    metaDescription:
+      'სამშენებლო ნარჩენები რემონტისას: დემონტაჟის ნარჩენი, ტომრები და კონტეინერი, გატანა კორპუსიდან, სადარბაზოს და ლიფტის დაცვა, მეზობლები და ხარჯთაღრიცხვაში ჩაწერა.',
+    h1: 'სამშენებლო ნარჩენების გატანა რემონტისას: როგორ დავგეგმოთ წინასწარ',
+    lead: 'რემონტი, განსაკუთრებით ძველ ბინაში, ბევრ ნარჩენს ქმნის: ძველი ბათქაში, ფილა, ტიხრები, მილები, ფანჯრები და შეფუთვა. თუ მისი გატანა წინასწარ არ დაიგეგმა, ობიექტი იჭედება, სამუშაო ფერხდება და მეზობლებთან პრობლემები იწყება. ქვემოთ განვიხილავთ, როგორ მოვაგვაროთ ეს საკითხი სწორად.',
+    published: '2026-12-16',
+    sections: [
+      {
+        h2: '1. რამდენი ნარჩენი იქნება',
+        paragraphs: [
+          'ნარჩენის რაოდენობა დემონტაჟის მოცულობაზეა დამოკიდებული. ძველი ბინის სრული რემონტისას, როცა ბათქაში, ფილა და ტიხრები იშლება, ნარჩენი ბევრად მეტია, ვიდრე ახალ კორპუსში შავი კარკასიდან დაწყებულ რემონტში.',
+          'ამიტომ ხარჯთაღრიცხვის მომზადებისას დემონტაჟის სამუშაოები და ნარჩენის გატანა ცალკე პუნქტად უნდა შეფასდეს.',
+        ],
+      },
+      {
+        h2: '2. დემონტაჟი და ნარჩენის დახარისხება',
+        paragraphs: [
+          'დემონტაჟის დროს ჯობს ნარჩენი მაშინვე დაიყოს: მძიმე სამშენებლო ნარჩენი, როგორიცაა ბათქაში, აგური და ფილა, ცალკე, ხოლო ლითონი, ხე და შეფუთვა ცალკე. ასე გატანა უფრო მარტივი და სუფთაა.',
+          'ძველი, მაგრამ კარგ მდგომარეობაში მყოფი კარები, რადიატორები ან სანტექნიკა ზოგჯერ ხელახლა გამოყენებას იმსახურებს. ეს დემონტაჟამდე გადაწყვიტეთ, რომ ფრთხილად მოიხსნას.',
+        ],
+      },
+      {
+        h2: '3. ტომრები, კონტეინერი და გატანის გრაფიკი',
+        paragraphs: [
+          'მცირე რემონტისას ნარჩენი ჩვეულებრივ ტომრებით გააქვთ. დიდი დემონტაჟისას კი ხშირად სპეციალური კონტეინერი ან სატვირთო მანქანა სჭირდება. კონტეინერის ქუჩაში ან ეზოში დადგმა შეიძლება ნებართვას ან შეთანხმებას მოითხოვდეს, რაც წინასწარ უნდა დაზუსტდეს.',
+          'ყველაზე უკეთესია, როცა ნარჩენი ობიექტზე არ გროვდება და რეგულარულად გააქვთ. ასე ბინაში სამუშაო სივრცე რჩება და მასალები არ ზიანდება.',
+        ],
+      },
+      {
+        h2: '4. სადარბაზო, ლიფტი და მეზობლები',
+        paragraphs: [
+          'ნარჩენის გატანა საერთო სივრცეზე გადის, ამიტომ სადარბაზო და ლიფტი უნდა დაცული იყოს: იატაკზე დამცავი საფარი, ლიფტის კედლებზე დაცვა და ტომრები, რომლებიც არ იხევა.',
+          'ხმაურიანი დემონტაჟი და ნარჩენის გატანა ჯობს დღის საათებში მოხდეს. მეზობლების ან ამხანაგობის წინასწარ გაფრთხილება ბევრ უთანხმოებას აგვარიდებს.',
+        ],
+      },
+      {
+        h2: '5. სად მიდის ნარჩენი',
+        paragraphs: [
+          'სამშენებლო ნარჩენი ჩვეულებრივ საყოფაცხოვრებო ნაგავთან ერთად არ უნდა გადაიყაროს. ის ადგილობრივი წესებით, ამისთვის განკუთვნილ ადგილას უნდა გავიდეს.',
+          'როცა გატანას სამშენებლო კომპანია აკეთებს, წინასწარ გაარკვიეთ, ვინ არის პასუხისმგებელი და შედის თუ არა ეს მომსახურება ფასში.',
+        ],
+      },
+      {
+        h2: '6. ხარჯთაღრიცხვა და ხელშეკრულება',
+        paragraphs: [
+          'ნარჩენის გატანა ხშირად ავიწყდებათ და მოგვიანებით „დამატებით ხარჯად“ ჩნდება. ამიტომ ხარჯთაღრიცხვაში და ხელშეკრულებაში ჩაწერეთ, ვინ აწყობს დემონტაჟს, ვინ ატარებს ნარჩენს და როგორ ხდება საბოლოო დასუფთავება.',
+          'რემონტის დასრულებისას ბინა და საერთო სივრცეები სუფთა უნდა ჩაბარდეს: მხოლოდ ამის შემდეგ შეიძლება მოპირკეთების და ავეჯის საბოლოო შემოწმება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'ვინ ატანს სამშენებლო ნარჩენებს რემონტისას?',
+        a: 'ეს ხელშეკრულებაში უნდა ეწეროს. ხშირად დემონტაჟს და ნარჩენის გატანას სამშენებლო კომპანია აწყობს, მაგრამ ფასში შესვლა წინასწარ უნდა დაზუსტდეს.',
+      },
+      {
+        q: 'შეიძლება სამშენებლო ნარჩენის ნაგავში გადაყრა?',
+        a: 'ჩვეულებრივ არა. სამშენებლო ნარჩენი ადგილობრივი წესებით, ამისთვის განკუთვნილ ადგილას უნდა გავიდეს.',
+      },
+      {
+        q: 'როგორ დავიცვათ სადარბაზო და ლიფტი რემონტისას?',
+        a: 'დამცავი საფარით იატაკზე და ლიფტის კედლებზე, მყარი ტომრებით და ნარჩენის რეგულარული გატანით, დღის საათებში.',
+      },
+      {
+        q: 'შედის ნარჩენის გატანა თქვენს ხარჯთაღრიცხვაში?',
+        a: 'ხარჯთაღრიცხვაში დემონტაჟს და ნარჩენის გატანას ცალკე პუნქტად ვწერთ, რომ წინასწარ ჩანდეს. დაგვიკავშირდით, ვნახავთ ობიექტს.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovating-while-living', 'stairwell-renovation', 'buying-materials'],
   },
 ];
 
@@ -10227,7 +10313,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['apartment-renovation', 'reading-an-estimate', 'renovation-for-foreign-buyers'],
+    related: ['construction-waste', 'reading-an-estimate', 'renovation-cost-factors'],
   },
   {
     slug: GUIDE_SLUGS[37],
@@ -13965,6 +14051,79 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['kids-room-renovation', 'electrical-rewiring', 'wall-leveling'],
+  },
+  {
+    slug: GUIDE_SLUGS[86],
+    metaTitle: 'Construction Waste Removal During a Renovation',
+    metaDescription:
+      'Construction waste in a renovation: demolition debris, bags and skips, removal from an apartment block, protecting the stairwell and lift, neighbours and the estimate.',
+    h1: 'Construction Waste Removal During a Renovation: How to Plan Ahead',
+    lead: 'A renovation, especially in an old flat, creates a lot of waste: old plaster, tiles, partitions, pipes, windows and packaging. If its removal is not planned in advance, the site clogs up, work slows down and problems with neighbours begin. Below we look at how to handle it properly.',
+    published: '2026-12-16',
+    sections: [
+      {
+        h2: '1. How much waste there will be',
+        paragraphs: [
+          'The amount of waste depends on the scope of demolition. In a full renovation of an old flat, where plaster, tiles and partitions come out, there is far more waste than in a new-build flat starting from black frame.',
+          'So when preparing the estimate, demolition and waste removal should be priced as a separate item.',
+        ],
+      },
+      {
+        h2: '2. Demolition and sorting',
+        paragraphs: [
+          'During demolition it is best to sort waste straight away: heavy construction debris such as plaster, brick and tile separately, and metal, wood and packaging separately. This makes removal simpler and cleaner.',
+          'Old doors, radiators or sanitaryware in good condition sometimes deserve reuse. Decide this before demolition so they are removed carefully.',
+        ],
+      },
+      {
+        h2: '3. Bags, skips and a removal schedule',
+        paragraphs: [
+          'In a small renovation waste usually goes out in bags. Larger demolition often needs a skip or a truck. Placing a skip in the street or yard may require a permit or agreement, which should be checked in advance.',
+          'It is best when waste does not pile up on site and is removed regularly. That keeps working space in the flat and protects materials from damage.',
+        ],
+      },
+      {
+        h2: '4. Stairwell, lift and neighbours',
+        paragraphs: [
+          'Waste removal passes through shared spaces, so the stairwell and lift must be protected: a protective floor covering, lift wall protection and bags that don’t tear.',
+          'Noisy demolition and waste removal are best done during daytime hours. Warning neighbours or the residents’ association in advance avoids a lot of disputes.',
+        ],
+      },
+      {
+        h2: '5. Where the waste goes',
+        paragraphs: [
+          'Construction waste usually should not be thrown out with household rubbish. It must go to a designated place in line with local rules.',
+          'When the construction company handles removal, find out in advance who is responsible and whether the service is included in the price.',
+        ],
+      },
+      {
+        h2: '6. The estimate and contract',
+        paragraphs: [
+          'Waste removal is often forgotten and later appears as an “extra cost”. So write into the estimate and contract who handles demolition, who removes the waste and how the final clean is done.',
+          'At completion the flat and shared spaces should be handed over clean: only then can finishes and furniture be properly checked.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Who removes construction waste during a renovation?',
+        a: 'That should be written into the contract. Often the construction company arranges demolition and removal, but whether it is included in the price should be confirmed in advance.',
+      },
+      {
+        q: 'Can construction waste go in household bins?',
+        a: 'Usually not. Construction waste must go to a designated place in line with local rules.',
+      },
+      {
+        q: 'How do you protect the stairwell and lift during a renovation?',
+        a: 'With protective covering on the floor and lift walls, strong bags and regular waste removal during daytime hours.',
+      },
+      {
+        q: 'Is waste removal included in your estimate?',
+        a: 'We list demolition and waste removal as a separate item in the estimate, so it is visible up front. Contact us and we will look at the site.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovating-while-living', 'stairwell-renovation', 'buying-materials'],
   },
 ];
 
