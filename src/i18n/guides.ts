@@ -111,6 +111,7 @@ export const GUIDE_SLUGS = [
   'saving-on-construction',
   'bedroom-renovation',
   'construction-waste',
+  'living-room-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -7361,7 +7362,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['kids-room-renovation', 'electrical-rewiring', 'wall-leveling'],
+    related: ['living-room-renovation', 'kids-room-renovation', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[86],
@@ -7435,6 +7436,86 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovating-while-living', 'stairwell-renovation', 'buying-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[87],
+    metaTitle: 'მისაღები ოთახის რემონტი: გეგმარება, განათება და ზონები',
+    metaDescription:
+      'მისაღები ოთახის რემონტი: ავეჯის განლაგება და ზონები, მრავალდონიანი განათება, როზეტები და ტელევიზორის კედელი, იატაკი, აკუსტიკა და სამზარეულოსთან გაერთიანება.',
+    h1: 'მისაღები ოთახის რემონტი: როგორ დავგეგმოთ ოჯახის მთავარი სივრცე',
+    lead: 'მისაღები ოთახი ოჯახის ცენტრია: აქ ისვენებენ, სტუმრებს ხვდებიან, უყურებენ ტელევიზორს და ხშირად ჭამენ კიდეც. ამიტომ მისი რემონტი იწყება არა მასალის არჩევით, არამედ იმის გადაწყვეტით, როგორ გამოიყენებთ ოთახს. ქვემოთ განვიხილავთ, რა უნდა დაიგეგმოს რემონტის დაწყებამდე.',
+    published: '2026-12-17',
+    sections: [
+      {
+        h2: '1. როგორ გამოიყენებთ ოთახს',
+        paragraphs: [
+          'ჯერ ჩამოწერეთ, რა ხდება მისაღებში: დასვენება დივანზე, ტელევიზორი, სასადილო მაგიდა, სამუშაო კუთხე ან ბავშვების თამაში. ყოველი ფუნქცია თავის ადგილს, განათებას და როზეტებს მოითხოვს.',
+          'ავეჯის განლაგების გეგმა რემონტის საფუძველია: მის მიხედვით წყდება, სად იქნება შუქი, ჩამრთველები, როზეტები და ინტერნეტის წერტილი.',
+        ],
+      },
+      {
+        h2: '2. ზონები ერთ ოთახში',
+        paragraphs: [
+          'დიდ მისაღებში ზონები შეიძლება გამოიყოს განათებით, იატაკის საფარით, ჭერის დონით ან ავეჯით, კედლების აშენების გარეშე. ასე ოთახი ღია რჩება, მაგრამ თითოეულ კუთხეს თავისი ხასიათი აქვს.',
+          'თუ ზონებს თაბაშირმუყაოს ტიხრით ან თაროთი ყოფთ, ეს გადაწყვეტილება ელექტროსამუშაოებამდე უნდა იყოს მიღებული.',
+        ],
+      },
+      {
+        h2: '3. მრავალდონიანი განათება',
+        paragraphs: [
+          'მისაღებს ერთი ჭაღი იშვიათად ჰყოფნის. კარგად მუშაობს რამდენიმე დონე: ზოგადი განათება, ლოკალური შუქი დივანთან და მაგიდასთან, და დეკორატიული განათება თაროებზე ან ნიშებში.',
+          'სხვადასხვა ჯგუფის ცალ-ცალკე ჩართვა და ჩამქრობი ოთახის განწყობას დღისა და საღამოს მიხედვით ცვლის. ეს ყველაფერი გაყვანილობის ეტაპზე უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '4. ტელევიზორის კედელი და ტექნიკა',
+        paragraphs: [
+          'ტელევიზორის კედელზე წინასწარ დაგეგმეთ როზეტები, ინტერნეტის კაბელი და ღარი ან მილი, რომლითაც კაბელები კედელში დაიმალება. თუ ტელევიზორი კედელზე იკიდება, ამ ადგილას კედელი მყარი დამაგრებისთვის უნდა მომზადდეს.',
+          'ასევე იფიქრეთ ხმის სისტემაზე, როუტერზე და სხვა ტექნიკაზე, რომ ოთახში ზედმეტი სადენები არ ჩანდეს.',
+        ],
+      },
+      {
+        h2: '5. იატაკი და აკუსტიკა',
+        paragraphs: [
+          'მისაღების იატაკი ყველაზე მეტ დატვირთვას იღებს, ამიტომ გამძლე და ადვილად მოსავლელი საფარი ჯობს: პარკეტი, ლამინატი ან ხარისხიანი ვინილი. სამზარეულოსთან გაერთიანებულ ოთახში ზოგჯერ სასადილო ზონაში ფილას იყენებენ.',
+          'დიდ, მყარ ზედაპირიან ოთახში ხმა ექოს იძლევა. ხალიჩა, ფარდები, რბილი ავეჯი და ზოგჯერ აკუსტიკური პანელები ოთახს უფრო მყუდროს ხდის.',
+        ],
+      },
+      {
+        h2: '6. სამზარეულოსთან გაერთიანება',
+        paragraphs: [
+          'ბევრი მისაღებს სამზარეულოსთან აერთიანებს. ამის დაწყებამდე უნდა გაირკვეს, არის თუ არა მათ შორის კედელი მზიდი, ხოლო გაზის ქურის შემთხვევაში უსაფრთხოების საკითხი სპეციალისტთან დაზუსტდეს.',
+          'ღია სივრცეში ძლიერი გამწოვი, ერთიანი იატაკი ან მკაფიო საზღვარი ზონებს შორის, და კარგად დაგეგმილი განათება განსაკუთრებით მნიშვნელოვანია.',
+        ],
+      },
+      {
+        h2: '7. ფერი, ფანჯრები და ბუნებრივი შუქი',
+        paragraphs: [
+          'მისაღების ფერი ფანჯრების მიმართულებაზე და ბუნებრივ შუქზეა დამოკიდებული: ჩრდილოეთის ოთახში თბილი ტონები ჯობს, ძალიან მზიან ოთახში კი ფარდები და ჟალუზები მზის კონტროლს ეხმარება.',
+          'თუ ფანჯრების შეცვლას გეგმავთ, ეს რემონტის დასაწყისში გააკეთეთ, ფერდოებისა და შეღებვის სამუშაოებამდე.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით დავიწყოთ მისაღები ოთახის რემონტი?',
+        a: 'ავეჯის განლაგების და ოთახის ფუნქციების განსაზღვრით. მის მიხედვით იგეგმება განათება, როზეტები, ზონები და იატაკი.',
+      },
+      {
+        q: 'როგორ გავყოთ მისაღები ზონებად კედლის გარეშე?',
+        a: 'განათებით, იატაკის საფარით, ჭერის დონით ან ავეჯით. ასე ოთახი ღია რჩება და თითოეულ ზონას თავისი ხასიათი აქვს.',
+      },
+      {
+        q: 'როგორ დავმალოთ ტელევიზორის კაბელები?',
+        a: 'კედელში წინასწარ ჩადებული მილით ან ღარით, რაც გაყვანილობის ეტაპზე უნდა დაიგეგმოს, ტელევიზორის ადგილის მიხედვით.',
+      },
+      {
+        q: 'აკეთებთ მისაღები ოთახის რემონტს ცალკე?',
+        a: 'დიახ. ვაკეთებთ როგორც მთელი ბინის, ისე ცალკეული ოთახის რემონტს. დაგვიკავშირდით, ვნახავთ ბინას და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bedroom-renovation', 'kitchen-renovation', 'electrical-rewiring'],
   },
 ];
 
@@ -8362,9 +8443,9 @@ const en: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[12],
-    metaTitle: 'Renovation Cost in Tbilisi: What Determines the Price | BAU BILD',
+    metaTitle: 'Renovation Cost in Tbilisi: Apartments, Basements, Balconies | BAU BILD',
     metaDescription:
-      'What drives renovation cost: the starting condition, scope of work, materials, building services, design details and mid-project changes. How to get an accurate estimate.',
+      'What drives renovation cost for apartments, basements and balconies: starting condition, scope, materials, services, damp and waterproofing, and how to get an accurate estimate.',
     h1: 'Renovation Cost: What Determines the Price',
     lead: 'Renovation cost is the question people ask most, and there is no single answer: two apartments of the same size can need very different budgets. Here we explain what makes up the final price and how to get an accurate estimate.',
     published: '2026-11-22',
@@ -8418,6 +8499,13 @@ const en: Guide[] = [
           'When comparing several quotes, check that you are comparing the same work and materials. The lowest price often means some work is simply missing from the estimate.',
         ],
       },
+      {
+        h2: '8. Basement and balcony renovation: what drives the cost',
+        paragraphs: [
+          'A basement renovation is priced mainly by damp. If the walls and floor are dry, the work is close to an ordinary room. If there is groundwater or condensation, waterproofing, drainage and ventilation come first, and that is often the largest part of the budget. Ceiling height, daylight and whether heating and electrics must be brought in also matter.',
+          'A balcony or loggia renovation depends on the condition of the slab and railing, the type of glazing (cold or warm), insulation and whether it will be joined to a room. An open balcony also needs proper waterproofing. Each of these is a separate line in the estimate, so prices for “a balcony” vary widely.',
+        ],
+      },
     ],
     faq: [
       {
@@ -8432,8 +8520,17 @@ const en: Guide[] = [
         q: 'Are materials included in the estimate?',
         a: 'As you prefer: we can choose and buy the materials, or work with ones you have chosen. Either way, the estimate lists works and materials separately.',
       },
+      {
+        q: 'What affects the cost of a basement renovation?',
+        a: 'Mostly damp: waterproofing, drainage and ventilation if there is groundwater or condensation. Ceiling height, daylight and bringing in heating and electrics also matter.',
+      },
+      {
+        q: 'What affects the cost of a balcony renovation?',
+        a: 'The condition of the slab and railing, cold or warm glazing, insulation, waterproofing of an open balcony and whether it is joined to a room.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-17',
     related: ['buying-materials', 'cosmetic-vs-full-renovation', 'office-renovation'],
   },
   {
@@ -14050,7 +14147,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['kids-room-renovation', 'electrical-rewiring', 'wall-leveling'],
+    related: ['living-room-renovation', 'kids-room-renovation', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[86],
@@ -14124,6 +14221,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovating-while-living', 'stairwell-renovation', 'buying-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[87],
+    metaTitle: 'Living Room Renovation: Layout, Lighting and Zones',
+    metaDescription:
+      'Renovating a living room: furniture layout and zones, layered lighting, sockets and the TV wall, flooring, acoustics and opening up to the kitchen.',
+    h1: 'Living Room Renovation: How to Plan the Heart of the Home',
+    lead: 'The living room is the centre of family life: people relax here, meet guests, watch TV and often eat too. So its renovation starts not with choosing materials but with deciding how you will use the room. Below we look at what to plan before work begins.',
+    published: '2026-12-17',
+    sections: [
+      {
+        h2: '1. How you will use the room',
+        paragraphs: [
+          'First list what happens in the living room: relaxing on the sofa, TV, a dining table, a work corner or children’s play. Each function needs its own place, lighting and sockets.',
+          'The furniture layout plan is the basis of the renovation: it decides where lights, switches, sockets and the data point go.',
+        ],
+      },
+      {
+        h2: '2. Zones in one room',
+        paragraphs: [
+          'In a large living room zones can be defined by lighting, flooring, ceiling level or furniture, without building walls. The room stays open but each corner has its own character.',
+          'If you divide zones with a plasterboard partition or shelving, decide this before the electrical work.',
+        ],
+      },
+      {
+        h2: '3. Layered lighting',
+        paragraphs: [
+          'One chandelier is rarely enough for a living room. Several layers work well: general lighting, local light by the sofa and table, and accent lighting on shelves or in niches.',
+          'Switching groups separately and using dimmers changes the mood of the room between day and evening. All of this must be planned at the wiring stage.',
+        ],
+      },
+      {
+        h2: '4. The TV wall and electronics',
+        paragraphs: [
+          'On the TV wall, plan sockets, a data cable and a chase or conduit to hide cables in the wall. If the TV will be wall-mounted, prepare the wall there for solid fixing.',
+          'Also think about a sound system, the router and other devices, so no stray cables are visible in the room.',
+        ],
+      },
+      {
+        h2: '5. Flooring and acoustics',
+        paragraphs: [
+          'The living room floor takes the most wear, so a durable, easy-care finish is best: parquet, laminate or quality vinyl. In a room open to the kitchen, tiles are sometimes used in the dining area.',
+          'A large room with hard surfaces echoes. A rug, curtains, upholstered furniture and sometimes acoustic panels make it cosier.',
+        ],
+      },
+      {
+        h2: '6. Opening up to the kitchen',
+        paragraphs: [
+          'Many people join the living room to the kitchen. Before starting, find out whether the wall between them is load-bearing, and with a gas hob confirm the safety question with a specialist.',
+          'In an open space a powerful extractor, a continuous floor or a clear boundary between zones, and well-planned lighting matter even more.',
+        ],
+      },
+      {
+        h2: '7. Colour, windows and daylight',
+        paragraphs: [
+          'Living room colour depends on window orientation and daylight: warm tones suit a north-facing room, while in a very sunny room curtains and blinds help control the sun.',
+          'If you plan to replace windows, do it at the start of the renovation, before the reveals and painting.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where do you start a living room renovation?',
+        a: 'By deciding the furniture layout and what the room is for. Lighting, sockets, zones and flooring are planned around that.',
+      },
+      {
+        q: 'How can a living room be zoned without walls?',
+        a: 'With lighting, flooring, ceiling level or furniture. The room stays open and each zone has its own character.',
+      },
+      {
+        q: 'How do you hide TV cables?',
+        a: 'With a conduit or chase built into the wall in advance, planned at the wiring stage around the TV position.',
+      },
+      {
+        q: 'Do you renovate just the living room?',
+        a: 'Yes. We renovate whole flats as well as individual rooms. Contact us and we will look at the flat and prepare an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bedroom-renovation', 'kitchen-renovation', 'electrical-rewiring'],
   },
 ];
 
