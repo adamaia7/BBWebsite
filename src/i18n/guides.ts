@@ -112,6 +112,7 @@ export const GUIDE_SLUGS = [
   'bedroom-renovation',
   'construction-waste',
   'living-room-renovation',
+  'accessible-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2581,7 +2582,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-06',
-    related: ['bathroom-waterproofing', 'kitchen-renovation', 'renovation-sequence'],
+    related: ['accessible-renovation', 'bathroom-waterproofing', 'kitchen-renovation'],
   },
   {
     slug: GUIDE_SLUGS[27],
@@ -6333,6 +6334,13 @@ const ka: Guide[] = [
           'ხშირად უფრო მარტივი გამოსავალია ფანჯრისა და კარის ბლოკის მოხსნა და ფართო გასასვლელის მოწყობა იქ, სადაც კედელი არ ეხება.',
         ],
       },
+      {
+        h2: '7. რა განსაზღვრავს აივნის რემონტის ღირებულებას',
+        paragraphs: [
+          'აივნის რემონტის ფასი ერთნაირი არ არის, რადგან ყოველ აივანს სხვადასხვა სამუშაო სჭირდება. მთავარი ფაქტორებია ფილისა და მოაჯირის მდგომარეობა, შემინვის ტიპი (ცივი თუ თბილი), თბოიზოლაცია, იატაკი და ის, უერთდება თუ არა აივანი ოთახს.',
+          'ძველ კორპუსში ხშირად პირველ რიგში ფილის კიდის და მოაჯირის გამაგრებაა საჭირო, და მხოლოდ ამის შემდეგ შეიძლება შემინვა და მოპირკეთება. ამიტომ ზუსტი ფასი აივნის დათვალიერების და დეტალური ხარჯთაღრიცხვის შემდეგ ჩანს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -6347,8 +6355,13 @@ const ka: Guide[] = [
         q: 'რა უნდა შევამოწმო ძველ აივანზე რემონტამდე?',
         a: 'ფილის ქვედა მხარე და კიდეები, არმატურა, ბზარები და მოაჯირის სიმყარე. თუ კონსტრუქცია დაზიანებულია, ჯერ მისი გამაგრება ხდება.',
       },
+      {
+        q: 'რაზეა დამოკიდებული აივნის რემონტის ფასი?',
+        a: 'ფილისა და მოაჯირის მდგომარეობაზე, შემინვის ტიპზე, თბოიზოლაციაზე, იატაკზე და იმაზე, უერთდება თუ არა აივანი ოთახს. ზუსტი ფასი დათვალიერების შემდეგ ხარჯთაღრიცხვაში ჩანს.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-17',
     related: ['window-replacement', 'bathroom-waterproofing', 'renovation-isani-samgori'],
   },
   {
@@ -7516,6 +7529,86 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bedroom-renovation', 'kitchen-renovation', 'electrical-rewiring'],
+  },
+  {
+    slug: GUIDE_SLUGS[88],
+    metaTitle: 'ბინის რემონტი ხანდაზმულებისთვის: უსაფრთხო აბაზანა და ზღურბლები',
+    metaDescription:
+      'ბინის რემონტი ხანდაზმული ოჯახის წევრისთვის: ზღურბლების მოხსნა, უსაფრთხო შხაპი და სახელურები, სრიალს მედეგი იატაკი, განათება, ჩამრთველები და ფართო კარები.',
+    h1: 'ბინის რემონტი ხანდაზმულებისთვის: როგორ გავხადოთ სახლი უსაფრთხო და მოხერხებული',
+    lead: 'როცა ბინაში ხანდაზმული ადამიანი ცხოვრობს, რემონტი კარგი შესაძლებლობაა, რომ სახლი უფრო უსაფრთხო და მოსახერხებელი გახდეს. მცირე დეტალები, როგორიცაა ზღურბლი, სრიალა ფილა ან ბნელი დერეფანი, ყოველდღიურ ცხოვრებაში დიდ რისკს ქმნის. ქვემოთ განვიხილავთ, რა უნდა გავითვალისწინოთ რემონტისას.',
+    published: '2026-12-17',
+    sections: [
+      {
+        h2: '1. ზღურბლები და ერთ დონეზე იატაკი',
+        paragraphs: [
+          'ზღურბლები და იატაკის სიმაღლის სხვაობა ოთახებს შორის წაქცევის ყველაზე ხშირი მიზეზია. რემონტისას მოჭიმვით შესაძლებელია ყველა ოთახში იატაკის ერთ დონეზე მოყვანა.',
+          'სადაც სიმაღლის სხვაობის მოხსნა შეუძლებელია, ის რბილი, დახრილი გადასასვლელით უნდა მოგვარდეს და არა მკვეთრი საფეხურით.',
+        ],
+      },
+      {
+        h2: '2. უსაფრთხო აბაზანა',
+        paragraphs: [
+          'აბაზანაში ყველაზე მეტი რისკია. მაღალი კიდის მქონე აბაზანის ნაცვლად ხშირად ირჩევენ ზღურბლის გარეშე შხაპს, იატაკის დახრით ტრაპისკენ. ასეთი შხაპი სწორ ჰიდროიზოლაციას და იატაკის ზუსტ დახრას მოითხოვს.',
+          'შხაპთან და უნიტაზთან კედელზე მყარად დამაგრებული სახელურები და, საჭიროების შემთხვევაში, დასაჯდომი სკამი დამოუკიდებლობას ინარჩუნებს. სახელურის ადგილას კედელი წინასწარ უნდა გამაგრდეს.',
+        ],
+      },
+      {
+        h2: '3. სრიალს მედეგი იატაკი',
+        paragraphs: [
+          'სველ წერტილებში და შესასვლელში სრიალს მედეგი ფილა უნდა იყოს. პრიალა, გლუვი ფილა ლამაზია, მაგრამ სველ მდგომარეობაში საშიშია.',
+          'ოთახებში თბილი, არასრიალა საფარი და მყარად დამაგრებული ხალიჩები ან მათი გარეშე ცხოვრება წაქცევის რისკს ამცირებს.',
+        ],
+      },
+      {
+        h2: '4. განათება და ჩამრთველები',
+        paragraphs: [
+          'ასაკთან ერთად კარგი განათება უფრო მნიშვნელოვანი ხდება. დერეფანში, აბაზანისკენ მიმავალ გზაზე და საწოლთან სუსტი ღამის შუქი ან მოძრაობის სენსორიანი განათება ღამით უსაფრთხო გადაადგილებას ეხმარება.',
+          'ჩამრთველები კართან მისაწვდომ სიმაღლეზე, ხოლო როზეტები ოდნავ იატაკზე მაღლა განათავსეთ, რომ დახრა არ დასჭირდეს.',
+        ],
+      },
+      {
+        h2: '5. კარები და გადაადგილება',
+        paragraphs: [
+          'თუ ოჯახის წევრი ჯოხით, ჩოჩიალით ან ეტლით გადაადგილდება, კარების სიგანე და ოთახებში თავისუფალი გასასვლელები მნიშვნელოვანია. კარის გაფართოება ტიხარზე ჩვეულებრივ შესაძლებელია, მზიდ კედელზე კი მხოლოდ ინჟინრის დასკვნით.',
+          'ადვილად გასაღები სახელურები, მრგვალის ნაცვლად ბერკეტიანი, სუსტი ხელებისთვის ბევრად მოსახერხებელია.',
+        ],
+      },
+      {
+        h2: '6. სამზარეულო და შესანახი სივრცე',
+        paragraphs: [
+          'სამზარეულოში ხშირად გამოყენებადი ნივთები ისეთ სიმაღლეზე უნდა იყოს, რომ არც სკამზე დგომა და არც ღრმად დახრა არ დასჭირდეს. გამოსაწევი უჯრები ღრმა თაროებზე უფრო მოსახერხებელია.',
+          'კარადებში და ნიშებში შიდა განათება ნივთების პოვნას აადვილებს.',
+        ],
+      },
+      {
+        h2: '7. დაგეგმვა მომავლისთვის',
+        paragraphs: [
+          'უმჯობესია, რემონტი არა მხოლოდ დღევანდელ, არამედ მომავალ საჭიროებებსაც ითვალისწინებდეს. მაგალითად, სახელურის დასამაგრებლად კედლის გამაგრება ახლა მარტივია, მოგვიანებით კი ფილის მოხსნას მოითხოვს.',
+          'რემონტის დაწყებამდე ისაუბრეთ თავად ოჯახის წევრთან: რა უჭირს სახლში ყველაზე მეტად. ეს საუკეთესო საწყისია გეგმისთვის.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'როგორ გავხადოთ აბაზანა უსაფრთხო ხანდაზმულისთვის?',
+        a: 'ზღურბლის გარეშე შხაპით, სრიალს მედეგი ფილით, მყარად დამაგრებული სახელურებით და კარგი განათებით. სახელურის ადგილას კედელი წინასწარ უნდა გამაგრდეს.',
+      },
+      {
+        q: 'შეიძლება ზღურბლების მოხსნა ძველ ბინაში?',
+        a: 'ხშირად კი. მოჭიმვით იატაკი ერთ დონეზე მოდის, ხოლო სადაც სხვაობის მოხსნა შეუძლებელია, რბილი, დახრილი გადასასვლელი კეთდება.',
+      },
+      {
+        q: 'რა იატაკი ჯობს ხანდაზმულისთვის?',
+        a: 'სრიალს მედეგი საფარი, განსაკუთრებით სველ წერტილებში და შესასვლელში, და ერთ დონეზე მოყვანილი იატაკი ზღურბლების გარეშე.',
+      },
+      {
+        q: 'აკეთებთ ბინის ადაპტაციას ხანდაზმული ოჯახის წევრისთვის?',
+        a: 'დიახ. რემონტის დაგეგმვისას ვითვალისწინებთ უსაფრთხო აბაზანას, ზღურბლებს, განათებას და გადაადგილებას. დაგვიკავშირდით, ვნახავთ ბინას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-renovation', 'electrical-rewiring', 'floor-screed'],
   },
 ];
 
@@ -9590,7 +9683,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['bathroom-waterproofing', 'kitchen-renovation', 'renovation-sequence'],
+    related: ['accessible-renovation', 'bathroom-waterproofing', 'kitchen-renovation'],
   },
   {
     slug: GUIDE_SLUGS[27],
@@ -14301,6 +14394,86 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bedroom-renovation', 'kitchen-renovation', 'electrical-rewiring'],
+  },
+  {
+    slug: GUIDE_SLUGS[88],
+    metaTitle: 'Renovating a Flat for Older People: Safe Bathroom and Thresholds',
+    metaDescription:
+      'Renovating a flat for an older family member: removing thresholds, a safe shower and grab rails, non-slip flooring, lighting, switches and wider doors.',
+    h1: 'Renovating for Older People: How to Make a Home Safe and Easy to Use',
+    lead: 'When an older person lives in the flat, a renovation is a good chance to make the home safer and easier to use. Small details such as a threshold, slippery tiles or a dark corridor create real everyday risks. Below we look at what to consider during a renovation.',
+    published: '2026-12-17',
+    sections: [
+      {
+        h2: '1. Thresholds and level floors',
+        paragraphs: [
+          'Thresholds and differences in floor level between rooms are among the most common causes of falls. During a renovation, the screed can bring all rooms to one level.',
+          'Where a level difference cannot be removed, it should be handled with a gentle ramp rather than a sharp step.',
+        ],
+      },
+      {
+        h2: '2. A safe bathroom',
+        paragraphs: [
+          'The bathroom carries the most risk. Instead of a high-sided bath, many people choose a level-access shower with the floor falling to a drain. Such a shower requires proper waterproofing and an accurate floor fall.',
+          'Grab rails firmly fixed to the wall by the shower and toilet, and a shower seat where needed, preserve independence. The wall must be reinforced in advance where the rails go.',
+        ],
+      },
+      {
+        h2: '3. Non-slip flooring',
+        paragraphs: [
+          'Wet areas and the entrance should have non-slip tiles. Polished, smooth tiles look good but are dangerous when wet.',
+          'In rooms, a warm, non-slip finish and firmly fixed rugs, or no rugs at all, reduce the risk of falls.',
+        ],
+      },
+      {
+        h2: '4. Lighting and switches',
+        paragraphs: [
+          'Good lighting becomes more important with age. A soft night light or motion-sensor lighting in the corridor, on the way to the bathroom and by the bed helps people move safely at night.',
+          'Place switches at an easy height by the door, and sockets a little higher above the floor so no bending is needed.',
+        ],
+      },
+      {
+        h2: '5. Doors and moving around',
+        paragraphs: [
+          'If a family member uses a stick, walker or wheelchair, door width and clear routes through rooms matter. Widening a door in a partition is usually possible; in a load-bearing wall, only with an engineer’s assessment.',
+          'Lever handles instead of round knobs are much easier for weaker hands.',
+        ],
+      },
+      {
+        h2: '6. Kitchen and storage',
+        paragraphs: [
+          'In the kitchen, everyday items should sit at a height that needs neither a step stool nor deep bending. Pull-out drawers are easier than deep shelves.',
+          'Lighting inside cupboards and niches makes things easier to find.',
+        ],
+      },
+      {
+        h2: '7. Planning for the future',
+        paragraphs: [
+          'It is best when a renovation plans for future needs, not just today’s. For example, reinforcing a wall for a grab rail is easy now but later means removing tiles.',
+          'Before the renovation, talk to the family member themselves about what they find hardest at home. That is the best starting point for the plan.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How do you make a bathroom safe for an older person?',
+        a: 'With a level-access shower, non-slip tiles, firmly fixed grab rails and good lighting. The wall must be reinforced in advance where the rails go.',
+      },
+      {
+        q: 'Can thresholds be removed in an old flat?',
+        a: 'Often yes. The screed brings floors to one level, and where a difference cannot be removed, a gentle ramp is made.',
+      },
+      {
+        q: 'Which flooring is best for older people?',
+        a: 'A non-slip finish, especially in wet areas and the entrance, with floors brought to one level and no thresholds.',
+      },
+      {
+        q: 'Do you adapt flats for older family members?',
+        a: 'Yes. When planning a renovation we take into account a safe bathroom, thresholds, lighting and moving around. Contact us and we will look at the flat.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-renovation', 'electrical-rewiring', 'floor-screed'],
   },
 ];
 
