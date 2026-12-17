@@ -113,6 +113,7 @@ export const GUIDE_SLUGS = [
   'construction-waste',
   'living-room-renovation',
   'accessible-renovation',
+  'renovation-construction-ozurgeti',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -4475,6 +4476,13 @@ const ka: Guide[] = [
           'თუ ფასადის ფერი ან ფანჯრის ფორმა კორპუსში ერთიანია, ახალი ფანჯრის შერჩევისას ესეც გაითვალისწინეთ. BAU BILD ფანჯრების შეცვლას რემონტის საერთო გეგმაში აერთიანებს, ფერდოებით და მოპირკეთებით.',
         ],
       },
+      {
+        h2: '8. ფანჯრების შეცვლა კერძო სახლში',
+        paragraphs: [
+          'კერძო სახლში ფანჯრის შეცვლა ბინაზე მეტ შესაძლებლობას იძლევა, მაგრამ მეტ ყურადღებასაც მოითხოვს. აქ შეიძლება ღიობის ზომის შეცვლა, თუმცა ამისთვის ზემოთ არსებული ზღუდარი და კედლის კონსტრუქცია უნდა შემოწმდეს.',
+          'თუ სახლს ფასადის თბოიზოლაციაც უკეთდება, ფანჯარა ისე უნდა დამონტაჟდეს, რომ იზოლაციის ფენასთან ერთიანი იყოს. ასე ფანჯრის ირგვლივ სიცივის ხიდი და ნესტი არ გაჩნდება. ამიტომ ფანჯრის შეცვლა და ფასადის სამუშაოები ერთად ჯობს დაიგეგმოს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -4493,8 +4501,13 @@ const ka: Guide[] = [
         q: 'შეიძლება ფანჯრების შეცვლა ზამთარში?',
         a: 'შეიძლება. ფანჯრის მონტაჟი სწრაფად კეთდება და ოთახი დიდხანს ღია არ რჩება, თუმცა მონტაჟის მასალებისთვის ტემპერატურის მოთხოვნები უნდა დაცული იყოს.',
       },
+      {
+        q: 'რა უნდა გავითვალისწინო კერძო სახლში ფანჯრების შეცვლისას?',
+        a: 'ღიობის ცვლილებისას ზღუდარის და კედლის შემოწმებას, ხოლო ფასადის თბოიზოლაციისას ფანჯრის ისე დამონტაჟებას, რომ იზოლაციასთან ერთიანი იყოს და სიცივის ხიდი არ გაჩნდეს.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-17',
     related: ['old-apartment-renovation', 'energy-efficient-house', 'renovation-sequence'],
   },
   {
@@ -7208,7 +7221,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['house-construction-borjomi-bakuriani', 'building-permit-tbilisi', 'restaurant-renovation'],
+    related: ['house-construction-borjomi-bakuriani', 'renovation-construction-ozurgeti', 'building-permit-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[84],
@@ -7609,6 +7622,85 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bathroom-renovation', 'electrical-rewiring', 'floor-screed'],
+  },
+  {
+    slug: GUIDE_SLUGS[89],
+    metaTitle: 'რემონტი და მშენებლობა ოზურგეთში და გურიაში',
+    metaDescription:
+      'სახლის მშენებლობა და რემონტი ოზურგეთში და გურიაში: წვიმიანი კლიმატი და სახურავი, ფერდობები, ძველი ხის სახლები, სოფლის ნაკვეთები, ურეკი, შეკვეთილი და ბახმარო.',
+    h1: 'რემონტი და მშენებლობა ოზურგეთში და გურიაში: წვიმა, ფერდობები და ხის სახლები',
+    lead: 'გურია საქართველოს ერთ-ერთი ყველაზე წვიმიანი კუთხეა, სადაც ზღვისპირა დაბლობი, ჩაის ბორცვები და მთის კურორტები ერთმანეთის გვერდით მდებარეობს. ოზურგეთში, ლანჩხუთსა და ჩოხატაურში სახლის აშენებას ან რემონტს ის ერთი წესი აერთიანებს, რომ წყალს სახლიდან სწორად უნდა მოაცილო. ქვემოთ განვიხილავთ, რა უნდა გაითვალისწინოთ ამ რეგიონში.',
+    published: '2026-12-17',
+    sections: [
+      {
+        h2: '1. წვიმა: სახურავი, წყალგაყვანა და ფასადი',
+        paragraphs: [
+          'ხშირი და ძლიერი წვიმის გამო გურიაში სახურავი სახლის მთავარი დამცავია. ფართო გადმოშვერილი კარნიზი ფასადს წვიმისგან იცავს, ხოლო საკმარისი ზომის ღარები და წყალსაწრეტი მილები წყალს საძირკვლიდან შორს უნდა გაიყვანდეს.',
+          'ფასადისთვის ირჩევენ მასალებს, რომლებიც ტენს კარგად უძლებს და შრება. თბოიზოლაციის და ფასადის ფენები ისე უნდა მოეწყოს, რომ კედელში მოხვედრილი ტენი გარეთ გავიდეს და შიგნით არ დაგროვდეს.',
+        ],
+      },
+      {
+        h2: '2. ფერდობები და გრუნტი',
+        paragraphs: [
+          'ოზურგეთის და ჩოხატაურის მიდამოებში ბევრი ნაკვეთი ბორცვზე ან ფერდობზეა, ხოლო თიხოვანი გრუნტი წვიმის დროს წყალს იჭერს და შეიძლება დაიძრას. ამიტომ ასეთ ნაკვეთზე მშენებლობა გრუნტის კვლევით უნდა დაიწყოს.',
+          'ფერდობზე საჭიროა საყრდენი კედლები, დრენაჟი და ზედაპირული წყლის სწორი მოცილება. ხეების და მცენარეული საფარის შენარჩუნება ფერდობს დამატებით ამაგრებს.',
+        ],
+      },
+      {
+        h2: '3. ძველი ხის სახლების რემონტი',
+        paragraphs: [
+          'გურიის სოფლებში ბევრგან დგას ტრადიციული ხის სახლი, მიწიდან აწეული ქვის ან ხის ბოძებზე. ასეთი სახლის რემონტი ბოძების, ქვედა კოჭების და იატაკის შემოწმებით იწყება, რადგან ტენიან კლიმატში ხე ლპება და მწერებიც აზიანებს.',
+          'სახლის ქვეშ სივრცე კარგად უნდა ნიავდებოდეს, რომ ხე გაშრეს. ძველი ხის კონსტრუქციის შენარჩუნება და გამაგრება ხშირად შესაძლებელია, თუ დაზიანებული ელემენტები დროულად შეიცვლება.',
+        ],
+      },
+      {
+        h2: '4. სოფლის ნაკვეთი: მისასვლელი და კომუნიკაციები',
+        paragraphs: [
+          'სოფლად ნაკვეთი ხშირად ცენტრალური ქსელებიდან შორს არის. მშენებლობამდე უნდა გაირკვეს, როგორ მოხდება ელექტროენერგიის, წყლის და კანალიზაციის საკითხის მოგვარება, და შეძლებს თუ არა სატვირთო მანქანა მასალის მიტანას წვიმიან სეზონში.',
+          'მასალის მიწოდება და შენახვა ობიექტზე ისე დაგეგმეთ, რომ ცემენტი, ხე და იზოლაცია წვიმისგან დაცული იყოს.',
+        ],
+      },
+      {
+        h2: '5. ზღვისპირა ურეკი და შეკვეთილი',
+        paragraphs: [
+          'ზღვისპირა ზოლში გრუნტი ხშირად ქვიშიანია და გრუნტის წყალი მაღლა დგას. ეს საძირკვლის ტიპს და სიღრმეს პირდაპირ განსაზღვრავს, ამიტომ კვლევა აქაც აუცილებელია.',
+          'ურეკსა და შეკვეთილში ბევრი სეზონური სახლი და საოჯახო სასტუმრო შენდება. ასეთ შენობას სჭირდება ტენს და მარილიან ჰაერს მედეგი მასალები და კარგი ვენტილაცია, რადგან ზამთარში ის ხშირად დაკეტილია.',
+        ],
+      },
+      {
+        h2: '6. მთის ბახმარო',
+        paragraphs: [
+          'ბახმაროში სამშენებლო სეზონი მოკლეა და ზამთრის თოვლი დიდია. აქ სახურავი თოვლის დატვირთვაზე უნდა გაითვალოს, ხოლო სამუშაოები ისე დაიგეგმოს, რომ შენობა ზამთრამდე დაიხუროს.',
+          'მასალის მიტანა მთის გზით რთულია, ამიტომ მიწოდება წინასწარ უნდა დაიგეგმოს, რომ სეზონის ძვირფასი დრო არ დაიკარგოს.',
+        ],
+      },
+      {
+        h2: '7. რით იწყება სამუშაო გურიაში',
+        paragraphs: [
+          'ყოველი ობიექტი ნაკვეთის ან სახლის დათვალიერებით იწყება: ვამოწმებთ რელიეფს, წყლის ჩადინების გზებს, გრუნტს და არსებულ კონსტრუქციას. ამის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას და სამუშაო გრაფიკს, რომელიც წვიმიან სეზონებს ითვალისწინებს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის აშენებისას გურიაში?',
+        a: 'ხშირ წვიმას: ფართო კარნიზს, ღარებს და წყლის მოცილებას საძირკვლიდან, ტენმედეგ ფასადს, ხოლო ფერდობზე გრუნტის კვლევას და დრენაჟს.',
+      },
+      {
+        q: 'შეიძლება ძველი ხის სახლის რემონტი ოზურგეთის რაიონში?',
+        a: 'ხშირად კი. ჯერ მოწმდება ბოძები, ქვედა კოჭები და იატაკი, იცვლება დაზიანებული ელემენტები და უმჯობესდება სახლის ქვეშ ვენტილაცია.',
+      },
+      {
+        q: 'რა თავისებურება აქვს მშენებლობას ურეკსა და შეკვეთილში?',
+        a: 'ქვიშიანი გრუნტი და მაღალი გრუნტის წყალი, რაც საძირკველს განსაზღვრავს, და ტენიანი, მარილიანი ჰაერი, რომელიც მედეგ მასალებს მოითხოვს.',
+      },
+      {
+        q: 'მუშაობთ ოზურგეთში და გურიის სოფლებში?',
+        a: 'დიახ. ვმუშაობთ მთელ საქართველოში, მათ შორის გურიაში. დაგვიკავშირდით, ვნახავთ ნაკვეთს ან სახლს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-batumi', 'guesthouse-construction', 'house-drainage'],
   },
 ];
 
@@ -14073,7 +14165,7 @@ const en: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['house-construction-borjomi-bakuriani', 'building-permit-tbilisi', 'restaurant-renovation'],
+    related: ['house-construction-borjomi-bakuriani', 'renovation-construction-ozurgeti', 'building-permit-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[84],
@@ -14474,6 +14566,85 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bathroom-renovation', 'electrical-rewiring', 'floor-screed'],
+  },
+  {
+    slug: GUIDE_SLUGS[89],
+    metaTitle: 'Renovation and Construction in Ozurgeti and Guria',
+    metaDescription:
+      'Building and renovating a house in Ozurgeti and Guria: a rainy climate and roofs, slopes, old timber houses, village plots, Ureki, Shekvetili and Bakhmaro.',
+    h1: 'Renovation and Construction in Ozurgeti and Guria: Rain, Slopes and Timber Houses',
+    lead: 'Guria is one of the rainiest parts of Georgia, where the coastal lowland, tea-covered hills and mountain resorts sit side by side. Whether you build or renovate in Ozurgeti, Lanchkhuti or Chokhatauri, one rule applies: water must be led away from the house properly. Below we look at what to consider in this region.',
+    published: '2026-12-17',
+    sections: [
+      {
+        h2: '1. Rain: roof, drainage and facade',
+        paragraphs: [
+          'With frequent heavy rain, the roof is a house’s main protection in Guria. Wide eaves protect the facade, while generously sized gutters and downpipes should carry water well away from the foundation.',
+          'Facade materials are chosen to withstand moisture and dry out. Insulation and facade layers should let moisture that enters the wall escape outward rather than build up inside.',
+        ],
+      },
+      {
+        h2: '2. Slopes and soil',
+        paragraphs: [
+          'Around Ozurgeti and Chokhatauri many plots sit on hills or slopes, and clay soil holds water in the rain and can move. So building on such a plot should start with a soil survey.',
+          'A slope needs retaining walls, drainage and proper surface water control. Keeping trees and ground cover helps stabilise it further.',
+        ],
+      },
+      {
+        h2: '3. Renovating old timber houses',
+        paragraphs: [
+          'Many Gurian villages have traditional timber houses raised off the ground on stone or timber posts. Renovating one starts with checking the posts, lower beams and floor, as timber rots in a humid climate and insects cause damage too.',
+          'The space under the house must be well ventilated so the timber dries. Old timber structures can often be kept and strengthened if damaged members are replaced in time.',
+        ],
+      },
+      {
+        h2: '4. Village plots: access and utilities',
+        paragraphs: [
+          'In villages a plot is often far from mains networks. Before building, find out how electricity, water and sewerage will be handled, and whether a truck can deliver materials in the rainy season.',
+          'Plan material delivery and storage so cement, timber and insulation are protected from rain on site.',
+        ],
+      },
+      {
+        h2: '5. Coastal Ureki and Shekvetili',
+        paragraphs: [
+          'Along the coast the soil is often sandy and the water table high. This directly determines the type and depth of the foundation, so a survey is essential here too.',
+          'Many seasonal homes and guesthouses are built in Ureki and Shekvetili. Such buildings need materials that resist moisture and salty air, and good ventilation, as they are often closed up in winter.',
+        ],
+      },
+      {
+        h2: '6. Mountain Bakhmaro',
+        paragraphs: [
+          'In Bakhmaro the building season is short and winter snow is heavy. Roofs must be designed for snow load, and work planned so the building is closed in before winter.',
+          'Delivering materials up the mountain road is difficult, so deliveries must be planned ahead to avoid losing precious season time.',
+        ],
+      },
+      {
+        h2: '7. How work starts in Guria',
+        paragraphs: [
+          'Every job starts with a visit to the plot or house: we check the terrain, how water runs off, the soil and any existing structure. Then we prepare a detailed estimate and a schedule that allows for the rainy seasons.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Guria?',
+        a: 'Frequent rain: wide eaves, gutters and leading water away from the foundation, a moisture-resistant facade, and on a slope, a soil survey and drainage.',
+      },
+      {
+        q: 'Can an old timber house near Ozurgeti be renovated?',
+        a: 'Often yes. The posts, lower beams and floor are checked first, damaged members replaced and ventilation under the house improved.',
+      },
+      {
+        q: 'What is special about building in Ureki and Shekvetili?',
+        a: 'Sandy soil and a high water table that shape the foundation, and humid, salty air that calls for resistant materials.',
+      },
+      {
+        q: 'Do you work in Ozurgeti and Gurian villages?',
+        a: 'Yes. We work across Georgia, including Guria. Contact us and we will look at your plot or house and prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-batumi', 'guesthouse-construction', 'house-drainage'],
   },
 ];
 
