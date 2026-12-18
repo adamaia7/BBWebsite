@@ -115,6 +115,7 @@ export const GUIDE_SLUGS = [
   'accessible-renovation',
   'renovation-construction-ozurgeti',
   'rented-space-renovation',
+  'beauty-salon-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -292,7 +293,7 @@ const ka: Guide[] = [
     slug: GUIDE_SLUGS[1],
     metaTitle: 'ბინის რემონტი თბილისში: რა უნდა იცოდეთ დაწყებამდე | BAU BILD',
     metaDescription:
-      'ბინის რემონტის დაგეგმვა ნაბიჯ-ნაბიჯ: დიზაინი, ხარჯთაღრიცხვა, სამუშაოების თანმიმდევრობა, მეზობლები და ამხანაგობა, ჩაბარება.',
+      'ბინის რემონტი თბილისში ნაბიჯ-ნაბიჯ: დიზაინი, ხარჯთაღრიცხვა, სამუშაოების თანმიმდევრობა, მეზობლები და ჩაბარება. ბინების რემონტი ახალ და ძველ კორპუსებში.',
     h1: 'ბინის რემონტი: რა უნდა იცოდეთ დაწყებამდე',
     lead: 'რემონტზე ყველაზე მეტი დრო და ფული იქ იკარგება, სადაც დაწყებამდე არაფერი დაიგეგმა. აქ მოკლედ ავხსნით, რა უნდა გადაწყვიტოთ წინასწარ და რა თანმიმდევრობით მიდის სამუშაო.',
     published: '2026-11-02',
@@ -360,6 +361,13 @@ const ka: Guide[] = [
           'თუ ერთდროულად რამდენიმე ბინის რემონტს გეგმავთ, მაგალითად გასაქირავებლად, ერთიანი მასალები და გადაწყვეტილებები შეკვეთასა და შემდგომ მოვლას ამარტივებს.',
         ],
       },
+      {
+        h2: '10. რემონტის დაწყება ახლად ნაყიდ ბინაში',
+        paragraphs: [
+          'თუ ბინა ახლახან იყიდეთ, რემონტის დაწყებამდე ჯერ ბინის ტექნიკური მდგომარეობა შეაფასეთ: კედლები და ჭერი, ნესტი, ფანჯრები, ელექტროგაყვანილობა, წყალსადენი და კანალიზაცია. ეს განსაზღვრავს, რა უნდა შეიცვალოს და რა შეიძლება დარჩეს.',
+          'შემდეგ დაადგინეთ, რა შედეგი გინდათ, და მხოლოდ ამის შემდეგ მოითხოვეთ ხარჯთაღრიცხვა. ასე რემონტის დაწყება სწორი თანმიმდევრობით ხდება და მოულოდნელი სამუშაოები ნაკლებია. დაწვრილებით წაიკითხეთ ჩვენს სახელმძღვანელოში რემონტის დაწყების შესახებ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -402,9 +410,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ რამდენიმე ბინის რემონტს ერთდროულად?',
         a: 'დიახ. რამდენიმე ბინისთვის ვამზადებთ ერთიან გეგმას და ხარჯთაღრიცხვას, ხოლო თითოეული ბინის მდგომარეობას ცალკე ვამოწმებთ.',
       },
+      {
+        q: 'საიდან დავიწყო რემონტი ახლად ნაყიდ ბინაში?',
+        a: 'ბინის ტექნიკური შეფასებით: კედლები, ნესტი, ფანჯრები, ელექტროობა და მილები. შემდეგ განსაზღვრეთ სასურველი შედეგი და მოითხოვეთ დეტალური ხარჯთაღრიცხვა.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-10',
+    updated: '2026-12-18',
     related: ['renovation-vake', 'renovating-while-living', 'bathroom-renovation'],
   },
   {
@@ -7792,7 +7804,87 @@ const ka: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['commercial-fit-out', 'restaurant-renovation', 'construction-contract'],
+    related: ['commercial-fit-out', 'beauty-salon-renovation', 'construction-contract'],
+  },
+  {
+    slug: GUIDE_SLUGS[91],
+    metaTitle: 'სილამაზის სალონის რემონტი: წყალი, ვენტილაცია და განათება',
+    metaDescription:
+      'სილამაზის სალონის რემონტი: სამუშაო ადგილების დაგეგმვა, წყალი და კანალიზაცია, ვენტილაცია, სწორი განათება, ელექტროობა, ჰიგიენური მასალები და მისაღები ზონა.',
+    h1: 'სილამაზის სალონის რემონტი: როგორ დავგეგმოთ წყალი, ვენტილაცია და განათება',
+    lead: 'სილამაზის სალონი ჩვეულებრივი ოფისისგან ბევრად განსხვავდება: აქ ბევრი სველი წერტილია, ქიმიური საშუალებებით მუშაობენ, განათება სამუშაოს ხარისხს განსაზღვრავს, ხოლო სივრცე სტუმრისთვის მყუდრო უნდა იყოს. ამიტომ რემონტი ტექნიკური დაგეგმვით უნდა დაიწყოს. ქვემოთ განვიხილავთ მთავარ საკითხებს.',
+    published: '2026-12-18',
+    sections: [
+      {
+        h2: '1. სამუშაო ადგილების დაგეგმვა',
+        paragraphs: [
+          'ჯერ განსაზღვრეთ, რა მომსახურება იქნება სალონში: თმის, ფრჩხილის, კოსმეტოლოგიური პროცედურები. თითოეულ ზონას თავისი სივრცე, წყალი, ელექტროობა და განათება სჭირდება.',
+          'სამუშაო ადგილები ისე განალაგეთ, რომ ოსტატს და სტუმარს თავისუფალი მოძრაობის საშუალება ჰქონდეთ, ხოლო ხმაურიანი ზონა, მაგალითად ფენი, მშვიდი პროცედურების ოთახისგან დაშორებული იყოს.',
+        ],
+      },
+      {
+        h2: '2. წყალი და კანალიზაცია',
+        paragraphs: [
+          'თმის დასაბანი ნიჟარები და ხელსაბანები მოითხოვს წყლის და კანალიზაციის წერტილებს ზუსტად იმ ადგილას, სადაც სამუშაო ზონა იქნება. ამიტომ ავეჯის განლაგება მილების გაყვანამდე უნდა დამტკიცდეს.',
+          'თმა და ქიმიური საშუალებები კანალიზაციას მალე ჭედავს, ამიტომ საჭიროა მილის სწორი დახრა, თმის დამჭერი და შესამოწმებელი ხვრელები, რომ გაწმენდა მარტივი იყოს. ცხელი წყალი ერთდროულად რამდენიმე წერტილზე უნდა იყოს საკმარისი.',
+        ],
+      },
+      {
+        h2: '3. ვენტილაცია',
+        paragraphs: [
+          'თმის საღებავი, ლაქი, ფრჩხილის საშუალებები და აცეტონი ჰაერში ქიმიურ სუნს ტოვებს. სალონს სჭირდება კარგი მიწოდება-გამწოვი ვენტილაცია, ხოლო ფრჩხილის ზონას ხშირად ადგილობრივი გამწოვიც.',
+          'ვენტილაციის მილების გაყვანა ჭერის მოწყობამდე უნდა დაიგეგმოს. ნაქირავებ ფართში ფასადზე ან სახურავზე გამოსვლა მესაკუთრესთან წინასწარ უნდა შეთანხმდეს.',
+        ],
+      },
+      {
+        h2: '4. განათება',
+        paragraphs: [
+          'სალონში განათება სამუშაოს ხარისხზე პირდაპირ მოქმედებს: ფერის შერჩევისას შუქი ბუნებრივთან ახლოს უნდა იყოს და ფერს არ ამახინჯებდეს. სარკეებთან სახეზე თანაბარი, ჩრდილების გარეშე განათებაა საჭირო.',
+          'მისაღებ ზონაში და დასასვენებელ კუთხეში კი უფრო თბილი, მყუდრო შუქი ჯობს. განათების ჯგუფები ცალ-ცალკე ჩართვით დაგეგმეთ.',
+        ],
+      },
+      {
+        h2: '5. ელექტროობა',
+        paragraphs: [
+          'ფენები, უთოები, სტერილიზატორები და სხვა ტექნიკა ერთდროულად დიდ სიმძლავრეს მოიხმარს. ამიტომ ფართის სიმძლავრე წინასწარ შეამოწმეთ, ხოლო სამუშაო ადგილებთან საკმარისი როზეტები ცალკე ხაზებით დაგეგმეთ.',
+          'სველ ზონებთან ახლოს ელექტროობა განსაკუთრებული დაცვით უნდა მოეწყოს. ეს სამუშაო მხოლოდ კვალიფიციურმა ელექტრიკოსმა უნდა შეასრულოს.',
+        ],
+      },
+      {
+        h2: '6. ჰიგიენური და გამძლე მასალები',
+        paragraphs: [
+          'სალონის ზედაპირები ხშირად იწმინდება და სადეზინფექციო საშუალებებთან შეხებაშია. იატაკი და კედლები უნდა იყოს ტენგამძლე, ქიმიურად მედეგი და ადვილად სარეცხი, ნაკლები ნაკერებით.',
+          'სველ ზონებში ჰიდროიზოლაცია აუცილებელია, ხოლო თმის საღებავის ლაქებისგან დასაცავად იატაკი ისეთი ჯობს, რომელიც ადვილად იწმინდება.',
+        ],
+      },
+      {
+        h2: '7. მისაღები ზონა და სტუმრის გამოცდილება',
+        paragraphs: [
+          'პირველი შთაბეჭდილება მისაღებში იქმნება: მოსახერხებელი მოსაცდელი, ტანსაცმლის შესანახი ადგილი და მოწესრიგებული სალარო. ასევე იფიქრეთ დამხმარე სივრცეზე: საწყობი, სამრეცხაო და პერსონალის ოთახი.',
+          'სპეციფიკური ჰიგიენური და უსაფრთხოების მოთხოვნები თქვენი მომსახურების ტიპისთვის შესაბამის სპეციალისტთან დააზუსტეთ, სანამ რემონტი დასრულდება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა არის მთავარი სილამაზის სალონის რემონტისას?',
+        a: 'წყლის და კანალიზაციის წერტილების სწორი დაგეგმვა, კარგი ვენტილაცია, ფერის სწორად გადმომცემი განათება, საკმარისი ელექტროსიმძლავრე და ადვილად სარეცხი მასალები.',
+      },
+      {
+        q: 'რატომ სჭირდება სალონს განსაკუთრებული ვენტილაცია?',
+        a: 'თმის საღებავი, ლაქი და ფრჩხილის საშუალებები ქიმიურ სუნს ტოვებს, ამიტომ საჭიროა მიწოდება-გამწოვი ვენტილაცია და ხშირად ადგილობრივი გამწოვიც.',
+      },
+      {
+        q: 'რა განათება ჯობს სილამაზის სალონში?',
+        a: 'სამუშაო ადგილებთან ბუნებრივთან ახლოს, ფერის არ დამამახინჯებელი, თანაბარი შუქი, ხოლო მისაღებში თბილი, მყუდრო განათება.',
+      },
+      {
+        q: 'აკეთებთ სილამაზის სალონის რემონტს?',
+        a: 'დიახ. ვგეგმავთ წყალს, ვენტილაციას, განათებას და ელექტროობას სალონის მომსახურების მიხედვით. დაგვიკავშირდით, ვნახავთ ფართს.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'rented-space-renovation', 'bathroom-waterproofing'],
   },
 ];
 
@@ -14816,7 +14908,87 @@ const en: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['commercial-fit-out', 'restaurant-renovation', 'construction-contract'],
+    related: ['commercial-fit-out', 'beauty-salon-renovation', 'construction-contract'],
+  },
+  {
+    slug: GUIDE_SLUGS[91],
+    metaTitle: 'Beauty Salon Renovation: Water, Ventilation and Lighting',
+    metaDescription:
+      'Renovating a beauty salon: planning workstations, water and drainage, ventilation, the right lighting, electrics, hygienic materials and the reception area.',
+    h1: 'Beauty Salon Renovation: How to Plan Water, Ventilation and Lighting',
+    lead: 'A beauty salon is very different from an ordinary office: it has many wet points, works with chemical products, lighting determines the quality of work, and the space must feel welcoming. So the renovation must start with technical planning. Below we look at the main points.',
+    published: '2026-12-18',
+    sections: [
+      {
+        h2: '1. Planning workstations',
+        paragraphs: [
+          'First decide which services the salon will offer: hair, nails, cosmetic treatments. Each zone needs its own space, water, power and lighting.',
+          'Lay out workstations so the stylist and client can move freely, and keep noisy areas such as hair-drying away from quieter treatment rooms.',
+        ],
+      },
+      {
+        h2: '2. Water and drainage',
+        paragraphs: [
+          'Hair-wash basins and hand basins need water and drain points exactly where the workstations will be. So the furniture layout must be approved before pipes are run.',
+          'Hair and chemicals clog drains quickly, so drains need the right fall, hair traps and access points for easy cleaning. Hot water must be enough for several points at once.',
+        ],
+      },
+      {
+        h2: '3. Ventilation',
+        paragraphs: [
+          'Hair dye, hairspray, nail products and acetone leave chemical odours in the air. A salon needs good supply and extract ventilation, and nail stations often need local extraction too.',
+          'Ventilation ducts must be planned before the ceiling is built. In rented premises, any outlet on the facade or roof must be agreed with the landlord in advance.',
+        ],
+      },
+      {
+        h2: '4. Lighting',
+        paragraphs: [
+          'Lighting directly affects the work: for colour matching, light should be close to daylight and not distort colours. At mirrors the face needs even, shadow-free light.',
+          'In the reception and waiting area, warmer, cosier light works better. Plan lighting groups on separate switches.',
+        ],
+      },
+      {
+        h2: '5. Electrics',
+        paragraphs: [
+          'Hair dryers, straighteners, sterilisers and other equipment draw a lot of power at once. So check the premises’ capacity in advance and plan enough sockets at workstations on separate circuits.',
+          'Electrics near wet areas must be specially protected. This work should only be done by a qualified electrician.',
+        ],
+      },
+      {
+        h2: '6. Hygienic, durable materials',
+        paragraphs: [
+          'Salon surfaces are cleaned often and exposed to disinfectants. Floors and walls should be moisture-proof, chemical-resistant and easy to wash, with few joints.',
+          'Wet areas must be waterproofed, and a floor that cleans easily helps against hair-dye stains.',
+        ],
+      },
+      {
+        h2: '7. Reception and the client experience',
+        paragraphs: [
+          'First impressions form at reception: a comfortable waiting area, a place for coats and a tidy till point. Also plan back-of-house space: storage, laundry and a staff room.',
+          'Confirm the specific hygiene and safety requirements for your type of service with the relevant specialist before the renovation is finished.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What matters most in a beauty salon renovation?',
+        a: 'Planning water and drain points correctly, good ventilation, colour-accurate lighting, enough electrical capacity and easy-to-clean materials.',
+      },
+      {
+        q: 'Why does a salon need special ventilation?',
+        a: 'Hair dye, hairspray and nail products leave chemical odours, so supply and extract ventilation is needed, often with local extraction too.',
+      },
+      {
+        q: 'What lighting is best in a beauty salon?',
+        a: 'Even, colour-accurate light close to daylight at workstations, and warm, cosy light in reception.',
+      },
+      {
+        q: 'Do you renovate beauty salons?',
+        a: 'Yes. We plan water, ventilation, lighting and electrics around the salon’s services. Contact us and we will look at the premises.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'rented-space-renovation', 'bathroom-waterproofing'],
   },
 ];
 
