@@ -116,6 +116,7 @@ export const GUIDE_SLUGS = [
   'renovation-construction-ozurgeti',
   'rented-space-renovation',
   'beauty-salon-renovation',
+  'renovation-construction-zestaponi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1834,6 +1835,13 @@ const ka: Guide[] = [
           'ამიტომ ერთი და იმავე ბინისთვის „კვადრატულობით“ მიცემული ფასი შეიძლება სხვადასხვა რამეს ნიშნავდეს. სანდო ხარჯთაღრიცხვაში თითოეული სამუშაო თავისი ერთეულით ითვლება: იატაკი, კედლები და ჭერი ცალკე, ხოლო ზოგი სამუშაო, მაგალითად წერტილები ან კარები, ცალობით.',
         ],
       },
+      {
+        h2: '9. რემონტი კვადრატულობით: რა არ შედის ხშირად ფასში',
+        paragraphs: [
+          'როცა რემონტის ფასს კვადრატულობით გეუბნებიან, ღირს ჰკითხოთ, რა არ შედის მასში. ხშირად ცალკე ითვლება ძველი მოპირკეთების დაშლა და ნარჩენების გატანა, ელექტროგაყვანილობის და წყალსადენის შეცვლა, კედლების გასწორება და ჰიდროიზოლაცია სველ წერტილებში.',
+          'ასევე ცალკე შეიძლება იყოს მასალები, სანტექნიკის და კარების მონტაჟი, ფანჯრები და ავეჯი. ამიტომ ორი „კვადრატულობით“ ფასი ერთმანეთს მხოლოდ მაშინ შეადარეთ, როცა ორივე შეთავაზებაში სამუშაოების ერთნაირი ჩამონათვალია.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1864,9 +1872,13 @@ const ka: Guide[] = [
         q: 'რემონტი კვადრატულობით იატაკის ფართით ითვლება თუ კედლების?',
         a: 'ორივე გამოიყენება. ზოგადი შეფასება ხშირად ბინის ფართით კეთდება, ზუსტი ხარჯთაღრიცხვა კი თითოეულ სამუშაოს თავისი ზედაპირით ან ცალობით ითვლის.',
       },
+      {
+        q: 'რა არ შედის ხშირად რემონტის ფასში კვადრატულობით?',
+        a: 'ხშირად ცალკე ითვლება დაშლა და ნარჩენების გატანა, ელექტროგაყვანილობა და წყალსადენი, კედლების გასწორება, ჰიდროიზოლაცია, მასალები და მონტაჟის ზოგი სამუშაო. ეს წინასწარ უნდა დაზუსტდეს.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-11',
+    updated: '2026-12-18',
     related: ['renovation-timeline-factors', 'renovation-cost-factors', 'common-renovation-mistakes'],
   },
   {
@@ -4698,7 +4710,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['basement-construction', 'choosing-a-plot', 'earthquake-resistant-house'],
+    related: ['basement-construction', 'earthquake-resistant-house', 'renovation-construction-zestaponi'],
   },
   {
     slug: GUIDE_SLUGS[50],
@@ -7885,6 +7897,85 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'rented-space-renovation', 'bathroom-waterproofing'],
+  },
+  {
+    slug: GUIDE_SLUGS[92],
+    metaTitle: 'რემონტი და მშენებლობა ზესტაფონში და ჭიათურაში',
+    metaDescription:
+      'სახლის მშენებლობა და რემონტი ზესტაფონში და ჭიათურაში: ყვირილას ხეობა, ციცაბო ფერდობები, ქვაცვენა, ძველი საბჭოთა კორპუსები, მისასვლელი გზები და მასალის მიტანა.',
+    h1: 'რემონტი და მშენებლობა ზესტაფონში და ჭიათურაში: ხეობა, ფერდობები და ძველი კორპუსები',
+    lead: 'ზესტაფონი და ჭიათურა ერთი მდინარის, ყვირილას ხეობაში მდებარე ორი სამრეწველო ქალაქია, მაგრამ მშენებლისთვის ისინი სრულიად განსხვავებულია. ზესტაფონი შედარებით ფართო ხეობაშია, ჭიათურა კი ვიწრო და ციცაბო კანიონში, სადაც სახლები და კორპუსები ფერდობებზეა შეფენილი. ქვემოთ განვიხილავთ, რა უნდა გაითვალისწინოთ ამ ქალაქებში რემონტის ან სახლის აშენებისას.',
+    published: '2026-12-18',
+    sections: [
+      {
+        h2: '1. ზესტაფონი: მდინარის ხეობა და გრუნტი',
+        paragraphs: [
+          'ზესტაფონის დიდი ნაწილი ყვირილას ხეობაშია, სადაც მდინარის ნალექები და გრუნტის წყალი ზოგ უბანში მაღლა დგას. ამიტომ ახალი სახლის საძირკველი გრუნტის კვლევის შედეგების მიხედვით უნდა შეირჩეს და არა „როგორც მეზობელმა ააშენა“.',
+          'მდინარესთან ახლოს ნაკვეთზე მნიშვნელოვანია საძირკვლის და სარდაფის ჰიდროიზოლაცია და ეზოს დრენაჟი, რომ ძლიერი წვიმის ან წყალდიდობის შემდეგ წყალი სახლთან არ დაგროვდეს.',
+        ],
+      },
+      {
+        h2: '2. სამრეწველო ქალაქის მტვერი და ფასადი',
+        paragraphs: [
+          'ზესტაფონი და ჭიათურა სამრეწველო ქალაქებია და ზოგ უბანში ჰაერში მეტი მტვერია. ფასადის და სახურავის მასალის არჩევისას უპირატესობა ეძლევა ზედაპირებს, რომლებიც ადვილად ირეცხება და მტვერს ნაკლებად იჭერს.',
+          'ფანჯრების შეცვლისას ღირს კარგი დალუქვის მქონე მინაპაკეტები და ვენტილაცია, რომელიც ოთახს ფანჯრის მუდმივი გაღების გარეშე ანიავებს.',
+        ],
+      },
+      {
+        h2: '3. ჭიათურა: ციცაბო ფერდობები, ქვაცვენა და მეწყერი',
+        paragraphs: [
+          'ჭიათურაში ბევრი სახლი და კორპუსი კლდოვან და ციცაბო ფერდობზე დგას. ასეთ ადგილას მშენებლობამდე აუცილებელია გეოლოგიური კვლევა, რომელიც აჩვენებს, რამდენად მდგრადია ფერდობი და არის თუ არა ქვაცვენის ან მეწყრის საფრთხე.',
+          'ფერდობზე საჭიროა საყრდენი კედლები, წყლის მოცილება და დრენაჟი, ხოლო კლდის მხრიდან ზოგჯერ დამცავი ბადე ან ზღუდე. ძველი სამთო გვირაბების მიდამოში მშენებლობა განსაკუთრებულ სიფრთხილეს მოითხოვს.',
+        ],
+      },
+      {
+        h2: '4. ძველი საბჭოთა კორპუსები ფერდობზე',
+        paragraphs: [
+          'ორივე ქალაქში ბინების დიდი ნაწილი ძველ საბჭოთა კორპუსებშია. რემონტამდე ღირს კედლებში ბზარების, სველი კუთხეების და სახურავიდან ჟონვის შემოწმება, ხოლო ფერდობზე მდგარ კორპუსში ისიც, ხომ არ იწევს ფერდობის მხრიდან ტენი.',
+          'ძველ ბინაში ელექტროგაყვანილობის და წყალსადენის შეცვლა რემონტის პირველი ეტაპია. მზიდი კედლების გადაკეთება ან მათში ღიობის გაჭრა კონსტრუქტორის დასკვნის გარეშე არ შეიძლება.',
+        ],
+      },
+      {
+        h2: '5. მისასვლელი და მასალის მიტანა',
+        paragraphs: [
+          'ჭიათურის ვიწრო და დაქანებულ ქუჩებზე დიდი სატვირთო მანქანა ყველა ეზომდე ვერ ადის. მასალის მიტანა, შენახვა და ნარჩენების გატანა წინასწარ უნდა დაიგეგმოს, ზოგჯერ მცირე მანქანებით და ეტაპობრივად.',
+          'კორპუსში რემონტისას ლიფტის არქონა ან მისი მდგომარეობა მასალის ატანის ორგანიზებასაც ცვლის, ამიტომ ეს საკითხი სამუშაოს დაწყებამდე უნდა გაირკვეს.',
+        ],
+      },
+      {
+        h2: '6. კლიმატი: ცხელი ზაფხული და ნესტიანი ზამთარი',
+        paragraphs: [
+          'იმერეთის ეს ნაწილი ზაფხულში ცხელია, ზამთარში კი ნესტიანი. სახლს სჭირდება როგორც თბოიზოლაცია, ისე ზაფხულში გადახურების საწინააღმდეგო გადაწყვეტები: ფანჯრების ჩრდილვა და სახურავის ქვეშ სივრცის ვენტილაცია.',
+          'ნესტის გამო სველ წერტილებში და სარდაფში ვენტილაცია და ჰიდროიზოლაცია განსაკუთრებით მნიშვნელოვანია, რომ კედლებზე ობი არ გაჩნდეს.',
+        ],
+      },
+      {
+        h2: '7. რით იწყება სამუშაო ზესტაფონში და ჭიათურაში',
+        paragraphs: [
+          'ყოველი ობიექტი ნახვით იწყება: ვამოწმებთ ნაკვეთის ან ბინის მდგომარეობას, ფერდობს, წყლის მოძრაობას და მისასვლელს. ამის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას და სამუშაოს გეგმას, რომელიც ადგილის თავისებურებებს ითვალისწინებს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო ჭიათურაში სახლის აშენებისას?',
+        a: 'ციცაბო ფერდობს და ქვაცვენის ან მეწყრის რისკს: საჭიროა გეოლოგიური კვლევა, საყრდენი კედლები, დრენაჟი და წყლის მოცილება, ასევე მასალის მიტანის წინასწარი გეგმა.',
+      },
+      {
+        q: 'რა თავისებურება აქვს მშენებლობას ზესტაფონში?',
+        a: 'მდინარის ხეობაში ზოგ უბანში გრუნტის წყალი მაღლა დგას, ამიტომ საძირკველი გრუნტის კვლევით უნდა შეირჩეს და კარგი ჰიდროიზოლაცია და დრენაჟი დასჭირდება.',
+      },
+      {
+        q: 'რით დავიწყო ძველი ბინის რემონტი ჭიათურაში ან ზესტაფონში?',
+        a: 'ბზარების, ტენის და სახურავიდან ჟონვის შემოწმებით, შემდეგ ელექტროგაყვანილობის და წყალსადენის შეცვლით. მზიდი კედლების შეცვლა კონსტრუქტორის დასკვნის გარეშე არ შეიძლება.',
+      },
+      {
+        q: 'მუშაობთ ზესტაფონში და ჭიათურაში?',
+        a: 'დიახ. ვმუშაობთ მთელ საქართველოში, მათ შორის იმერეთში. დაგვიკავშირდით, ვნახავთ ობიექტს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-kutaisi', 'house-on-slope', 'old-apartment-renovation'],
   },
 ];
 
@@ -11850,7 +11941,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['basement-construction', 'choosing-a-plot', 'earthquake-resistant-house'],
+    related: ['basement-construction', 'earthquake-resistant-house', 'renovation-construction-zestaponi'],
   },
   {
     slug: GUIDE_SLUGS[50],
@@ -14989,6 +15080,85 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'rented-space-renovation', 'bathroom-waterproofing'],
+  },
+  {
+    slug: GUIDE_SLUGS[92],
+    metaTitle: 'Renovation and Construction in Zestaponi and Chiatura',
+    metaDescription:
+      'Building and renovating in Zestaponi and Chiatura: the Kvirila valley, steep slopes, rockfall, old Soviet apartment blocks, access roads and delivering materials.',
+    h1: 'Renovation and Construction in Zestaponi and Chiatura: Valley, Slopes and Old Blocks',
+    lead: 'Zestaponi and Chiatura are two industrial towns in the valley of the same river, the Kvirila, but for a builder they are very different. Zestaponi sits in a relatively wide valley, while Chiatura lies in a narrow, steep gorge with houses and apartment blocks spread over the slopes. Below we look at what to consider when renovating or building a house in these towns.',
+    published: '2026-12-18',
+    sections: [
+      {
+        h2: '1. Zestaponi: river valley and soil',
+        paragraphs: [
+          'Much of Zestaponi lies in the Kvirila valley, where river deposits and a high water table are found in some areas. A new house’s foundation should therefore be chosen from a soil survey, not from what the neighbour built.',
+          'On plots near the river, waterproofing of the foundation and basement and drainage of the yard matter, so that water does not collect around the house after heavy rain or flooding.',
+        ],
+      },
+      {
+        h2: '2. Industrial dust and the facade',
+        paragraphs: [
+          'Zestaponi and Chiatura are industrial towns and some areas have more dust in the air. For the facade and roof, surfaces that are easy to wash and hold less dust are preferred.',
+          'When replacing windows, well-sealed double glazing and ventilation that airs rooms without keeping windows open are worth it.',
+        ],
+      },
+      {
+        h2: '3. Chiatura: steep slopes, rockfall and landslides',
+        paragraphs: [
+          'In Chiatura many houses and blocks stand on rocky, steep slopes. Before building there, a geological survey is essential to show how stable the slope is and whether there is a risk of rockfall or landslides.',
+          'Slopes need retaining walls, water diversion and drainage, and on the rock side sometimes a protective mesh or barrier. Building near old mine workings calls for particular care.',
+        ],
+      },
+      {
+        h2: '4. Old Soviet blocks on slopes',
+        paragraphs: [
+          'In both towns most flats are in old Soviet apartment blocks. Before renovating, check walls for cracks, damp corners and roof leaks, and in a block on a slope whether damp is rising from the uphill side.',
+          'Replacing the wiring and plumbing is the first stage of renovating an old flat. Load-bearing walls must not be altered or cut through without a structural engineer’s report.',
+        ],
+      },
+      {
+        h2: '5. Access and delivering materials',
+        paragraphs: [
+          'On Chiatura’s narrow, steep streets a large truck cannot reach every yard. Delivery, storage and waste removal should be planned in advance, sometimes with smaller vehicles and in stages.',
+          'In an apartment block, the absence or condition of a lift also changes how materials are carried up, so this should be settled before work starts.',
+        ],
+      },
+      {
+        h2: '6. Climate: hot summers and damp winters',
+        paragraphs: [
+          'This part of Imereti is hot in summer and damp in winter. A house needs both insulation and protection against overheating in summer: window shading and a ventilated roof space.',
+          'Because of the damp, ventilation and waterproofing in bathrooms and basements are especially important to keep mould off the walls.',
+        ],
+      },
+      {
+        h2: '7. How work starts in Zestaponi and Chiatura',
+        paragraphs: [
+          'Every project starts with a site visit: we check the plot or flat, the slope, how water moves and the access. We then prepare a detailed estimate and a work plan that takes the location into account.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Chiatura?',
+        a: 'The steep slope and the risk of rockfall or landslides: a geological survey, retaining walls, drainage and water diversion are needed, plus an advance plan for delivering materials.',
+      },
+      {
+        q: 'What is specific about building in Zestaponi?',
+        a: 'In parts of the river valley the water table is high, so the foundation should be chosen from a soil survey and good waterproofing and drainage will be needed.',
+      },
+      {
+        q: 'How do I start renovating an old flat in Chiatura or Zestaponi?',
+        a: 'Check for cracks, damp and roof leaks, then replace the wiring and plumbing. Load-bearing walls must not be changed without a structural engineer’s report.',
+      },
+      {
+        q: 'Do you work in Zestaponi and Chiatura?',
+        a: 'Yes. We work across Georgia, including Imereti. Contact us and we will visit the site and prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-kutaisi', 'house-on-slope', 'old-apartment-renovation'],
   },
 ];
 
