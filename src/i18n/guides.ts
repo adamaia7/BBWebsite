@@ -114,6 +114,7 @@ export const GUIDE_SLUGS = [
   'living-room-renovation',
   'accessible-renovation',
   'renovation-construction-ozurgeti',
+  'rented-space-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -621,9 +622,9 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[4],
-    metaTitle: 'სამშენებლო და სარემონტო კომპანია: როგორ ავირჩიოთ თბილისში | BAU BILD',
+    metaTitle: 'სამშენებლო კომპანიები თბილისში: როგორ ავირჩიოთ სანდო კომპანია | BAU BILD',
     metaDescription:
-      'როგორ ავირჩიოთ სამშენებლო ან სარემონტო კომპანია თბილისში: რა ჰკითხოთ, რა უნდა ეწეროს ხარჯთაღრიცხვასა და ხელშეკრულებაში და რა ნიშნები უნდა გაგაფრთხილოთ.',
+      'სამშენებლო კომპანიები თბილისში ბევრია. როგორ ავირჩიოთ სამშენებლო ან სარემონტო კომპანია: რა ჰკითხოთ, რა უნდა ეწეროს ხარჯთაღრიცხვასა და ხელშეკრულებაში და რა ნიშნები უნდა გაგაფრთხილოთ.',
     h1: 'როგორ ავირჩიოთ სამშენებლო კომპანია: რა უნდა შეამოწმოთ ხელშეკრულებამდე',
     lead: 'სახლის მშენებლობა ან ბინის რემონტი დიდი ხარჯია და შედეგი ძირითადად იმაზეა დამოკიდებული, ვის ანდობთ სამუშაოს. აქ შევკრიბეთ, რა უნდა ჰკითხოთ კომპანიას, რა უნდა ეწეროს ქაღალდზე და რა ნიშნები უნდა გაგაფრთხილოთ.',
     published: '2026-11-19',
@@ -691,6 +692,13 @@ const ka: Guide[] = [
           'თუ ბინაში ცხოვრობთ რემონტის დროს, წინასწარ შეთანხმდით სამუშაო საათებზე, მტვრისგან დაცვაზე და იმაზე, რომელი ოთახი რა თანმიმდევრობით გაკეთდება.',
         ],
       },
+      {
+        h2: '10. სამშენებლო კომპანიები თბილისში: რა ტიპის შემსრულებლები არსებობს',
+        paragraphs: [
+          'თბილისში სამშენებლო და სარემონტო სამუშაოს სხვადასხვა ტიპის შემსრულებელი გთავაზობთ: კომპანია, რომელიც მთელ პროცესს ერთი ხელშეკრულებით იღებს, ცალკეული ბრიგადები და ვიწრო სპეციალიზაციის ხელოსნები, მაგალითად ელექტრიკოსი ან მეფილე.',
+          'როცა სამუშაოს ერთი კომპანია იღებს, ერთი პასუხისმგებელი პირი გყავთ, ხოლო ეტაპების კოორდინაცია და ხარისხის კონტროლი მის ვალდებულებაა. ცალკეულ ბრიგადებთან მუშაობისას ეს კოორდინაცია თქვენზე გადმოდის. აირჩიეთ ის ფორმატი, რომელიც თქვენს დროს და გამოცდილებას შეესაბამება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -713,9 +721,13 @@ const ka: Guide[] = [
         q: 'როგორ მუშაობს BAU BILD?',
         a: 'ჯერ ობიექტს ვნახულობთ, შემდეგ გიმზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა, და სამუშაოს ერთი გუნდით, ეტაპებად ვასრულებთ.',
       },
+      {
+        q: 'რით განსხვავდება სამშენებლო კომპანია ცალკეული ბრიგადისგან?',
+        a: 'კომპანია მთელ პროცესს ერთი ხელშეკრულებით იღებს და ეტაპების კოორდინაციას და ხარისხის კონტროლს თავად უზრუნველყოფს, ბრიგადებთან კი ეს კოორდინაცია დამკვეთზე გადადის.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-02',
+    updated: '2026-12-18',
     related: ['construction-contract', 'construction-supervision', 'reading-an-estimate'],
   },
   {
@@ -1327,7 +1339,7 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-12-02',
-    related: ['office-renovation', 'warehouse-construction', 'reading-an-estimate'],
+    related: ['rented-space-renovation', 'office-renovation', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[12],
@@ -7702,6 +7714,86 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['renovation-construction-batumi', 'guesthouse-construction', 'house-drainage'],
   },
+  {
+    slug: GUIDE_SLUGS[90],
+    metaTitle: 'კაფეს და მაღაზიის რემონტი ნაქირავებ ფართში: რა შევათანხმოთ',
+    metaDescription:
+      'კომერციული ფართის რემონტი ქირით აღებულ სივრცეში: რა შევათანხმოთ მესაკუთრესთან, ფართის საწყისი მდგომარეობა, ინჟინერია, ცვლილებები, ფართის დაბრუნება და რემონტის გრაფიკი.',
+    h1: 'კაფეს და მაღაზიის რემონტი ნაქირავებ ფართში: რა შევათანხმოთ მესაკუთრესთან',
+    lead: 'ბევრი კაფე, მაღაზია და სალონი ქირით აღებულ ფართში იხსნება. ასეთ რემონტს თავისი სპეციფიკა აქვს: ინვესტიციას ახორციელებთ სივრცეში, რომელიც თქვენი არ არის, ამიტომ ბევრი საკითხი მესაკუთრესთან რემონტის დაწყებამდე უნდა შეთანხმდეს. ქვემოთ განვიხილავთ, რას მივაქციოთ ყურადღება.',
+    published: '2026-12-18',
+    sections: [
+      {
+        h2: '1. ფართის დათვალიერება ხელშეკრულებამდე',
+        paragraphs: [
+          'ქირის ხელშეკრულების ხელმოწერამდე ფართი სპეციალისტთან ერთად დაათვალიერეთ. შეამოწმეთ ელექტროენერგიის სიმძლავრე, წყალი და კანალიზაცია, ვენტილაციის გაყვანის შესაძლებლობა, კედლების და იატაკის მდგომარეობა.',
+          'კაფესა და რესტორანს განსაკუთრებით სჭირდება გამწოვი ვენტილაცია, ცხიმდამჭერი და საკმარისი სიმძლავრე. თუ ფართში ამის საშუალება არ არის, ჯობს ეს ქირის ხელმოწერამდე გაირკვეს.',
+        ],
+      },
+      {
+        h2: '2. რა უნდა შეთანხმდეს მესაკუთრესთან',
+        paragraphs: [
+          'წერილობით შეათანხმეთ, რა სამუშაოების ჩატარება შეგიძლიათ: ტიხრების აშენება ან დანგრევა, ფასადის და ვიტრინის ცვლილება, აბრის დამონტაჟება, ვენტილაციის მილის გაყვანა ფასადზე ან სახურავზე.',
+          'მზიდ კონსტრუქციაზე ნებისმიერი ცვლილება მესაკუთრის თანხმობას და ინჟინრის დასკვნას მოითხოვს. საერთო შენობაში შეიძლება მეზობლების ან ამხანაგობის თანხმობაც დაგჭირდეთ.',
+        ],
+      },
+      {
+        h2: '3. ვინ რას აფინანსებს',
+        paragraphs: [
+          'შეთანხმდით, რომელი სამუშაო მესაკუთრის ხარჯზეა და რომელი მოიჯარის. ხშირად მესაკუთრე აგვარებს ძირითად ინჟინერიას და ფართის საწყის მდგომარეობას, მოიჯარე კი შიდა მოწყობას საკუთარი საჭიროებით.',
+          'თუ ინვესტიცია დიდია, გაითვალისწინეთ ქირის ვადა: რემონტზე დახარჯული თანხა იმ დროში უნდა ამოიღოთ, რამდენ ხანსაც ფართში იქნებით. ეს საკითხი ქირის ხელშეკრულებაში აისახება.',
+        ],
+      },
+      {
+        h2: '4. ფართის საწყისი მდგომარეობის დაფიქსირება',
+        paragraphs: [
+          'რემონტის დაწყებამდე ფართის მდგომარეობა ფოტოებით და აქტით დააფიქსირეთ. ეს გეხმარებათ, როცა ქირის დასრულებისას ფართის დაბრუნების დრო მოვა.',
+          'დააფიქსირეთ ასევე არსებული ხარვეზები: ნესტი, ბზარები, გაუმართავი ქსელები. ასე მოგვიანებით არ მოგიწევთ იმის გასწორება, რაც თქვენამდე იყო დაზიანებული.',
+        ],
+      },
+      {
+        h2: '5. ფართის დაბრუნება ქირის დასრულებისას',
+        paragraphs: [
+          'ქირის ხელშეკრულებაში ჩაწერეთ, რა მდგომარეობაში უნდა დაბრუნდეს ფართი: დარჩება თუ არა თქვენი გაკეთებული მოწყობა, თუ საწყისი მდგომარეობის აღდგენა დაგჭირდებათ.',
+          'ამიტომ რემონტის დაგეგმვისას ჯობს ისეთი გადაწყვეტილებები, რომლებიც საჭიროების შემთხვევაში მარტივად იხსნება: მოდულური ავეჯი, თაბაშირმუყაოს ტიხრები, ზედაპირზე გაყვანილი ზოგიერთი ქსელი.',
+        ],
+      },
+      {
+        h2: '6. გრაფიკი და გახსნის თარიღი',
+        paragraphs: [
+          'ნაქირავებ ფართში ყოველი დღე ქირა ჯდება, ამიტომ რემონტის გრაფიკი გახსნის თარიღთან უნდა იყოს დაკავშირებული. ხშირად მესაკუთრესთან შეთანხმდება ქირის შეღავათიანი პერიოდი რემონტისთვის.',
+          'მოწყობილობის მიწოდება, აბრის დამზადება და ჩაბარება წინასწარ დაგეგმეთ, რომ ფართი მზად იყოს და დრო ტყუილად არ დაიკარგოს.',
+        ],
+      },
+      {
+        h2: '7. დოკუმენტები და შემოწმება გახსნამდე',
+        paragraphs: [
+          'გახსნამდე შეამოწმეთ, რა მოთხოვნები აქვს თქვენს საქმიანობას ფართის მიმართ: უსაფრთხოება, ხანძარსაწინააღმდეგო ზომები, სანიტარიული პირობები. კონკრეტული მოთხოვნები შესაბამის სპეციალისტთან და უწყებასთან დააზუსტეთ.',
+          'შეინახეთ ფარული სამუშაოების ფოტოები და შესრულებული სამუშაოს სქემები. ისინი გამოგადგებათ როგორც შემოწმებისას, ისე მომავალი რემონტისას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა შევათანხმო მესაკუთრესთან ნაქირავებ ფართში რემონტამდე?',
+        a: 'რა სამუშაოები შეგიძლიათ ჩაატაროთ, ვინ რას აფინანსებს, ფართის საწყისი მდგომარეობა და რა მდგომარეობაში უნდა დაბრუნდეს ფართი ქირის დასრულებისას.',
+      },
+      {
+        q: 'შეიძლება ტიხრების შეცვლა ნაქირავებ ფართში?',
+        a: 'მხოლოდ მესაკუთრის წერილობითი თანხმობით, ხოლო მზიდ კონსტრუქციაზე ცვლილება ინჟინრის დასკვნასაც მოითხოვს.',
+      },
+      {
+        q: 'რა უნდა შევამოწმო კაფესთვის ფართის აღებამდე?',
+        a: 'ელექტროენერგიის სიმძლავრე, წყალი და კანალიზაცია, და გამწოვი ვენტილაციის გაყვანის შესაძლებლობა.',
+      },
+      {
+        q: 'აკეთებთ კომერციული ფართის რემონტს ნაქირავებ სივრცეში?',
+        a: 'დიახ. ფართს ხელშეკრულებამდე ვათვალიერებთ, ვამზადებთ დეტალურ ხარჯთაღრიცხვას და ვგეგმავთ სამუშაოს გახსნის თარიღის მიხედვით.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'restaurant-renovation', 'construction-contract'],
+  },
 ];
 
 const en: Guide[] = [
@@ -8624,7 +8716,7 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-11-24',
-    related: ['office-renovation', 'warehouse-construction', 'reading-an-estimate'],
+    related: ['rented-space-renovation', 'office-renovation', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[12],
@@ -14645,6 +14737,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-batumi', 'guesthouse-construction', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[90],
+    metaTitle: 'Renovating a Rented Café or Shop: What to Agree With the Landlord',
+    metaDescription:
+      'Fitting out a rented commercial space: what to agree with the landlord, recording the starting condition, services, alterations, handing the space back and the schedule.',
+    h1: 'Renovating a Rented Café or Shop: What to Agree With the Landlord',
+    lead: 'Many cafés, shops and salons open in rented premises. Such a renovation has its own rules: you are investing in a space that isn’t yours, so many questions must be agreed with the landlord before work starts. Below we look at what to watch for.',
+    published: '2026-12-18',
+    sections: [
+      {
+        h2: '1. Inspecting the space before signing',
+        paragraphs: [
+          'Before signing the lease, inspect the space with a specialist. Check electrical capacity, water and drainage, whether ventilation can be run, and the condition of walls and floors.',
+          'Cafés and restaurants especially need extract ventilation, a grease trap and enough power. If the space can’t provide this, find out before signing.',
+        ],
+      },
+      {
+        h2: '2. What to agree with the landlord',
+        paragraphs: [
+          'Agree in writing which works you may carry out: building or removing partitions, changing the facade and shopfront, fixing a sign, running a ventilation duct up the facade or onto the roof.',
+          'Any change to the load-bearing structure needs the landlord’s consent and an engineer’s assessment. In a shared building you may also need neighbours’ or the residents’ association’s consent.',
+        ],
+      },
+      {
+        h2: '3. Who pays for what',
+        paragraphs: [
+          'Agree which works are at the landlord’s expense and which at the tenant’s. Often the landlord handles main services and the base condition, while the tenant fits out the interior to their needs.',
+          'If the investment is large, consider the lease term: the money spent on renovation must pay back over the time you will occupy the space. This belongs in the lease.',
+        ],
+      },
+      {
+        h2: '4. Recording the starting condition',
+        paragraphs: [
+          'Before work starts, record the condition of the space with photos and a signed report. This helps when the space is handed back at the end of the lease.',
+          'Record existing defects too: damp, cracks, faulty services. That way you won’t later be asked to fix what was damaged before you arrived.',
+        ],
+      },
+      {
+        h2: '5. Handing the space back',
+        paragraphs: [
+          'Write into the lease what condition the space must be returned in: whether your fit-out stays, or whether you must restore the original state.',
+          'So when planning, favour solutions that can be removed easily if needed: modular furniture, plasterboard partitions, some services run on the surface.',
+        ],
+      },
+      {
+        h2: '6. Schedule and opening date',
+        paragraphs: [
+          'In rented premises every day costs rent, so the renovation schedule must be tied to the opening date. A rent-free period for fit-out is often agreed with the landlord.',
+          'Plan equipment delivery, signage and handover in advance so the space is ready and no time is wasted.',
+        ],
+      },
+      {
+        h2: '7. Documents and checks before opening',
+        paragraphs: [
+          'Before opening, check what your type of business requires of the premises: safety, fire precautions, sanitary conditions. Confirm the specific requirements with the relevant specialist and authority.',
+          'Keep photos of hidden works and as-built drawings. They help with inspections and with any future renovation.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I agree with the landlord before renovating rented premises?',
+        a: 'Which works you may carry out, who pays for what, the starting condition, and what condition the space must be returned in at the end of the lease.',
+      },
+      {
+        q: 'Can I change partitions in a rented space?',
+        a: 'Only with the landlord’s written consent, and changes to the load-bearing structure also need an engineer’s assessment.',
+      },
+      {
+        q: 'What should I check before renting a space for a café?',
+        a: 'Electrical capacity, water and drainage, and whether extract ventilation can be installed.',
+      },
+      {
+        q: 'Do you fit out rented commercial spaces?',
+        a: 'Yes. We inspect the space before you sign, prepare a detailed estimate and plan the work around your opening date.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'restaurant-renovation', 'construction-contract'],
   },
 ];
 
