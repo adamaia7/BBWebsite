@@ -118,6 +118,7 @@ export const GUIDE_SLUGS = [
   'beauty-salon-renovation',
   'renovation-construction-zestaponi',
   'retaining-wall',
+  'wall-blocks',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -832,7 +833,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-01',
-    related: ['earthquake-resistant-house', 'one-or-two-storey-house', 'house-construction-stages'],
+    related: ['wall-blocks', 'earthquake-resistant-house', 'one-or-two-storey-house'],
   },
   {
     slug: GUIDE_SLUGS[6],
@@ -2595,6 +2596,13 @@ const ka: Guide[] = [
           'BAU BILD აბაზანის რემონტს ცალკე ან ბინის რემონტის ნაწილად აკეთებს და დემონტაჟის შემდეგ ყოველთვის ამოწმებს მილებს, ვენტილაციას და იატაკის მდგომარეობას.',
         ],
       },
+      {
+        h2: '9. შხაპის ზონა ტრაპით, კაბინის გარეშე',
+        paragraphs: [
+          'აბაზანის რემონტისას ბევრი ირჩევს შხაპის ზონას იატაკის დონეზე, ტრაპით და მინის ტიხრით. ასეთი ზონა სივრცეს ზრდის და მოვლაც მარტივია, მაგრამ ის რემონტის ადრეულ ეტაპზე უნდა დაიგეგმოს, რადგან ტრაპს კანალიზაციის მილთან დახრა და იატაკის ფენებში ადგილი სჭირდება.',
+          'იატაკი ტრაპისკენ თანაბარი დახრით უნდა მოიჭიმოს, ჰიდროიზოლაცია კი კედლებზეც უნდა ავიდეს და ტრაპთან განსაკუთრებით ფრთხილად შეერთდეს. ძველ კორპუსში ჯერ უნდა შემოწმდეს, საკმარისია თუ არა იატაკის სიმაღლე და კანალიზაციის დონე, რომ ტრაპმა სწორად იმუშაოს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2617,9 +2625,13 @@ const ka: Guide[] = [
         q: 'საჭიროა საერთო მილის შეცვლა აბაზანის რემონტისას?',
         a: 'თუ საერთო ვერტიკალური მილი ძველი ან დაზიანებულია, მისი შეცვლა რემონტის დროს ჯობს, ფილის დაგებამდე. ეს სამუშაო მეზობლებთან შეთანხმებას მოითხოვს.',
       },
+      {
+        q: 'შეიძლება შხაპის ზონა ტრაპით ძველ კორპუსში?',
+        a: 'ხშირად შეიძლება, მაგრამ ჯერ უნდა შემოწმდეს იატაკის სიმაღლე და კანალიზაციის დონე. ტრაპს სჭირდება იატაკის თანაბარი დახრა და ფრთხილად შესრულებული ჰიდროიზოლაცია.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-06',
+    updated: '2026-12-19',
     related: ['accessible-renovation', 'bathroom-waterproofing', 'kitchen-renovation'],
   },
   {
@@ -8074,6 +8086,90 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['house-on-slope', 'house-drainage', 'fence-construction'],
   },
+  {
+    slug: GUIDE_SLUGS[94],
+    metaTitle: 'ბლოკი სახლის მშენებლობისთვის: გაზობლოკი, კერამიკული, ბეტონის ბლოკი',
+    metaDescription:
+      'რომელი ბლოკი ავირჩიოთ სახლის მშენებლობისთვის: გაზობლოკი, კერამზიტბეტონის, კერამიკული და ბეტონის ბლოკი, სითბო, ტენი, სიმტკიცე, წყობა და მოპირკეთება.',
+    h1: 'კედლის ბლოკის არჩევა სახლის მშენებლობისთვის: რით განსხვავდება ბლოკები',
+    lead: 'სახლის კედლის ბლოკი წლების განმავლობაში განსაზღვრავს, რამდენად თბილი, მშრალი და მყუდრო იქნება სახლი. ბაზარზე რამდენიმე ტიპის ბლოკია და თითოეულს თავისი ძლიერი და სუსტი მხარე აქვს. ქვემოთ ავხსნით, რით განსხვავდება ისინი და როგორ შეარჩიოთ თქვენი სახლისთვის.',
+    published: '2026-12-19',
+    sections: [
+      {
+        h2: '1. ჯერ კონსტრუქცია, მერე ბლოკი',
+        paragraphs: [
+          'საქართველოში კერძო სახლების დიდი ნაწილი რკინაბეტონის კარკასით შენდება, სადაც სვეტები, რიგელები და გადახურვა იღებს დატვირთვას, ბლოკი კი კედლებს ავსებს. ასეთ შემთხვევაში ბლოკისგან უპირველესად სითბოს, ხმის იზოლაციას და ტენთან კარგ მუშაობას მოელიან.',
+          'თუ კედლები მზიდია, ანუ თავად იღებენ დატვირთვას, ბლოკის სიმტკიცე და წყობის ხარისხი გადამწყვეტი ხდება, ხოლო სეისმურ ზონაში საჭიროა ანტისეისმური სარტყლები და არმირება. ეს გადაწყვეტილება კონსტრუქციულ პროექტში მიიღება.',
+        ],
+      },
+      {
+        h2: '2. გაზობლოკი (ავტოკლავური ფორებიანი ბეტონი)',
+        paragraphs: [
+          'გაზობლოკი მსუბუქია, კარგად ინარჩუნებს სითბოს და ზუსტი ზომის გამო თხელი წებოვანი ხსნარით იწყობა, რაც ცივ ნაკერებს ამცირებს. მისი დამუშავება მარტივია: ადვილად იჭრება და ირღვევა არხებისთვის.',
+          'სამაგიეროდ, გაზობლოკი ტენს იწოვს, ამიტომ გარედან დაცვა და ორთქლგამტარი მოპირკეთება სჭირდება. მძიმე ნივთების, მაგალითად კარადების და ბოილერის, დასამაგრებლად სპეციალური სამაგრებია საჭირო.',
+        ],
+      },
+      {
+        h2: '3. კერამზიტბეტონის ბლოკი',
+        paragraphs: [
+          'კერამზიტბეტონის ბლოკი ცემენტისა და გამომწვარი თიხის მსუბუქი მარცვლებისგან მზადდება. ის გაზობლოკზე მძიმე და მყარია, ტენს ნაკლებად იწოვს და სამაგრებს უკეთ იჭერს, თუმცა სითბოს შენარჩუნებით ჩვეულებრივ ჩამორჩება.',
+          'ასეთი ბლოკი ხშირად სქელი ნაკერით იწყობა, ამიტომ წყობის ხარისხს და ნაკერების სისქეს ყურადღება სჭირდება, რომ კედელში სიცივის ხიდები არ გაჩნდეს.',
+        ],
+      },
+      {
+        h2: '4. კერამიკული (ფორიანი) ბლოკი',
+        paragraphs: [
+          'კერამიკული ბლოკი გამომწვარი თიხისგან მზადდება და შიგნით ბევრი სიცარიელე აქვს. ის კარგად უძლებს ტენს, სუნთქავს და სითბოსაც კარგად ინარჩუნებს, ხოლო ხანგამძლეობით ერთ-ერთი საუკეთესოა.',
+          'ფორიანი სტრუქტურის გამო სამაგრები და არხები მასში სიფრთხილით კეთდება, ბლოკის ჭრა კი სპეციალურ ხელსაწყოს მოითხოვს. სამუშაოს სიზუსტე აქ განსაკუთრებით მნიშვნელოვანია.',
+        ],
+      },
+      {
+        h2: '5. ბეტონის (ცემენტის) ბლოკი და ბუნებრივი ქვა',
+        paragraphs: [
+          'ცემენტისა და ქვიშის ბლოკი მყარი და გავრცელებულია, მაგრამ სითბოს ცუდად ინარჩუნებს. საცხოვრებელი სახლის გარე კედლისთვის მას თითქმის ყოველთვის სჭირდება თბოიზოლაცია, ხოლო ღობის, ავტოფარეხის და დამხმარე შენობებისთვის კარგი არჩევანია.',
+          'ბუნებრივი ქვა, მათ შორის ტუფი, საქართველოში ტრადიციულად გამოიყენება ფასადებზე და ძველ სახლებში. ის ლამაზი და გამძლეა, მაგრამ სითბოს მხრივ ხშირად დამატებით იზოლაციას საჭიროებს.',
+        ],
+      },
+      {
+        h2: '6. რა უნდა შეადაროთ არჩევისას',
+        paragraphs: [
+          'ბლოკების შედარებისას შეხედეთ სითბოს შენარჩუნებას, სიმტკიცეს, ტენის შთანთქმას, წონას, ზომის სიზუსტეს და იმას, რა ხსნარით იწყობა. ასევე გაითვალისწინეთ, როგორ უნდა მოპირკეთდეს კედელი გარედან და შიგნიდან და რამდენად მარტივია სამაგრების და გაყვანილობის მოწყობა.',
+          'ერთი ბლოკი ყველა სახლისთვის საუკეთესო არ არის: არჩევანი დამოკიდებულია კლიმატზე, სახლის კონსტრუქციაზე, თბოიზოლაციის გეგმაზე და ბიუჯეტზე. ხშირად კედლის მთლიანი შემადგენლობა, ბლოკი, იზოლაცია და ფასადი ერთად უნდა განიხილოს.',
+        ],
+      },
+      {
+        h2: '7. წყობის ხარისხი ბლოკზე არანაკლებ მნიშვნელოვანია',
+        paragraphs: [
+          'კარგი ბლოკიც კი ცუდად მუშაობს, თუ ნაკერები სქელი და არათანაბარია, რიგები არ არის გადაბმული ან კარკასთან შეერთება არ არის სწორად შესრულებული. ბლოკის კედელი კარკასს არმირებით ან სპეციალური ანკერებით უნდა უკავშირდებოდეს.',
+          'მასალა ობიექტზე წვიმისგან დაცული უნდა ინახებოდეს, ხოლო წყობა ისეთ ამინდში უნდა მოხდეს, როცა ხსნარი სწორად გამაგრდება. ამ ყველაფერს ტექნიკური ზედამხედველობა ამოწმებს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი ბლოკი ჯობია სახლის მშენებლობისთვის?',
+        a: 'ერთი პასუხი არ არსებობს. გაზობლოკი თბილი და მსუბუქია, კერამიკული ბლოკი გამძლე და ტენმედეგი, კერამზიტბეტონის ბლოკი მყარია, ხოლო ბეტონის ბლოკს იზოლაცია სჭირდება. არჩევანი კონსტრუქციას, კლიმატს და ბიუჯეტს უკავშირდება.',
+      },
+      {
+        q: 'გაზობლოკს სჭირდება თბოიზოლაცია?',
+        a: 'ხშირად გაზობლოკი სითბოს კარგად ინარჩუნებს, მაგრამ საჭიროება კედლის სისქეს, კლიმატს და ენერგოეფექტურობის მიზანს უკავშირდება. გარედან მას ტენისგან დაცვა და ორთქლგამტარი მოპირკეთება ყოველთვის სჭირდება.',
+      },
+      {
+        q: 'შეიძლება ბლოკის სახლი სეისმურ ზონაში?',
+        a: 'დიახ, თუ კონსტრუქცია გაანგარიშებულია: ხშირად რკინაბეტონის კარკასით და ბლოკის შევსებით, ან მზიდი წყობით ანტისეისმური სარტყლებით და არმირებით.',
+      },
+      {
+        q: 'რა უფრო მნიშვნელოვანია, ბლოკი თუ წყობა?',
+        a: 'ორივე. ცუდი წყობა, სქელი ნაკერები და კარკასთან სუსტი შეერთება კარგი ბლოკის უპირატესობასაც აქრობს.',
+      },
+      {
+        q: 'დამეხმარებით ბლოკის შერჩევაში?',
+        a: 'დიახ. სახლის პროექტის და ხარჯთაღრიცხვის მომზადებისას ვადარებთ ვარიანტებს და გირჩევთ კედლის შემადგენლობას თქვენი სახლისთვის.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['frame-vs-block-house', 'energy-efficient-house', 'earthquake-resistant-house'],
+  },
 ];
 
 const en: Guide[] = [
@@ -8558,7 +8654,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['earthquake-resistant-house', 'one-or-two-storey-house', 'house-construction-stages'],
+    related: ['wall-blocks', 'earthquake-resistant-house', 'one-or-two-storey-house'],
   },
   {
     slug: GUIDE_SLUGS[6],
@@ -15341,6 +15437,90 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-on-slope', 'house-drainage', 'fence-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[94],
+    metaTitle: 'Blocks for Building a House: Aerated, Ceramic and Concrete Blocks',
+    metaDescription:
+      'Which block to choose for building a house: aerated concrete, expanded clay, ceramic and concrete blocks, compared on warmth, moisture, strength, laying and finishing.',
+    h1: 'Choosing Wall Blocks for Your House: How the Main Types Differ',
+    lead: 'A house’s wall block shapes for years how warm, dry and comfortable it will be. There are several types on the market, each with its strengths and weaknesses. Below we explain how they differ and how to choose one for your house.',
+    published: '2026-12-19',
+    sections: [
+      {
+        h2: '1. Structure first, then the block',
+        paragraphs: [
+          'In Georgia most private houses are built with a reinforced concrete frame, where columns, beams and slabs carry the loads and blocks fill the walls. In that case the block is mainly expected to keep heat in, reduce noise and cope well with moisture.',
+          'If the walls are load-bearing, the block’s strength and the quality of the masonry become decisive, and in a seismic zone seismic belts and reinforcement are needed. This decision is made in the structural design.',
+        ],
+      },
+      {
+        h2: '2. Aerated concrete (autoclaved) blocks',
+        paragraphs: [
+          'Aerated blocks are light, hold heat well and, thanks to their precise size, are laid with thin adhesive mortar, which reduces cold joints. They are easy to work: simple to cut and to chase for services.',
+          'On the other hand they absorb moisture, so they need protection outside and a vapour-open finish. Heavy items such as cabinets and water heaters need special fixings.',
+        ],
+      },
+      {
+        h2: '3. Expanded clay concrete blocks',
+        paragraphs: [
+          'These blocks are made from cement and light fired-clay granules. They are heavier and harder than aerated blocks, absorb less moisture and hold fixings better, but usually keep heat in less well.',
+          'They are often laid with thicker joints, so the quality of the masonry and joint thickness need attention to avoid cold bridges in the wall.',
+        ],
+      },
+      {
+        h2: '4. Ceramic (hollow clay) blocks',
+        paragraphs: [
+          'Ceramic blocks are made of fired clay with many voids inside. They handle moisture well, are vapour-open, keep heat in well and are among the most durable options.',
+          'Because of their hollow structure, fixings and chases need care, and cutting requires a proper tool. Precise workmanship matters especially here.',
+        ],
+      },
+      {
+        h2: '5. Concrete (cement) blocks and natural stone',
+        paragraphs: [
+          'Cement-sand blocks are strong and common but poor at keeping heat in. For the outer walls of a home they almost always need insulation, while for fences, garages and outbuildings they are a good choice.',
+          'Natural stone, including tuff, is traditionally used in Georgia on facades and in old houses. It is beautiful and durable, but often needs additional insulation for warmth.',
+        ],
+      },
+      {
+        h2: '6. What to compare when choosing',
+        paragraphs: [
+          'When comparing blocks, look at heat retention, strength, water absorption, weight, dimensional accuracy and the mortar they are laid with. Also consider how the wall will be finished inside and out, and how easy it is to fix things and run services.',
+          'No single block is best for every house: the choice depends on climate, the structure, the insulation plan and the budget. Often the whole wall build-up, block, insulation and facade, should be considered together.',
+        ],
+      },
+      {
+        h2: '7. Laying quality matters as much as the block',
+        paragraphs: [
+          'Even a good block performs badly if joints are thick and uneven, courses are not bonded, or the connection to the frame is poor. A block wall should be tied to the frame with reinforcement or special anchors.',
+          'Materials on site should be kept out of the rain, and laying done in weather that lets the mortar cure properly. Site supervision checks all of this.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which block is best for building a house?',
+        a: 'There is no single answer. Aerated blocks are warm and light, ceramic blocks durable and moisture-resistant, expanded clay blocks strong, and concrete blocks need insulation. The choice depends on structure, climate and budget.',
+      },
+      {
+        q: 'Do aerated blocks need insulation?',
+        a: 'Aerated blocks often keep heat in well, but the need depends on wall thickness, climate and energy goals. Outside they always need protection from moisture and a vapour-open finish.',
+      },
+      {
+        q: 'Can a block house be built in a seismic zone?',
+        a: 'Yes, if the structure is designed for it: usually a reinforced concrete frame with block infill, or load-bearing masonry with seismic belts and reinforcement.',
+      },
+      {
+        q: 'What matters more, the block or the laying?',
+        a: 'Both. Poor laying, thick joints and a weak connection to the frame cancel out the advantages of a good block.',
+      },
+      {
+        q: 'Can you help choose the block?',
+        a: 'Yes. When preparing the house design and estimate, we compare the options and recommend a wall build-up for your house.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['frame-vs-block-house', 'energy-efficient-house', 'earthquake-resistant-house'],
   },
 ];
 
