@@ -117,6 +117,7 @@ export const GUIDE_SLUGS = [
   'rented-space-renovation',
   'beauty-salon-renovation',
   'renovation-construction-zestaponi',
+  'retaining-wall',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3402,7 +3403,7 @@ const ka: Guide[] = [
     slug: GUIDE_SLUGS[35],
     metaTitle: 'სეისმომედეგი სახლის მშენებლობა საქართველოში | BAU BILD',
     metaDescription:
-      'სეისმომედეგი მშენებლობა საქართველოში: კონსტრუქციული პროექტი, გრუნტი და საძირკველი, ანტისეისმური სარტყლები, არმირება, სიმეტრიული გეგმა, ძველი სახლის გამაგრება.',
+      'სეისმომედეგი მშენებლობა საქართველოში: კონსტრუქციული პროექტი, გრუნტი და საძირკველი, ანტისეისმური სარტყლები, სეისმური ნაკერი, არმირება, ძველი სახლის გამაგრება.',
     h1: 'სეისმომედეგი სახლი: როგორ ავაშენოთ მიწისძვრის ზონაში',
     lead: 'საქართველო სეისმურად აქტიური რეგიონია და მიწისძვრა აქ ნებისმიერი შენობის დაპროექტებისას გასათვალისწინებელია. სეისმომედეგობა არ არის ცალკე „დამატება“: ის პროექტით, გრუნტის კვლევით, სწორი კონსტრუქციით და ხარისხიანი მშენებლობით მიიღწევა. აქ ავხსნით ძირითად პრინციპებს, რაც თითოეულმა დამკვეთმა უნდა იცოდეს.',
     published: '2026-11-29',
@@ -3463,6 +3464,13 @@ const ka: Guide[] = [
           'ამიტომ რემონტის დაწყებამდე უნდა გაირკვეს, რომელი კედლებია მზიდი. მზიდი კედლის ან ფილის ცვლილება მხოლოდ კონსტრუქტორის დასკვნით, საჭირო გამაგრებით და ნებართვით შეიძლება. მეორე სართულის დაშენებაც იგივე პრინციპით იგეგმება: ჯერ გაანგარიშება, შემდეგ მშენებლობა.',
         ],
       },
+      {
+        h2: '9. სეისმური ნაკერი: როდის არის საჭირო',
+        paragraphs: [
+          'სეისმური, ანუ ანტისეისმური ნაკერი არის ვერტიკალური ღრეჩო, რომელიც შენობას დამოუკიდებელ ნაწილებად ყოფს. ის საჭიროა, როცა შენობის ნაწილებს განსხვავებული სიმაღლე, წონა ან სიხისტე აქვს, ან როცა გეგმა რთულია, მაგალითად „Г“ ან „П“ ფორმის. მიწისძვრისას თითოეული ნაწილი თავისებურად ირხევა, ხოლო ნაკერი მათ ერთმანეთზე დარტყმას და დაზიანებას აცილებს.',
+          'ნაკერი ხშირად საჭირო ხდება მაშინაც, როცა არსებულ სახლს ახალი ნაწილი ან გაფართოება ემატება. ნაკერის ადგილს, სიგანეს და იმას, გაივლის თუ არა ის საძირკველშიც, კონსტრუქტორი განსაზღვრავს. ღრეჩო არ უნდა გაივსოს მყარი მასალით: მას დრეკადი შემავსებელი და დამფარავი პროფილები სჭირდება, რომ შენობის ნაწილებმა თავისუფლად იმოძრაონ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3485,9 +3493,13 @@ const ka: Guide[] = [
         q: 'შეიძლება მზიდი კედლის მოშლა ბინის რემონტისას?',
         a: 'მხოლოდ კონსტრუქტორის დასკვნით, საჭირო გამაგრებით და ნებართვით. მზიდი კედლის თვითნებური მოშლა ამცირებს მთელი შენობის სეისმომედეგობას, ამიტომ რემონტამდე ყოველთვის ვამოწმებთ, რომელი კედელია მზიდი.',
       },
+      {
+        q: 'რა არის სეისმური ნაკერი და როდის არის საჭირო?',
+        a: 'ვერტიკალური ღრეჩო, რომელიც შენობას დამოუკიდებელ ნაწილებად ყოფს. ის საჭიროა, როცა ნაწილებს განსხვავებული სიმაღლე ან სიხისტე აქვს, გეგმა რთულია, ან სახლს ახალი ნაწილი ემატება. ადგილს და სიგანეს კონსტრუქტორი განსაზღვრავს.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-07',
+    updated: '2026-12-19',
     related: ['frame-vs-block-house', 'house-construction-stages', 'one-or-two-storey-house'],
   },
   {
@@ -4710,7 +4722,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['basement-construction', 'earthquake-resistant-house', 'renovation-construction-zestaponi'],
+    related: ['retaining-wall', 'basement-construction', 'renovation-construction-zestaponi'],
   },
   {
     slug: GUIDE_SLUGS[50],
@@ -5187,7 +5199,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['garage-construction', 'terrace-construction', 'country-house'],
+    related: ['garage-construction', 'retaining-wall', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[56],
@@ -7976,6 +7988,91 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-kutaisi', 'house-on-slope', 'old-apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[93],
+    metaTitle: 'საყრდენი კედლის მშენებლობა ნაკვეთზე: ტიპები, დრენაჟი, საძირკველი',
+    metaDescription:
+      'საყრდენი კედლის მშენებლობა კერძო სახლის ნაკვეთზე: რკინაბეტონის, ქვის, ბლოკის და გაბიონის კედელი, დრენაჟი კედლის უკან, საძირკველი, ბზარები და დახრა.',
+    h1: 'საყრდენი კედლის მშენებლობა ნაკვეთზე: როგორ ავაშენოთ, რომ მიწა დაიჭიროს',
+    lead: 'როცა ნაკვეთი დახრილია ან ეზოს, მისასვლელის თუ ავტოსადგომის გასწორება გჭირდებათ, საყრდენი კედელი გრუნტს იჭერს და ჩამოცურებისგან იცავს. ერთი შეხედვით უბრალო კედელია, მაგრამ მასზე მუდმივად აწვება მიწა და წყალი, ამიტომ მისი მშენებლობა გაანგარიშებით და სწორი დრენაჟით უნდა მოხდეს. ქვემოთ ავხსნით, რა ტიპის საყრდენი კედლები არსებობს და რას უნდა მიაქციოთ ყურადღება.',
+    published: '2026-12-19',
+    sections: [
+      {
+        h2: '1. რა დატვირთვას იღებს საყრდენი კედელი',
+        paragraphs: [
+          'საყრდენ კედელს გრუნტი გვერდიდან აწვება. ეს წნევა იზრდება კედლის სიმაღლესთან ერთად და განსაკუთრებით მაშინ, როცა გრუნტი წყლით არის გაჟღენთილი. ამიტომ კედლის ზედა მხარეს მდგარი ავტომობილი, შენობა ან მიწის ყრილი დამატებით დატვირთვას ქმნის.',
+          'კედლის სისქე, არმირება და საძირკველი ამ დატვირთვების მიხედვით უნდა გაითვალოს. დაბალი დეკორატიული კედელი და ფერდობის დამჭერი მაღალი კედელი სრულიად განსხვავებული კონსტრუქციებია.',
+        ],
+      },
+      {
+        h2: '2. საყრდენი კედლის ტიპები',
+        paragraphs: [
+          'რკინაბეტონის კედელი ყველაზე გავრცელებულია მაღალი და დატვირთული კედლებისთვის. ის ერთიან კონსტრუქციას ქმნის საძირკველთან ერთად და იტანს დიდ დატვირთვას, თუ არმირება სწორად არის შესრულებული.',
+          'ქვის ან ბეტონის მასიური კედელი გრუნტს საკუთარი წონით იჭერს და უფრო დაბალი სიმაღლისთვის გამოიყენება. ბლოკის კედელი საჭიროებს არმირებას და ბეტონით შევსებულ ღრუებს, ჩვეულებრივი წყობა გრუნტის წნევას დიდხანს ვერ გაუძლებს.',
+          'გაბიონი ქვით სავსე ლითონის ბადეებია. ის წყალს თავისუფლად ატარებს და მცირე დეფორმაციას იტანს, ამიტომ ფერდობზე და წყლის ნაკადთან ხშირად კარგი არჩევანია.',
+        ],
+      },
+      {
+        h2: '3. საძირკველი და გრუნტი',
+        paragraphs: [
+          'საყრდენი კედლის მდგრადობა საძირკველზეა დამოკიდებული. საძირკველი მყარ გრუნტზე უნდა ეყრდნობოდეს და არა ყრილზე ან ნაყარ მიწაზე, ხოლო მისი სიგანე და სიღრმე კედლის სიმაღლეს და გრუნტის თვისებებს უნდა შეესაბამებოდეს.',
+          'თიხოვან ან წყალგაჟღენთილ გრუნტზე, ასევე მაღალი კედლისთვის, საჭიროა გრუნტის კვლევა და კონსტრუქტორის გაანგარიშება.',
+        ],
+      },
+      {
+        h2: '4. დრენაჟი კედლის უკან',
+        paragraphs: [
+          'საყრდენი კედლის დაზიანების ყველაზე ხშირი მიზეზი კედლის უკან დაგროვებული წყალია. წყალი გრუნტის წნევას მკვეთრად ზრდის, ზამთარში კი იყინება და კედელს აწვება.',
+          'ამიტომ კედლის უკან ეწყობა ხრეშის ფენა, გეოტექსტილი და დრენაჟის მილი, ხოლო კედლის ქვედა ნაწილში წყალგამტარი ხვრელები. კედლის ზედა მხარეს ზედაპირული წყალი ღარით ან არხით უნდა მოცილდეს, რომ კედლის უკან არ ჩაედინოს.',
+        ],
+      },
+      {
+        h2: '5. მშენებლობის თანმიმდევრობა',
+        paragraphs: [
+          'სამუშაო იწყება ნაკვეთის აზომვით და კედლის ხაზის მონიშვნით, შემდეგ თხრილი და საძირკველი, არმირება და კედლის აშენება, ბოლოს დრენაჟი და კედლის უკან გრუნტის ფენებად ჩაყრა და დატკეპნა.',
+          'გრუნტის უკან ჩაყრა ბეტონის საკმარისად გამაგრების შემდეგ უნდა მოხდეს, და ფენებად, რომ კედელს ერთბაშად დიდი დატვირთვა არ მოაწვეს.',
+        ],
+      },
+      {
+        h2: '6. კედელი მეზობლის საზღვარზე',
+        paragraphs: [
+          'თუ საყრდენი კედელი ნაკვეთის საზღვარზე დგას, ის ხშირად მეზობლის მიწასაც იჭერს. ასეთი კედლის მშენებლობამდე ღირს მეზობელთან შეთანხმება და საზღვრის ზუსტი აზომვა.',
+          'მაღალი კედლის ან ფერდობზე სამუშაოს შემთხვევაში წინასწარ გაარკვიეთ, საჭიროა თუ არა ნებართვა ან პროექტი თქვენი ნაკვეთისთვის.',
+        ],
+      },
+      {
+        h2: '7. დაზიანების ნიშნები და შეკეთება',
+        paragraphs: [
+          'საყრდენი კედლის პრობლემაზე მიუთითებს დახრა, ამობურცვა, დიაგონალური ბზარები, კედლის ძირში მუდმივი სინესტე ან მის ზემოთ გრუნტის ჩაჯდომა. ეს ნიშნები იმას ნიშნავს, რომ დრენაჟი ან კონსტრუქცია საკმარისი არ არის.',
+          'ხანდახან საკმარისია დრენაჟის აღდგენა და ზედაპირული წყლის მოცილება, ზოგჯერ კი კედელი უნდა გამაგრდეს ან თავიდან აშენდეს. გადაწყვეტილება კედლის დათვალიერების შემდეგ მიიღება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი საყრდენი კედელი ჯობია კერძო ნაკვეთზე?',
+        a: 'მაღალი და დატვირთული კედლისთვის ხშირად რკინაბეტონის კედელი, დაბალისთვის ქვის ან არმირებული ბლოკის, ხოლო ფერდობზე და წყალთან გაბიონი. არჩევანი სიმაღლეს, გრუნტს და დატვირთვას უკავშირდება.',
+      },
+      {
+        q: 'რატომ ბზარდება ან იხრება საყრდენი კედელი?',
+        a: 'ყველაზე ხშირად კედლის უკან დაგროვებული წყლის, სუსტი საძირკვლის ან არასაკმარისი არმირების გამო. დრენაჟის გარეშე აშენებული კედელი განსაკუთრებით მოწყვლადია.',
+      },
+      {
+        q: 'საჭიროა დრენაჟი საყრდენი კედლის უკან?',
+        a: 'დიახ. ხრეშის ფენა, გეოტექსტილი, დრენაჟის მილი და წყალგამტარი ხვრელები წყალს კედლის უკან დაგროვების საშუალებას არ აძლევს.',
+      },
+      {
+        q: 'ბლოკით შეიძლება საყრდენი კედლის აშენება?',
+        a: 'შეიძლება, თუ ბლოკი არმირებულია, ღრუები ბეტონით არის შევსებული და კედელს სწორი საძირკველი და დრენაჟი აქვს. ჩვეულებრივი წყობა გრუნტის წნევას დიდხანს ვერ უძლებს.',
+      },
+      {
+        q: 'აშენებთ საყრდენ კედლებს?',
+        a: 'დიახ, ნაკვეთის მოწყობისა და სახლის მშენებლობის ფარგლებში. დაგვიკავშირდით, ვნახავთ ნაკვეთს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'house-drainage', 'fence-construction'],
   },
 ];
 
@@ -11941,7 +12038,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['basement-construction', 'earthquake-resistant-house', 'renovation-construction-zestaponi'],
+    related: ['retaining-wall', 'basement-construction', 'renovation-construction-zestaponi'],
   },
   {
     slug: GUIDE_SLUGS[50],
@@ -12418,7 +12515,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['garage-construction', 'terrace-construction', 'country-house'],
+    related: ['garage-construction', 'retaining-wall', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[56],
@@ -15159,6 +15256,91 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-kutaisi', 'house-on-slope', 'old-apartment-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[93],
+    metaTitle: 'Retaining Wall Construction on a Plot: Types, Drainage, Foundation',
+    metaDescription:
+      'Building a retaining wall on a private plot: reinforced concrete, stone, block and gabion walls, drainage behind the wall, foundations, cracks and leaning.',
+    h1: 'Building a Retaining Wall on Your Plot: How to Make It Hold the Ground',
+    lead: 'When a plot slopes or you need a level yard, driveway or parking space, a retaining wall holds the soil back and stops it sliding. It looks like a simple wall, but soil and water push on it constantly, so it has to be designed and drained properly. Below we explain the types of retaining wall and what to watch for.',
+    published: '2026-12-19',
+    sections: [
+      {
+        h2: '1. What a retaining wall has to resist',
+        paragraphs: [
+          'Soil pushes on a retaining wall from the side. That pressure grows with the wall’s height, and especially when the soil is saturated with water. A car, a building or extra fill on top of the wall adds further load.',
+          'The wall’s thickness, reinforcement and foundation must be designed for these loads. A low decorative wall and a tall wall holding up a slope are completely different structures.',
+        ],
+      },
+      {
+        h2: '2. Types of retaining wall',
+        paragraphs: [
+          'A reinforced concrete wall is the most common choice for tall, heavily loaded walls. Together with its foundation it forms one structure and carries large loads if the reinforcement is done correctly.',
+          'A massive stone or concrete wall holds the soil by its own weight and suits lower heights. A block wall needs reinforcement and concrete-filled cores; ordinary block masonry will not resist soil pressure for long.',
+          'Gabions are steel mesh baskets filled with stone. They let water pass freely and tolerate some movement, so they are often a good choice on slopes and near running water.',
+        ],
+      },
+      {
+        h2: '3. Foundation and soil',
+        paragraphs: [
+          'A retaining wall is only as stable as its foundation. It must bear on firm ground, not on fill or loose soil, and its width and depth must suit the wall’s height and the soil.',
+          'On clay or waterlogged ground, and for tall walls, a soil survey and a structural engineer’s calculation are needed.',
+        ],
+      },
+      {
+        h2: '4. Drainage behind the wall',
+        paragraphs: [
+          'The most common cause of retaining wall failure is water collecting behind it. Water sharply increases the pressure on the wall, and in winter it freezes and pushes on it.',
+          'That is why a gravel layer, geotextile and a drain pipe are placed behind the wall, with weep holes at the bottom. Surface water above the wall should be led away with a gutter or channel so it does not soak in behind it.',
+        ],
+      },
+      {
+        h2: '5. Construction sequence',
+        paragraphs: [
+          'Work starts with surveying the plot and marking the wall line, then the trench and foundation, reinforcement and the wall itself, and finally the drainage and backfill placed and compacted in layers.',
+          'Backfilling should wait until the concrete has gained enough strength, and go in layers so the wall is not loaded all at once.',
+        ],
+      },
+      {
+        h2: '6. A wall on the neighbour’s boundary',
+        paragraphs: [
+          'A retaining wall on the plot boundary often holds up the neighbour’s land too. Before building one, it is worth agreeing with the neighbour and surveying the boundary accurately.',
+          'For a tall wall or work on a slope, find out in advance whether your plot needs a permit or a design.',
+        ],
+      },
+      {
+        h2: '7. Signs of damage and repair',
+        paragraphs: [
+          'Leaning, bulging, diagonal cracks, constant damp at the base or ground sinking above the wall all point to a problem: the drainage or the structure is not adequate.',
+          'Sometimes restoring the drainage and diverting surface water is enough; sometimes the wall must be strengthened or rebuilt. The decision is made after inspecting the wall.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which retaining wall is best for a private plot?',
+        a: 'For a tall, loaded wall, usually reinforced concrete; for a low one, stone or reinforced block; on slopes and near water, gabions. The choice depends on height, soil and load.',
+      },
+      {
+        q: 'Why does a retaining wall crack or lean?',
+        a: 'Most often because of water building up behind it, a weak foundation or too little reinforcement. Walls built without drainage are especially vulnerable.',
+      },
+      {
+        q: 'Does a retaining wall need drainage?',
+        a: 'Yes. A gravel layer, geotextile, a drain pipe and weep holes stop water from collecting behind the wall.',
+      },
+      {
+        q: 'Can a retaining wall be built with blocks?',
+        a: 'Yes, if the blocks are reinforced, the cores are filled with concrete and the wall has a proper foundation and drainage. Ordinary block masonry will not resist soil pressure for long.',
+      },
+      {
+        q: 'Do you build retaining walls?',
+        a: 'Yes, as part of plot preparation and house construction. Contact us and we will visit the plot and prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'house-drainage', 'fence-construction'],
   },
 ];
 
