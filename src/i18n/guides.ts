@@ -119,6 +119,7 @@ export const GUIDE_SLUGS = [
   'renovation-construction-zestaponi',
   'retaining-wall',
   'wall-blocks',
+  'house-construction-racha',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3512,7 +3513,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-19',
-    related: ['frame-vs-block-house', 'house-construction-stages', 'one-or-two-storey-house'],
+    related: ['frame-vs-block-house', 'house-construction-racha', 'one-or-two-storey-house'],
   },
   {
     slug: GUIDE_SLUGS[36],
@@ -4286,6 +4287,13 @@ const ka: Guide[] = [
           'BAU BILD ყოველი ეტაპის ბოლოს ამოწმებს შესრულებულ სამუშაოს, სანამ შემდეგზე გადავა, და დამკვეთს რეგულარულად აწვდის ინფორმაციას მიმდინარეობაზე.',
         ],
       },
+      {
+        h2: '9. ფარული სამუშაოების ფიქსაცია: ფოტო და ჩანაწერი',
+        paragraphs: [
+          'მშენებლობის ბევრი მნიშვნელოვანი ნაწილი, მაგალითად არმატურა, ჰიდროიზოლაცია, მილები და კაბელები, შემდეგ ეტაპზე იმალება. ამიტომ ზედამხედველობის დროს ყოველი ასეთი სამუშაო დამალვამდე უნდა შემოწმდეს და დაფიქსირდეს ფოტოთი, თარიღით და მოკლე ჩანაწერით.',
+          'ასეთი ჩანაწერი დამკვეთს აძლევს სახლის „რუკას“: სად გადის მილები და კაბელები, როგორ არის არმირებული სარტყლები და რა მასალა გამოიყენეს. ის ეხმარება მომავალ რემონტს და დავის შემთხვევაში ფაქტების დადგენასაც.',
+        ],
+      },
     ],
     faq: [
       {
@@ -4304,8 +4312,13 @@ const ka: Guide[] = [
         q: 'რა გავაკეთო, თუ ხარვეზს შევნიშნავ?',
         a: 'ჯერ ფოტო გადაიღეთ და დაუყოვნებლივ აცნობეთ სამშენებლო კომპანიას, სანამ სამუშაო დაიფარება. შეთანხმდით, როგორ და როდის გასწორდება.',
       },
+      {
+        q: 'რატომ უნდა დაფიქსირდეს ფარული სამუშაოები?',
+        a: 'არმატურა, ჰიდროიზოლაცია, მილები და კაბელები შემდეგ იმალება. ფოტო და ჩანაწერი დამალვამდე ადასტურებს, რომ სამუშაო სწორად შესრულდა, და გამოგადგებათ მომავალი რემონტისას.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-19',
     related: ['house-construction-stages', 'common-construction-mistakes', 'reading-an-estimate'],
   },
   {
@@ -8170,6 +8183,85 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['frame-vs-block-house', 'energy-efficient-house', 'earthquake-resistant-house'],
   },
+  {
+    slug: GUIDE_SLUGS[95],
+    metaTitle: 'სახლის მშენებლობა რაჭაში: ამბროლაური, ონი და მთის სოფლები',
+    metaDescription:
+      'სახლის მშენებლობა და რემონტი რაჭაში: სეისმურობა, მეწყრული ფერდობები, თოვლიანი ზამთარი, ქვის სახლები ხის აივნებით, მისასვლელი გზები და მოკლე სეზონი.',
+    h1: 'სახლის მშენებლობა რაჭაში: მიწისძვრა, ფერდობები და მთის სოფლები',
+    lead: 'რაჭა მთიანი კუთხეა, სადაც სოფლები რიონის ხეობის ფერდობებზეა გაშენებული, ზამთარი თოვლიანია, ხოლო ამბროლაურიდან და ონიდან შორეულ სოფლებამდე გზა ხშირად რთულია. აქ სახლის აშენება ან ძველი სახლის აღდგენა რამდენიმე ადგილობრივ თავისებურებას მოითხოვს. ქვემოთ განვიხილავთ, რა უნდა გაითვალისწინოთ რაჭაში.',
+    published: '2026-12-19',
+    sections: [
+      {
+        h2: '1. სეისმურობა: რაჭის მთავარი თემა',
+        paragraphs: [
+          'რაჭა საქართველოს ერთ-ერთი ყველაზე სეისმური რეგიონია და 1991 წლის მიწისძვრამ აქ ბევრი სახლი დააზიანა. ამიტომ ახალი სახლი აუცილებლად კონსტრუქციული პროექტით და სეისმური გაანგარიშებით უნდა აშენდეს.',
+          'სახლის გეგმა სჯობს იყოს მარტივი და სიმეტრიული, კედლები ანტისეისმური სარტყლებით და არმირებით გაძლიერებული, ხოლო სახურავი შეძლებისდაგვარად მსუბუქი. ეს წესები ძველი სახლის რემონტსაც ეხება.',
+        ],
+      },
+      {
+        h2: '2. ფერდობები და მეწყერი',
+        paragraphs: [
+          'რაჭაში ბევრი ნაკვეთი ფერდობზეა, ხოლო ზოგ სოფელში მეწყრული პროცესები ცნობილი პრობლემაა. ნაკვეთის ყიდვამდე და მშენებლობამდე ღირს გეოლოგიური კვლევა და ადგილობრივების გამოცდილების მოსმენა, სად იძვრება მიწა.',
+          'ფერდობზე სახლს სჭირდება სწორად ჩაღრმავებული საძირკველი, საყრდენი კედლები, დრენაჟი და წყლის მოცილება, რომ წვიმამ და თოვლის დნობამ გრუნტი არ გააჟღენთოს.',
+        ],
+      },
+      {
+        h2: '3. თოვლიანი ზამთარი და სახურავი',
+        paragraphs: [
+          'მთიან სოფლებში და განსაკუთრებით ონის მხარეს ზამთარი ცივი და თოვლიანია. სახურავი თოვლის დატვირთვაზე უნდა გაითვალოს, ხოლო მისი ფორმა ისე შეირჩეს, რომ თოვლი შესასვლელსა და ბილიკებზე არ ჩამოვიდეს.',
+          'საძირკველი გრუნტის გაყინვის სიღრმეზე ღრმად უნდა ჩავიდეს, ხოლო კედლები, იატაკი და სახურავი კარგად დათბუნდეს, რადგან გათბობის სეზონი გრძელია.',
+        ],
+      },
+      {
+        h2: '4. ქვის სახლები ხის აივნებით',
+        paragraphs: [
+          'რაჭის სოფლებში ბევრგან დგას ტრადიციული ქვის სახლი ხის აივნით. ასეთი სახლის აღდგენა ქვის წყობის, ბზარების და კუთხეების მდგომარეობის შემოწმებით იწყება, რადგან მიწისძვრებმა ძველი წყობა ხშირად დაასუსტა.',
+          'ძველი ქვის კედლის გამაგრება, სარტყლის მოწყობა და ხის აივნის და სახურავის დაზიანებული ელემენტების შეცვლა ხშირად საშუალებას იძლევა, სახლმა თავისი იერი შეინარჩუნოს და ამავე დროს უსაფრთხო გახდეს.',
+        ],
+      },
+      {
+        h2: '5. მისასვლელი, მასალა და სეზონი',
+        paragraphs: [
+          'შორეულ სოფლებამდე მასალის მიტანა რთულია, ზოგჯერ კი ზამთარში გზა ძნელად გასავლელია. ამიტომ მასალის მიწოდება და სამუშაოს გრაფიკი წინასწარ უნდა დაიგეგმოს, რომ სახლი ცივ სეზონამდე დაიხუროს.',
+          'რაც შეიძლება ბევრი მასალა ადგილზე უნდა მივიდეს ერთ ჯერზე და დაცულად შეინახოს, რომ ამინდის ან გზის გამო სამუშაო არ შეფერხდეს.',
+        ],
+      },
+      {
+        h2: '6. საოჯახო სასტუმრო და სეზონური სახლი',
+        paragraphs: [
+          'რაჭაში ტურიზმის ზრდასთან ერთად ბევრი სახლი საოჯახო სასტუმროდ ან ზაფხულის სახლად შენდება. ასეთ შენობას სჭირდება საიმედო წყალმომარაგება და კანალიზაცია, ცალკე სველი წერტილები ოთახებისთვის და ზამთარში დაკეტილი სახლის დაცვა ყინვისგან.',
+          'თუ სახლი ზამთარში დაკეტილია, წყლის სისტემა ისე უნდა მოეწყოს, რომ მისი დაცლა შეიძლებოდეს და მილები არ გაიყინოს.',
+        ],
+      },
+      {
+        h2: '7. რით იწყება სამუშაო რაჭაში',
+        paragraphs: [
+          'ყოველი ობიექტი ნაკვეთის ან სახლის დათვალიერებით იწყება: ვამოწმებთ ფერდობს, გრუნტს, წყლის მოძრაობას, მისასვლელს და არსებულ კონსტრუქციას. ამის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას და სამუშაო გრაფიკს მთის სეზონის გათვალისწინებით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო რაჭაში სახლის აშენებისას?',
+        a: 'უპირველესად სეისმურობას: საჭიროა კონსტრუქციული პროექტი, ანტისეისმური სარტყლები და მარტივი გეგმა. ასევე ფერდობზე გეოლოგიურ კვლევას და დრენაჟს, სახურავის გაანგარიშებას თოვლზე და მასალის მიტანის წინასწარ გეგმას.',
+      },
+      {
+        q: 'შეიძლება ძველი ქვის სახლის აღდგენა რაჭაში?',
+        a: 'ხშირად კი. ჯერ მოწმდება წყობა, ბზარები და კუთხეები, შემდეგ კედლები მაგრდება, ეწყობა სარტყელი და იცვლება ხის აივნის და სახურავის დაზიანებული ნაწილები.',
+      },
+      {
+        q: 'როდის ჯობია მშენებლობის დაწყება მთიან სოფელში?',
+        a: 'ისე, რომ სახლი ცივ სეზონამდე დაიხუროს. გრაფიკი და მასალის მიწოდება წინასწარ უნდა დაიგეგმოს, რადგან ზამთარში გზა და ამინდი სამუშაოს აფერხებს.',
+      },
+      {
+        q: 'მუშაობთ რაჭაში?',
+        a: 'დიახ. ვმუშაობთ მთელ საქართველოში, მათ შორის რაჭაში. დაგვიკავშირდით, ვნახავთ ნაკვეთს ან სახლს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['earthquake-resistant-house', 'house-on-slope', 'country-house'],
+  },
 ];
 
 const en: Guide[] = [
@@ -10983,7 +11075,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['frame-vs-block-house', 'house-construction-stages', 'building-in-georgia-foreigner'],
+    related: ['frame-vs-block-house', 'house-construction-racha', 'building-in-georgia-foreigner'],
   },
   {
     slug: GUIDE_SLUGS[36],
@@ -15521,6 +15613,85 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['frame-vs-block-house', 'energy-efficient-house', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[95],
+    metaTitle: 'Building a House in Racha: Ambrolauri, Oni and Mountain Villages',
+    metaDescription:
+      'Building and renovating a house in Racha: seismic risk, landslide-prone slopes, snowy winters, stone houses with timber balconies, access roads and a short season.',
+    h1: 'Building a House in Racha: Earthquakes, Slopes and Mountain Villages',
+    lead: 'Racha is a mountainous region where villages sit on the slopes of the Rioni valley, winters are snowy, and the road from Ambrolauri or Oni to remote villages is often difficult. Building a house or restoring an old one here calls for attention to several local conditions. Below we look at what to consider in Racha.',
+    published: '2026-12-19',
+    sections: [
+      {
+        h2: '1. Seismic risk: Racha’s main issue',
+        paragraphs: [
+          'Racha is one of the most seismically active parts of Georgia, and the 1991 earthquake damaged many houses here. A new house must therefore be built from a structural design with a seismic calculation.',
+          'A simple, symmetrical plan is best, with walls strengthened by seismic belts and reinforcement and a roof kept as light as practical. The same principles apply when renovating an old house.',
+        ],
+      },
+      {
+        h2: '2. Slopes and landslides',
+        paragraphs: [
+          'Many plots in Racha are on slopes, and in some villages landslides are a known problem. Before buying a plot and building, a geological survey is worthwhile, as is listening to locals about where the ground moves.',
+          'A house on a slope needs a properly embedded foundation, retaining walls, drainage and water diversion so that rain and snowmelt do not saturate the ground.',
+        ],
+      },
+      {
+        h2: '3. Snowy winters and the roof',
+        paragraphs: [
+          'In the mountain villages, especially towards Oni, winters are cold and snowy. The roof must be designed for snow load and shaped so that snow does not slide onto the entrance and paths.',
+          'The foundation must go below the frost depth, and walls, floors and roof should be well insulated because the heating season is long.',
+        ],
+      },
+      {
+        h2: '4. Stone houses with timber balconies',
+        paragraphs: [
+          'Many Racha villages have traditional stone houses with timber balconies. Restoring one starts with checking the masonry, cracks and corners, since earthquakes have often weakened old walls.',
+          'Strengthening old stone walls, adding a ring beam and replacing damaged parts of the balcony and roof often let a house keep its character while becoming safe.',
+        ],
+      },
+      {
+        h2: '5. Access, materials and the season',
+        paragraphs: [
+          'Delivering materials to remote villages is hard, and in winter some roads are difficult to pass. Deliveries and the work schedule should be planned in advance so the house is roofed before the cold season.',
+          'As much material as possible should arrive in one go and be stored under cover, so weather or roads do not stall the work.',
+        ],
+      },
+      {
+        h2: '6. Guesthouses and seasonal homes',
+        paragraphs: [
+          'As tourism grows in Racha, many houses are built as guesthouses or summer homes. Such buildings need a reliable water supply and sewage, en-suite bathrooms and protection from frost while closed in winter.',
+          'If the house is closed in winter, the water system should be designed so it can be drained and the pipes do not freeze.',
+        ],
+      },
+      {
+        h2: '7. How work starts in Racha',
+        paragraphs: [
+          'Every project starts with a visit to the plot or house: we check the slope, the soil, how water moves, the access and any existing structure. We then prepare a detailed estimate and a work schedule that accounts for the mountain season.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Racha?',
+        a: 'Above all, seismic risk: a structural design, seismic belts and a simple plan are needed. Also a geological survey and drainage on slopes, a roof designed for snow and an advance plan for delivering materials.',
+      },
+      {
+        q: 'Can an old stone house in Racha be restored?',
+        a: 'Often, yes. The masonry, cracks and corners are checked first, then the walls are strengthened, a ring beam added and damaged parts of the balcony and roof replaced.',
+      },
+      {
+        q: 'When is it best to start building in a mountain village?',
+        a: 'Early enough that the house is roofed before the cold season. The schedule and deliveries should be planned in advance, as winter roads and weather slow work down.',
+      },
+      {
+        q: 'Do you work in Racha?',
+        a: 'Yes. We work across Georgia, including Racha. Contact us and we will visit the plot or house and prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['earthquake-resistant-house', 'house-on-slope', 'country-house'],
   },
 ];
 
