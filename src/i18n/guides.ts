@@ -121,6 +121,7 @@ export const GUIDE_SLUGS = [
   'wall-blocks',
   'house-construction-racha',
   'country-house-design',
+  'house-near-tbilisi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1360,7 +1361,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[12],
-    metaTitle: 'რემონტის ფასი: ბინის, სახლის და ოფისის რემონტის ღირებულება | BAU BILD',
+    metaTitle: 'რემონტის ფასები: ბინის, სახლის და ოფისის რემონტის ღირებულება | BAU BILD',
     metaDescription:
       'რაზეა დამოკიდებული რემონტის ფასი: ფართის მდგომარეობა, სამუშაოს მოცულობა, მასალები, ინჟინერია, ვადები და გეგმის ცვლილებები. როგორ მივიღოთ ზუსტი ხარჯთაღრიცხვა.',
     h1: 'რემონტის ფასი: რა განსაზღვრავს მის ღირებულებას',
@@ -1440,6 +1441,13 @@ const ka: Guide[] = [
           'ძალიან დაბალი ფასი ხშირად ნიშნავს, რომ რაღაც სამუშაო ხარჯთაღრიცხვაში არ ჩანს და მოგვიანებით დაემატება.',
         ],
       },
+      {
+        h2: '11. რატომ იცვლება რემონტის ფასები დროთა განმავლობაში',
+        paragraphs: [
+          'რემონტის ფასები უძრავი არ არის. მასალების ფასი იცვლება მწარმოებლის, იმპორტის და ვალუტის კურსის მიხედვით, ხოლო სამუშაოს ღირებულებაზე გავლენას ახდენს სეზონი და ხელოსნების დატვირთულობა. ამიტომ რამდენიმე თვის წინ მიღებული შეთავაზება შეიძლება დღეს აღარ იყოს აქტუალური.',
+          'რომ ბიუჯეტი არ აგცდეთ, ხარჯთაღრიცხვაში მიუთითეთ, რა ვადით მოქმედებს ფასი და რომელი მასალების ფასი შეიძლება შეიცვალოს. ძირითადი მასალების დროულად შეძენა და სამუშაოს ეტაპების მკაფიო გრაფიკი ფასის ცვლილების რისკს ამცირებს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1470,9 +1478,13 @@ const ka: Guide[] = [
         q: 'როგორ შევადარო რემონტის ფასები სხვადასხვა კომპანიისგან?',
         a: 'სთხოვეთ ყველას დეტალური ხარჯთაღრიცხვა ერთნაირი სამუშაოების სიით და მასალის კლასით. შემდეგ შეადარეთ პუნქტები ერთმანეთს და არა მხოლოდ საბოლოო ჯამი.',
       },
+      {
+        q: 'რატომ იცვლება რემონტის ფასები?',
+        a: 'მასალების ფასი იცვლება იმპორტის და ვალუტის კურსის მიხედვით, სამუშაოს ღირებულება კი სეზონისა და ხელოსნების დატვირთულობის მიხედვით. ამიტომ ხარჯთაღრიცხვაში ღირს ფასის მოქმედების ვადის მითითება.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-10',
+    updated: '2026-12-20',
     related: ['buying-materials', 'cosmetic-vs-full-renovation', 'office-renovation'],
   },
   {
@@ -2275,7 +2287,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-09',
-    related: ['house-construction-telavi', 'house-design', 'construction-renovation-rustavi'],
+    related: ['house-construction-telavi', 'house-design', 'house-near-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[23],
@@ -8365,6 +8377,91 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['country-house', 'house-design', 'one-or-two-storey-house'],
   },
+  {
+    slug: GUIDE_SLUGS[97],
+    metaTitle: 'სახლის მშენებლობა თბილისის შემოგარენში: წყნეთი, კოჯორი, წავკისი',
+    metaDescription:
+      'სახლის მშენებლობა თბილისის შემოგარენში: წყნეთი, კოჯორი, ტაბახმელა, წავკისი და ოქროყანა. ფერდობი და ხედი, ქარი და თოვლი, ნისლი და ნესტი, წყალი და მისასვლელი.',
+    h1: 'სახლის მშენებლობა თბილისის შემოგარენში: წყნეთი, კოჯორი, ტაბახმელა და წავკისი',
+    lead: 'ბევრი ოჯახი ქალაქის ხმაურს თბილისის ზემოთ მდებარე სოფლებს არჩევს: წყნეთს, კოჯორს, ტაბახმელას, წავკისს და ოქროყანას. აქ ჰაერი სუფთაა, ხედი კი ქალაქზე იშლება, მაგრამ სიმაღლე, ფერდობი და ქალაქიდან დაშორება მშენებლობას თავის მოთხოვნებს უყენებს. ქვემოთ განვიხილავთ, რა უნდა გაითვალისწინოთ სახლის აშენებისას თბილისის შემოგარენში.',
+    published: '2026-12-20',
+    sections: [
+      {
+        h2: '1. სიმაღლე და კლიმატი: ქალაქზე გრილი და თოვლიანი',
+        paragraphs: [
+          'წყნეთი, კოჯორი და ტაბახმელა თბილისზე ბევრად მაღლა მდებარეობს, ამიტომ აქ ზაფხული გრილია, ზამთარი კი ცივი და ხშირად თოვლიანი. ის, რაც ქალაქში საკმარისია, აქ შეიძლება არ იყოს: სახლს სჭირდება უკეთესი თბოიზოლაცია, საიმედო გათბობა და თოვლზე გათვლილი სახურავი.',
+          'მაღლობზე ხშირია ნისლი და მაღალი ტენიანობა, განსაკუთრებით ტყის პირას. ამიტომ ფასადი, ფანჯრები და ვენტილაცია ისე უნდა შეირჩეს, რომ კედლებში და ოთახებში ნესტი არ დაგროვდეს.',
+        ],
+      },
+      {
+        h2: '2. ფერდობი, ხედი და გრუნტი',
+        paragraphs: [
+          'ამ სოფლებში ნაკვეთების დიდი ნაწილი ფერდობზეა და სწორედ ამიტომ აქვს კარგი ხედი. ფერდობზე სახლს სჭირდება გრუნტის კვლევა, რელიეფზე მორგებული საძირკველი, საყრდენი კედლები და დრენაჟი.',
+          'დიდი ვიტრაჟული ფანჯრები ხედისთვის მიმზიდველია, მაგრამ ცივ კლიმატში მათ კარგი მინაპაკეტი და სწორი მონტაჟი სჭირდება, რომ სითბოს დიდი დანაკარგი არ გამოიწვიოს.',
+        ],
+      },
+      {
+        h2: '3. ქარი მაღლობზე',
+        paragraphs: [
+          'ღია ფერდობზე და ქედზე მდგარი სახლი ქარს უფრო მეტად ხვდება. სახურავის მასალა და მისი დამაგრება ქარის დატვირთვაზე უნდა გაითვალოს, ხოლო ტერასა და შესასვლელი შეძლებისდაგვარად ქარისგან დაცულ მხარეს დაიგეგმოს.',
+          'ქარი სითბოს დანაკარგსაც ზრდის, ამიტომ ფანჯრების, კარების და შეერთებების ჰერმეტულობა აქ განსაკუთრებით მნიშვნელოვანია.',
+        ],
+      },
+      {
+        h2: '4. წყალი, კანალიზაცია და ელექტროობა',
+        paragraphs: [
+          'თბილისთან სიახლოვის მიუხედავად, ზოგ უბანში წყალმომარაგება და კანალიზაცია ჯერ კიდევ სრულად მოწესრიგებული არ არის. ნაკვეთის ყიდვამდე და პროექტამდე გაარკვიეთ, რა ქსელებთან შეიძლება მიერთება და რა გადაწყვეტა იქნება საჭირო ადგილზე, მაგალითად წყლის რეზერვუარი ან ადგილობრივი გამწმენდი.',
+          'ელექტროენერგიის საკმარისი სიმძლავრე მნიშვნელოვანია, თუ სახლი ელექტროგათბობით ან თბოტუმბოთი გათბება. ეს წინასწარ უნდა შემოწმდეს.',
+        ],
+      },
+      {
+        h2: '5. მისასვლელი გზა და ზამთარი',
+        paragraphs: [
+          'ციცაბო და ვიწრო სოფლის გზები ზამთარში თოვლისა და ყინულის გამო რთულდება. ეს გავლენას ახდენს როგორც მშენებლობაზე, ისე შემდგომ ცხოვრებაზე, ამიტომ ეზოს შესასვლელი და ავტოსადგომი ისე უნდა დაიგეგმოს, რომ ზამთარშიც გამოსაყენებელი იყოს.',
+          'სამშენებლო მასალის მიტანა დიდი მანქანით ზოგ ნაკვეთზე ვერ ხერხდება, ამიტომ მიწოდება და შენახვა წინასწარ უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '6. ტყე, მცენარეები და ნაკვეთის საზღვრები',
+        paragraphs: [
+          'ბევრი ნაკვეთი ტყის მახლობლად ან ხეებით არის დაფარული. ხეების შენარჩუნება ფერდობს ამაგრებს და ზაფხულში ჩრდილს ქმნის, მაგრამ სახლი ძალიან ახლოს არ უნდა იყოს დიდ ხეებთან, რომ ფესვებმა საძირკველს და ტოტებმა სახურავს არ დააზიანოს.',
+          'ნაკვეთის ყიდვამდე ღირს საზღვრების ზუსტი აზომვა და იმის შემოწმება, რა შეზღუდვები ვრცელდება ტერიტორიაზე.',
+        ],
+      },
+      {
+        h2: '7. მუდმივი სახლი თუ აგარაკი',
+        paragraphs: [
+          'თბილისის შემოგარენში ბევრი სახლი ჯერ აგარაკად შენდება და შემდეგ მუდმივ საცხოვრებლად იქცევა. თუ ასეთი გეგმა გაქვთ, თბოიზოლაცია, გათბობა და წყლის სისტემა თავიდანვე მუდმივი ცხოვრებისთვის უნდა დაიგეგმოს, რადგან მოგვიანებით მათი გადაკეთება ბევრად რთულია.',
+        ],
+      },
+      {
+        h2: '8. რით იწყება სამუშაო',
+        paragraphs: [
+          'ყოველი ობიექტი ნაკვეთის დათვალიერებით იწყება: ვამოწმებთ ფერდობს, გრუნტს, წყლის მოძრაობას, ქარის მიმართულებას, მისასვლელს და ქსელებთან მიერთების შესაძლებლობას. ამის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას და სამუშაო გრაფიკს, რომელიც ზამთარს ითვალისწინებს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით განსხვავდება სახლის მშენებლობა წყნეთში ან კოჯორში თბილისისგან?',
+        a: 'აქ უფრო ცივი და თოვლიანი ზამთარია, მეტი ქარი, ნისლი და ნესტი, ნაკვეთები ფერდობზეა, ზოგან კი ქსელები სრულად არ არის მოწესრიგებული. ამიტომ საჭიროა უკეთესი იზოლაცია, თოვლზე და ქარზე გათვლილი სახურავი, დრენაჟი და ქსელების წინასწარი შემოწმება.',
+      },
+      {
+        q: 'რა უნდა შევამოწმო ნაკვეთის ყიდვამდე წავკისში ან ოქროყანაში?',
+        a: 'ფერდობი და გრუნტი, მისასვლელი გზა ზამთარში, წყლის, კანალიზაციის და ელექტროობის მიერთების შესაძლებლობა, საზღვრები და ტერიტორიაზე მოქმედი შეზღუდვები.',
+      },
+      {
+        q: 'ღირს თუ არა დიდი ვიტრაჟები ხედისთვის?',
+        a: 'შეიძლება, მაგრამ ცივ და ქარიან ადგილას მათ სჭირდება კარგი მინაპაკეტი, ჰერმეტული მონტაჟი და სწორი ორიენტაცია, რომ სახლი არ გაცივდეს.',
+      },
+      {
+        q: 'აშენებთ სახლებს თბილისის შემოგარენში?',
+        a: 'დიახ. ვმუშაობთ თბილისში, მის შემოგარენში და მთელ საქართველოში. დაგვიკავშირდით, ვნახავთ ნაკვეთს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'choosing-a-plot', 'house-construction-mtskheta'],
+  },
 ];
 
 const en: Guide[] = [
@@ -10115,7 +10212,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-telavi', 'house-design', 'construction-renovation-rustavi'],
+    related: ['house-construction-telavi', 'house-design', 'house-near-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[23],
@@ -15885,6 +15982,91 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['country-house', 'house-design', 'one-or-two-storey-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[97],
+    metaTitle: 'Building a House near Tbilisi: Tskneti, Kojori, Tsavkisi',
+    metaDescription:
+      'Building a house in the hills around Tbilisi: Tskneti, Kojori, Tabakhmela, Tsavkisi and Okrokana. Slopes and views, wind and snow, fog and damp, water supply and access.',
+    h1: 'Building a House near Tbilisi: Tskneti, Kojori, Tabakhmela and Tsavkisi',
+    lead: 'Many families trade city noise for the villages above Tbilisi: Tskneti, Kojori, Tabakhmela, Tsavkisi and Okrokana. The air is clean and the views open over the city, but altitude, slopes and distance from town bring their own requirements. Below we look at what to consider when building a house around Tbilisi.',
+    published: '2026-12-20',
+    sections: [
+      {
+        h2: '1. Altitude and climate: cooler and snowier than the city',
+        paragraphs: [
+          'Tskneti, Kojori and Tabakhmela sit well above Tbilisi, so summers are cool and winters cold and often snowy. What is enough in the city may not be here: a house needs better insulation, reliable heating and a roof designed for snow.',
+          'Fog and high humidity are common on the heights, especially near the forest. Facade, windows and ventilation should be chosen so damp does not build up in walls and rooms.',
+        ],
+      },
+      {
+        h2: '2. Slopes, views and soil',
+        paragraphs: [
+          'Most plots in these villages are on slopes, which is why they have good views. A house on a slope needs a soil survey, a foundation fitted to the terrain, retaining walls and drainage.',
+          'Large picture windows are attractive for the view, but in a cold climate they need good glazing and proper installation to avoid heavy heat loss.',
+        ],
+      },
+      {
+        h2: '3. Wind on the heights',
+        paragraphs: [
+          'A house on an open slope or ridge takes more wind. The roofing and its fixings should be designed for wind load, and the terrace and entrance placed on the sheltered side where possible.',
+          'Wind also increases heat loss, so airtight windows, doors and junctions matter especially here.',
+        ],
+      },
+      {
+        h2: '4. Water, sewage and power',
+        paragraphs: [
+          'Despite being close to Tbilisi, some areas still lack fully developed water supply and sewage. Before buying a plot and designing, find out which networks you can connect to and what on-site solution might be needed, such as a water tank or a local treatment unit.',
+          'Enough electrical capacity matters if the house will be heated electrically or with a heat pump. Check this in advance.',
+        ],
+      },
+      {
+        h2: '5. Access roads and winter',
+        paragraphs: [
+          'Steep, narrow village roads get difficult in winter with snow and ice. This affects both construction and everyday life afterwards, so the driveway and parking should be planned to work in winter too.',
+          'Large delivery trucks cannot reach some plots, so deliveries and storage should be planned in advance.',
+        ],
+      },
+      {
+        h2: '6. Forest, trees and plot boundaries',
+        paragraphs: [
+          'Many plots are near the forest or covered with trees. Keeping trees helps hold the slope and gives summer shade, but the house should not be too close to large trees, so roots do not damage the foundation or branches the roof.',
+          'Before buying, it is worth surveying the boundaries accurately and checking what restrictions apply to the area.',
+        ],
+      },
+      {
+        h2: '7. Permanent home or country house',
+        paragraphs: [
+          'Around Tbilisi many houses start as country houses and later become permanent homes. If that is your plan, design the insulation, heating and water system for year-round living from the start, since changing them later is much harder.',
+        ],
+      },
+      {
+        h2: '8. How work starts',
+        paragraphs: [
+          'Every project starts with a visit to the plot: we check the slope, soil, how water moves, the wind direction, access and the options for connecting services. We then prepare a detailed estimate and a work schedule that allows for winter.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How does building in Tskneti or Kojori differ from Tbilisi?',
+        a: 'Winters are colder and snowier, there is more wind, fog and damp, plots are on slopes and some services are not fully developed. Better insulation, a roof designed for snow and wind, drainage and an early check of services are needed.',
+      },
+      {
+        q: 'What should I check before buying a plot in Tsavkisi or Okrokana?',
+        a: 'The slope and soil, winter access, the options for water, sewage and power connections, the boundaries and any restrictions on the area.',
+      },
+      {
+        q: 'Are large picture windows worth it for the view?',
+        a: 'They can be, but in a cold, windy spot they need good glazing, airtight installation and the right orientation so the house does not lose heat.',
+      },
+      {
+        q: 'Do you build houses around Tbilisi?',
+        a: 'Yes. We work in Tbilisi, its surroundings and across Georgia. Contact us and we will visit the plot and prepare an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'choosing-a-plot', 'house-construction-mtskheta'],
   },
 ];
 
