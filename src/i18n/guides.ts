@@ -122,6 +122,7 @@ export const GUIDE_SLUGS = [
   'house-construction-racha',
   'country-house-design',
   'house-near-tbilisi',
+  'yard-landscaping',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -607,6 +608,13 @@ const ka: Guide[] = [
           'თეთრ კარკასამდე აშენებული სახლი შემდეგ ეტაპობრივად შეიძლება დასრულდეს: ჯერ ოთახები, რომლებშიც ცხოვრებას პირველ რიგში აპირებთ, შემდეგ დანარჩენი.',
         ],
       },
+      {
+        h2: '8. თეთრი კარკასის ბინის ყიდვა: რა გადაამოწმოთ ხელშეკრულებაში',
+        paragraphs: [
+          '„თეთრი კარკასი“ სხვადასხვა დეველოპერთან სხვადასხვა რამეს ნიშნავს. ამიტომ ხელშეკრულებაში ან მის დანართში ჩამოწერილი უნდა იყოს, რა სამუშაოები შედის: კედლების ბათქაში და მისი სისწორე, იატაკის მოჭიმვა, ფანჯრების და შესასვლელი კარის ტიპი, ელექტროობის, წყლის და გათბობის წერტილები და მრიცხველები.',
+          'თუ ეს ჩამონათვალი ზოგადია, ჩაბარებისას რთულია იმის მტკიცება, რომ რაღაც აკლია. ბინის მიღებამდე შეადარეთ შესრულებული სამუშაო ხელშეკრულებას და შენიშვნები წერილობით დააფიქსირეთ. ეს შემდეგი რემონტის დაგეგმვასაც ამარტივებს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -633,9 +641,13 @@ const ka: Guide[] = [
         q: 'რა შედის კერძო სახლის მშენებლობაში თეთრ კარკასამდე?',
         a: 'ჩვეულებრივ კონსტრუქცია, სახურავი, ფანჯრები და გარე კარი, შიდა ტიხრები, ლესვა, მოჭიმვა და ინჟინერიის ძირითადი გაყვანილობა. ფასადი და ეზოს სამუშაოები ხშირად ცალკე თანხმდება, ამიტომ ყველაფერი ხელშეკრულებაში უნდა ჩაიწეროს.',
       },
+      {
+        q: 'რა უნდა ეწეროს ხელშეკრულებაში თეთრი კარკასის ბინის ყიდვისას?',
+        a: 'რა სამუშაოები შედის თეთრ კარკასში: ბათქაში, იატაკის მოჭიმვა, ფანჯრები და კარი, ელექტროობის, წყლის და გათბობის წერტილები და მრიცხველები. ზოგადი ფორმულირება ჩაბარებისას დავის საფუძველი ხდება.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-10',
+    updated: '2026-12-20',
     related: ['new-build-renovation', 'apartment-renovation', 'cosmetic-vs-full-renovation'],
   },
   {
@@ -5803,7 +5815,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'fence-construction', 'roofing-materials'],
+    related: ['country-house', 'fence-construction', 'yard-landscaping'],
   },
   {
     slug: GUIDE_SLUGS[63],
@@ -8461,6 +8473,89 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-on-slope', 'choosing-a-plot', 'house-construction-mtskheta'],
+  },
+  {
+    slug: GUIDE_SLUGS[98],
+    metaTitle: 'ეზოს მოწყობა სახლის მშენებლობის შემდეგ: ბილიკები, ფილა, ქანობი',
+    metaDescription:
+      'ეზოს მოწყობა კერძო სახლის მშენებლობის შემდეგ: ეზოს ქანობი და წყალი, ბილიკები და ფილა, ავტოსადგომი, განათება, გაზონი და მცენარეები, და რა უნდა დაიგეგმოს მშენებლობამდე.',
+    h1: 'ეზოს მოწყობა სახლის მშენებლობის შემდეგ: ბილიკები, ფილა და წყლის არინება',
+    lead: 'სახლის აშენების შემდეგ ეზო ხშირად სამშენებლო ნარჩენებით, ამოღებული მიწით და უსწორმასწორო ზედაპირით რჩება. სწორად მოწყობილი ეზო კი არა მხოლოდ ლამაზია, არამედ სახლს წყლისგან იცავს და ყოველდღიურ ცხოვრებას ამარტივებს. ქვემოთ განვიხილავთ, რა თანმიმდევრობით და რას უნდა მიაქციოთ ყურადღება ეზოს მოწყობისას.',
+    published: '2026-12-20',
+    sections: [
+      {
+        h2: '1. ჯერ დასუფთავება და ნიადაგი',
+        paragraphs: [
+          'ეზოს მოწყობა სამშენებლო ნარჩენების გატანით იწყება. მიწაში დარჩენილი ბეტონის ნატეხები, აგური და შეფუთვა მცენარეებს ზრდას უშლის და ფილის ქვეშ ჩაჯდომას იწვევს.',
+          'მშენებლობის დროს ზედა ნაყოფიერი ფენა ხშირად იკარგება ან ქვემოთ იმარხება. თუ გაზონი ან ბაღი გინდათ, შეიძლება ნაყოფიერი ნიადაგის შემოტანა დაგჭირდეთ.',
+        ],
+      },
+      {
+        h2: '2. ეზოს ქანობი და წყალი',
+        paragraphs: [
+          'ეზოს ზედაპირი სახლიდან გარეთ უნდა იყოს დახრილი, რომ წვიმის წყალი საძირკვლისკენ არ წავიდეს. სახლის გარშემო შემოსავლელი ზოლი და წყალსაწრეტი მილების სწორი გაყვანა ეზოს მოწყობის პირველი ნაწილია.',
+          'ფილით დაფარული ზედაპირები წყალს ვერ ისრუტავს, ამიტომ მათ სჭირდება ქანობი, არხები ან ტრაპები, საიდანაც წყალი დრენაჟში ან უსაფრთხო ადგილზე წავა.',
+        ],
+      },
+      {
+        h2: '3. ბილიკები და ფილა',
+        paragraphs: [
+          'ბილიკის ხანგამძლეობას ფუძე განსაზღვრავს: მოხსნილი მიწის ფენის შემდეგ ეწყობა დატკეპნილი ღორღის ფენა, ზემოდან კი ქვიშის ან ცემენტ-ქვიშის ფენა და ფილა. ფუძის გარეშე დაგებული ფილა სწრაფად ჩაჯდება და დაიშლება.',
+          'ბილიკის კიდეებს სჭირდება ბორდიური, რომ ფილა გვერდზე არ გაიწიოს. ფილა სჯობს არასრიალა ზედაპირით შეირჩეს, რადგან წვიმასა და ყინვაში ბილიკი სრიალა არ უნდა იყოს.',
+        ],
+      },
+      {
+        h2: '4. ავტოსადგომი და მისასვლელი',
+        paragraphs: [
+          'ავტომობილის სადგომს მეტი დატვირთვა აქვს, ვიდრე ფეხით სავალ ბილიკს, ამიტომ მისი ფუძე უფრო სქელი და მყარი უნდა იყოს, ხოლო ფილა ან ბეტონი ასეთ დატვირთვაზე გათვლილი.',
+          'მისასვლელი ისე უნდა დაიგეგმოს, რომ ზამთარში თოვლისა და ყინულისგან გაწმენდა მარტივი იყოს და მანქანა ფერდობზე უსაფრთხოდ ავიდეს.',
+        ],
+      },
+      {
+        h2: '5. განათება, წყალი და კაბელები',
+        paragraphs: [
+          'ეზოს განათება, მორწყვის წყალი და ელექტრო წერტილები ფილის დაგებამდე უნდა დაიგეგმოს. მიწაში კაბელები და მილები დამცავ გარსში გაიყვანება და მათი ადგილი ჩანიშნული უნდა იყოს, რომ მოგვიანებით მიწის სამუშაოებისას არ დაზიანდეს.',
+          'თუ მომავალში ჭიშკრის ავტომატიკა, ვიდეოკამერა ან ეზოს სამზარეულო გინდათ, მილები და კაბელები ახლავე ჩადეთ. ეს გაცილებით მარტივია, ვიდრე მზა ფილის აყრა.',
+        ],
+      },
+      {
+        h2: '6. გაზონი, მცენარეები და ღობე',
+        paragraphs: [
+          'გაზონი და მცენარეები ბოლოს ირგვება, როცა მძიმე სამუშაოები დასრულებულია. ხეები სახლიდან და საძირკვლიდან საკმარის მანძილზე უნდა დაირგოს, რომ ფესვებმა კონსტრუქციას და მილებს არ დააზიანოს.',
+          'ღობე და ჭიშკარი ხშირად ეზოს მოწყობასთან ერთად კეთდება. მათი საძირკველი და წყლის არინება ეზოს საერთო ქანობთან უნდა შეთანხმდეს.',
+        ],
+      },
+      {
+        h2: '7. რა უნდა დაიგეგმოს ჯერ კიდევ მშენებლობამდე',
+        paragraphs: [
+          'ეზოს ბევრი საკითხი სახლის პროექტის ეტაპზე უნდა გადაწყდეს: სად იქნება ავტოსადგომი, როგორ გავა წყალი, სად გაივლის კომუნიკაციები და სად დადგება ტერასა. მაშინ მშენებლობის დროს ამოღებული მიწაც შეიძლება ეზოს მოსწორებისთვის გამოიყენოთ და ზედმეტი გატანა არ დაგჭირდეთ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით დავიწყო ეზოს მოწყობა სახლის აშენების შემდეგ?',
+        a: 'სამშენებლო ნარჩენების გატანით, შემდეგ ეზოს ქანობის მოწყობით სახლიდან გარეთ, წყლის არინებით და კომუნიკაციების ჩადებით. ბილიკები და ფილა მერე იგება, გაზონი და მცენარეები კი ბოლოს.',
+      },
+      {
+        q: 'რატომ ჯდება ეზოს ფილა?',
+        a: 'ყველაზე ხშირად სუსტი ან არარსებული ფუძის, დაუტკეპნავი გრუნტის და წყლის გამო. ფილას სჭირდება დატკეპნილი ღორღის ფენა, ბორდიური და ქანობი.',
+      },
+      {
+        q: 'ავტოსადგომისთვის ჩვეულებრივი ფილა გამოდგება?',
+        a: 'არა ყოველთვის. ავტომობილის დატვირთვას სჭირდება უფრო სქელი და მყარი ფუძე და ამ დატვირთვაზე გათვლილი ფილა ან ბეტონი.',
+      },
+      {
+        q: 'როდის ჩავდო ეზოს განათების კაბელები?',
+        a: 'ფილის დაგებამდე, დამცავ გარსში, და მათი ადგილი ჩანიშნეთ. მოგვიანებით კაბელის ჩადება მზა ფილის აყრას მოითხოვს.',
+      },
+      {
+        q: 'ეზოს მოწყობასაც აკეთებთ?',
+        a: 'დიახ, კერძო სახლის მშენებლობის ფარგლებში ვგეგმავთ და ვაკეთებთ ეზოს ქანობს, წყლის არინებას, ბილიკებს და ავტოსადგომს. დაგვიკავშირდით ხარჯთაღრიცხვისთვის.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-drainage', 'terrace-construction', 'fence-construction'],
   },
 ];
 
@@ -13445,7 +13540,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'fence-construction', 'roofing-materials'],
+    related: ['country-house', 'fence-construction', 'yard-landscaping'],
   },
   {
     slug: GUIDE_SLUGS[63],
@@ -16067,6 +16162,89 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-on-slope', 'choosing-a-plot', 'house-construction-mtskheta'],
+  },
+  {
+    slug: GUIDE_SLUGS[98],
+    metaTitle: 'Yard Landscaping After Building a House: Paths, Paving, Gradients',
+    metaDescription:
+      'Landscaping the yard after building a house: yard gradients and water, paths and paving, parking, lighting, lawn and plants, and what to plan before construction.',
+    h1: 'Finishing the Yard After Building a House: Paths, Paving and Drainage',
+    lead: 'After a house is built, the yard is often left with building waste, excavated soil and an uneven surface. A well-finished yard is not just attractive: it protects the house from water and makes everyday life easier. Below we look at the order of work and what to watch for when finishing a yard.',
+    published: '2026-12-20',
+    sections: [
+      {
+        h2: '1. Clean-up and soil first',
+        paragraphs: [
+          'Finishing a yard starts with removing building waste. Concrete pieces, bricks and packaging left in the ground stop plants growing and make paving settle.',
+          'The fertile topsoil is often lost or buried during construction. If you want a lawn or garden, you may need to bring in good soil.',
+        ],
+      },
+      {
+        h2: '2. Yard gradients and water',
+        paragraphs: [
+          'The yard surface should slope away from the house so rainwater does not run towards the foundation. A paved apron around the house and properly routed downpipes are the first part of finishing a yard.',
+          'Paved surfaces cannot absorb water, so they need falls, channels or drains that send water into drainage or somewhere safe.',
+        ],
+      },
+      {
+        h2: '3. Paths and paving',
+        paragraphs: [
+          'A path’s life depends on its base: after stripping the soil, a compacted crushed-stone layer goes down, then a sand or sand-cement bed and the paving. Paving laid without a base soon sinks and breaks up.',
+          'Path edges need kerbs so the paving does not spread sideways. Choose non-slip paving, since paths should not be slippery in rain and frost.',
+        ],
+      },
+      {
+        h2: '4. Parking and driveway',
+        paragraphs: [
+          'A parking area carries more load than a footpath, so its base must be thicker and firmer and the paving or concrete rated for vehicles.',
+          'Plan the driveway so it is easy to clear of snow and ice in winter and a car can climb it safely on a slope.',
+        ],
+      },
+      {
+        h2: '5. Lighting, water and cables',
+        paragraphs: [
+          'Yard lighting, garden water and power points should be planned before paving. Cables and pipes go underground in protective ducts, and their routes should be marked so later digging does not damage them.',
+          'If you may want a gate motor, cameras or an outdoor kitchen later, lay the ducts and cables now. It is far easier than lifting finished paving.',
+        ],
+      },
+      {
+        h2: '6. Lawn, plants and fence',
+        paragraphs: [
+          'Lawn and plants go in last, once heavy work is finished. Trees should be planted far enough from the house and foundation that roots do not damage the structure and pipes.',
+          'The fence and gate are often done together with the yard. Their foundations and drainage should fit the yard’s overall gradients.',
+        ],
+      },
+      {
+        h2: '7. What to plan before construction',
+        paragraphs: [
+          'Many yard decisions belong in the house design stage: where parking goes, how water drains, where services run and where the terrace sits. Then the soil dug out during construction can be used to level the yard, avoiding extra removal.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where do I start finishing the yard after building?',
+        a: 'Remove building waste, then grade the yard away from the house, sort out drainage and lay services. Paths and paving come next, and lawn and plants last.',
+      },
+      {
+        q: 'Why does yard paving sink?',
+        a: 'Most often because of a weak or missing base, uncompacted ground and water. Paving needs a compacted crushed-stone layer, kerbs and falls.',
+      },
+      {
+        q: 'Is ordinary paving fine for a parking area?',
+        a: 'Not always. Vehicle loads need a thicker, firmer base and paving or concrete rated for that load.',
+      },
+      {
+        q: 'When should yard lighting cables go in?',
+        a: 'Before paving, in protective ducts, with their routes marked. Laying cables later means lifting finished paving.',
+      },
+      {
+        q: 'Do you also do yard works?',
+        a: 'Yes. As part of house construction we plan and build yard gradients, drainage, paths and parking. Contact us for an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-drainage', 'terrace-construction', 'fence-construction'],
   },
 ];
 
