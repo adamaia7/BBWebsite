@@ -120,6 +120,7 @@ export const GUIDE_SLUGS = [
   'retaining-wall',
   'wall-blocks',
   'house-construction-racha',
+  'country-house-design',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3695,7 +3696,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-15',
-    related: ['house-construction-marneuli', 'garage-construction', 'choosing-a-plot'],
+    related: ['country-house-design', 'house-construction-marneuli', 'choosing-a-plot'],
   },
   {
     slug: GUIDE_SLUGS[38],
@@ -5869,9 +5870,9 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[64],
-    metaTitle: 'სახლის დრენაჟი და წვიმის წყლის არინება | BAU BILD',
+    metaTitle: 'შენობის და სახლის დრენაჟი: წვიმის წყლის არინება | BAU BILD',
     metaDescription:
-      'სახლის დრენაჟი და წყალარინება: ღარები და წყალსაწრეტები, შემოსავლელი ბეტონის ზოლი, ზედაპირული და ღრმა დრენაჟი, საძირკვლის ჰიდროიზოლაცია, ფერდობი და ეზოს ქანობი.',
+      'შენობის და სახლის დრენაჟი და წყალარინება: ღარები და წყალსაწრეტები, შემოსავლელი ბეტონის ზოლი, ზედაპირული და ღრმა დრენაჟი, საძირკვლის ჰიდროიზოლაცია, ფერდობი და ეზოს ქანობი.',
     h1: 'სახლის დრენაჟი და წვიმის წყლის არინება: როგორ დავიცვათ საძირკველი',
     lead: 'წყალი სახლის ყველაზე დიდი მტერია: ის ასველებს საძირკველს და კედლებს, იწვევს ნესტს სარდაფში და პირველ სართულზე, ზამთარში კი ყინვით აზიანებს ბეტონს. სწორი წყალარინება და დრენაჟი სახლის მშენებლობის ნაწილი უნდა იყოს და არა მოგვიანებით დამატებული. აქ ავხსნით, როგორ მუშაობს ეს სისტემა.',
     published: '2026-12-09',
@@ -5921,6 +5922,13 @@ const ka: Guide[] = [
           'BAU BILD სახლის მშენებლობისას წყალარინებას და დრენაჟს თავიდანვე გეგმავს, ნაკვეთის რელიეფის და გრუნტის მიხედვით. არსებულ სახლზე კი ჯერ ვადგენთ, საიდან მოდის წყალი, და შემდეგ ვთავაზობთ გამოსავალს: ღარების შეკეთებიდან დრენაჟის მოწყობამდე.',
         ],
       },
+      {
+        h2: '8. შენობის დრენაჟი: როდის არის აუცილებელი',
+        paragraphs: [
+          'შენობის დრენაჟი ყველა ნაკვეთზე ერთნაირად საჭირო არ არის. ის განსაკუთრებით მნიშვნელოვანია, როცა გრუნტი თიხოვანია და წყალს ცუდად ატარებს, გრუნტის წყალი მაღლა დგას, სახლს სარდაფი ან ცოკოლი აქვს, ან ნაკვეთი ფერდობზეა და წვიმის წყალი სახლისკენ მოედინება.',
+          'ნიშნები, რომ არსებულ შენობას დრენაჟი აკლია: სარდაფში ან პირველი სართულის კედლის ძირში სინესტე, ობი, ფილის და ბათქაშის აქერცვლა, ეზოში წვიმის შემდეგ დიდხანს მდგარი წყალი. ასეთ შემთხვევაში ჯერ უნდა შემოწმდეს ღარები და ეზოს ქანობი, შემდეგ კი გადაწყდეს, სჭირდება თუ არა შენობას ღრმა დრენაჟი.',
+        ],
+      },
     ],
     faq: [
       {
@@ -5939,8 +5947,13 @@ const ka: Guide[] = [
         q: 'რა ღირს სახლის დრენაჟი?',
         a: 'ფასი სახლის პერიმეტრზე, დრენაჟის სიღრმეზე, გრუნტზე და წყლის გაყვანის მანძილზეა დამოკიდებული. ადგილზე დათვალიერების შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'როდის სჭირდება შენობას დრენაჟი?',
+        a: 'როცა გრუნტი თიხოვანია, გრუნტის წყალი მაღლა დგას, შენობას სარდაფი აქვს ან ნაკვეთი ფერდობზეა. ნიშნებია სინესტე კედლის ძირში, ობი და ეზოში მდგარი წყალი წვიმის შემდეგ.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-20',
     related: ['house-on-slope', 'basement-construction', 'terrace-construction'],
   },
   {
@@ -8261,6 +8274,96 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['earthquake-resistant-house', 'house-on-slope', 'country-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[96],
+    metaTitle: 'აგარაკის პროექტი: გეგმარება, ოთახები და ტერასა აგარაკის მშენებლობამდე',
+    metaDescription:
+      'აგარაკის პროექტი და გეგმარება: ოთახების რაოდენობა, მისაღები და სამზარეულო, ტერასა და მზის მხარე, მანსარდა, სველი წერტილები, საკუჭნაო და მომავალი გაფართოება.',
+    h1: 'აგარაკის პროექტი: როგორ დავგეგმოთ საზაფხულო სახლი მშენებლობამდე',
+    lead: 'აგარაკი ჩვეულებრივ პატარა სახლია, მაგრამ სწორედ ამიტომ მის პროექტში ყოველი კვადრატული მეტრი მნიშვნელოვანია. კარგად დაგეგმილი აგარაკი მოხერხებულია ზაფხულში, ადვილად ითბობა შემოდგომაზე და მომავალში გაფართოებაც შეიძლება. ქვემოთ განვიხილავთ, რა უნდა გადაწყდეს აგარაკის პროექტში მშენებლობის დაწყებამდე.',
+    published: '2026-12-20',
+    sections: [
+      {
+        h2: '1. ვინ და როდის იცხოვრებს აგარაკზე',
+        paragraphs: [
+          'პროექტი იწყება კითხვით: ოჯახი მხოლოდ ზაფხულში ჩადის, შაბათ-კვირას, თუ წლის უმეტეს ნაწილში? ამაზეა დამოკიდებული ოთახების რაოდენობა, თბოიზოლაცია, გათბობა და ის, რამდენად სრულფასოვანი სამზარეულო და აბაზანა გჭირდებათ.',
+          'ასევე იფიქრეთ სტუმრებზე: ხშირად აგარაკზე ოჯახის წევრებზე მეტი ადამიანი იკრიბება, ამიტომ ერთი ოთახი შეიძლება სასტუმროდ ან მრავალფუნქციურად დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '2. მისაღები და სამზარეულო ერთ სივრცეში',
+        paragraphs: [
+          'აგარაკზე ცხოვრება ძირითადად საერთო სივრცეში და ტერასაზე მიმდინარეობს. ამიტომ მისაღები და სამზარეულო ხშირად ერთ ღია სივრცედ იგეგმება, რომელიც პირდაპირ ტერასაზე გადის.',
+          'ასეთი გეგმარება პატარა ფართს დიდად აჩენს და ზამთარში ერთი გამათბობელი წყაროთი გათბობასაც ამარტივებს.',
+        ],
+      },
+      {
+        h2: '3. ტერასა, მზე და ხედი',
+        paragraphs: [
+          'ტერასის და დიდი ფანჯრების მიმართულება ნაკვეთზე მზის მოძრაობის, ხედის და მეზობლების მიხედვით უნდა შეირჩეს. ზაფხულის ცხელ დღეებში ტერასას ჩრდილი სჭირდება: გადახურვა, ფარდული ან ხეები.',
+          'ტერასა კარგია, როცა ის სამზარეულოსთან ახლოსაა და წვიმისგან დაცული ნაწილი აქვს, რომ ამინდის მიუხედავად გამოიყენოთ.',
+        ],
+      },
+      {
+        h2: '4. საძინებლები და მანსარდა',
+        paragraphs: [
+          'პატარა აგარაკზე საძინებლები ხშირად კომპაქტურია, ხოლო მანსარდა დამატებით საძილე ადგილს იძლევა საძირკვლის გაზრდის გარეშე. მანსარდისთვის მნიშვნელოვანია სახურავის კარგი თბოიზოლაცია და ვენტილაცია, თორემ ზაფხულში იქ ძალიან ცხელა.',
+          'თუ ოჯახში ხანდაზმული ადამიანია, ერთი საძინებელი და აბაზანა პირველ სართულზე უნდა იყოს, რომ კიბე ყოველდღიურად არ დასჭირდეს.',
+        ],
+      },
+      {
+        h2: '5. სველი წერტილები და ინჟინერია',
+        paragraphs: [
+          'აბაზანა, სამზარეულო და სამრეცხაო სჯობს ერთმანეთის გვერდით ან ერთმანეთის თავზე დაიგეგმოს. ეს ამოკლებს მილებს, ამარტივებს კანალიზაციას და აიოლებს სისტემის დაცლას, როცა აგარაკი ზამთარში დაკეტილია.',
+          'პროექტში წინასწარ უნდა ჩაიდოს წყლის წყარო, კანალიზაციის გადაწყვეტა და ელექტროენერგიის მიწოდება, რადგან აგარაკის ნაკვეთზე ცენტრალური ქსელები ყოველთვის არ არის.',
+        ],
+      },
+      {
+        h2: '6. საკუჭნაო, შესასვლელი და ეზოს ნივთები',
+        paragraphs: [
+          'აგარაკზე ბევრი ნივთია: ბაღის ხელსაწყოები, ველოსიპედები, შეშა, ეზოს ავეჯი. თუ მათთვის ადგილი პროექტში არ არის, ისინი სახლის მთავარ სივრცეს იკავებს. ამიტომ ღირს საკუჭნაო, სათავსო ან ცალკე ფარდული.',
+          'შესასვლელთან პატარა ტამბური ან ვესტიბიული ტალახს და სიცივეს სახლში შესვლას უშლის და ფეხსაცმლისა და ტანსაცმლის შესანახ ადგილსაც იძლევა.',
+        ],
+      },
+      {
+        h2: '7. მომავალი გაფართოება',
+        paragraphs: [
+          'ბევრი ოჯახი აგარაკს ჯერ პატარას აშენებს და შემდეგ აფართოებს. პროექტში წინასწარ შეიძლება გათვალისწინდეს, სად დაემატება ოთახი, ტერასა ან მეორე სართული, რომ საძირკველი, კონსტრუქცია და კომუნიკაციები ამისთვის მზად იყოს.',
+          'ასეთი გეგმა მოგვიანებით დიდ გადაკეთებას და დანგრევას აგაცილებთ.',
+        ],
+      },
+      {
+        h2: '8. პროექტიდან აგარაკის მშენებლობამდე',
+        paragraphs: [
+          'გეგმარების შემდეგ მზადდება არქიტექტურული და კონსტრუქციული ნაწილი და საინჟინრო გადაწყვეტები, ხოლო მათ საფუძველზე დეტალური ხარჯთაღრიცხვა. ასე მშენებლობამდე იცით, რას აშენებთ და რა დაჯდება ყოველი ნაწილი.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა შედიოდეს აგარაკის პროექტში?',
+        a: 'გეგმარება ოთახებით, ტერასა და მისი მიმართულება, კონსტრუქციული ნაწილი, წყლის, კანალიზაციის და ელექტროობის გადაწყვეტა, ხოლო მის საფუძველზე ხარჯთაღრიცხვა.',
+      },
+      {
+        q: 'აგარაკისთვის ერთსართულიანი სახლი ჯობია თუ მანსარდით?',
+        a: 'ორივე გავრცელებულია. ერთსართულიანი მოხერხებულია და კიბე არ სჭირდება, მანსარდა კი იმავე საძირკველზე დამატებით ფართს იძლევა, მაგრამ სახურავის კარგ იზოლაციას მოითხოვს.',
+      },
+      {
+        q: 'როგორ დავგეგმო აგარაკი, რომ ზამთარშიც გამოვიყენო?',
+        a: 'კომპაქტური გეგმა, ღია მისაღები და სამზარეულო, კარგი თბოიზოლაცია, ტამბური შესასვლელთან და სველი წერტილები ერთად, რომ ითბობოდეს ადვილად და მილები არ გაიყინოს.',
+      },
+      {
+        q: 'შეიძლება აგარაკის მოგვიანებით გაფართოება?',
+        a: 'შეიძლება, თუ ეს პროექტში წინასწარ გათვალისწინებულია: საძირკველი, კონსტრუქცია და კომუნიკაციები მზად უნდა იყოს დამატებითი ოთახისთვის ან სართულისთვის.',
+      },
+      {
+        q: 'გვეხმარებით აგარაკის პროექტში და მშენებლობაში?',
+        a: 'დიახ. ვნახავთ ნაკვეთს, განვიხილავთ თქვენს მოთხოვნებს და მოგიმზადებთ პროექტზე დაფუძნებულ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['country-house', 'house-design', 'one-or-two-storey-house'],
   },
 ];
 
@@ -11234,7 +11337,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-marneuli', 'garage-construction', 'choosing-a-plot'],
+    related: ['country-house-design', 'house-construction-marneuli', 'choosing-a-plot'],
   },
   {
     slug: GUIDE_SLUGS[38],
@@ -15692,6 +15795,96 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['earthquake-resistant-house', 'house-on-slope', 'country-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[96],
+    metaTitle: 'Country House Design: Layout, Rooms and Terrace Before You Build',
+    metaDescription:
+      'Designing a country or summer house: number of rooms, an open living room and kitchen, terrace and sun, an attic floor, grouped wet rooms, storage and future extension.',
+    h1: 'Country House Design: How to Plan a Summer House Before Building',
+    lead: 'A country house is usually small, which is exactly why every square metre counts in its design. A well-planned summer house is comfortable in summer, easy to heat in autumn and can be extended later. Below we look at what to decide in a country house design before construction starts.',
+    published: '2026-12-20',
+    sections: [
+      {
+        h2: '1. Who will stay, and when',
+        paragraphs: [
+          'Design starts with a question: will the family come only in summer, at weekends or for most of the year? That decides the number of rooms, insulation, heating and how complete the kitchen and bathroom need to be.',
+          'Think about guests too: a country house often gathers more people than the family, so one room can be planned as a guest room or a multi-purpose space.',
+        ],
+      },
+      {
+        h2: '2. Living room and kitchen in one space',
+        paragraphs: [
+          'Country life mostly happens in the shared space and on the terrace. The living room and kitchen are therefore often planned as one open space opening straight onto the terrace.',
+          'This layout makes a small floor area feel larger and makes it easier to heat in winter with a single source.',
+        ],
+      },
+      {
+        h2: '3. Terrace, sun and view',
+        paragraphs: [
+          'The direction of the terrace and large windows should follow the sun’s path, the view and the neighbours. On hot summer days the terrace needs shade: a roof, a pergola or trees.',
+          'A terrace works best close to the kitchen and with a covered part, so you can use it whatever the weather.',
+        ],
+      },
+      {
+        h2: '4. Bedrooms and an attic floor',
+        paragraphs: [
+          'In a small country house bedrooms are often compact, and an attic floor adds sleeping space without enlarging the foundation. An attic needs good roof insulation and ventilation, or it gets very hot in summer.',
+          'If an older family member will stay, put one bedroom and a bathroom on the ground floor so stairs are not needed every day.',
+        ],
+      },
+      {
+        h2: '5. Wet rooms and services',
+        paragraphs: [
+          'The bathroom, kitchen and laundry are best placed next to or above one another. This shortens pipe runs, simplifies drainage and makes it easier to drain the system when the house is closed for winter.',
+          'The water source, sewage solution and power supply should be planned into the design, since country plots do not always have mains services.',
+        ],
+      },
+      {
+        h2: '6. Storage, entrance and outdoor gear',
+        paragraphs: [
+          'A country house collects a lot: garden tools, bikes, firewood, outdoor furniture. Without space for them in the design, they take over the main rooms, so a storeroom, utility room or separate shed is worthwhile.',
+          'A small porch or lobby at the entrance keeps mud and cold out and gives space for shoes and coats.',
+        ],
+      },
+      {
+        h2: '7. Future extension',
+        paragraphs: [
+          'Many families build a small country house first and extend later. The design can show in advance where a room, terrace or second floor would go, so the foundation, structure and services are ready for it.',
+          'Planning this now avoids major rebuilding and demolition later.',
+        ],
+      },
+      {
+        h2: '8. From design to construction',
+        paragraphs: [
+          'After the layout, the architectural and structural parts and the services are prepared, and from them a detailed estimate. That way, before building, you know what you are building and what each part will cost.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should a country house design include?',
+        a: 'A layout with rooms, the terrace and its orientation, the structural part, water, sewage and power solutions, and an estimate based on them.',
+      },
+      {
+        q: 'Is a single-storey country house better, or one with an attic?',
+        a: 'Both are common. A single storey is convenient with no stairs; an attic floor adds space on the same foundation but needs good roof insulation.',
+      },
+      {
+        q: 'How do I plan a country house for winter use too?',
+        a: 'A compact plan, an open living room and kitchen, good insulation, a porch at the entrance and grouped wet rooms, so it heats easily and pipes do not freeze.',
+      },
+      {
+        q: 'Can a country house be extended later?',
+        a: 'Yes, if the design allows for it in advance: the foundation, structure and services should be ready for an extra room or floor.',
+      },
+      {
+        q: 'Do you help with country house design and construction?',
+        a: 'Yes. We visit the plot, discuss your needs and prepare an estimate based on the design.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['country-house', 'house-design', 'one-or-two-storey-house'],
   },
 ];
 
