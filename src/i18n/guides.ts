@@ -124,6 +124,7 @@ export const GUIDE_SLUGS = [
   'house-near-tbilisi',
   'yard-landscaping',
   'basement-renovation',
+  'country-house-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -5713,6 +5714,13 @@ const ka: Guide[] = [
           'ასევე წინასწარ უნდა გადაწყდეს, სად ინახება მასალა, როგორ გაიტანება ნარჩენები და ვის მიმართავს ბრიგადა კითხვების შემთხვევაში. ეს პატარა დეტალები რემონტის დაწყებას გაცილებით მშვიდს ხდის.',
         ],
       },
+      {
+        h2: '10. რემონტის დაწყება ზამთარში',
+        paragraphs: [
+          'რემონტის დაწყება ზამთარშიც შეიძლება, განსაკუთრებით ბინაში, სადაც გათბობა მუშაობს. შიდა სამუშაოები, როგორიცაა დაშლა, ელექტროგაყვანილობა, სანტექნიკა და მოჭიმვა, ზამთარში ჩვეულებრივ კეთდება, თუ ოთახში ტემპერატურა და ვენტილაცია კონტროლდება.',
+          'ზამთრის თვეები კარგი დროა დაგეგმვისთვისაც: დათვალიერება, გეგმარება, ხარჯთაღრიცხვა და მასალების შერჩევა ამ დროს რომ დასრულდეს, გაზაფხულზე სამუშაო ლოდინის გარეშე იწყება. ფასადის, სახურავის და გარე სამუშაოებისთვის კი თბილი ამინდის დალოდება ჯობია.',
+        ],
+      },
     ],
     faq: [
       {
@@ -5735,9 +5743,13 @@ const ka: Guide[] = [
         q: 'რა უნდა მოვამზადო რემონტის დაწყების დღისთვის?',
         a: 'გეგმა როზეტებით, განათებით და სანტექნიკის წერტილებით, შეთანხმებული ხარჯთაღრიცხვა, პირველი ეტაპების მასალები და გადაწყვეტილება, სად ინახება მასალა და როგორ გაიტანება ნარჩენები.',
       },
+      {
+        q: 'შეიძლება რემონტის დაწყება ზამთარში?',
+        a: 'დიახ, შიდა სამუშაოები ზამთარშიც კეთდება, თუ ოთახი თბება და ვენტილაცია კონტროლდება. ზამთარი ასევე კარგი დროა დათვალიერების, გეგმარების და ხარჯთაღრიცხვისთვის, გარე სამუშაოებისთვის კი თბილი ამინდი ჯობია.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-14',
+    updated: '2026-12-21',
     related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'reading-an-estimate'],
   },
   {
@@ -8388,7 +8400,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'house-design', 'one-or-two-storey-house'],
+    related: ['country-house', 'country-house-renovation', 'house-design'],
   },
   {
     slug: GUIDE_SLUGS[97],
@@ -8640,6 +8652,89 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['basement-construction', 'bathroom-waterproofing', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[100],
+    metaTitle: 'აგარაკის რემონტი: ძველი საზაფხულო სახლის განახლება',
+    metaDescription:
+      'აგარაკის რემონტი: ძველი საზაფხულო სახლის მდგომარეობის შეფასება, სახურავი, საძირკველი და ნესტი, ელექტროობა და წყალი, დათბუნება მთელი წლის ცხოვრებისთვის, ტერასა და ეზო.',
+    h1: 'აგარაკის რემონტი: როგორ განვაახლოთ ძველი საზაფხულო სახლი',
+    lead: 'ბევრ ოჯახს აქვს ძველი აგარაკი, რომელიც წლების განმავლობაში მხოლოდ ზაფხულში გამოიყენებოდა. მისი განახლება ხშირად ახალი სახლის აშენებაზე გონივრული გზაა, თუ რემონტი სწორი თანმიმდევრობით კეთდება: ჯერ კონსტრუქცია და სახურავი, მერე ინჟინერია და მხოლოდ ბოლოს ინტერიერი.',
+    published: '2026-12-21',
+    sections: [
+      {
+        h2: '1. დაიწყეთ მდგომარეობის შეფასებით',
+        paragraphs: [
+          'ძველ აგარაკზე პირველი კითხვაა, რამდენად მყარია შენობა: საძირკველი, კედლები, გადახურვა და სახურავის კონსტრუქცია. ბზარები, ჩაჯდომა, დამპალი ხის ელემენტები ან ჟონვის კვალი გვიჩვენებს, სად არის საჭირო სერიოზული სამუშაო.',
+          'ამ შეფასების მიხედვით წყდება, ღირს თუ არა რემონტი, საჭიროა თუ არა ნაწილობრივი რეკონსტრუქცია, თუ ახალი აგარაკის აშენება უფრო გამართლებულია.',
+        ],
+      },
+      {
+        h2: '2. სახურავი და წყალი პირველ რიგში',
+        paragraphs: [
+          'აგარაკის რემონტი სახურავით და წყლის არინებით იწყება. თუ სახურავი ჟონავს, ახალი ინტერიერი მალე დაზიანდება. ამოწმებენ გადახურვის მასალას, ხის კონსტრუქციას, ღარებს და წყალსაწრეტ მილებს.',
+          'ასევე მნიშვნელოვანია, რომ ეზოში წყალი სახლისკენ არ მიედინებოდეს. ბევრ ძველ აგარაკზე ნესტის მიზეზი სწორედ ცუდი ქანობი და ღარების ნაკლებობაა.',
+        ],
+      },
+      {
+        h2: '3. საძირკველი, ნესტი და იატაკი',
+        paragraphs: [
+          'ძველ აგარაკებს ხშირად აქვს ზედაპირული საძირკველი, ჰიდროიზოლაციის გარეშე, და ხის იატაკი პირდაპირ მიწასთან ახლოს. ასეთ შემთხვევაში იატაკის ქვეშ ვენტილაცია, ჰიდროიზოლაცია და დაზიანებული ელემენტების შეცვლაა საჭირო.',
+          'თუ საძირკველი დაზიანებულია, მისი გაძლიერების გზა კონსტრუქტორის დასკვნით წყდება. ეს სამუშაო ინტერიერამდე უნდა დასრულდეს.',
+        ],
+      },
+      {
+        h2: '4. ელექტროობა, წყალი და კანალიზაცია',
+        paragraphs: [
+          'ძველი აგარაკის გაყვანილობა ხშირად თანამედროვე ტექნიკის დატვირთვას ვერ უძლებს. ელექტროგაყვანილობის შეცვლა, ახალი ფარი და დამიწება უსაფრთხოების საკითხია.',
+          'წყლის მიწოდება შეიძლება ცენტრალური ქსელიდან, ჭიდან ან რეზერვუარიდან იყოს, კანალიზაცია კი ხშირად ადგილობრივი სისტემით წყდება. ზამთარში გამოყენებისთვის მილები გაყინვისგან უნდა იყოს დაცული.',
+        ],
+      },
+      {
+        h2: '5. საზაფხულოდან მთელი წლის სახლამდე',
+        paragraphs: [
+          'თუ აგარაკზე ზამთარშიც აპირებთ ცხოვრებას, საჭიროა კედლების, სახურავის და იატაკის დათბუნება, ახალი ფანჯრები და გათბობის სისტემა. ეს ცვლის მთელ რემონტს, ამიტომ ეს გადაწყვეტილება დასაწყისშივე უნდა მიიღოთ.',
+          'დათბუნებასთან ერთად ვენტილაციაც უნდა დაიგეგმოს, რათა დახურულ სახლში ნესტი და ობი არ გაჩნდეს.',
+        ],
+      },
+      {
+        h2: '6. ინტერიერი, ტერასა და ეზო',
+        paragraphs: [
+          'მხოლოდ ამის შემდეგ კეთდება შიდა მოპირკეთება: კედლები, იატაკი, სამზარეულო და აბაზანა. აგარაკისთვის ღირს გამძლე და მარტივად მოსავლელი მასალები, რომლებიც ტემპერატურის ცვლილებას და დიდხანს დაკეტილ სახლს უძლებს.',
+          'ტერასა, ფარდული და ეზოს ბილიკები ხშირად აგარაკის ყველაზე გამოყენებადი ნაწილია. მათი განახლება ბოლო ეტაპზე ან ცალკე ეტაპად შეიძლება.',
+        ],
+      },
+      {
+        h2: '7. რით ვიწყებთ ჩვენ',
+        paragraphs: [
+          'BAU BILD აგარაკის რემონტს დათვალიერებით იწყებს: ვამოწმებთ კონსტრუქციას, სახურავს, ნესტს და ინჟინერიას, ვისმენთ, როგორ აპირებთ აგარაკის გამოყენებას, და ვამზადებთ დეტალურ ხარჯთაღრიცხვას ეტაპების მიხედვით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით დავიწყო ძველი აგარაკის რემონტი?',
+        a: 'შენობის მდგომარეობის შეფასებით: საძირკველი, კედლები, სახურავი და ნესტი. შემდეგ ჯერ სახურავი და წყლის არინება კეთდება, მერე ინჟინერია და ბოლოს ინტერიერი.',
+      },
+      {
+        q: 'ღირს ძველი აგარაკის რემონტი თუ ახლის აშენება ჯობია?',
+        a: 'დამოკიდებულია კონსტრუქციის მდგომარეობაზე. თუ საძირკველი და კედლები მყარია, რემონტი ხშირად გონივრულია. თუ მძიმედ დაზიანებულია, ახალი აგარაკის აშენება შეიძლება უფრო გამართლებული იყოს.',
+      },
+      {
+        q: 'შეიძლება საზაფხულო აგარაკი მთელი წლის სახლად გადაკეთდეს?',
+        a: 'შეიძლება. საჭიროა კედლების, სახურავის და იატაკის დათბუნება, ახალი ფანჯრები, გათბობა, ვენტილაცია და მილების დაცვა გაყინვისგან.',
+      },
+      {
+        q: 'რა უნდა შეიცვალოს აუცილებლად ძველ აგარაკზე?',
+        a: 'ხშირად ელექტროგაყვანილობა, სახურავის დაზიანებული ნაწილები, დამპალი ხის ელემენტები და წყლის მილები. ზუსტ სიას დათვალიერება აჩვენებს.',
+      },
+      {
+        q: 'აკეთებთ აგარაკის რემონტს თბილისის გარეთ?',
+        a: 'დიახ. ვმუშაობთ თბილისის შემოგარენში და საქართველოს რეგიონებში. ვიწყებთ დათვალიერებით და ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['country-house', 'country-house-design', 'house-interior-renovation'],
   },
 ];
 
@@ -16183,7 +16278,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'house-design', 'one-or-two-storey-house'],
+    related: ['country-house', 'country-house-renovation', 'house-design'],
   },
   {
     slug: GUIDE_SLUGS[97],
@@ -16435,6 +16530,89 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['basement-construction', 'bathroom-waterproofing', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[100],
+    metaTitle: 'Country House Renovation: Updating an Old Summer House',
+    metaDescription:
+      'Renovating a country house: assessing an old summer house, roof, foundation and damp, electrics and water, insulation for year-round living, terrace and yard.',
+    h1: 'Country House Renovation: How to Update an Old Summer House',
+    lead: 'Many families own an old country house that for years was used only in summer. Renovating it is often more sensible than building a new one, provided the work follows the right order: structure and roof first, then services, and only at the end the interior.',
+    published: '2026-12-21',
+    sections: [
+      {
+        h2: '1. Start by assessing the condition',
+        paragraphs: [
+          'The first question with an old country house is how sound the building is: foundation, walls, floors and roof structure. Cracks, settlement, rotten timber or signs of leaks show where serious work is needed.',
+          'This assessment decides whether renovation is worthwhile, whether partial reconstruction is needed, or whether building a new country house makes more sense.',
+        ],
+      },
+      {
+        h2: '2. Roof and water come first',
+        paragraphs: [
+          'Country house renovation starts with the roof and rainwater drainage. If the roof leaks, a new interior will soon be damaged. The roofing material, timber structure, gutters and downpipes are all checked.',
+          'It also matters that water in the yard does not flow towards the house. In many old country houses, damp is caused precisely by poor ground slope and missing gutters.',
+        ],
+      },
+      {
+        h2: '3. Foundation, damp and floors',
+        paragraphs: [
+          'Old country houses often have shallow foundations without waterproofing and timber floors close to the ground. In that case the underfloor space needs ventilation and waterproofing, and damaged elements need replacing.',
+          'If the foundation is damaged, how to strengthen it is decided on a structural engineer’s assessment. This work must be finished before the interior.',
+        ],
+      },
+      {
+        h2: '4. Electrics, water and drainage',
+        paragraphs: [
+          'The wiring in an old country house often cannot handle modern appliances. Replacing the wiring, adding a new distribution board and earthing is a safety matter.',
+          'Water may come from the mains, a well or a tank, and sewage is often handled by a local system. For winter use, pipes must be protected from freezing.',
+        ],
+      },
+      {
+        h2: '5. From summer house to year-round home',
+        paragraphs: [
+          'If you plan to live there in winter too, the walls, roof and floor need insulating, along with new windows and a heating system. This changes the whole renovation, so decide it at the very start.',
+          'Ventilation must be planned together with insulation so that damp and mould do not appear in a closed-up house.',
+        ],
+      },
+      {
+        h2: '6. Interior, terrace and yard',
+        paragraphs: [
+          'Only then comes the interior finishing: walls, floors, kitchen and bathroom. For a country house, durable, easy-care materials that tolerate temperature swings and long periods of the house being closed are worth choosing.',
+          'The terrace, shed and garden paths are often the most used part of a country house. They can be renewed at the final stage or as a separate stage.',
+        ],
+      },
+      {
+        h2: '7. How we start',
+        paragraphs: [
+          'BAU BILD starts a country house renovation with a site visit: we check the structure, roof, damp and services, listen to how you plan to use the house, and prepare a detailed estimate broken down by stage.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where do I start renovating an old country house?',
+        a: 'With an assessment of the building: foundation, walls, roof and damp. Then the roof and rainwater drainage come first, followed by services, and the interior last.',
+      },
+      {
+        q: 'Is it better to renovate an old country house or build a new one?',
+        a: 'It depends on the structure. If the foundation and walls are sound, renovation is often sensible. If they are badly damaged, building a new country house may make more sense.',
+      },
+      {
+        q: 'Can a summer house be turned into a year-round home?',
+        a: 'Yes. It needs insulated walls, roof and floor, new windows, heating, ventilation and frost protection for the pipes.',
+      },
+      {
+        q: 'What usually has to be replaced in an old country house?',
+        a: 'Often the wiring, damaged parts of the roof, rotten timber elements and water pipes. A site visit shows the exact list.',
+      },
+      {
+        q: 'Do you renovate country houses outside Tbilisi?',
+        a: 'Yes. We work around Tbilisi and in Georgia’s regions, starting with a site visit and an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['country-house', 'country-house-design', 'house-interior-renovation'],
   },
 ];
 
