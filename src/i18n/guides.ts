@@ -125,6 +125,7 @@ export const GUIDE_SLUGS = [
   'yard-landscaping',
   'basement-renovation',
   'country-house-renovation',
+  'renovation-construction-samtredia',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3873,6 +3874,13 @@ const ka: Guide[] = [
           'სამუშაოს მიმდინარეობას ვაკონტროლებთ ადგილზე და დამკვეთს რეგულარულად ვაწვდით ინფორმაციას.',
         ],
       },
+      {
+        h2: '8. სახურავი, ღარები და წვიმის წყალი ქუთაისში',
+        paragraphs: [
+          'ქუთაისში წვიმიანი ამინდი ხშირია, ამიტომ სახლის მდგომარეობას დიდწილად სახურავი და წყლის არინება განსაზღვრავს. კერძო სახლის რემონტის დაწყებამდე ღირს სახურავის, ღარების, წყალსაწრეტი მილების და მათი მიწასთან შეერთების შემოწმება.',
+          'ახალი სახლის მშენებლობისას სახურავის გადახურვა, ქარნიზის სიგანე და ღარების ზომა წვიმის რაოდენობას უნდა შეესაბამებოდეს, ეზოს ქანობი კი წყალს საძირკვლისგან შორს უნდა ატარებდეს. ეს სამუშაოები ფასადის და ინტერიერის რემონტამდე კეთდება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3891,9 +3899,14 @@ const ka: Guide[] = [
         q: 'რა ღირს რემონტი ქუთაისში?',
         a: 'ფასი ფართის მდგომარეობაზე, სამუშაოს მოცულობაზე და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რით დავიწყო კერძო სახლის რემონტი ქუთაისში?',
+        a: 'სახურავის, ღარების და წვიმის წყლის არინების შემოწმებით, შემდეგ ნესტის მიზეზის დადგენით და ინჟინერიით. შიდა მოპირკეთება ბოლოს კეთდება, როცა სახლი წყლისგან დაცულია.',
+      },
     ],
     service: 'renovation-interior',
-    related: ['house-construction-zugdidi', 'renovation-construction-batumi', 'earthquake-resistant-house'],
+    updated: '2026-12-21',
+    related: ['renovation-construction-samtredia', 'house-construction-zugdidi', 'renovation-construction-batumi'],
   },
   {
     slug: GUIDE_SLUGS[40],
@@ -5173,7 +5186,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-batumi', 'house-construction-zugdidi', 'roof-leak'],
+    related: ['renovation-construction-samtredia', 'renovation-construction-batumi', 'house-construction-zugdidi'],
   },
   {
     slug: GUIDE_SLUGS[55],
@@ -8736,6 +8749,88 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['country-house', 'country-house-design', 'house-interior-renovation'],
   },
+  {
+    slug: GUIDE_SLUGS[101],
+    metaTitle: 'რემონტი და მშენებლობა სამტრედიაში: დაბლობი და გრუნტის წყალი',
+    metaDescription:
+      'სახლის მშენებლობა და ბინის რემონტი სამტრედიაში: დაბლობის გრუნტი და მაღალი გრუნტის წყალი, საძირკველი და ცოკოლი, ჰიდროიზოლაცია, ნესტი, წვიმის წყლის არინება და ძველი კორპუსების რემონტი.',
+    h1: 'რემონტი და მშენებლობა სამტრედიაში: დაბლობი, გრუნტის წყალი და ნესტი',
+    lead: 'სამტრედია იმერეთის დაბლობზე, მდინარეების ახლოს მდებარეობს. აქ მშენებლობასა და რემონტს ორი რამ განსაზღვრავს: წყალგაჯერებული, რბილი გრუნტი და ნესტიანი, წვიმიანი კლიმატი. ამ გვერდზე ავხსნით, რა უნდა გაითვალისწინოთ სამტრედიაში და მის მიმდებარე სოფლებში სახლის აშენებისას ან ბინის რემონტისას.',
+    published: '2026-12-21',
+    sections: [
+      {
+        h2: '1. დაბლობის გრუნტი და გრუნტის წყალი',
+        paragraphs: [
+          'დაბლობზე გრუნტი ხშირად თიხნარი და ქვიშნარია, გრუნტის წყალი კი ზედაპირთან ახლოს დგას, განსაკუთრებით წვიმიან სეზონზე. ასეთ გრუნტზე საძირკვლის ტიპი და სიღრმე სახლის წონის და გრუნტის თვისებების მიხედვით უნდა შეირჩეს.',
+          'ამიტომ სამტრედიაში მშენებლობამდე განსაკუთრებით მნიშვნელოვანია გეოლოგიური კვლევა. ის აჩვენებს, რა სიღრმეზეა წყალი და რამდენად მზიდია გრუნტი, რაც კონსტრუქტორს საძირკვლის დაპროექტებაში ეხმარება.',
+        ],
+      },
+      {
+        h2: '2. საძირკველი, ცოკოლი და იატაკის სიმაღლე',
+        paragraphs: [
+          'მაღალი გრუნტის წყლის პირობებში ხშირად ირჩევენ ფილოვან საძირკველს ან ლენტურ საძირკველს კარგი ჰიდროიზოლაციით, ხოლო პირველი სართულის იატაკს ეზოს დონიდან მაღლა სვამენ. მაღალი ცოკოლი სახლს ნესტისგან და წვიმის დროს წყლის დაგროვებისგან იცავს.',
+          'სარდაფის მოწყობა ასეთ ადგილას დამატებით რისკს ნიშნავს. თუ სარდაფი მაინც საჭიროა, ის წინასწარ უნდა დაიგეგმოს სრული ჰიდროიზოლაციით და დრენაჟით.',
+        ],
+      },
+      {
+        h2: '3. ჰიდროიზოლაცია და დრენაჟი',
+        paragraphs: [
+          'სამტრედიაში ჰიდროიზოლაცია საძირკვლიდან იწყება: ჰორიზონტალური ფენა კედელსა და საძირკველს შორის აჩერებს კაპილარულ ტენს, ვერტიკალური კი იცავს მიწასთან შეხებაში მყოფ ზედაპირებს.',
+          'წვიმის წყალი ღარებით და წყალსაწრეტი მილებით სახლიდან მოშორებით უნდა გავიდეს, ეზოს ქანობი კი სახლიდან გარეთ უნდა იყოს. საჭიროების შემთხვევაში ეწყობა სადრენაჟო არხი სახლის პერიმეტრზე.',
+        ],
+      },
+      {
+        h2: '4. ნესტიანი კლიმატი და კედლები',
+        paragraphs: [
+          'წვიმიან და ნესტიან კლიმატში კედლებმა ტენი უნდა გაატაროს და არ დააგროვოს. ფასადის ბათქაში, დათბუნება და შიდა მოპირკეთება ისე უნდა შეირჩეს, რომ კედელში კონდენსაცია არ წარმოიქმნას.',
+          'ოთახებში ვენტილაცია, განსაკუთრებით აბაზანაში და სამზარეულოში, ობის თავიდან აცილების მთავარი საშუალებაა.',
+        ],
+      },
+      {
+        h2: '5. ძველი კორპუსები და ბინის რემონტი',
+        paragraphs: [
+          'სამტრედიაში ბევრი ბინა საბჭოთა პერიოდის კორპუსებშია. ასეთ ბინაში რემონტისას ხშირად იცვლება ელექტროგაყვანილობა, წყლის და კანალიზაციის მილები და ფანჯრები, პირველ სართულებზე კი ხშირი პრობლემაა ნესტი იატაკიდან და კედლის ქვედა ნაწილიდან.',
+          'პირველი სართულის ბინაში რემონტამდე ღირს ნესტის მიზეზის დადგენა: სარდაფიდან ამოსული ტენი, დაზიანებული მილი თუ შენობის გარშემო წყლის დაგროვება.',
+        ],
+      },
+      {
+        h2: '6. კერძო სახლები და ეზოები',
+        paragraphs: [
+          'ქალაქში და მიმდებარე სოფლებში ბევრი კერძო სახლია ეზოთი. ძველი სახლის რემონტისას ხშირად საჭიროა სახურავის, ღარების და იატაკის ქვეშა სივრცის შემოწმება, ახალი სახლის მშენებლობისას კი ეზოს დონის და წყლის არინების დაგეგმვა თავიდანვე.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ სამტრედიაში',
+        paragraphs: [
+          'BAU BILD სამუშაოს დათვალიერებით იწყებს: ვამოწმებთ ნაკვეთს ან ბინას, ნესტის კვალს და წყლის მოძრაობას, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. ახალი სახლისთვის რეკომენდაციას ვაძლევთ გეოლოგიური კვლევისა და პროექტის შესახებ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას სამტრედიაში?',
+        a: 'მაღალი გრუნტის წყალი და რბილი გრუნტი. საჭიროა გეოლოგიური კვლევა, სწორად შერჩეული საძირკველი, კარგი ჰიდროიზოლაცია, მაღალი ცოკოლი და წვიმის წყლის არინება.',
+      },
+      {
+        q: 'ღირს სარდაფის აშენება სამტრედიაში?',
+        a: 'მაღალი გრუნტის წყლის გამო სარდაფი დამატებით რისკს ნიშნავს. თუ ის საჭიროა, წინასწარ უნდა დაიგეგმოს სრული ჰიდროიზოლაცია და დრენაჟი.',
+      },
+      {
+        q: 'რატომ არის ნესტი პირველი სართულის ბინაში?',
+        a: 'ხშირად სარდაფიდან ან მიწიდან ამოსული ტენის, დაზიანებული მილების ან შენობის გარშემო წყლის დაგროვების გამო. რემონტამდე მიზეზი უნდა დადგინდეს.',
+      },
+      {
+        q: 'რომელი სამუშაო უნდა გაკეთდეს პირველ რიგში ძველ სახლში?',
+        a: 'სახურავი, ღარები და წყლის არინება, შემდეგ ნესტის აღმოფხვრა და ინჟინერია, ბოლოს კი შიდა მოპირკეთება.',
+      },
+      {
+        q: 'მუშაობთ სამტრედიაში?',
+        a: 'დიახ. ვაკეთებთ ბინის და სახლის რემონტს და სახლის მშენებლობას სამტრედიაში და იმერეთის სხვა ქალაქებში. ვიწყებთ დათვალიერებით და ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-kutaisi', 'renovation-construction-poti', 'house-drainage'],
+  },
 ];
 
 const en: Guide[] = [
@@ -11879,7 +11974,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['house-construction-zugdidi', 'renovation-construction-batumi', 'earthquake-resistant-house'],
+    related: ['renovation-construction-samtredia', 'house-construction-zugdidi', 'renovation-construction-batumi'],
   },
   {
     slug: GUIDE_SLUGS[40],
@@ -13099,7 +13194,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-batumi', 'house-construction-zugdidi', 'roof-leak'],
+    related: ['renovation-construction-samtredia', 'renovation-construction-batumi', 'house-construction-zugdidi'],
   },
   {
     slug: GUIDE_SLUGS[55],
@@ -16613,6 +16708,88 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['country-house', 'country-house-design', 'house-interior-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[101],
+    metaTitle: 'Renovation and Construction in Samtredia: Lowland and Groundwater',
+    metaDescription:
+      'Building a house and renovating an apartment in Samtredia: lowland soil and high groundwater, foundations and plinth, waterproofing, damp, rainwater drainage and renovating older apartment blocks.',
+    h1: 'Renovation and Construction in Samtredia: Lowland, Groundwater and Damp',
+    lead: 'Samtredia lies on the Imereti lowland, close to rivers. Two things shape construction and renovation here: soft, water-saturated ground and a damp, rainy climate. This page explains what to consider when building a house or renovating an apartment in Samtredia and nearby villages.',
+    published: '2026-12-21',
+    sections: [
+      {
+        h2: '1. Lowland soil and groundwater',
+        paragraphs: [
+          'On the lowland, soil is often clay or sandy loam, and groundwater sits close to the surface, especially in the rainy season. On such ground the type and depth of foundation must match the weight of the house and the properties of the soil.',
+          'That is why a geotechnical survey matters especially in Samtredia. It shows how deep the water is and how much load the ground can carry, which helps the structural engineer design the foundation.',
+        ],
+      },
+      {
+        h2: '2. Foundation, plinth and floor level',
+        paragraphs: [
+          'Where groundwater is high, a raft foundation or a strip foundation with good waterproofing is often chosen, and the ground floor is set above yard level. A raised plinth protects the house from damp and from water pooling during rain.',
+          'A basement in such a location carries extra risk. If one is still needed, it must be planned from the start with full waterproofing and drainage.',
+        ],
+      },
+      {
+        h2: '3. Waterproofing and drainage',
+        paragraphs: [
+          'In Samtredia waterproofing starts at the foundation: a horizontal layer between wall and foundation stops capillary moisture, and vertical waterproofing protects surfaces in contact with the ground.',
+          'Rainwater should leave the house through gutters and downpipes, and the yard should slope away from the house. Where needed, a perimeter drain is installed around the house.',
+        ],
+      },
+      {
+        h2: '4. A damp climate and walls',
+        paragraphs: [
+          'In a rainy, humid climate, walls should let moisture pass rather than trap it. Facade render, insulation and interior finishes must be chosen so that condensation does not form inside the wall.',
+          'Room ventilation, especially in bathrooms and kitchens, is the main way to prevent mould.',
+        ],
+      },
+      {
+        h2: '5. Older blocks and apartment renovation',
+        paragraphs: [
+          'Many apartments in Samtredia are in Soviet-era blocks. Renovating them often means replacing wiring, water and sewage pipes and windows, while ground-floor flats commonly suffer from damp rising from the floor and the base of the walls.',
+          'Before renovating a ground-floor flat, it is worth finding the cause of the damp: moisture from the basement or ground, a damaged pipe, or water collecting around the building.',
+        ],
+      },
+      {
+        h2: '6. Private houses and yards',
+        paragraphs: [
+          'The town and surrounding villages have many private houses with yards. Renovating an old house often means checking the roof, gutters and the space under the floor; building a new one means planning yard levels and rainwater drainage from the start.',
+        ],
+      },
+      {
+        h2: '7. How we work in Samtredia',
+        paragraphs: [
+          'BAU BILD starts with a site visit: we check the plot or apartment, signs of damp and how water moves, listen to your goals and prepare a detailed estimate. For a new house we advise on the geotechnical survey and the design.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Samtredia?',
+        a: 'High groundwater and soft soil. You need a geotechnical survey, a suitable foundation, good waterproofing, a raised plinth and rainwater drainage.',
+      },
+      {
+        q: 'Is it worth building a basement in Samtredia?',
+        a: 'High groundwater makes a basement riskier. If you need one, plan full waterproofing and drainage from the start.',
+      },
+      {
+        q: 'Why is my ground-floor apartment damp?',
+        a: 'Often because of moisture rising from the basement or ground, damaged pipes, or water collecting around the building. Find the cause before renovating.',
+      },
+      {
+        q: 'What should be done first in an old house?',
+        a: 'The roof, gutters and rainwater drainage, then curing the damp and the services, and the interior finishes last.',
+      },
+      {
+        q: 'Do you work in Samtredia?',
+        a: 'Yes. We renovate apartments and houses and build houses in Samtredia and other towns in Imereti, starting with a site visit and an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-kutaisi', 'renovation-construction-poti', 'house-drainage'],
   },
 ];
 
