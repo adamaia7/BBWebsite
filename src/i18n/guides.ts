@@ -123,6 +123,7 @@ export const GUIDE_SLUGS = [
   'country-house-design',
   'house-near-tbilisi',
   'yard-landscaping',
+  'basement-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -5092,7 +5093,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-drainage', 'house-on-slope', 'one-or-two-storey-house'],
+    related: ['basement-renovation', 'house-drainage', 'house-on-slope'],
   },
   {
     slug: GUIDE_SLUGS[54],
@@ -8556,6 +8557,89 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-drainage', 'terrace-construction', 'fence-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[99],
+    metaTitle: 'სარდაფის რემონტი: ნესტი, ჰიდროიზოლაცია და ვენტილაცია',
+    metaDescription:
+      'არსებული სარდაფის რემონტი: ნესტის მიზეზის დადგენა, გარე და შიდა ჰიდროიზოლაცია, ვენტილაცია, იატაკი და კედლები, განათება და სარდაფის საცხოვრებელ ან სამუშაო სივრცედ გადაკეთება.',
+    h1: 'სარდაფის რემონტი: როგორ მოვიშოროთ ნესტი და გამოვიყენოთ სივრცე',
+    lead: 'ბევრ კერძო სახლსა და ძველ კორპუსში სარდაფი ნესტიანი, ბნელი და გამოუყენებელია. სწორი რემონტით ის შეიძლება მშრალ სათავსოდ, სამრეცხაოდ, სახელოსნოდ ან თუნდაც საცხოვრებელ სივრცედ იქცეს. მთავარია, რემონტი ნესტის მიზეზით დაიწყოს და არა ზედაპირის შეღებვით.',
+    published: '2026-12-21',
+    sections: [
+      {
+        h2: '1. ჯერ ნესტის მიზეზი',
+        paragraphs: [
+          'სარდაფში ნესტს სამი ძირითადი მიზეზი აქვს: გარედან კედლებში შემოსული წყალი, მიწიდან ამოსული ტენი და კონდენსაცია, როცა თბილი ჰაერი ცივ კედელზე წყლად იქცევა. თითოეულს სხვადასხვა გადაწყვეტა სჭირდება, ამიტომ რემონტამდე მიზეზი უნდა დადგინდეს.',
+          'ნიშნებია: ლაქები კედლის ქვედა ნაწილში წვიმის შემდეგ, თეთრი მარილის ნადები, ობი კუთხეებში, ან წყლის წვეთები კედელზე ცივ ამინდში. ხშირად რამდენიმე მიზეზი ერთად არის.',
+        ],
+      },
+      {
+        h2: '2. გარე მხარე: წყლის მოცილება სახლიდან',
+        paragraphs: [
+          'სარდაფის რემონტი ხშირად გარეთ იწყება. ღარები და წყალსაწრეტი მილები წყალს საძირკვლიდან შორს უნდა გაიყვანდეს, ეზოს ქანობი სახლიდან გარეთ უნდა იყოს, ხოლო სახლის გარშემო შემოსავლელი ზოლი წყალს კედელთან არ უნდა აჩერებდეს.',
+          'თუ წყალი მაინც აღწევს, შეიძლება საჭირო გახდეს კედლის გარედან გათხრა, გარე ჰიდროიზოლაცია და ღრმა დრენაჟი. ეს ყველაზე ეფექტური, თუმცა ყველაზე შრომატევადი გზაა.',
+        ],
+      },
+      {
+        h2: '3. შიდა ჰიდროიზოლაცია',
+        paragraphs: [
+          'როცა გარედან გათხრა შეუძლებელია, მაგალითად მეზობელ შენობასთან მიბჯენილ კედელზე, გამოიყენება შიდა ჰიდროიზოლაცია: შეღწევადი ან ცემენტზე დამზადებული შემადგენლობები, რომლებიც წყლის წნევას შიგნიდან უძლებს.',
+          'შიდა ჰიდროიზოლაციამდე ძველი, დაზიანებული ბათქაში და საღებავი უნდა მოიხსნას, ზედაპირი გაიწმინდოს, ბზარები და იატაკ-კედლის შეერთება კი განსაკუთრებით ფრთხილად დამუშავდეს.',
+        ],
+      },
+      {
+        h2: '4. ვენტილაცია და კონდენსაცია',
+        paragraphs: [
+          'მშრალ სარდაფსაც კი შეიძლება ობი გაუჩნდეს, თუ ჰაერი არ მოძრაობს. საჭიროა ბუნებრივი ან მექანიკური ვენტილაცია, ზოგჯერ კი ტენის მშთანთქმელი მოწყობილობა.',
+          'კედლების შიდა მხრიდან დათბუნება კონდენსაციას ამცირებს, მაგრამ მასალა ისე უნდა შეირჩეს და დაიგოს, რომ იზოლაციის ქვეშ ტენი არ დაგროვდეს. ეს გადაწყვეტილება კონკრეტული კედლის მიხედვით მიიღება.',
+        ],
+      },
+      {
+        h2: '5. იატაკი და კედლები',
+        paragraphs: [
+          'სარდაფის იატაკი ხშირად არათანაბარია ან ბეტონის ფენა საერთოდ არ აქვს. ახალი იატაკი ჰიდროიზოლაციის ფენით და მოჭიმვით ეწყობა, საჭიროების შემთხვევაში თბოიზოლაციით.',
+          'მოპირკეთებისთვის ირჩევენ ტენს მედეგ მასალებს: ცემენტის ბათქაშს, კერამიკულ ფილას, ტენმედეგ საღებავს. ხის და ქაღალდის ზედაპირები სარდაფში ცუდი არჩევანია.',
+        ],
+      },
+      {
+        h2: '6. სარდაფის საცხოვრებელ სივრცედ გადაკეთება',
+        paragraphs: [
+          'თუ სარდაფში ოთახის, კაბინეტის ან სპორტული დარბაზის მოწყობა გინდათ, ნესტის აღმოფხვრის გარდა საჭიროა საკმარისი სიმაღლე, ბუნებრივი ან ხელოვნური განათება, გათბობა და უსაფრთხო გასასვლელი.',
+          'ასეთ შემთხვევაში ელექტროობა, ვენტილაცია და გათბობა ერთიანად უნდა დაიგეგმოს. კონსტრუქციის ცვლილება, მაგალითად ღიობის გაჭრა ან იატაკის დადაბლება, კონსტრუქტორის დასკვნის გარეშე არ კეთდება.',
+        ],
+      },
+      {
+        h2: '7. რით იწყება სამუშაო',
+        paragraphs: [
+          'ყოველი სარდაფის რემონტი დათვალიერებით იწყება: ვამოწმებთ ნესტის კვალს, წყლის მოძრაობას სახლის გარშემო, ღარებს, ვენტილაციას და კონსტრუქციის მდგომარეობას. ამის შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით დავიწყო ნესტიანი სარდაფის რემონტი?',
+        a: 'ნესტის მიზეზის დადგენით: გარედან შემოსული წყალი, მიწიდან ამოსული ტენი თუ კონდენსაცია. შემდეგ ჯერ წყალი უნდა მოცილდეს სახლიდან, მერე კი ჰიდროიზოლაცია და ვენტილაცია მოეწყოს.',
+      },
+      {
+        q: 'სარდაფის ჰიდროიზოლაცია გარედან ჯობია თუ შიგნიდან?',
+        a: 'გარე ჰიდროიზოლაცია ყველაზე ეფექტურია, რადგან წყალს კედლამდე აჩერებს, მაგრამ მოითხოვს გათხრას. როცა ეს შეუძლებელია, გამოიყენება შიდა ჰიდროიზოლაცია, რომელიც წყლის წნევას შიგნიდან უძლებს.',
+      },
+      {
+        q: 'რატომ ჩნდება ობი მშრალ სარდაფში?',
+        a: 'ხშირად კონდენსაციის და ვენტილაციის ნაკლებობის გამო. თბილი ჰაერი ცივ კედელზე ტენად იქცევა, ამიტომ საჭიროა ვენტილაცია და ზოგჯერ კედლების დათბუნება.',
+      },
+      {
+        q: 'შეიძლება სარდაფში საცხოვრებელი ოთახის მოწყობა?',
+        a: 'შეიძლება, თუ ნესტი აღმოფხვრილია და არის საკმარისი სიმაღლე, განათება, გათბობა, ვენტილაცია და უსაფრთხო გასასვლელი.',
+      },
+      {
+        q: 'აკეთებთ სარდაფის რემონტს?',
+        a: 'დიახ. ვნახავთ სარდაფს, დავადგენთ ნესტის მიზეზს და მოგიმზადებთ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['basement-construction', 'bathroom-waterproofing', 'house-drainage'],
   },
 ];
 
@@ -12841,7 +12925,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-drainage', 'house-on-slope', 'one-or-two-storey-house'],
+    related: ['basement-renovation', 'house-drainage', 'house-on-slope'],
   },
   {
     slug: GUIDE_SLUGS[54],
@@ -13002,9 +13086,9 @@ const en: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[56],
-    metaTitle: 'Warehouse Construction: Planning, Structure and Floors | BAU BILD',
+    metaTitle: 'Warehouse Construction in Georgia: Process, Structure, Floors | BAU BILD',
     metaDescription:
-      'Building a warehouse or small industrial building: plot and access, steel or reinforced concrete frame, heavy-duty floors, gates, insulation and services.',
+      'Warehouse building construction in Georgia step by step: plot and access, steel or concrete structure, heavy-duty floors, clear height, office space, gates, insulation and services.',
     h1: 'Warehouse construction: where it starts and what to consider',
     lead: 'Unlike a house, a warehouse is a working business tool: its shape, height, floor and gates depend on what is stored and how goods move. Here is how building a warehouse or small industrial building is planned.',
     published: '2026-12-06',
@@ -13056,6 +13140,20 @@ const en: Guide[] = [
           'BAU BILD starts a warehouse project with a site visit and by learning the client\'s process. We then prepare an estimate and build in stages: foundation, frame, roof and walls, floor, services and handover.',
         ],
       },
+      {
+        h2: '8. The warehouse construction process, step by step',
+        paragraphs: [
+          'A typical warehouse building goes through these stages: brief and site survey, concept layout, structural and services design, permits, groundworks and foundations, erecting the frame, roof and wall cladding, the industrial floor, gates and services, and finally inspection and handover.',
+          'Several stages can overlap. For example, the floor slab is often cast once the roof is closed, so weather does not affect curing, and services are planned before the slab so pits, drains and ducts are not cut in later.',
+        ],
+      },
+      {
+        h2: '9. Clear height and office space',
+        paragraphs: [
+          'Warehouse height is set by how goods are stored: floor stacking, shelving or high racking, and the forklifts used. The clear height under the roof structure, not the overall building height, is what matters for racking and sprinklers or lighting.',
+          'Many warehouses include a small office, staff rooms and toilets. These are often built as a two-storey block inside or beside the hall, with their own heating, insulation and fire separation from the storage area.',
+        ],
+      },
     ],
     faq: [
       {
@@ -13074,8 +13172,17 @@ const en: Guide[] = [
         q: 'How much does a warehouse cost to build?',
         a: 'It depends on area, height, frame type, floor, insulation and services. After seeing the plot and the requirements we prepare an estimate.',
       },
+      {
+        q: 'What are the main stages of warehouse construction?',
+        a: 'Brief and site survey, layout and design, permits, groundworks and foundations, the frame, roof and wall cladding, the industrial floor, gates and services, then inspection and handover.',
+      },
+      {
+        q: 'How high should a warehouse be?',
+        a: 'It depends on how goods are stored and handled. The clear height under the roof structure must suit the racking, forklifts, lighting and fire protection.',
+      },
     ],
     service: 'commercial-construction',
+    updated: '2026-12-21',
     related: ['commercial-fit-out', 'choosing-a-plot', 'construction-supervision'],
   },
   {
@@ -16245,6 +16352,89 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-drainage', 'terrace-construction', 'fence-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[99],
+    metaTitle: 'Basement Renovation: Damp, Waterproofing and Ventilation',
+    metaDescription:
+      'Renovating an existing basement: finding the cause of damp, external and internal waterproofing, ventilation, floors and walls, lighting, and converting a basement into living or work space.',
+    h1: 'Basement Renovation: How to Get Rid of Damp and Use the Space',
+    lead: 'In many private houses and older apartment blocks the basement is damp, dark and unused. Renovated properly, it can become a dry storeroom, laundry, workshop or even living space. The key is to start with the cause of the damp, not by repainting the surface.',
+    published: '2026-12-21',
+    sections: [
+      {
+        h2: '1. Find the cause of the damp first',
+        paragraphs: [
+          'Basement damp has three main causes: water entering the walls from outside, moisture rising from the ground, and condensation when warm air turns to water on a cold wall. Each needs a different solution, so the cause must be found before renovating.',
+          'Signs include stains low on the walls after rain, white salt deposits, mould in corners, or water droplets on walls in cold weather. Often several causes act together.',
+        ],
+      },
+      {
+        h2: '2. Outside: leading water away from the house',
+        paragraphs: [
+          'Basement renovation often starts outside. Gutters and downpipes should carry water well away from the foundation, the yard should slope away from the house, and a paved apron should stop water standing against the wall.',
+          'If water still gets in, the wall may need excavating from outside, external waterproofing and deep drainage. This is the most effective route, though also the most labour-intensive.',
+        ],
+      },
+      {
+        h2: '3. Internal waterproofing',
+        paragraphs: [
+          'Where excavation is impossible, for example on a wall against a neighbouring building, internal waterproofing is used: penetrating or cement-based systems designed to resist water pressure from the inside.',
+          'Before internal waterproofing, old damaged plaster and paint must be removed and the surface cleaned, with cracks and the floor-wall junction treated especially carefully.',
+        ],
+      },
+      {
+        h2: '4. Ventilation and condensation',
+        paragraphs: [
+          'Even a dry basement can grow mould if the air does not move. Natural or mechanical ventilation is needed, and sometimes a dehumidifier.',
+          'Insulating walls from the inside reduces condensation, but the material must be chosen and installed so moisture does not build up behind it. This is decided wall by wall.',
+        ],
+      },
+      {
+        h2: '5. Floors and walls',
+        paragraphs: [
+          'Basement floors are often uneven or have no concrete layer at all. A new floor goes down with a waterproofing layer and screed, and insulation where needed.',
+          'Moisture-resistant finishes are chosen: cement plaster, ceramic tiles, damp-resistant paint. Timber and paper-faced surfaces are poor choices in a basement.',
+        ],
+      },
+      {
+        h2: '6. Converting a basement into living space',
+        paragraphs: [
+          'To create a room, study or gym in a basement, besides curing the damp you need enough headroom, natural or artificial light, heating and a safe way out.',
+          'Electrics, ventilation and heating should then be planned together. Structural changes such as new openings or lowering the floor are not done without a structural engineer’s report.',
+        ],
+      },
+      {
+        h2: '7. How work starts',
+        paragraphs: [
+          'Every basement renovation starts with an inspection: we check signs of damp, how water moves around the house, gutters, ventilation and the condition of the structure. We then prepare a detailed estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where do I start renovating a damp basement?',
+        a: 'Find the cause: water from outside, rising ground moisture or condensation. Then lead water away from the house first, and only then add waterproofing and ventilation.',
+      },
+      {
+        q: 'Is basement waterproofing better outside or inside?',
+        a: 'External waterproofing is most effective because it stops water before the wall, but it needs excavation. Where that is impossible, internal waterproofing designed to resist water pressure from inside is used.',
+      },
+      {
+        q: 'Why does mould appear in a dry basement?',
+        a: 'Usually condensation and poor ventilation. Warm air turns to moisture on cold walls, so ventilation and sometimes wall insulation are needed.',
+      },
+      {
+        q: 'Can a basement be turned into a living room?',
+        a: 'Yes, if the damp is cured and there is enough headroom, light, heating, ventilation and a safe exit.',
+      },
+      {
+        q: 'Do you renovate basements?',
+        a: 'Yes. We inspect the basement, find the cause of the damp and prepare an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['basement-construction', 'bathroom-waterproofing', 'house-drainage'],
   },
 ];
 
