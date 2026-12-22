@@ -128,6 +128,7 @@ export const GUIDE_SLUGS = [
   'renovation-construction-samtredia',
   'socket-switch-planning',
   'house-construction-khashuri',
+  'renovation-neighbors',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2977,7 +2978,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-07',
-    related: ['renovation-timeline-factors', 'kitchen-renovation', 'bathroom-renovation'],
+    related: ['renovation-neighbors', 'kitchen-renovation', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[30],
@@ -3815,6 +3816,13 @@ const ka: Guide[] = [
           'კომპანიებს და ორგანიზაციებს, რომლებიც კონტრაქტორს ტენდერით არჩევენ, ხარჯთაღრიცხვას ტექნიკური დავალების მიხედვით ვუმზადებთ.',
         ],
       },
+      {
+        h2: '9. ოფისის რემონტის ეტაპები: გეგმიდან გადასვლამდე',
+        paragraphs: [
+          'ოფისის რემონტი თბილისში ჩვეულებრივ ასე მიმდინარეობს: ფართის დათვალიერება და გუნდის საჭიროებების ჩამოწერა, გეგმარება სამუშაო ადგილებით, შეხვედრის ოთახებით და სამზარეულოთი, შემდეგ ხარჯთაღრიცხვა და სამუშაოს გრაფიკი.',
+          'სამუშაო ინჟინერიით იწყება: ელექტროობა, ქსელი, კონდიცირება და ვენტილაცია, მერე ტიხრები, ჭერი და იატაკი, ბოლოს მოპირკეთება, განათება და ავეჯი. გადასვლამდე მოწმდება ყველა სისტემა, ქსელი და უსაფრთხოების საშუალებები.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3837,8 +3845,13 @@ const ka: Guide[] = [
         q: 'ოფისის რემონტს თბილისის გარეთაც აკეთებთ?',
         a: 'დიახ. BAU BILD ოფისისა და კომერციული ფართის რემონტს აკეთებს თბილისში და საქართველოს სხვა ქალაქებშიც.',
       },
+      {
+        q: 'რა ეტაპებისგან შედგება ოფისის რემონტი?',
+        a: 'დათვალიერება და საჭიროებების განსაზღვრა, გეგმარება, ხარჯთაღრიცხვა, ინჟინერია, ტიხრები, ჭერი და იატაკი, მოპირკეთება და ავეჯი, ბოლოს კი სისტემების შემოწმება გადასვლამდე.',
+      },
     ],
     service: 'commercial-construction',
+    updated: '2026-12-22',
     related: ['commercial-fit-out', 'restaurant-renovation', 'reading-an-estimate'],
   },
   {
@@ -7622,7 +7635,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovating-while-living', 'stairwell-renovation', 'buying-materials'],
+    related: ['renovating-while-living', 'renovation-neighbors', 'stairwell-renovation'],
   },
   {
     slug: GUIDE_SLUGS[87],
@@ -9019,6 +9032,89 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-gori', 'house-construction-borjomi-bakuriani', 'winter-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[104],
+    metaTitle: 'რემონტი და მეზობლები: ხმაური, სადარბაზო და შეთანხმება',
+    metaDescription:
+      'ბინის რემონტი კორპუსში მეზობლებთან კონფლიქტის გარეშე: წინასწარი ინფორმირება, ხმაურიანი სამუშაოების დრო, სადარბაზო და ლიფტი, მტვერი და ნარჩენი, საერთო სისტემები და ამხანაგობასთან შეთანხმება.',
+    h1: 'რემონტი და მეზობლები: როგორ გავაკეთოთ რემონტი კორპუსში კონფლიქტის გარეშე',
+    lead: 'კორპუსში ბინის რემონტი მხოლოდ თქვენს ბინას არ ეხება. ხმაური, მტვერი, სადარბაზოში გატანილი ნარჩენი და საერთო მილებზე სამუშაო მეზობლებსაც პირდაპირ აწუხებს. კარგი დაგეგმვით რემონტი შეიძლება ისე ჩატარდეს, რომ ურთიერთობა არ გაფუჭდეს და სამუშაო არ შეჩერდეს.',
+    published: '2026-12-22',
+    sections: [
+      {
+        h2: '1. გააფრთხილეთ მეზობლები წინასწარ',
+        paragraphs: [
+          'რემონტის დაწყებამდე ღირს მეზობლების და ამხანაგობის ინფორმირება: როდის იწყება სამუშაო, რომელი ეტაპები იქნება ყველაზე ხმაურიანი და ვის მიმართონ კითხვის შემთხვევაში. სადარბაზოში გაკრული მოკლე შეტყობინება და ტელეფონის ნომერი ბევრ უკმაყოფილებას აცილებს.',
+          'განსაკუთრებით მნიშვნელოვანია ზედა, ქვედა და გვერდით მეზობლებთან ლაპარაკი, რადგან ხმაური და შესაძლო ჟონვა პირველ რიგში მათ ეხება.',
+        ],
+      },
+      {
+        h2: '2. ხმაურიანი სამუშაოები და დრო',
+        paragraphs: [
+          'ყველაზე ხმაურიანი სამუშაოებია დემონტაჟი, კედლის ჭრა, ბურღვა და პერფორატორით მუშაობა. ისინი ჯობია დღის საათებში, სამუშაო დღეებში დაიგეგმოს და ერთ ეტაპად შეიკრიბოს, რომ ხმაური ყოველდღე არ გაგრძელდეს.',
+          'სამუშაო საათები და დასვენების დღეები ხელოსნებთან წინასწარ უნდა შეთანხმდეს. ამხანაგობას შეიძლება საკუთარი წესები ჰქონდეს, რომლებიც უნდა გაიგოთ და დაიცვათ.',
+        ],
+      },
+      {
+        h2: '3. სადარბაზო, ლიფტი და კიბე',
+        paragraphs: [
+          'მასალის შეტანა და ნარჩენის გატანა სადარბაზოს და ლიფტის გავლით ხდება. კედლები, კარები და ლიფტის კაბინა დაცულ უნდა იყოს, ხოლო სადარბაზო ყოველი დღის ბოლოს დასუფთავდეს.',
+          'ლიფტით მძიმე მასალის ტარება მისი ტევადობის ფარგლებში უნდა მოხდეს. თუ სადარბაზოში რამე დაზიანდა, ეს ჯობია თავად აღმოფხვრათ, სანამ მეზობლები შეგახსენებენ.',
+        ],
+      },
+      {
+        h2: '4. მტვერი და ნარჩენი',
+        paragraphs: [
+          'დემონტაჟის დროს მტვერი სადარბაზოში და მეზობლის კარებთან ვრცელდება. ბინის შესასვლელის დაფარვა, ნარჩენის დახურული ტომრებით გატანა და მისი სადარბაზოში დიდხანს არდატოვება აუცილებელია.',
+          'ნარჩენი ეზოში ან ქუჩაში უნებართვოდ არ უნდა დაიყაროს. გატანის გრაფიკი და ადგილი წინასწარ უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '5. საერთო სისტემები: წყალი, კანალიზაცია, გათბობა',
+        paragraphs: [
+          'თუ რემონტი საერთო დგარს, კანალიზაციის მილს ან გათბობის სისტემას ეხება, მეზობლებს შეიძლება წყალი ან გათბობა დროებით გაეთიშოთ. ასეთი სამუშაო ამხანაგობასთან და მეზობლებთან უნდა შეთანხმდეს, დრო კი წინასწარ გამოცხადდეს.',
+          'საერთო მილების შეცვლა ხშირად ერთად, რამდენიმე ბინისთვის ჯობია, რადგან ერთ ბინაში ახალი და მეზობელთან ძველი მილის შეერთება სუსტი წერტილი ხდება.',
+        ],
+      },
+      {
+        h2: '6. კედლები, იატაკი და ჟონვა',
+        paragraphs: [
+          'მზიდი კედლების ჭრა ან ახალი ღიობის გაკეთება კონსტრუქტორის დასკვნის გარეშე არ შეიძლება, რადგან ის მთელი შენობის უსაფრთხოებას ეხება. ასევე სველ წერტილებში ჰიდროიზოლაცია ქვედა მეზობლის დასაცავად კეთდება.',
+          'თუ მაინც მოხდა ჟონვა ან დაზიანება, მეზობელს დაუყოვნებლივ უნდა აცნობოთ და ერთად გაარკვიოთ მიზეზი და გამოსწორების გზა.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ჩვენ კორპუსში',
+        paragraphs: [
+          'BAU BILD კორპუსში რემონტისას წინასწარ ადგენს სამუშაო გრაფიკს, იცავს სადარბაზოს და ლიფტს, ნარჩენს ყოველდღიურად აგროვებს და საერთო სისტემებზე სამუშაოს ამხანაგობასთან ათანხმებს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'უნდა გავაფრთხილო მეზობლები რემონტის დაწყებამდე?',
+        a: 'დიახ. ღირს მეზობლების და ამხანაგობის ინფორმირება სამუშაოს დაწყებაზე, ხმაურიან ეტაპებზე და საკონტაქტო ნომერზე. ეს ბევრ კონფლიქტს აცილებს.',
+      },
+      {
+        q: 'როდის შეიძლება ხმაურიანი სამუშაოების კეთება?',
+        a: 'ჯობია დღის საათებში და სამუშაო დღეებში, ერთ ეტაპად შეკრებილი. ამხანაგობას შეიძლება საკუთარი წესები ჰქონდეს, რომლებიც უნდა დაიცვათ.',
+      },
+      {
+        q: 'ვინ არის პასუხისმგებელი სადარბაზოს დაზიანებაზე?',
+        a: 'ვინც რემონტს აკეთებს. სადარბაზო და ლიფტი წინასწარ უნდა დაიცვას და ყოველდღე დასუფთავდეს, ხოლო დაზიანება აღმოიფხვრას.',
+      },
+      {
+        q: 'როგორ შევცვალო საერთო მილები?',
+        a: 'ამხანაგობასთან და მეზობლებთან შეთანხმებით, წყლის ან გათბობის გათიშვის დროის წინასწარი გამოცხადებით. ხშირად ჯობია რამდენიმე ბინისთვის ერთად შეიცვალოს.',
+      },
+      {
+        q: 'აკეთებთ ბინის რემონტს კორპუსში?',
+        a: 'დიახ. ვგეგმავთ გრაფიკს, ვიცავთ სადარბაზოს, ვატანთ ნარჩენს და საერთო სამუშაოებს ამხანაგობასთან ვათანხმებთ.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovating-while-living', 'stairwell-renovation', 'construction-waste'],
   },
 ];
 
@@ -11347,7 +11443,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-timeline-factors', 'kitchen-renovation', 'bathroom-renovation'],
+    related: ['renovation-neighbors', 'kitchen-renovation', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[30],
@@ -15768,7 +15864,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovating-while-living', 'stairwell-renovation', 'buying-materials'],
+    related: ['renovating-while-living', 'renovation-neighbors', 'stairwell-renovation'],
   },
   {
     slug: GUIDE_SLUGS[87],
@@ -17165,6 +17261,89 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-gori', 'house-construction-borjomi-bakuriani', 'winter-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[104],
+    metaTitle: 'Renovation and Neighbours: Noise, Stairwell and Agreements',
+    metaDescription:
+      'Renovating an apartment in a block without conflict with neighbours: advance notice, timing of noisy work, stairwell and lift, dust and waste, shared systems and agreeing with the residents’ association.',
+    h1: 'Renovation and Neighbours: How to Renovate in an Apartment Block Without Conflict',
+    lead: 'Renovating an apartment in a block is not only about your own flat. Noise, dust, waste carried through the stairwell and work on shared pipes directly affect the neighbours. With good planning, a renovation can be done without damaging relationships or stopping the work.',
+    published: '2026-12-22',
+    sections: [
+      {
+        h2: '1. Tell the neighbours in advance',
+        paragraphs: [
+          'Before the renovation starts, it is worth informing the neighbours and the residents’ association: when work begins, which stages will be the noisiest, and who to contact with questions. A short notice in the stairwell with a phone number prevents a lot of friction.',
+          'It is especially important to talk to the neighbours above, below and next door, as noise and any leaks affect them first.',
+        ],
+      },
+      {
+        h2: '2. Noisy work and timing',
+        paragraphs: [
+          'The noisiest jobs are demolition, chasing walls, drilling and using a hammer drill. They are best scheduled during the day on working days and grouped into one stage so that the noise does not drag on every day.',
+          'Working hours and days off should be agreed with the tradespeople in advance. The residents’ association may have its own rules, which you need to know and follow.',
+        ],
+      },
+      {
+        h2: '3. Stairwell, lift and stairs',
+        paragraphs: [
+          'Materials come in and waste goes out through the stairwell and lift. Walls, doors and the lift car should be protected, and the stairwell cleaned at the end of each day.',
+          'Heavy materials should go in the lift only within its capacity. If something in the stairwell gets damaged, fix it yourself before the neighbours have to remind you.',
+        ],
+      },
+      {
+        h2: '4. Dust and waste',
+        paragraphs: [
+          'During demolition, dust spreads into the stairwell and to the neighbours’ doors. Covering the flat entrance, taking waste out in closed bags and not leaving it in the stairwell for long are essential.',
+          'Waste must not be dumped in the yard or street without permission. The removal schedule and place should be planned in advance.',
+        ],
+      },
+      {
+        h2: '5. Shared systems: water, sewage, heating',
+        paragraphs: [
+          'If the renovation touches a shared riser, sewage pipe or heating system, neighbours may temporarily lose water or heating. Such work must be agreed with the residents’ association and neighbours, and the time announced in advance.',
+          'Shared pipes are often best replaced for several flats at once, because joining a new pipe in one flat to an old one next door creates a weak point.',
+        ],
+      },
+      {
+        h2: '6. Walls, floors and leaks',
+        paragraphs: [
+          'Cutting load-bearing walls or making new openings is not allowed without a structural engineer’s assessment, as it affects the safety of the whole building. Waterproofing in wet areas also protects the neighbour below.',
+          'If a leak or damage does happen, tell the neighbour immediately and work out the cause and the fix together.',
+        ],
+      },
+      {
+        h2: '7. How we work in apartment blocks',
+        paragraphs: [
+          'When renovating in a block, BAU BILD sets the work schedule in advance, protects the stairwell and lift, collects waste daily and agrees any work on shared systems with the residents’ association.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Should I warn the neighbours before renovating?',
+        a: 'Yes. Inform the neighbours and the residents’ association about the start, the noisy stages and a contact number. It prevents many conflicts.',
+      },
+      {
+        q: 'When can noisy work be done?',
+        a: 'Preferably during the day on working days, grouped into one stage. The residents’ association may have its own rules to follow.',
+      },
+      {
+        q: 'Who is responsible for damage to the stairwell?',
+        a: 'Whoever is renovating. The stairwell and lift should be protected in advance, cleaned daily, and any damage put right.',
+      },
+      {
+        q: 'How do I replace shared pipes?',
+        a: 'By agreement with the residents’ association and neighbours, announcing any water or heating shut-off in advance. It is often better to replace them for several flats at once.',
+      },
+      {
+        q: 'Do you renovate apartments in blocks?',
+        a: 'Yes. We plan the schedule, protect the stairwell, remove waste and agree shared work with the residents’ association.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovating-while-living', 'stairwell-renovation', 'construction-waste'],
   },
 ];
 
