@@ -127,6 +127,7 @@ export const GUIDE_SLUGS = [
   'country-house-renovation',
   'renovation-construction-samtredia',
   'socket-switch-planning',
+  'house-construction-khashuri',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1622,6 +1623,20 @@ const ka: Guide[] = [
           'რუსთავში ისევე ვმუშაობთ, როგორც თბილისში: ერთი გუნდი ასრულებს ყველა სამუშაოს და ერთი პასუხისმგებელი პირი გიყვებათ პროცესის განმავლობაში.',
         ],
       },
+      {
+        h2: '6. ბინის რემონტი რუსთავში: რით დავიწყოთ',
+        paragraphs: [
+          'რუსთავში ბინების დიდი ნაწილი საბჭოთა პერიოდის კორპუსებშია. ასეთ ბინაში სრული რემონტი ჩვეულებრივ ინჟინერიით იწყება: ელექტროგაყვანილობის შეცვლა ახალი ფარით, წყლის და კანალიზაციის მილები, ფანჯრები და აივნის მდგომარეობის შემოწმება.',
+          'სანამ ფილას და საღებავს აირჩევთ, ღირს ავეჯის და სამზარეულოს განლაგების გადაწყვეტა, რადგან მასზეა დამოკიდებული როზეტების და სანტექნიკის წერტილები. მოპირკეთება ბოლო ეტაპია.',
+        ],
+      },
+      {
+        h2: '7. სახლის მშენებლობა რუსთავის შემოგარენში',
+        paragraphs: [
+          'რუსთავის გარშემო სოფლებში და აგარაკებზე კერძო სახლის მშენებლობისას მთავარია ნაკვეთის შემოწმება: გრუნტი, წყლის, ელექტროობის და გაზის მიერთების შესაძლებლობა და მისასვლელი გზა.',
+          'ცხელ და მშრალ ზაფხულში სახლის ორიენტაცია, ჩრდილი, ფანჯრების დაცვა მზისგან და სახურავის დათბუნება სიგრილეს ინარჩუნებს, ზამთარში კი იგივე დათბუნება სითბოს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1636,8 +1651,17 @@ const ka: Guide[] = [
         q: 'რა ღირს რემონტი რუსთავში?',
         a: 'ფასი ბინის ან სახლის მდგომარეობაზე, სამუშაოს მოცულობასა და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რით დავიწყო ძველი ბინის რემონტი რუსთავში?',
+        a: 'ინჟინერიით: ელექტროგაყვანილობა ახალი ფარით, წყლის და კანალიზაციის მილები, ფანჯრები და აივანი. ამის შემდეგ კეთდება კედლები, იატაკი და მოპირკეთება.',
+      },
+      {
+        q: 'რა შევამოწმო სახლის მშენებლობამდე რუსთავის შემოგარენში?',
+        a: 'ნაკვეთის გრუნტი, წყლის, ელექტროობის და გაზის მიერთების შესაძლებლობა და მისასვლელი გზა. შემდეგ მზადდება პროექტი და ხარჯთაღრიცხვა.',
+      },
     ],
     service: 'renovation-interior',
+    updated: '2026-12-22',
     related: ['renovation-construction-gori', 'house-construction-mtskheta', 'old-apartment-renovation'],
   },
   {
@@ -4439,7 +4463,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['construction-renovation-rustavi', 'house-construction-mtskheta', 'old-apartment-renovation'],
+    related: ['construction-renovation-rustavi', 'house-construction-khashuri', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[46],
@@ -6581,7 +6605,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['guesthouse-construction', 'winter-construction', 'house-on-slope'],
+    related: ['house-construction-khashuri', 'guesthouse-construction', 'winter-construction'],
   },
   {
     slug: GUIDE_SLUGS[73],
@@ -8914,6 +8938,87 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['electrical-rewiring', 'kitchen-renovation', 'renovation-sequence'],
+  },
+  {
+    slug: GUIDE_SLUGS[103],
+    metaTitle: 'სახლის მშენებლობა ხაშურში: ცივი ზამთარი და ხეობის გრუნტი',
+    metaDescription:
+      'სახლის მშენებლობა და რემონტი ხაშურში და მის შემოგარენში: ცივი ზამთარი და თოვლი, გაყინვის სიღრმე და საძირკველი, თბოიზოლაცია და გათბობა, ხეობის გრუნტი, სეისმურობა და ძველი სახლების რემონტი.',
+    h1: 'სახლის მშენებლობა ხაშურში: ცენტრალური საქართველოს ზამთარი და გრუნტი',
+    lead: 'ხაშური შიდა ქართლის დასავლეთ ნაწილში, სურამის უღელტეხილისა და ბორჯომის ხეობის მიმართულებით მდებარეობს. ზამთარი აქ თბილისზე ცივია, ხეობებში კი გრუნტი და წყალი ადგილიდან ადგილამდე იცვლება. ამ გვერდზე ავხსნით, რა უნდა გაითვალისწინოთ ხაშურში და მის სოფლებში სახლის აშენებისას ან რემონტისას.',
+    published: '2026-12-22',
+    sections: [
+      {
+        h2: '1. კლიმატი: ცივი ზამთარი და თოვლი',
+        paragraphs: [
+          'ხაშურში ზამთარი თბილისთან შედარებით უფრო ცივი და თოვლიანია, განსაკუთრებით სურამის და მიმდებარე მაღლობი სოფლების მიმართულებით. ეს გავლენას ახდენს სახურავის კონსტრუქციაზე, საძირკვლის სიღრმეზე, დათბუნებაზე და გათბობაზე.',
+          'სახურავის დახრილობა და კონსტრუქცია ისე უნდა დაპროექტდეს, რომ თოვლის დატვირთვას გაუძლოს, ხოლო ღარები და წყალსაწრეტები ყინვაში არ დაზიანდეს.',
+        ],
+      },
+      {
+        h2: '2. საძირკველი და გაყინვის სიღრმე',
+        paragraphs: [
+          'ცივ კლიმატში საძირკვლის ძირი გრუნტის გაყინვის სიღრმეზე ქვემოთ უნდა იყოს, თორემ ყინვამ შეიძლება საძირკველი აწიოს და კედლებში ბზარები გამოიწვიოს. ზუსტ სიღრმეს კონსტრუქტორი გრუნტის და პროექტის მიხედვით ადგენს.',
+          'ხეობის ნაწილში გრუნტი შეიძლება ხრეშოვანი იყოს, მდინარეებთან ახლოს კი გრუნტის წყალი მაღლა იდგეს. ამიტომ ნაკვეთის ყიდვამდე ან მშენებლობამდე გეოლოგიური კვლევა გონივრული ნაბიჯია.',
+        ],
+      },
+      {
+        h2: '3. თბოიზოლაცია, ფანჯრები და გათბობა',
+        paragraphs: [
+          'ხაშურში სახლის ენერგოეფექტურობა ზამთრის კომფორტს და გათბობის ხარჯს პირდაპირ განსაზღვრავს. კედლების, სახურავის და პირველი სართულის იატაკის დათბუნება, კარგი ფანჯრები და თბოხიდების გარეშე დეტალები აქ განსაკუთრებით მნიშვნელოვანია.',
+          'გათბობის სისტემა, ქვაბის ადგილი და მილების გაყვანა პროექტის ეტაპზე უნდა დაიგეგმოს, რათა ზამთარში არაფერი გაიყინოს.',
+        ],
+      },
+      {
+        h2: '4. სეისმურობა',
+        paragraphs: [
+          'შიდა ქართლი სეისმურად აქტიური რეგიონია, ამიტომ კონსტრუქცია სეისმური დატვირთვის გათვალისწინებით უნდა დაპროექტდეს: სწორი არმირება, სარტყლები, მყარი გადახურვა და კედლების სწორი განლაგება.',
+        ],
+      },
+      {
+        h2: '5. მშენებლობის სეზონი',
+        paragraphs: [
+          'ცივი ზამთრის გამო გარე სამუშაოები, განსაკუთრებით ბეტონის და წყობის სამუშაოები, ჯობია თბილ სეზონზე დაიგეგმოს. ზამთარში შიდა სამუშაოები შეიძლება გაგრძელდეს, თუ სახლი დახურულია და თბება.',
+          'ამიტომ კარგი გეგმაა ზამთარში პროექტის, ხარჯთაღრიცხვის და ნებართვის მომზადება, რომ თბილი ამინდის დადგომისთანავე სამუშაო დაიწყოს.',
+        ],
+      },
+      {
+        h2: '6. ძველი სახლების და ბინების რემონტი',
+        paragraphs: [
+          'ხაშურში ბევრი ძველი კერძო სახლია და საბჭოთა პერიოდის კორპუსები. ძველ სახლში რემონტი ხშირად სახურავით, ღარებით, ნესტის აღმოფხვრით და დათბუნებით იწყება, ბინაში კი ელექტროგაყვანილობის, მილების და ფანჯრების შეცვლით.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ხაშურში',
+        paragraphs: [
+          'BAU BILD სამუშაოს ნაკვეთის ან სახლის დათვალიერებით იწყებს: ვამოწმებთ გრუნტს, წყლის მოძრაობას და არსებულ კონსტრუქციას, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. ახალი სახლისთვის რეკომენდაციას ვაძლევთ გეოლოგიური კვლევისა და პროექტის შესახებ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას ხაშურში?',
+        a: 'ცივი ზამთარი და თოვლი, საძირკველი გაყინვის სიღრმეზე ქვემოთ, კარგი დათბუნება და გათბობა, სეისმომედეგი კონსტრუქცია და გრუნტის გეოლოგიური კვლევა.',
+      },
+      {
+        q: 'რა სიღრმეზე უნდა იყოს საძირკველი ცივ კლიმატში?',
+        a: 'საძირკვლის ძირი გრუნტის გაყინვის სიღრმეზე ქვემოთ უნდა იყოს. ზუსტ სიღრმეს კონსტრუქტორი გრუნტის და პროექტის მიხედვით ადგენს.',
+      },
+      {
+        q: 'შეიძლება ხაშურში მშენებლობა ზამთარში?',
+        a: 'გარე ბეტონის და წყობის სამუშაოები ჯობია თბილ სეზონზე. ზამთარში შიდა სამუშაოები შეიძლება, თუ სახლი დახურულია და თბება, ასევე კარგი დროა პროექტის და ხარჯთაღრიცხვის მოსამზადებლად.',
+      },
+      {
+        q: 'რით დავიწყო ძველი სახლის რემონტი ხაშურში?',
+        a: 'სახურავით, ღარებით და ნესტის აღმოფხვრით, შემდეგ დათბუნებით და ინჟინერიით. შიდა მოპირკეთება ბოლოს კეთდება.',
+      },
+      {
+        q: 'მუშაობთ ხაშურში?',
+        a: 'დიახ. ვაშენებთ სახლებს და ვაკეთებთ რემონტს ხაშურში, შიდა ქართლში და საქართველოს სხვა რეგიონებში. ვიწყებთ დათვალიერებით და ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-gori', 'house-construction-borjomi-bakuriani', 'winter-construction'],
   },
 ];
 
@@ -12554,7 +12659,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['construction-renovation-rustavi', 'house-construction-mtskheta', 'old-apartment-renovation'],
+    related: ['construction-renovation-rustavi', 'house-construction-khashuri', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[46],
@@ -14646,7 +14751,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['guesthouse-construction', 'winter-construction', 'house-on-slope'],
+    related: ['house-construction-khashuri', 'guesthouse-construction', 'winter-construction'],
   },
   {
     slug: GUIDE_SLUGS[73],
@@ -16979,6 +17084,87 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['electrical-rewiring', 'kitchen-renovation', 'renovation-sequence'],
+  },
+  {
+    slug: GUIDE_SLUGS[103],
+    metaTitle: 'House Construction in Khashuri: Cold Winters and Valley Soil',
+    metaDescription:
+      'Building and renovating a house in Khashuri and nearby villages: cold winters and snow, frost depth and foundations, insulation and heating, valley soil, seismic design and renovating older houses.',
+    h1: 'House Construction in Khashuri: Central Georgia’s Winter and Ground',
+    lead: 'Khashuri lies in the western part of Shida Kartli, towards the Surami pass and the Borjomi gorge. Winters here are colder than in Tbilisi, and in the valleys soil and groundwater vary from place to place. This page explains what to consider when building or renovating a house in Khashuri and its villages.',
+    published: '2026-12-22',
+    sections: [
+      {
+        h2: '1. Climate: cold winters and snow',
+        paragraphs: [
+          'Winters in Khashuri are colder and snowier than in Tbilisi, especially towards Surami and the higher villages nearby. This affects the roof structure, foundation depth, insulation and heating.',
+          'The roof pitch and structure must be designed to carry snow loads, and gutters and downpipes must not be damaged by frost.',
+        ],
+      },
+      {
+        h2: '2. Foundations and frost depth',
+        paragraphs: [
+          'In a cold climate the base of the foundation must sit below the ground’s frost depth, otherwise frost can lift the foundation and crack the walls. The structural engineer sets the exact depth based on the soil and the design.',
+          'In parts of the valley the soil can be gravelly, while near rivers groundwater may sit high. That is why a geotechnical survey before buying a plot or starting construction is a sensible step.',
+        ],
+      },
+      {
+        h2: '3. Insulation, windows and heating',
+        paragraphs: [
+          'In Khashuri a house’s energy efficiency directly decides winter comfort and heating costs. Insulating the walls, roof and ground floor, good windows and details without thermal bridges matter especially here.',
+          'The heating system, boiler position and pipe routes should be planned at the design stage so that nothing freezes in winter.',
+        ],
+      },
+      {
+        h2: '4. Seismic design',
+        paragraphs: [
+          'Shida Kartli is a seismically active region, so the structure must be designed for seismic loads: correct reinforcement, ring beams, rigid floor slabs and a sound wall layout.',
+        ],
+      },
+      {
+        h2: '5. The building season',
+        paragraphs: [
+          'Because of the cold winter, outdoor work, especially concrete and masonry, is best planned for the warm season. Interior work can continue in winter if the house is closed in and heated.',
+          'A good plan is to prepare the design, estimate and permit in winter so that work can start as soon as the weather warms up.',
+        ],
+      },
+      {
+        h2: '6. Renovating older houses and apartments',
+        paragraphs: [
+          'Khashuri has many older private houses and Soviet-era apartment blocks. Renovating an old house often starts with the roof, gutters, curing damp and insulation; in an apartment, with replacing wiring, pipes and windows.',
+        ],
+      },
+      {
+        h2: '7. How we work in Khashuri',
+        paragraphs: [
+          'BAU BILD starts with a visit to the plot or house: we check the ground, how water moves and the existing structure, listen to your goals and prepare a detailed estimate. For a new house we advise on the geotechnical survey and the design.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Khashuri?',
+        a: 'Cold winters and snow, foundations below frost depth, good insulation and heating, seismic-resistant structure and a geotechnical survey of the ground.',
+      },
+      {
+        q: 'How deep should a foundation be in a cold climate?',
+        a: 'Its base must sit below the ground’s frost depth. The structural engineer sets the exact depth based on the soil and the design.',
+      },
+      {
+        q: 'Can you build in Khashuri in winter?',
+        a: 'Outdoor concrete and masonry work is best done in the warm season. Interior work is possible in winter if the house is closed in and heated, and winter is a good time to prepare the design and estimate.',
+      },
+      {
+        q: 'Where do I start renovating an old house in Khashuri?',
+        a: 'With the roof, gutters and curing damp, then insulation and services. Interior finishes come last.',
+      },
+      {
+        q: 'Do you work in Khashuri?',
+        a: 'Yes. We build and renovate houses in Khashuri, Shida Kartli and other regions of Georgia, starting with a site visit and an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-gori', 'house-construction-borjomi-bakuriani', 'winter-construction'],
   },
 ];
 
