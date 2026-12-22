@@ -126,6 +126,7 @@ export const GUIDE_SLUGS = [
   'basement-renovation',
   'country-house-renovation',
   'renovation-construction-samtredia',
+  'socket-switch-planning',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -4529,7 +4530,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-16',
-    related: ['old-apartment-renovation', 'renovation-sequence', 'kitchen-renovation'],
+    related: ['socket-switch-planning', 'old-apartment-renovation', 'renovation-sequence'],
   },
   {
     slug: GUIDE_SLUGS[47],
@@ -8831,6 +8832,89 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['renovation-construction-kutaisi', 'renovation-construction-poti', 'house-drainage'],
   },
+  {
+    slug: GUIDE_SLUGS[102],
+    metaTitle: 'როზეტების და ჩამრთველების განლაგება რემონტისას',
+    metaDescription:
+      'როზეტების და ჩამრთველების განლაგება ბინის რემონტისას: ოთახების მიხედვით დაგეგმვა, სიმაღლეები, სამზარეულო და აბაზანა, განათების მართვა, ქსელი და ტელევიზორი, და რატომ წყდება ეს ავეჯის განლაგებასთან ერთად.',
+    h1: 'როზეტების და ჩამრთველების განლაგება: როგორ დავგეგმოთ რემონტისას',
+    lead: 'რემონტის შემდეგ ყველაზე ხშირი წუხილი ისაა, რომ როზეტი იქ არ არის, სადაც საჭიროა, ან ჩამრთველი კარის უკან აღმოჩნდა. ეს ყველაფერი რემონტის დასაწყისში, ელექტროგაყვანილობამდე წყდება. აქ ავხსნით, როგორ დავგეგმოთ როზეტები და ჩამრთველები ოთახების მიხედვით.',
+    published: '2026-12-22',
+    sections: [
+      {
+        h2: '1. ჯერ ავეჯი, მერე როზეტები',
+        paragraphs: [
+          'როზეტების სწორი განლაგება ავეჯის და ტექნიკის განლაგებიდან იწყება. სანამ საწოლის, დივნის, მაგიდის, სამზარეულოს და ტელევიზორის ადგილი არ არის ცნობილი, როზეტების დაგეგმვა გამოცნობაა.',
+          'კარგი პრაქტიკაა ბინის გეგმაზე ავეჯის დახატვა და მასზე ყოველი როზეტის, ჩამრთველის და სანათის მონიშვნა. ეს ნახაზი შემდეგ ელექტრიკოსის სამუშაო დოკუმენტი ხდება.',
+        ],
+      },
+      {
+        h2: '2. მისაღები ოთახი და საძინებელი',
+        paragraphs: [
+          'მისაღებში როზეტების ჯგუფი საჭიროა ტელევიზორის ზონაში, დივნის გვერდით და იქ, სადაც სანათი ან გამათბობელი შეიძლება დადგეს. ტელევიზორთან ერთად ღირს ქსელის კაბელის და ანტენის წერტილის დაგეგმვა.',
+          'საძინებელში როზეტები საწოლის ორივე მხარეს გამოსადეგია, ტელეფონის დასამუხტად და ღამის სანათისთვის. ზედა განათების ჩამრთველი კარის გვერდით და საწოლთან ორივე ადგილას მოსახერხებელია.',
+        ],
+      },
+      {
+        h2: '3. სამზარეულო',
+        paragraphs: [
+          'სამზარეულო ყველაზე მეტ წერტილს მოითხოვს: მაცივარი, ქურა ან ზედაპირი, ღუმელი, ჭურჭლის სარეცხი მანქანა, გამწოვი და როზეტები სამუშაო ზედაპირზე პატარა ტექნიკისთვის.',
+          'ძლიერი ტექნიკა, მაგალითად ელექტრო ზედაპირი და ღუმელი, ცალკე ხაზს საჭიროებს. ამიტომ სამზარეულოს პროექტი, თუნდაც მარტივი, ელექტროგაყვანილობამდე უნდა იყოს მზად.',
+        ],
+      },
+      {
+        h2: '4. აბაზანა და სველი ზონები',
+        paragraphs: [
+          'აბაზანაში როზეტები და ჩამრთველები წყლის წყაროდან მოშორებით და შესაბამისი დაცვის კლასით უნდა დამონტაჟდეს. ჩვეულებრივ საჭიროა წერტილი სარეცხი მანქანისთვის, წყლის გამაცხელებლისთვის, სარკის განათებისთვის და ფენისთვის.',
+          'სველი ზონის ხაზები დამიწებით და დამცავი ავტომატით უნდა იყოს. ზუსტ მოთხოვნებს ელექტრიკოსი კონკრეტული აბაზანის გეგმის მიხედვით განსაზღვრავს.',
+        ],
+      },
+      {
+        h2: '5. სიმაღლეები და ჩამრთველების ადგილი',
+        paragraphs: [
+          'როზეტების სიმაღლე ავეჯზეა დამოკიდებული: საწოლის გვერდით, სამუშაო მაგიდასთან და სამზარეულოს ზედაპირზე ისინი სხვადასხვა სიმაღლეზეა. მთავარია, ავეჯმა როზეტი არ დაფაროს და კაბელი თვალში არ მოგხვდეთ.',
+          'ჩამრთველი კარის გაღების მხარეს, სახელურის მხრიდან უნდა იყოს, რომ ოთახში შესვლისას ხელი პირდაპირ მიწვდეს. დერეფანში და კიბესთან მოსახერხებელია განათების ორი ადგილიდან მართვა.',
+        ],
+      },
+      {
+        h2: '6. განათება, ქსელი და მომავლის მარაგი',
+        paragraphs: [
+          'განათების სცენარები, მაგალითად ზედა სანათი, კედლის სანათები და ლენტური განათება, ცალკე ჩამრთველებს ან მართვის სისტემას საჭიროებს. ეს გაყვანილობამდე უნდა გადაწყდეს.',
+          'ინტერნეტის როუტერის ადგილი, ქსელის კაბელები სამუშაო მაგიდამდე და ტელევიზორამდე, და რამდენიმე სათადარიგო წერტილი მომავალი საჭიროებისთვის რემონტის შემდეგ კედლის ჭრას გადაგარჩენთ.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვგეგმავთ ჩვენ',
+        paragraphs: [
+          'BAU BILD რემონტის დაწყებამდე თქვენთან ერთად გადის გეგმას ოთახების მიხედვით: ავეჯი, ტექნიკა, განათება და როზეტები. ამის შემდეგ მზადდება ელექტროგაყვანილობის სქემა და ხარჯთაღრიცხვა.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'როდის უნდა დავგეგმო როზეტები და ჩამრთველები?',
+        a: 'რემონტის დასაწყისში, ელექტროგაყვანილობამდე, როცა ავეჯის, სამზარეულოს და ტექნიკის განლაგება უკვე ცნობილია.',
+      },
+      {
+        q: 'რამდენი როზეტი საჭიროა ოთახში?',
+        a: 'ეს ოთახის გამოყენებაზეა დამოკიდებული. საწოლის ორივე მხარეს, სამუშაო მაგიდასთან, ტელევიზორის ზონაში და იქ, სადაც ტექნიკა დგას. ღირს რამდენიმე სათადარიგო წერტილიც.',
+      },
+      {
+        q: 'სად უნდა იყოს ჩამრთველი?',
+        a: 'კარის გაღების მხარეს, სახელურის მხრიდან, რომ ოთახში შესვლისას ადვილად მიწვდეთ. დერეფანში და კიბესთან მოსახერხებელია ორი ადგილიდან მართვა.',
+      },
+      {
+        q: 'რა უნდა გავითვალისწინო სამზარეულოში?',
+        a: 'მაცივარი, ზედაპირი, ღუმელი, ჭურჭლის სარეცხი მანქანა, გამწოვი და როზეტები სამუშაო ზედაპირზე. ძლიერ ტექნიკას ცალკე ხაზი სჭირდება.',
+      },
+      {
+        q: 'გვეხმარებით როზეტების დაგეგმვაში?',
+        a: 'დიახ. რემონტის დაწყებამდე ერთად ვგეგმავთ ავეჯს, განათებას და როზეტებს, შემდეგ კი ვამზადებთ ელექტროგაყვანილობის სქემას და ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['electrical-rewiring', 'kitchen-renovation', 'renovation-sequence'],
+  },
 ];
 
 const en: Guide[] = [
@@ -12474,10 +12558,10 @@ const en: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[46],
-    metaTitle: 'Electrical Rewiring During Renovation: When and How | BAU BILD',
+    metaTitle: 'How to Remodel Electrical in a Renovation: Rewiring Guide | BAU BILD',
     metaDescription:
-      'Electrical wiring in an apartment renovation: when old wiring should be replaced, how to plan points, circuits and the panel, and why it is done before plastering.',
-    h1: 'Electrical rewiring during renovation: what to know',
+      'How to remodel electrical during a renovation: when to rewire, planning sockets and circuits, the panel and earthing, old aluminium wiring, and the order of work before plastering.',
+    h1: 'How to remodel electrical during a renovation: rewiring guide',
     lead: 'Wiring is the part of a renovation you no longer see when it is done, but it works every day. In an old apartment replacing it is often necessary; in a new one, good planning is what matters. Here is when wiring is replaced, how it is planned and in what order it is done.',
     published: '2026-12-03',
     sections: [
@@ -12529,6 +12613,19 @@ const en: Guide[] = [
           'Electrical work should be done by a qualified electrician. BAU BILD integrates wiring into the overall renovation plan: points are planned together with furniture and circuits are checked before they are covered.',
         ],
       },
+      {
+        h2: '8. How to remodel electrical, step by step',
+        paragraphs: [
+          'An electrical remodel follows a clear order. First the existing installation is assessed and the furniture and appliance layout is fixed. Then a wiring plan is drawn with every socket, switch, light and circuit, and the panel is sized for the new load.',
+          'Next comes first fix: chasing walls, laying conduits and cables, and fitting back boxes, all before plaster and screed. After plastering and painting comes second fix: sockets, switches, lights and the panel are connected, and the installation is tested before handover.',
+        ],
+      },
+      {
+        h2: '9. Old aluminium wiring',
+        paragraphs: [
+          'Many older apartments in Georgia still have aluminium wiring. It becomes brittle with age, its connections loosen and it was not designed for today’s appliances. In a full renovation, replacing it with copper cables and a new panel is usually the best solution.',
+        ],
+      },
     ],
     faq: [
       {
@@ -12547,9 +12644,18 @@ const en: Guide[] = [
         q: 'Can wiring be replaced partially?',
         a: 'Yes, if the existing part is in good condition. But joining old and new circuits should be assessed carefully.',
       },
+      {
+        q: 'How do you remodel electrical in an apartment?',
+        a: 'Assess the existing wiring, fix the furniture layout, draw a wiring plan with circuits and the panel, do the first fix before plastering, then fit sockets, switches and lights and test the installation.',
+      },
+      {
+        q: 'Should I replace aluminium wiring in an old apartment?',
+        a: 'In a full renovation, usually yes. Old aluminium wiring becomes brittle and its connections loosen, so replacing it with copper and a new panel is the safer choice.',
+      },
     ],
     service: 'renovation-interior',
-    related: ['old-apartment-renovation', 'renovation-sequence', 'kitchen-renovation'],
+    updated: '2026-12-22',
+    related: ['socket-switch-planning', 'old-apartment-renovation', 'renovation-sequence'],
   },
   {
     slug: GUIDE_SLUGS[47],
@@ -16790,6 +16896,89 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-kutaisi', 'renovation-construction-poti', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[102],
+    metaTitle: 'Socket and Switch Planning in a Renovation',
+    metaDescription:
+      'Planning sockets and switches in an apartment renovation: room by room, heights, kitchen and bathroom, lighting control, network and TV points, and why it is decided together with the furniture layout.',
+    h1: 'Socket and Switch Planning: How to Get It Right in a Renovation',
+    lead: 'The most common regret after a renovation is a socket in the wrong place or a switch behind the door. All of this is decided at the start of a renovation, before the wiring. Here is how to plan sockets and switches room by room.',
+    published: '2026-12-22',
+    sections: [
+      {
+        h2: '1. Furniture first, then sockets',
+        paragraphs: [
+          'Good socket placement starts from the furniture and appliance layout. Until you know where the bed, sofa, desk, kitchen and TV go, planning sockets is guesswork.',
+          'A good practice is to draw the furniture on the apartment plan and mark every socket, switch and light on it. That drawing then becomes the electrician’s working document.',
+        ],
+      },
+      {
+        h2: '2. Living room and bedroom',
+        paragraphs: [
+          'In the living room you need a group of sockets in the TV area, next to the sofa and where a lamp or heater might stand. Along with the TV, it is worth planning a network cable and an antenna point.',
+          'In the bedroom, sockets on both sides of the bed are useful for charging phones and for bedside lamps. A switch for the ceiling light by the door and by the bed is convenient.',
+        ],
+      },
+      {
+        h2: '3. Kitchen',
+        paragraphs: [
+          'The kitchen needs the most points: fridge, hob, oven, dishwasher, extractor hood and sockets above the worktop for small appliances.',
+          'Powerful appliances such as an electric hob and oven need their own circuit. That is why the kitchen design, even a simple one, must be ready before the wiring.',
+        ],
+      },
+      {
+        h2: '4. Bathroom and wet areas',
+        paragraphs: [
+          'In the bathroom, sockets and switches must be installed away from water sources and with a suitable protection rating. You usually need points for the washing machine, water heater, mirror lighting and a hair dryer.',
+          'Wet-area circuits must be earthed and protected by a residual current device. The electrician sets the exact requirements based on the specific bathroom layout.',
+        ],
+      },
+      {
+        h2: '5. Heights and switch positions',
+        paragraphs: [
+          'Socket height depends on the furniture: by the bed, at a desk and above the kitchen worktop they sit at different heights. The key is that furniture does not cover the socket and cables do not show.',
+          'A switch should be on the handle side of the door so that your hand finds it as you walk in. In hallways and by stairs, controlling lights from two places is convenient.',
+        ],
+      },
+      {
+        h2: '6. Lighting, network and spare capacity',
+        paragraphs: [
+          'Lighting scenes, such as a ceiling light, wall lights and LED strips, need separate switches or a control system. This must be decided before the wiring.',
+          'The router position, network cables to the desk and TV, and a few spare points for future needs will save you from cutting into walls after the renovation.',
+        ],
+      },
+      {
+        h2: '7. How we plan',
+        paragraphs: [
+          'Before a renovation starts, BAU BILD goes through the plan with you room by room: furniture, appliances, lighting and sockets. Then we prepare the wiring layout and the estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'When should I plan sockets and switches?',
+        a: 'At the start of the renovation, before the wiring, once the furniture, kitchen and appliance layout is known.',
+      },
+      {
+        q: 'How many sockets does a room need?',
+        a: 'It depends on how the room is used: both sides of the bed, at the desk, in the TV area and wherever appliances stand, plus a few spare points.',
+      },
+      {
+        q: 'Where should a light switch go?',
+        a: 'On the handle side of the door so it is easy to reach as you enter. In hallways and by stairs, two-way switching is convenient.',
+      },
+      {
+        q: 'What should I consider in the kitchen?',
+        a: 'The fridge, hob, oven, dishwasher, extractor hood and sockets above the worktop. Powerful appliances need their own circuit.',
+      },
+      {
+        q: 'Do you help plan sockets?',
+        a: 'Yes. Before the renovation we plan furniture, lighting and sockets together, then prepare the wiring layout and an estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['electrical-rewiring', 'kitchen-renovation', 'renovation-sequence'],
   },
 ];
 
