@@ -131,6 +131,7 @@ export const GUIDE_SLUGS = [
   'renovation-neighbors',
   'apartment-building-construction',
   'house-construction-dusheti',
+  'car-service-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -5070,6 +5071,13 @@ const ka: Guide[] = [
           'გარაჟის მშენებლობა შეიძლება სახლის მშენებლობასთან ერთად ან მოგვიანებით, ცალკე ეტაპად გაკეთდეს.',
         ],
       },
+      {
+        h2: '8. თბილი გარაჟი: დათბუნება და გათბობა ზამთარში',
+        paragraphs: [
+          'თუ გარაჟში მანქანის გარდა სახელოსნოც გაქვთ ან ზამთარში ხშირად მუშაობთ, ღირს კედლების, სახურავის და ჭიშკრის დათბუნება. სახლზე მიშენებულ გარაჟს სახლთან საერთო კედელიც უნდა ჰქონდეს დათბუნებული, რომ სიცივე საცხოვრებელ ოთახებში არ გადავიდეს.',
+          'დათბუნებულ გარაჟში ვენტილაცია განსაკუთრებით მნიშვნელოვანია, რადგან სველი მანქანიდან ტენი და გამონაბოლქვი ჩაკეტილ სივრცეში გროვდება. გათბობის ტიპი გარაჟის ზომაზე და გამოყენების სიხშირეზეა დამოკიდებული.',
+        ],
+      },
     ],
     faq: [
       {
@@ -5088,9 +5096,14 @@ const ka: Guide[] = [
         q: 'რა ღირს გარაჟის მშენებლობა?',
         a: 'ფასი დამოკიდებულია ზომაზე, მასალაზე, სახურავის ტიპზე და ჭიშკარზე. ადგილის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'ღირს გარაჟის დათბუნება?',
+        a: 'ღირს, თუ გარაჟში სახელოსნოც გაქვთ, ზამთარში ხშირად მუშაობთ ან გარაჟი სახლზეა მიშენებული. დათბუნებასთან ერთად ვენტილაციაც უნდა მოეწყოს, რომ ტენი და გამონაბოლქვი არ დაგროვდეს.',
+      },
     ],
     service: 'residential-construction',
-    related: ['fence-construction', 'country-house', 'roofing-materials'],
+    updated: '2026-12-23',
+    related: ['car-service-construction', 'fence-construction', 'roofing-materials'],
   },
   {
     slug: GUIDE_SLUGS[53],
@@ -5405,7 +5418,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['commercial-fit-out', 'choosing-a-plot', 'construction-supervision'],
+    related: ['car-service-construction', 'commercial-fit-out', 'construction-supervision'],
   },
   {
     slug: GUIDE_SLUGS[57],
@@ -9314,6 +9327,96 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-mtskheta', 'house-on-slope', 'winter-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[107],
+    metaTitle: 'ავტოსერვისის მშენებლობა: იატაკი, ორმო, ვენტილაცია და ინჟინერია',
+    metaDescription:
+      'ავტოსერვისის და ავტოსამრეცხაოს მშენებლობა: ნაკვეთი და მისასვლელი, შენობის სიმაღლე და ჭიშკარი, მძიმე დატვირთვის იატაკი, სარემონტო ორმო და ამწე, ვენტილაცია, ზეთის და წყლის გამყოფი, ელექტროობა და ხანძარსაწინააღმდეგო ზომები.',
+    h1: 'ავტოსერვისის მშენებლობა: იატაკი, ორმო, ვენტილაცია და უსაფრთხოება',
+    lead: 'ავტოსერვისი ჩვეულებრივი კომერციული ფართი არ არის: იატაკი მძიმე მანქანებს და ამწეებს უნდა გაუძლოს, ჰაერში გამონაბოლქვი და ორთქლი გროვდება, ხოლო ზეთი და ქიმიკატები წყალში არ უნდა მოხვდეს. ამ გვერდზე ავხსნით, რა უნდა დაიგეგმოს ავტოსერვისის ან ავტოსამრეცხაოს მშენებლობისას.',
+    published: '2026-12-23',
+    sections: [
+      {
+        h2: '1. დაიწყეთ მომსახურებით და ნაკადით',
+        paragraphs: [
+          'პირველი კითხვაა, რა მომსახურება იქნება: სწრაფი ზეთის შეცვლა, საბურავები, ძრავის და სავალი ნაწილის შეკეთება, სათუნუქე და სამღებრო სამუშაოები თუ რეცხვა. თითოეულს სხვადასხვა სივრცე, ინჟინერია და უსაფრთხოების ზომები სჭირდება.',
+          'მანქანების შემოსვლა, ლოდინი, სამუშაო ადგილები და გასვლა ისე უნდა დაიგეგმოს, რომ ნაკადი არ გადაიკვეთოს და კლიენტის ზონა სამუშაო ზონისგან გამოყოფილი იყოს.',
+        ],
+      },
+      {
+        h2: '2. ნაკვეთი, მისასვლელი და შენობის სიმაღლე',
+        paragraphs: [
+          'ავტოსერვისისთვის მნიშვნელოვანია მოსახერხებელი შესასვლელი ქუჩიდან, მანქანების დგომის ადგილი და შემობრუნების სივრცე. შენობის სიმაღლე ამწის ტიპზე და მანქანების ზომაზეა დამოკიდებული, ჭიშკრის ზომა კი ყველაზე დიდ მანქანაზე უნდა იყოს გათვლილი.',
+          'ასეთი ობიექტისთვის ნაკვეთის ფუნქცია და ნებართვის პირობები წინასწარ უნდა გაირკვეს, რადგან ყველა ზონაში ავტოსერვისის მოწყობა შეიძლება არ იყოს დაშვებული.',
+        ],
+      },
+      {
+        h2: '3. იატაკი: მძიმე დატვირთვა და ქიმიკატები',
+        paragraphs: [
+          'ავტოსერვისის იატაკი მანქანების, ამწეების და აღჭურვილობის წონას იღებს, ამიტომ ის არმირებული ბეტონის ფილით, სწორად მომზადებულ საფუძველზე ეწყობა. ამწის ქვეშ ფილის სისქე და არმირება აღჭურვილობის მოთხოვნების მიხედვით ისაზღვრება.',
+          'ზედაპირი ზეთს, საწვავს და ქიმიკატებს უნდა უძლებდეს და ადვილად იწმინდებოდეს. ამისთვის იყენებენ განმტკიცებულ ბეტონის ზედაპირს ან სპეციალურ საფარს, ხოლო იატაკს ტრაპებისკენ მცირე ქანობი ეძლევა.',
+        ],
+      },
+      {
+        h2: '4. სარემონტო ორმო თუ ამწე',
+        paragraphs: [
+          'სარემონტო ორმო მარტივი და საიმედოა, მაგრამ მოითხოვს კარგ ჰიდროიზოლაციას, განათებას, ვენტილაციას და უსაფრთხო დაფარვას, როცა არ გამოიყენება. მაღალი გრუნტის წყლის ადგილას ორმო დამატებით რისკს ნიშნავს.',
+          'ამწე სივრცეს უფრო მოქნილად იყენებს, მაგრამ მისთვის საჭიროა საკმარისი სიმაღლე და იატაკი, რომელიც ამწის სამაგრებს გაუძლებს. ხშირად ერთ ობიექტზე ორივე გამოიყენება.',
+        ],
+      },
+      {
+        h2: '5. ვენტილაცია და გამონაბოლქვი',
+        paragraphs: [
+          'მომუშავე ძრავის გამონაბოლქვი, საღებავის და გამხსნელის ორთქლი ჯანმრთელობისთვის საშიშია. საჭიროა ზოგადი ვენტილაცია და ადგილობრივი გამწოვი სამუშაო ადგილებთან, ხოლო სამღებრო კამერას ცალკე სისტემა სჭირდება.',
+          'ზამთარში ვენტილაცია და გათბობა ერთად უნდა დაიგეგმოს, რომ დიდი ჭიშკრის გაღებისას სივრცე ძალიან არ გაცივდეს.',
+        ],
+      },
+      {
+        h2: '6. წყალი, კანალიზაცია და ზეთის გამყოფი',
+        paragraphs: [
+          'იატაკიდან და სამრეცხაოდან ჩამდინარე წყალი ზეთს, საწვავს და ტალახს შეიცავს, ამიტომ ის კანალიზაციაში ზეთის და ქვიშის გამყოფის გავლით უნდა წავიდეს. ეს ავტოსამრეცხაოსთვის განსაკუთრებით მნიშვნელოვანია.',
+          'ნამუშევარი ზეთის, ფილტრების და აკუმულატორების შესანახად ცალკე, დაცული ადგილი უნდა იყოს.',
+        ],
+      },
+      {
+        h2: '7. ელექტროობა, განათება და უსაფრთხოება',
+        paragraphs: [
+          'ამწეებს, კომპრესორს და დიაგნოსტიკურ აღჭურვილობას ცალკე ხაზები და საკმარისი სიმძლავრე სჭირდება. სამუშაო ადგილებზე კარგი განათება შეცდომებს და ტრავმებს ამცირებს.',
+          'ხანძარსაწინააღმდეგო ზომები, ცეცხლმაქრები, გასასვლელები და აალებადი მასალების შენახვის წესები პროექტის ეტაპზე უნდა გათვალისწინდეს.',
+        ],
+      },
+      {
+        h2: '8. როგორ ვმუშაობთ ჩვენ',
+        paragraphs: [
+          'BAU BILD ავტოსერვისის მშენებლობას ნაკვეთის და თქვენი მომსახურების განხილვით იწყებს. ვგეგმავთ ნაკადს, იატაკს, ორმოებს ან ამწეებს, ვენტილაციას და ინჟინერიას, და ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა დაიგეგმოს ავტოსერვისის მშენებლობისას პირველ რიგში?',
+        a: 'მომსახურების სახეები და მანქანების ნაკადი: შემოსვლა, სამუშაო ადგილები და გასვლა. ამაზეა დამოკიდებული შენობის ზომა, სიმაღლე, ჭიშკარი და ინჟინერია.',
+      },
+      {
+        q: 'რა იატაკი სჭირდება ავტოსერვისს?',
+        a: 'არმირებული ბეტონის ფილა, რომელიც მანქანების და ამწეების დატვირთვას უძლებს, ზეთის და ქიმიკატების მიმართ მედეგი ზედაპირით და ტრაპებისკენ ქანობით.',
+      },
+      {
+        q: 'რა ჯობს, სარემონტო ორმო თუ ამწე?',
+        a: 'ორმო მარტივია, მაგრამ ჰიდროიზოლაციას და ვენტილაციას მოითხოვს. ამწე მოქნილია, მაგრამ სიმაღლე და მყარი იატაკი სჭირდება. ხშირად ორივე გამოიყენება.',
+      },
+      {
+        q: 'რატომ არის საჭირო ზეთის გამყოფი?',
+        a: 'იატაკიდან და სამრეცხაოდან ჩამდინარე წყალი ზეთს და საწვავს შეიცავს, რომელიც კანალიზაციაში მოხვედრამდე უნდა გამოიყოს.',
+      },
+      {
+        q: 'აშენებთ ავტოსერვისს?',
+        a: 'დიახ. ვეხმარებით დაგეგმვაში, ვამზადებთ ხარჯთაღრიცხვას და ვაშენებთ ავტოსერვისს ან ავტოსამრეცხაოს თბილისში და რეგიონებში.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['garage-construction', 'warehouse-construction', 'commercial-fit-out'],
   },
 ];
 
@@ -13541,7 +13644,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['fence-construction', 'country-house', 'roofing-materials'],
+    related: ['car-service-construction', 'fence-construction', 'roofing-materials'],
   },
   {
     slug: GUIDE_SLUGS[53],
@@ -13879,7 +13982,7 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-12-21',
-    related: ['commercial-fit-out', 'choosing-a-plot', 'construction-supervision'],
+    related: ['car-service-construction', 'commercial-fit-out', 'construction-supervision'],
   },
   {
     slug: GUIDE_SLUGS[57],
@@ -17717,6 +17820,96 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-mtskheta', 'house-on-slope', 'winter-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[107],
+    metaTitle: 'Car Service Construction: Floor, Pit, Ventilation and Services',
+    metaDescription:
+      'Building a car service or car wash: plot and access, building height and doors, heavy-duty floor, inspection pit and lifts, ventilation, oil and water separator, electrics and fire safety.',
+    h1: 'Car Service Construction: Floor, Pit, Ventilation and Safety',
+    lead: 'A car service is not an ordinary commercial space: the floor must carry heavy vehicles and lifts, exhaust fumes and vapours build up in the air, and oil and chemicals must not get into the water. This page explains what to plan when building a car service or car wash.',
+    published: '2026-12-23',
+    sections: [
+      {
+        h2: '1. Start with the services and the flow',
+        paragraphs: [
+          'The first question is what services you will offer: quick oil changes, tyres, engine and suspension repairs, bodywork and painting, or washing. Each needs different space, services and safety measures.',
+          'Vehicle entry, waiting, work bays and exit should be planned so that flows do not cross and the customer area is separated from the work area.',
+        ],
+      },
+      {
+        h2: '2. Plot, access and building height',
+        paragraphs: [
+          'A car service needs convenient access from the street, parking and turning space. Building height depends on the lift type and vehicle sizes, and the door size must suit the largest vehicle.',
+          'The plot’s permitted use and permit conditions should be checked in advance, as a car service may not be allowed in every zone.',
+        ],
+      },
+      {
+        h2: '3. Floor: heavy loads and chemicals',
+        paragraphs: [
+          'A car service floor carries the weight of vehicles, lifts and equipment, so it is built as a reinforced concrete slab on a properly prepared base. Under lifts, slab thickness and reinforcement follow the equipment requirements.',
+          'The surface must resist oil, fuel and chemicals and be easy to clean. A hardened concrete surface or special coating is used, and the floor is given a slight fall towards the drains.',
+        ],
+      },
+      {
+        h2: '4. Inspection pit or lift',
+        paragraphs: [
+          'An inspection pit is simple and reliable, but needs good waterproofing, lighting, ventilation and a safe cover when not in use. Where groundwater is high, a pit carries extra risk.',
+          'A lift uses space more flexibly, but needs enough height and a floor that can hold its anchors. Many workshops use both.',
+        ],
+      },
+      {
+        h2: '5. Ventilation and exhaust',
+        paragraphs: [
+          'Running-engine exhaust and paint and solvent vapours are hazardous to health. General ventilation plus local extraction at work bays is needed, and a paint booth needs its own system.',
+          'In winter, ventilation and heating must be planned together so the space does not get too cold when the large doors open.',
+        ],
+      },
+      {
+        h2: '6. Water, drainage and oil separator',
+        paragraphs: [
+          'Water from the floor and wash bay contains oil, fuel and mud, so it must pass through an oil and silt separator before reaching the sewer. This matters especially for a car wash.',
+          'Used oil, filters and batteries need a separate, protected storage area.',
+        ],
+      },
+      {
+        h2: '7. Electrics, lighting and safety',
+        paragraphs: [
+          'Lifts, compressors and diagnostic equipment need dedicated circuits and enough power. Good lighting at work bays reduces mistakes and injuries.',
+          'Fire safety measures, extinguishers, exits and rules for storing flammable materials should be built into the design.',
+        ],
+      },
+      {
+        h2: '8. How we work',
+        paragraphs: [
+          'BAU BILD starts a car service project by reviewing the plot and your services. We plan the flow, floor, pits or lifts, ventilation and services, and prepare a detailed estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should be planned first when building a car service?',
+        a: 'The services and vehicle flow: entry, work bays and exit. Building size, height, doors and services depend on them.',
+      },
+      {
+        q: 'What floor does a car service need?',
+        a: 'A reinforced concrete slab that carries vehicle and lift loads, with a surface resistant to oil and chemicals and a fall towards the drains.',
+      },
+      {
+        q: 'Which is better, an inspection pit or a lift?',
+        a: 'A pit is simple but needs waterproofing and ventilation. A lift is flexible but needs height and a solid floor. Many workshops use both.',
+      },
+      {
+        q: 'Why is an oil separator needed?',
+        a: 'Water from the floor and wash bay contains oil and fuel, which must be separated before it reaches the sewer.',
+      },
+      {
+        q: 'Do you build car services?',
+        a: 'Yes. We help with planning, prepare the estimate and build car services and car washes in Tbilisi and the regions.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['garage-construction', 'warehouse-construction', 'commercial-fit-out'],
   },
 ];
 
