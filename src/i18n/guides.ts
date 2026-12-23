@@ -129,6 +129,7 @@ export const GUIDE_SLUGS = [
   'socket-switch-planning',
   'house-construction-khashuri',
   'renovation-neighbors',
+  'apartment-building-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -255,6 +256,13 @@ const ka: Guide[] = [
           'ასე ადრევე ჩანს, სად შეიცვალა მოცულობა ან მასალა და რა გავლენა აქვს ამას შემდეგ ეტაპებზე. ცვლილებები წერილობით უნდა შეთანხმდეს, რომ მშენებლობის ბოლოს გაურკვეველი დამატებები არ დაგხვდეთ.',
         ],
       },
+      {
+        h2: '13. სახლის მშენებლობა თბილისში და რეგიონებში',
+        paragraphs: [
+          'ეტაპები ყველგან ერთნაირია, მაგრამ დეტალები ადგილის მიხედვით იცვლება. თბილისში და მის შემოგარენში ხშირად მთავარი საკითხია ფერდობიანი ნაკვეთი, საყრდენი კედლები და ნებართვის მომზადება, დასავლეთ საქართველოში ნესტი და მაღალი გრუნტის წყალი, მთიან რაიონებში კი თოვლი, ყინვა და მოკლე სამშენებლო სეზონი.',
+          'ამიტომ სახლის მშენებლობის დაგეგმვისას ღირს იმ კომპანიასთან მუშაობა, რომელიც ადგილობრივ კლიმატს და გრუნტს ითვალისწინებს, და პროექტი და ხარჯთაღრიცხვა კონკრეტული ნაკვეთისთვის მზადდება, არა შაბლონით.',
+        ],
+      },
     ],
     faq: [
       {
@@ -297,9 +305,13 @@ const ka: Guide[] = [
         q: 'როგორ ვაკონტროლო სახლის მშენებლობის ხარჯები ეტაპებზე?',
         a: 'ყოველი ეტაპის ბოლოს შეადარეთ შესრულებული სამუშაო ხარჯთაღრიცხვას, ხოლო ნებისმიერი ცვლილება წერილობით შეათანხმეთ, მასზე ფასისა და ვადის გავლენის მითითებით.',
       },
+      {
+        q: 'განსხვავდება სახლის მშენებლობა თბილისში და რეგიონებში?',
+        a: 'ეტაპები იგივეა, მაგრამ დეტალები იცვლება: თბილისში ხშირად ფერდობი და საყრდენი კედლებია მთავარი, დასავლეთ საქართველოში ნესტი და გრუნტის წყალი, მთაში კი თოვლი და ყინვა.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-11',
+    updated: '2026-12-23',
     related: ['house-construction-mtskheta', 'house-design', 'house-construction-cost'],
   },
   {
@@ -1823,7 +1835,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-13',
-    related: ['choosing-a-plot', 'house-design', 'house-construction-stages'],
+    related: ['choosing-a-plot', 'house-construction-stages', 'apartment-building-construction'],
   },
   {
     slug: GUIDE_SLUGS[17],
@@ -4397,7 +4409,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-19',
-    related: ['house-construction-stages', 'common-construction-mistakes', 'reading-an-estimate'],
+    related: ['house-construction-stages', 'apartment-building-construction', 'common-construction-mistakes'],
   },
   {
     slug: GUIDE_SLUGS[45],
@@ -9116,6 +9128,100 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['renovating-while-living', 'stairwell-renovation', 'construction-waste'],
   },
+  {
+    slug: GUIDE_SLUGS[105],
+    metaTitle: 'საცხოვრებელი კორპუსის მშენებლობა: ეტაპები დამკვეთისთვის',
+    metaDescription:
+      'საცხოვრებელი კორპუსის მშენებლობა დამკვეთის თვალით: ნაკვეთი და განაშენიანების პირობები, კვლევები, პროექტი, ნებართვა, რკინაბეტონის კარკასი და სეისმომედეგობა, ფასადი, ინჟინერია, ლიფტი და ბინების ჩაბარება.',
+    h1: 'საცხოვრებელი კორპუსის მშენებლობა: ეტაპები ნაკვეთიდან ჩაბარებამდე',
+    lead: 'მცირე ან საშუალო ზომის საცხოვრებელი კორპუსის მშენებლობა კერძო სახლზე ბევრად რთული პროცესია: მეტი დოკუმენტი, მეტი კონსტრუქციული პასუხისმგებლობა და მეტი ინჟინერია. ამ გვერდზე ავხსნით, რა ეტაპებს გადის კორპუსის მშენებლობა და რას უნდა მიაქციოს ყურადღება დამკვეთმა ან ინვესტორმა.',
+    published: '2026-12-23',
+    sections: [
+      {
+        h2: '1. ნაკვეთი და განაშენიანების პირობები',
+        paragraphs: [
+          'კორპუსის მშენებლობა ნაკვეთის შეფასებით იწყება: რა ფუნქციის და რა სიმაღლის შენობის აშენება შეიძლება, რამდენი ფართის განთავსება, სად არის მისასვლელი და კომუნიკაციები. ეს პირობები ნაკვეთის ზონასა და ადგილობრივ წესებზეა დამოკიდებული და პროექტამდე უნდა გაირკვეს.',
+          'ასევე მნიშვნელოვანია მეზობელი შენობები, ქუჩის დონე, ნაკვეთის ქანობი და ის, რამდენი ავტოსადგომის მოწყობა იქნება საჭირო.',
+        ],
+      },
+      {
+        h2: '2. კვლევები: გრუნტი და არსებული მდგომარეობა',
+        paragraphs: [
+          'კორპუსისთვის გეოლოგიური კვლევა აუცილებელია. ის განსაზღვრავს საძირკვლის ტიპს, ქვაბულის სიღრმეს, გრუნტის წყლის საკითხს და მეზობელი შენობების დაცვის საჭიროებას.',
+          'თუ ნაკვეთზე ძველი შენობაა, დაშლამდე უნდა შეფასდეს მისი და მეზობელი შენობების მდგომარეობა.',
+        ],
+      },
+      {
+        h2: '3. პროექტი: არქიტექტურა, კონსტრუქცია, ინჟინერია',
+        paragraphs: [
+          'პროექტი რამდენიმე ნაწილისგან შედგება: არქიტექტურული (გეგმები, ბინების განლაგება, ფასადი), კონსტრუქციული (საძირკველი, კარკასი, გადახურვები, სეისმური გაანგარიშება) და საინჟინრო (წყალი, კანალიზაცია, ელექტროობა, გათბობა, ვენტილაცია, ლიფტი, ხანძარსაწინააღმდეგო ზომები).',
+          'ბინების გეგმარება და ზომები გაყიდვადობას განსაზღვრავს, ამიტომ არქიტექტორი და დამკვეთი ამ ეტაპზე ერთად უნდა მუშაობდნენ.',
+        ],
+      },
+      {
+        h2: '4. ნებართვა',
+        paragraphs: [
+          'კორპუსის მშენებლობას ნებართვა სჭირდება. განაცხადისთვის საჭირო დოკუმენტებს და პროცედურას შესაბამისი მუნიციპალიტეტის წესები განსაზღვრავს, ამიტომ ზუსტი ჩამონათვალი წინასწარ უნდა დადგინდეს. სამუშაო ნებართვის მიღებამდე არ იწყება.',
+        ],
+      },
+      {
+        h2: '5. საძირკველი და რკინაბეტონის კარკასი',
+        paragraphs: [
+          'საქართველოში კორპუსები ძირითადად მონოლითური რკინაბეტონის კარკასით შენდება: საძირკველი, სვეტები, კედელ-დიაფრაგმები და გადახურვის ფილები. სეისმომედეგობა პირველ რიგში კონსტრუქციის სწორ დაპროექტებასა და არმირების ზუსტ შესრულებაზეა დამოკიდებული.',
+          'ბეტონის ხარისხი, არმატურის განლაგება და ფარული სამუშაოები ყოველ სართულზე უნდა შემოწმდეს და დოკუმენტურად დაფიქსირდეს, სანამ ბეტონი ჩაისხმება.',
+        ],
+      },
+      {
+        h2: '6. კედლები, ფასადი და სახურავი',
+        paragraphs: [
+          'კარკასის შემდეგ შენდება გარე და შიდა კედლები, ეწყობა ფასადი, ფანჯრები და სახურავი. ფასადის სისტემა და თბოიზოლაცია ენერგოეფექტურობას და შენობის გარეგნობას განსაზღვრავს, სახურავი კი ჰიდროიზოლაციით და წყლის არინებით უნდა იყოს დაცული.',
+        ],
+      },
+      {
+        h2: '7. ინჟინერია, ლიფტი და საერთო სივრცეები',
+        paragraphs: [
+          'კორპუსის ინჟინერია მოიცავს წყლის და კანალიზაციის დგარებს, ელექტრო ფარებს და მრიცხველებს, გათბობის და ვენტილაციის გადაწყვეტებს, ლიფტს და ხანძარსაწინააღმდეგო ზომებს. სადარბაზო, კიბე, შესასვლელი და ეზო მაცხოვრებლების პირველი შთაბეჭდილებაა.',
+        ],
+      },
+      {
+        h2: '8. ბინების ჩაბარება: შავი, თეთრი და მწვანე კარკასი',
+        paragraphs: [
+          'დამკვეთმა წინასწარ უნდა გადაწყვიტოს, რა მდგომარეობაში ჩაბარდება ბინები: შავ, თეთრ თუ მწვანე კარკასში. ეს ცვლის ბოლო ეტაპების სამუშაოს, გრაფიკს და ხარჯთაღრიცხვას.',
+          'ჩაბარებამდე მოწმდება კონსტრუქცია, ინჟინერია, ფანჯრები, საერთო სივრცეები და შესრულებული სამუშაოების დოკუმენტაცია.',
+        ],
+      },
+      {
+        h2: '9. როგორ ვმუშაობთ ჩვენ',
+        paragraphs: [
+          'BAU BILD კორპუსის მშენებლობაზე დამკვეთთან ერთად იწყებს ნაკვეთის და დოკუმენტების განხილვით, ეხმარება პროექტის და ნებართვის ეტაპზე და ამზადებს დეტალურ ხარჯთაღრიცხვას ეტაპების მიხედვით. მშენებლობისას ფარული სამუშაოები ფიქსირდება და დამკვეთს რეგულარული ანგარიში ეგზავნება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით იწყება საცხოვრებელი კორპუსის მშენებლობა?',
+        a: 'ნაკვეთის შეფასებით: რა ფუნქციის და სიმაღლის შენობა შეიძლება, მისასვლელი და კომუნიკაციები. შემდეგ კეთდება გეოლოგიური კვლევა, პროექტი და ნებართვა.',
+      },
+      {
+        q: 'რა შედის კორპუსის პროექტში?',
+        a: 'არქიტექტურული, კონსტრუქციული და საინჟინრო ნაწილები: გეგმები და ფასადი, საძირკველი და კარკასი სეისმური გაანგარიშებით, წყალი, ელექტროობა, გათბობა, ვენტილაცია, ლიფტი და ხანძარსაწინააღმდეგო ზომები.',
+      },
+      {
+        q: 'რა კონსტრუქციით შენდება კორპუსები საქართველოში?',
+        a: 'ძირითადად მონოლითური რკინაბეტონის კარკასით: სვეტები, კედელ-დიაფრაგმები და გადახურვის ფილები, სეისმომედეგობის გათვალისწინებით.',
+      },
+      {
+        q: 'რა მდგომარეობაში ჩაბარდეს ბინები?',
+        a: 'შავ, თეთრ ან მწვანე კარკასში. ეს გადაწყვეტილება წინასწარ უნდა მიიღოთ, რადგან ის ცვლის ბოლო ეტაპების სამუშაოს და ხარჯთაღრიცხვას.',
+      },
+      {
+        q: 'აშენებთ საცხოვრებელ კორპუსებს?',
+        a: 'დიახ. ვმუშაობთ დამკვეთთან ნაკვეთიდან ჩაბარებამდე: ვეხმარებით პროექტში და ნებართვაში, ვამზადებთ ხარჯთაღრიცხვას და ვაშენებთ.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['building-permit-tbilisi', 'earthquake-resistant-house', 'construction-supervision'],
+  },
 ];
 
 const en: Guide[] = [
@@ -10415,7 +10521,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['choosing-a-plot', 'house-design', 'house-construction-stages'],
+    related: ['choosing-a-plot', 'house-construction-stages', 'apartment-building-construction'],
   },
   {
     slug: GUIDE_SLUGS[17],
@@ -12676,7 +12782,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'common-construction-mistakes', 'reading-an-estimate'],
+    related: ['house-construction-stages', 'apartment-building-construction', 'common-construction-mistakes'],
   },
   {
     slug: GUIDE_SLUGS[45],
@@ -17344,6 +17450,100 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovating-while-living', 'stairwell-renovation', 'construction-waste'],
+  },
+  {
+    slug: GUIDE_SLUGS[105],
+    metaTitle: 'Apartment Building Construction: Stages for the Client',
+    metaDescription:
+      'Building an apartment block from the client’s point of view: plot and zoning conditions, surveys, design, permit, reinforced concrete frame and seismic design, facade, services, lift and handover of the flats.',
+    h1: 'Apartment Building Construction: Stages from Plot to Handover',
+    lead: 'Building a small or mid-sized apartment block is a far more complex process than a private house: more documents, more structural responsibility and more services. This page explains the stages an apartment building goes through and what a client or investor should pay attention to.',
+    published: '2026-12-23',
+    sections: [
+      {
+        h2: '1. Plot and zoning conditions',
+        paragraphs: [
+          'Construction of an apartment block starts with assessing the plot: what use and height of building is allowed, how much floor area can be placed, where access and utilities are. These conditions depend on the plot’s zone and local rules, and must be clear before design.',
+          'Neighbouring buildings, street level, the slope of the plot and the number of parking spaces needed also matter.',
+        ],
+      },
+      {
+        h2: '2. Surveys: ground and existing conditions',
+        paragraphs: [
+          'A geotechnical survey is essential for an apartment block. It decides the foundation type, excavation depth, groundwater issues and whether neighbouring buildings need protecting.',
+          'If there is an old building on the plot, its condition and that of the neighbours should be assessed before demolition.',
+        ],
+      },
+      {
+        h2: '3. Design: architecture, structure, services',
+        paragraphs: [
+          'The design has several parts: architectural (plans, flat layouts, facade), structural (foundation, frame, floor slabs, seismic analysis) and services (water, drainage, electrics, heating, ventilation, lift, fire safety).',
+          'Flat layouts and sizes drive how well the flats sell, so the architect and client should work closely at this stage.',
+        ],
+      },
+      {
+        h2: '4. Permit',
+        paragraphs: [
+          'An apartment building needs a construction permit. The required documents and procedure are set by the relevant municipality’s rules, so the exact list should be established in advance. Work does not start before the permit is granted.',
+        ],
+      },
+      {
+        h2: '5. Foundation and reinforced concrete frame',
+        paragraphs: [
+          'In Georgia apartment blocks are mostly built with a cast-in-place reinforced concrete frame: foundation, columns, shear walls and floor slabs. Seismic resistance depends first of all on correct structural design and precise reinforcement work.',
+          'Concrete quality, rebar placement and hidden works should be checked and documented on every floor before concrete is poured.',
+        ],
+      },
+      {
+        h2: '6. Walls, facade and roof',
+        paragraphs: [
+          'After the frame come the external and internal walls, facade, windows and roof. The facade system and insulation decide energy efficiency and appearance, and the roof must be protected with waterproofing and rainwater drainage.',
+        ],
+      },
+      {
+        h2: '7. Services, lift and common areas',
+        paragraphs: [
+          'An apartment block’s services include water and drainage risers, electrical panels and meters, heating and ventilation solutions, the lift and fire safety measures. The stairwell, entrance and yard are the residents’ first impression.',
+        ],
+      },
+      {
+        h2: '8. Handing over flats: black, white or green frame',
+        paragraphs: [
+          'The client should decide in advance in what condition the flats are handed over: black, white or green frame. This changes the final stages of work, the schedule and the estimate.',
+          'Before handover, the structure, services, windows, common areas and documentation of completed work are checked.',
+        ],
+      },
+      {
+        h2: '9. How we work',
+        paragraphs: [
+          'On an apartment building, BAU BILD starts with the client by reviewing the plot and documents, helps through the design and permit stage, and prepares a detailed estimate by stage. During construction, hidden works are recorded and the client receives regular reports.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where does apartment building construction start?',
+        a: 'With assessing the plot: what use and height is allowed, access and utilities. Then come the geotechnical survey, design and permit.',
+      },
+      {
+        q: 'What does an apartment building design include?',
+        a: 'Architectural, structural and services parts: plans and facade, foundation and frame with seismic analysis, water, electrics, heating, ventilation, lift and fire safety.',
+      },
+      {
+        q: 'What structure are apartment blocks built with in Georgia?',
+        a: 'Mostly a cast-in-place reinforced concrete frame: columns, shear walls and floor slabs, designed for seismic resistance.',
+      },
+      {
+        q: 'In what condition should the flats be handed over?',
+        a: 'Black, white or green frame. Decide in advance, as it changes the final stages of work and the estimate.',
+      },
+      {
+        q: 'Do you build apartment buildings?',
+        a: 'Yes. We work with the client from plot to handover: we help with design and permit, prepare the estimate and build.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['building-permit-tbilisi', 'earthquake-resistant-house', 'construction-supervision'],
   },
 ];
 
