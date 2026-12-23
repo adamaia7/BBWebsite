@@ -130,6 +130,7 @@ export const GUIDE_SLUGS = [
   'house-construction-khashuri',
   'renovation-neighbors',
   'apartment-building-construction',
+  'house-construction-dusheti',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2340,7 +2341,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-09',
-    related: ['house-construction-telavi', 'house-design', 'house-near-tbilisi'],
+    related: ['house-construction-dusheti', 'house-construction-telavi', 'house-near-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[23],
@@ -4817,6 +4818,13 @@ const ka: Guide[] = [
           'BAU BILD ფერდობზე სახლის მშენებლობას ნაკვეთის დათვალიერებით იწყებს: ვაფასებთ რელიეფს, მისასვლელს და წყლის მოძრაობას, ვეხმარებით გრუნტის კვლევის და პროექტის ორგანიზებაში და ვამზადებთ ეტაპებად დაყოფილ ხარჯთაღრიცხვას.',
         ],
       },
+      {
+        h2: '9. მეწყრის ნიშნები ნაკვეთზე: რა შევამოწმოთ ყიდვამდე',
+        paragraphs: [
+          'ფერდობიან ნაკვეთზე ყიდვამდე ღირს ყურადღებით დათვალიერება: დახრილი ან მოხრილი ხეები, ბზარები მიწაზე, ჩამოშლილი ან ამობურცული ადგილები, წყაროები და მუდმივად სველი ლაქები, მეზობელ შენობებზე და ღობეებზე ბზარები. ეს ნიშნები გრუნტის მოძრაობაზე მიუთითებს.',
+          'ასეთ შემთხვევაში გეოლოგიური კვლევა აუცილებლად მშენებლობამდე უნდა გაკეთდეს. ის აჩვენებს, შეიძლება თუ არა სახლის აშენება, რა საძირკველი და დრენაჟი სჭირდება და საჭიროა თუ არა ფერდობის გამაგრება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -4835,8 +4843,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ სახლის მშენებლობას ფერდობზე თბილისის შემოგარენში?',
         a: 'დიახ. BAU BILD სახლის მშენებლობას აკეთებს თბილისში, მის შემოგარენში და საქართველოს სხვა რეგიონებში, მათ შორის ფერდობზე მდებარე ნაკვეთებზე.',
       },
+      {
+        q: 'როგორ გავიგო, აქვს თუ არა ფერდობს მეწყრის რისკი?',
+        a: 'დაათვალიერეთ ნაკვეთი: დახრილი ხეები, ბზარები მიწაზე და მეზობელ შენობებზე, წყაროები და სველი ლაქები მოძრაობის ნიშანია. ზუსტ პასუხს გეოლოგიური კვლევა იძლევა, რომელიც მშენებლობამდე უნდა გაკეთდეს.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-23',
     related: ['retaining-wall', 'basement-construction', 'renovation-construction-zestaponi'],
   },
   {
@@ -9222,6 +9235,86 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['building-permit-tbilisi', 'earthquake-resistant-house', 'construction-supervision'],
   },
+  {
+    slug: GUIDE_SLUGS[106],
+    metaTitle: 'სახლის მშენებლობა დუშეთსა და ჟინვალთან: მთის ძირი და წყალსაცავი',
+    metaDescription:
+      'სახლის მშენებლობა დუშეთში, ჟინვალთან და არაგვის ხეობაში: ფერდობები და მეწყრის რისკი, მდინარისა და წყალსაცავის სიახლოვე, ცივი ზამთარი და თოვლი, საძირკველი, დათბუნება, მისასვლელი გზა და აგარაკი თუ მუდმივი სახლი.',
+    h1: 'სახლის მშენებლობა დუშეთში და ჟინვალთან: ფერდობი, წყალი და მთის ზამთარი',
+    lead: 'დუშეთი და ჟინვალი არაგვის ხეობაში, მთის ძირას მდებარეობს. თბილისთან სიახლოვის გამო აქ ბევრი აშენებს აგარაკს ან მუდმივ სახლს, მაგრამ ადგილს თავისი სირთულეები აქვს: ფერდობიანი ნაკვეთები, მდინარე და წყალსაცავი, ცივი და თოვლიანი ზამთარი. ამ გვერდზე ავხსნით, რა უნდა გაითვალისწინოთ დუშეთის მხარეში სახლის მშენებლობისას.',
+    published: '2026-12-23',
+    sections: [
+      {
+        h2: '1. ფერდობები და გრუნტის მდგრადობა',
+        paragraphs: [
+          'დუშეთის მხარეში ბევრი ნაკვეთი ფერდობზეა. ფერდობზე მშენებლობისას მთავარია გრუნტის მდგრადობის შეფასება: მეწყრის ნიშნები, დახრილი ხეები, ბზარები მიწაზე ან მეზობელ შენობებზე, წყაროები და დასველებული ადგილები.',
+          'ამიტომ ნაკვეთის ყიდვამდე ან პროექტამდე გეოლოგიური კვლევა აქ განსაკუთრებით მნიშვნელოვანია. ის აჩვენებს, სად შეიძლება სახლის დადგმა, რა ტიპის საძირკველი სჭირდება და საჭიროა თუ არა საყრდენი კედლები.',
+        ],
+      },
+      {
+        h2: '2. მდინარე, წყალსაცავი და წყლის არინება',
+        paragraphs: [
+          'არაგვთან და ჟინვალის წყალსაცავთან ახლოს ნაკვეთები ლამაზ ხედს იძლევა, მაგრამ წყლის სიახლოვე ნიშნავს გრუნტის წყლის, ნესტის და ზოგ ადგილას წყალდიდობის რისკის შემოწმებას. სახლი ისე უნდა განთავსდეს, რომ წყალმა მასთან ვერ მოაღწიოს.',
+          'ფერდობზე წვიმის და თოვლის დნობის წყალი ზემოდან მოდის, ამიტომ ნაკვეთის ზედა მხარეს წყალგამყვანი არხი, სახლის გარშემო დრენაჟი და ღარები აუცილებელია.',
+        ],
+      },
+      {
+        h2: '3. ზამთარი, თოვლი და ყინვა',
+        paragraphs: [
+          'დუშეთის მხარეში ზამთარი თბილისზე ცივი და თოვლიანია, განსაკუთრებით მაღლა მდებარე სოფლებში. სახურავი თოვლის დატვირთვაზე უნდა იყოს გათვლილი, საძირკველი კი გრუნტის გაყინვის სიღრმეზე ქვემოთ.',
+          'კედლების, სახურავის და იატაკის დათბუნება, კარგი ფანჯრები და საიმედო გათბობა ზამთრის კომფორტს განსაზღვრავს. წყლის მილები ყინვისგან უნდა იყოს დაცული, განსაკუთრებით თუ სახლი ზამთარში ხანდახან ცარიელია.',
+        ],
+      },
+      {
+        h2: '4. სეისმურობა',
+        paragraphs: [
+          'რეგიონი სეისმურად აქტიურია, ფერდობზე კი სეისმური დატვირთვა და გრუნტის მოძრაობა ერთმანეთს ამძაფრებს. კონსტრუქცია სეისმური გაანგარიშებით, სწორი არმირებით და სარტყლებით უნდა დაპროექტდეს.',
+        ],
+      },
+      {
+        h2: '5. მისასვლელი გზა და მასალის მიტანა',
+        paragraphs: [
+          'ბევრ სოფელში გზა ვიწროა და ზამთარში შეიძლება გაძნელდეს. მძიმე ტექნიკის, ბეტონის მანქანის და მასალის მიტანა წინასწარ უნდა დაიგეგმოს, ხოლო სამუშაო გრაფიკი ამინდს უნდა მოერგოს.',
+        ],
+      },
+      {
+        h2: '6. აგარაკი თუ მუდმივი სახლი',
+        paragraphs: [
+          'თუ სახლი მხოლოდ ზაფხულში გამოიყენება, გადაწყვეტილებები უფრო მარტივია. მუდმივი სახლისთვის საჭიროა სრული დათბუნება, გათბობა, ზამთარში მისადგომი გზა და საიმედო წყალმომარაგება. ეს არჩევანი პროექტამდე უნდა გაკეთდეს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ დუშეთის მხარეში',
+        paragraphs: [
+          'BAU BILD სამუშაოს ნაკვეთის დათვალიერებით იწყებს: ვამოწმებთ ფერდობს, წყლის მოძრაობას, მისასვლელს და კომუნიკაციებს, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. ვაძლევთ რეკომენდაციას გეოლოგიური კვლევისა და პროექტის შესახებ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას დუშეთში?',
+        a: 'ფერდობის მდგრადობა და მეწყრის რისკი, წყლის სიახლოვე და არინება, ცივი ზამთარი და თოვლი, სეისმომედეგი კონსტრუქცია და მისასვლელი გზა. პირველი ნაბიჯი გეოლოგიური კვლევაა.',
+      },
+      {
+        q: 'ღირს ნაკვეთის ყიდვა ჟინვალის წყალსაცავთან ახლოს?',
+        a: 'შეიძლება, მაგრამ ყიდვამდე უნდა შემოწმდეს გრუნტის წყალი, ნესტი, ფერდობის მდგრადობა და ის, რამდენად დაცულია ადგილი წყლისგან.',
+      },
+      {
+        q: 'როგორ დავიცვა ფერდობზე სახლი წყლისგან?',
+        a: 'ნაკვეთის ზედა მხარეს წყალგამყვანი არხით, სახლის გარშემო დრენაჟით, ღარებით და ეზოს სწორი ქანობით. საჭიროების შემთხვევაში ეწყობა საყრდენი კედლები.',
+      },
+      {
+        q: 'შეიძლება აქ მუდმივი სახლის აშენება?',
+        a: 'დიახ, თუ სახლი სრულად დათბუნებულია, აქვს საიმედო გათბობა და წყალმომარაგება, და ზამთარშიც მისადგომია.',
+      },
+      {
+        q: 'მუშაობთ დუშეთსა და ჟინვალში?',
+        a: 'დიახ. ვაშენებთ სახლებს და ვაკეთებთ რემონტს დუშეთის მხარეში და თბილისის შემოგარენში. ვიწყებთ ნაკვეთის დათვალიერებით და ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-mtskheta', 'house-on-slope', 'winter-construction'],
+  },
 ];
 
 const en: Guide[] = [
@@ -10972,7 +11065,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-telavi', 'house-design', 'house-near-tbilisi'],
+    related: ['house-construction-dusheti', 'house-construction-telavi', 'house-near-tbilisi'],
   },
   {
     slug: GUIDE_SLUGS[23],
@@ -17544,6 +17637,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['building-permit-tbilisi', 'earthquake-resistant-house', 'construction-supervision'],
+  },
+  {
+    slug: GUIDE_SLUGS[106],
+    metaTitle: 'House Construction in Dusheti and Zhinvali: Foothills and Reservoir',
+    metaDescription:
+      'Building a house in Dusheti, near Zhinvali and in the Aragvi valley: slopes and landslide risk, proximity to the river and reservoir, cold snowy winters, foundations, insulation, access roads, and country house versus permanent home.',
+    h1: 'House Construction in Dusheti and Zhinvali: Slopes, Water and Mountain Winter',
+    lead: 'Dusheti and Zhinvali lie in the Aragvi valley at the foot of the mountains. Being close to Tbilisi, many people build a country house or permanent home here, but the area has its own challenges: sloping plots, the river and reservoir, and cold, snowy winters. This page explains what to consider when building a house in the Dusheti area.',
+    published: '2026-12-23',
+    sections: [
+      {
+        h2: '1. Slopes and ground stability',
+        paragraphs: [
+          'Many plots in the Dusheti area are on slopes. When building on a slope, the key is assessing ground stability: signs of landslides, leaning trees, cracks in the ground or neighbouring buildings, springs and wet spots.',
+          'That is why a geotechnical survey before buying a plot or starting design is especially important here. It shows where the house can sit, what type of foundation it needs and whether retaining walls are required.',
+        ],
+      },
+      {
+        h2: '2. River, reservoir and drainage',
+        paragraphs: [
+          'Plots near the Aragvi and the Zhinvali reservoir offer beautiful views, but being close to water means checking groundwater, damp and, in some places, flood risk. The house must be placed so that water cannot reach it.',
+          'On a slope, rain and snowmelt come from above, so a cut-off drain on the upper side of the plot, drainage around the house and gutters are essential.',
+        ],
+      },
+      {
+        h2: '3. Winter, snow and frost',
+        paragraphs: [
+          'Winters in the Dusheti area are colder and snowier than in Tbilisi, especially in higher villages. The roof must be designed for snow loads and the foundation must sit below frost depth.',
+          'Insulating the walls, roof and floor, good windows and reliable heating decide winter comfort. Water pipes must be protected from frost, especially if the house stands empty at times in winter.',
+        ],
+      },
+      {
+        h2: '4. Seismic design',
+        paragraphs: [
+          'The region is seismically active, and on a slope seismic loads and ground movement reinforce each other. The structure must be designed with seismic analysis, correct reinforcement and ring beams.',
+        ],
+      },
+      {
+        h2: '5. Access roads and material delivery',
+        paragraphs: [
+          'In many villages the road is narrow and can become difficult in winter. Access for heavy machinery, concrete trucks and materials must be planned in advance, and the work schedule must fit the weather.',
+        ],
+      },
+      {
+        h2: '6. Country house or permanent home',
+        paragraphs: [
+          'If the house is used only in summer, decisions are simpler. A permanent home needs full insulation, heating, winter road access and a reliable water supply. This choice should be made before design.',
+        ],
+      },
+      {
+        h2: '7. How we work in the Dusheti area',
+        paragraphs: [
+          'BAU BILD starts with a plot visit: we check the slope, how water moves, access and utilities, listen to your goals and prepare a detailed estimate. We advise on the geotechnical survey and the design.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Dusheti?',
+        a: 'Slope stability and landslide risk, nearby water and drainage, cold winters and snow, seismic-resistant structure and the access road. The first step is a geotechnical survey.',
+      },
+      {
+        q: 'Is it worth buying a plot near the Zhinvali reservoir?',
+        a: 'It can be, but before buying check groundwater, damp, slope stability and how well the site is protected from water.',
+      },
+      {
+        q: 'How do I protect a house on a slope from water?',
+        a: 'With a cut-off drain on the upper side of the plot, drainage around the house, gutters and a correct yard slope. Retaining walls are added where needed.',
+      },
+      {
+        q: 'Can I build a permanent home here?',
+        a: 'Yes, if the house is fully insulated, has reliable heating and water supply, and is accessible in winter.',
+      },
+      {
+        q: 'Do you work in Dusheti and Zhinvali?',
+        a: 'Yes. We build and renovate houses in the Dusheti area and around Tbilisi, starting with a plot visit and an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-mtskheta', 'house-on-slope', 'winter-construction'],
   },
 ];
 
