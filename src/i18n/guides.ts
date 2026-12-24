@@ -133,6 +133,7 @@ export const GUIDE_SLUGS = [
   'house-construction-dusheti',
   'car-service-construction',
   'house-construction-tsalka',
+  'bakery-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -4122,6 +4123,13 @@ const ka: Guide[] = [
           'ხარჯთაღრიცხვაში სამუშაოები და მასალები ცალ-ცალკე უნდა იყოს გაწერილი, რომ გახსნამდე მოულოდნელი ხარჯი არ გაჩნდეს.',
         ],
       },
+      {
+        h2: '8. კაფეს რემონტი ნაქირავებ ფართში: რა შევამოწმოთ ხელშეკრულებამდე',
+        paragraphs: [
+          'კაფე ან რესტორანი ხშირად ნაქირავებ ფართში იხსნება. ხელშეკრულების გაფორმებამდე ღირს შემოწმება, რამდენი ელექტროსიმძლავრეა ხელმისაწვდომი, შეიძლება თუ არა გამწოვის არხის გაყვანა სახურავამდე ან ფასადზე, სად არის კანალიზაციის და წყლის წერტილები და აქვს თუ არა ფართს ცალკე შესასვლელი მომარაგებისთვის.',
+          'ასევე მესაკუთრესთან წერილობით უნდა შეთანხმდეს, რა ცვლილებები შეიძლება: ტიხრების მოხსნა, ახალი ღიობები, ფასადზე აბრა და გარე ბლოკები. თუ ეს წინასწარ არ გაირკვა, რემონტი შეიძლება შეჩერდეს ან ძვირი გადაკეთება დასჭირდეს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -4140,9 +4148,14 @@ const ka: Guide[] = [
         q: 'რა ღირს კაფეს რემონტი?',
         a: 'ფასი ფართზე, მდგომარეობაზე, სამზარეულოს ინჟინერიასა და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რა შევამოწმო კაფესთვის ფართის დაქირავებამდე?',
+        a: 'ელექტროსიმძლავრე, გამწოვის არხის გაყვანის შესაძლებლობა, წყლის და კანალიზაციის წერტილები, მომარაგების შესასვლელი და მესაკუთრესთან შეთანხმება, რა ცვლილებები შეიძლება ფართში და ფასადზე.',
+      },
     ],
     service: 'commercial-construction',
-    related: ['commercial-fit-out', 'office-renovation', 'pharmacy-fit-out'],
+    updated: '2026-12-24',
+    related: ['bakery-renovation', 'commercial-fit-out', 'rented-space-renovation'],
   },
   {
     slug: GUIDE_SLUGS[42],
@@ -9511,6 +9524,95 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['house-construction-marneuli', 'house-construction-khashuri', 'energy-efficient-house'],
   },
+  {
+    slug: GUIDE_SLUGS[109],
+    metaTitle: 'საცხობის და მცირე საწარმოს რემონტი: ზონები, ვენტილაცია, ჰიგიენა',
+    metaDescription:
+      'საცხობის, საკონდიტროს და მცირე კვების საწარმოს რემონტი: ნედლეულიდან მზა პროდუქტამდე ნაკადი, ღუმელის ზონა და ვენტილაცია, ელექტროობა და სიმძლავრე, სანიტარიული მოთხოვნებისთვის შესაფერისი იატაკი და კედლები, წყალი, კანალიზაცია და ცხიმის დამჭერი.',
+    h1: 'საცხობის რემონტი: ზონები, ღუმელი, ვენტილაცია და ჰიგიენა',
+    lead: 'საცხობი ან მცირე კვების საწარმო ჩვეულებრივ მაღაზიაზე ბევრად მეტს მოითხოვს: ცხელ ღუმელებს, ძლიერ ვენტილაციას, მძიმე ტექნიკას, ადვილად დასასუფთავებელ ზედაპირებს და სწორ ნაკადს ნედლეულიდან მზა პროდუქტამდე. ამ გვერდზე ავხსნით, რა უნდა დაიგეგმოს ასეთი ფართის რემონტამდე.',
+    published: '2026-12-24',
+    sections: [
+      {
+        h2: '1. დაიწყეთ ტექნოლოგიით და ნაკადით',
+        paragraphs: [
+          'რემონტამდე უნდა გადაწყდეს, რა იწარმოება, რა ტექნიკა იქნება და რა თანმიმდევრობით მოძრაობს პროდუქტი: ნედლეულის მიღება და შენახვა, ცომის მომზადება, გამოცხობა, გაციება, შეფუთვა და გაყიდვა ან გაგზავნა.',
+          'ნაკადი ისე უნდა დაიგეგმოს, რომ ნედლეული და მზა პროდუქტი, სუფთა და ნარჩენი ერთმანეთს არ გადაკვეთდეს. ეს ჰიგიენის და სანიტარიული შემოწმების საფუძველია.',
+        ],
+      },
+      {
+        h2: '2. ღუმელის ზონა და ვენტილაცია',
+        paragraphs: [
+          'ღუმელები დიდ სითბოს და ორთქლს გამოყოფს, ამიტომ მათ თავზე გამწოვი და სივრცის ზოგადი ვენტილაცია აუცილებელია. ჰაერის მიწოდება და გაწოვა ერთად უნდა დაიგეგმოს, რომ ოთახში ზედმეტი სითბო და ტენი არ დაგროვდეს.',
+          'ღუმელის ზონის კედლები და ჭერი სითბოს და ტენს უნდა უძლებდეს, ხოლო გამწოვის არხი შენობის გარეთ, მეზობლების შეწუხების გარეშე უნდა გავიდეს.',
+        ],
+      },
+      {
+        h2: '3. ელექტროობა, გაზი და სიმძლავრე',
+        paragraphs: [
+          'ელექტრო ღუმელებს, ცომის მზელავ მანქანებს და მაცივრებს დიდი სიმძლავრე და ცალკე ხაზები სჭირდება. რემონტამდე უნდა შემოწმდეს, რამდენი სიმძლავრე აქვს ფართს და საჭიროა თუ არა მისი გაზრდა.',
+          'თუ ღუმელი გაზზე მუშაობს, გაზის სისტემა სერტიფიცირებულმა სპეციალისტმა უნდა გააკეთოს, ვენტილაციის და უსაფრთხოების მოთხოვნების დაცვით.',
+        ],
+      },
+      {
+        h2: '4. იატაკი, კედლები და ჭერი',
+        paragraphs: [
+          'საწარმოო ზონაში ზედაპირები გლუვი, უწყლო და ადვილად სარეცხი უნდა იყოს. იატაკზე ხშირად იყენებენ მოცურების საწინააღმდეგო ფილას ან სპეციალურ საფარს ტრაპებით, კედლებზე ფილას ან სარეცხ პანელებს, კუთხეებში კი მომრგვალებულ შეერთებებს, სადაც ჭუჭყი არ გროვდება.',
+          'ჭერი ტენმედეგი და ადვილად სარეცხი უნდა იყოს, სანათები კი დაცული, რომ პროდუქტზე არაფერი ჩამოვარდეს.',
+        ],
+      },
+      {
+        h2: '5. წყალი, კანალიზაცია და ცხიმის დამჭერი',
+        paragraphs: [
+          'საჭიროა საკმარისი რაოდენობის ნიჟარა ხელის, ჭურჭლის და ინვენტარის დასაბანად, ცხელი და ცივი წყლით. კანალიზაციაში ჩამდინარე წყალი ცხიმის დამჭერის გავლით უნდა წავიდეს, რომ მილები არ დაიხშოს.',
+          'იატაკის ტრაპები ისე უნდა განთავსდეს, რომ ზონის რეცხვისას წყალი სწრაფად მოშორდეს.',
+        ],
+      },
+      {
+        h2: '6. შენახვა, მაცივრები და ნარჩენი',
+        paragraphs: [
+          'ფქვილს და მშრალ ნედლეულს მშრალი, ვენტილირებადი საწყობი სჭირდება, მალფუჭებად პროდუქტს კი მაცივრები ან სამაცივრო კამერა. ნარჩენისთვის ცალკე, დახურული ადგილი უნდა იყოს, საწარმოო ზონიდან მოშორებით.',
+        ],
+      },
+      {
+        h2: '7. გაყიდვის სივრცე და პერსონალი',
+        paragraphs: [
+          'თუ საცხობს მაღაზიაც აქვს, გაყიდვის ზონა საწარმოო ზონისგან უნდა იყოს გამოყოფილი. პერსონალისთვის საჭიროა გამოსაცვლელი და სანიტარიული კვანძი, რომელიც პირდაპირ საწარმოო ზონაში არ იხსნება.',
+          'სანიტარიული მოთხოვნები კვების ობიექტებისთვის ცალკე წესებით განისაზღვრება, ამიტომ პროექტი მათ უნდა მოერგოს. ზუსტ მოთხოვნებს რემონტამდე ვარკვევთ.',
+        ],
+      },
+      {
+        h2: '8. როგორ ვმუშაობთ ჩვენ',
+        paragraphs: [
+          'BAU BILD საცხობის რემონტს ფართის დათვალიერებით და თქვენი ტექნოლოგიის განხილვით იწყებს. ვგეგმავთ ზონებს, ვენტილაციას, ელექტროობას და წყალს, და ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით იწყება საცხობის რემონტი?',
+        a: 'ტექნოლოგიით და ნაკადით: რა იწარმოება, რა ტექნიკა იქნება და როგორ მოძრაობს პროდუქტი ნედლეულიდან გაყიდვამდე. ამაზეა დამოკიდებული ზონები, ვენტილაცია და ინჟინერია.',
+      },
+      {
+        q: 'რა ვენტილაცია სჭირდება საცხობს?',
+        a: 'გამწოვი ღუმელების თავზე და სივრცის ზოგადი ვენტილაცია ჰაერის მიწოდებით და გაწოვით, რომ სითბო და ტენი არ დაგროვდეს.',
+      },
+      {
+        q: 'რა იატაკი და კედლები ჯობს საცხობში?',
+        a: 'გლუვი, წყალგაუმტარი და ადვილად სარეცხი: მოცურების საწინააღმდეგო ფილა ან სპეციალური საფარი ტრაპებით, კედლებზე ფილა ან სარეცხი პანელები.',
+      },
+      {
+        q: 'საჭიროა ცხიმის დამჭერი?',
+        a: 'დიახ, კვების ობიექტში ჩამდინარე წყალი კანალიზაციაში ცხიმის დამჭერის გავლით უნდა წავიდეს, რომ მილები არ დაიხშოს.',
+      },
+      {
+        q: 'აკეთებთ საცხობის რემონტს?',
+        a: 'დიახ. ვგეგმავთ და ვაკეთებთ საცხობების, საკონდიტროების და მცირე კვების საწარმოების რემონტს თბილისში და რეგიონებში.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['restaurant-renovation', 'rented-space-renovation', 'commercial-fit-out'],
+  },
 ];
 
 const en: Guide[] = [
@@ -12814,7 +12916,7 @@ const en: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['commercial-fit-out', 'office-renovation', 'pharmacy-fit-out'],
+    related: ['bakery-renovation', 'commercial-fit-out', 'rented-space-renovation'],
   },
   {
     slug: GUIDE_SLUGS[42],
@@ -18084,6 +18186,95 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-marneuli', 'house-construction-khashuri', 'energy-efficient-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[109],
+    metaTitle: 'Bakery and Small Food Workshop Renovation: Zones, Ventilation, Hygiene',
+    metaDescription:
+      'Renovating a bakery, pastry shop or small food workshop: flow from raw materials to finished product, oven zone and ventilation, electrics and power, floors and walls suitable for hygiene requirements, water, drainage and a grease trap.',
+    h1: 'Bakery Renovation: Zones, Ovens, Ventilation and Hygiene',
+    lead: 'A bakery or small food workshop needs much more than an ordinary shop: hot ovens, strong ventilation, heavy equipment, easy-to-clean surfaces and the right flow from raw materials to finished product. This page explains what to plan before renovating such a space.',
+    published: '2026-12-24',
+    sections: [
+      {
+        h2: '1. Start with the process and flow',
+        paragraphs: [
+          'Before renovating, decide what will be produced, what equipment will be used and the order in which product moves: receiving and storing raw materials, preparing dough, baking, cooling, packing, and selling or dispatching.',
+          'The flow should be planned so that raw materials and finished products, clean and waste, do not cross. This is the basis of hygiene and of passing sanitary inspections.',
+        ],
+      },
+      {
+        h2: '2. Oven zone and ventilation',
+        paragraphs: [
+          'Ovens give off a lot of heat and steam, so an extraction hood above them and general ventilation of the space are essential. Supply and extract air should be planned together so heat and moisture do not build up.',
+          'Walls and ceilings in the oven zone must withstand heat and moisture, and the extract duct must exit the building without disturbing neighbours.',
+        ],
+      },
+      {
+        h2: '3. Electrics, gas and power',
+        paragraphs: [
+          'Electric ovens, dough mixers and fridges need high power and dedicated circuits. Before renovating, check how much power the space has and whether it needs increasing.',
+          'If the oven runs on gas, the gas system must be installed by a certified specialist, following ventilation and safety requirements.',
+        ],
+      },
+      {
+        h2: '4. Floors, walls and ceiling',
+        paragraphs: [
+          'In the production area, surfaces should be smooth, impervious and easy to wash. Floors often use anti-slip tiles or a special coating with drains, walls use tiles or washable panels, and corners are coved so dirt does not collect.',
+          'The ceiling should be moisture-resistant and washable, and light fittings protected so nothing can fall onto the product.',
+        ],
+      },
+      {
+        h2: '5. Water, drainage and grease trap',
+        paragraphs: [
+          'You need enough sinks for washing hands, dishes and equipment, with hot and cold water. Waste water should pass through a grease trap before reaching the sewer, so the pipes do not clog.',
+          'Floor drains should be placed so that water leaves quickly when the area is washed down.',
+        ],
+      },
+      {
+        h2: '6. Storage, refrigeration and waste',
+        paragraphs: [
+          'Flour and dry goods need a dry, ventilated store, and perishables need fridges or a cold room. Waste needs a separate, closed area away from production.',
+        ],
+      },
+      {
+        h2: '7. Sales area and staff',
+        paragraphs: [
+          'If the bakery has a shop, the sales area should be separated from production. Staff need a changing room and toilet that do not open directly into the production area.',
+          'Sanitary requirements for food businesses are set by separate rules, so the design must comply with them. We clarify the exact requirements before the renovation.',
+        ],
+      },
+      {
+        h2: '8. How we work',
+        paragraphs: [
+          'BAU BILD starts a bakery renovation by visiting the space and discussing your process. We plan the zones, ventilation, electrics and water, and prepare a detailed estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where does a bakery renovation start?',
+        a: 'With the process and flow: what will be produced, what equipment will be used and how product moves from raw materials to sale. Zones, ventilation and services depend on this.',
+      },
+      {
+        q: 'What ventilation does a bakery need?',
+        a: 'An extraction hood above the ovens plus general ventilation with supply and extract air, so heat and moisture do not build up.',
+      },
+      {
+        q: 'What floors and walls are best in a bakery?',
+        a: 'Smooth, impervious and easy to wash: anti-slip tiles or a special coating with drains, and tiles or washable panels on the walls.',
+      },
+      {
+        q: 'Is a grease trap needed?',
+        a: 'Yes, in a food business waste water should pass through a grease trap before reaching the sewer, so the pipes do not clog.',
+      },
+      {
+        q: 'Do you renovate bakeries?',
+        a: 'Yes. We plan and renovate bakeries, pastry shops and small food workshops in Tbilisi and the regions.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['restaurant-renovation', 'rented-space-renovation', 'commercial-fit-out'],
   },
 ];
 
