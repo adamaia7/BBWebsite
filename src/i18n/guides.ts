@@ -134,6 +134,7 @@ export const GUIDE_SLUGS = [
   'car-service-construction',
   'house-construction-tsalka',
   'bakery-renovation',
+  'office-building-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1373,6 +1374,13 @@ const ka: Guide[] = [
           'ფასადი და შესასვლელი მაღაზიის პირველი შთაბეჭდილებაა. თუ ფასადზე ან აბრაზე ცვლილება იგეგმება, საჭირო შეთანხმებები წინასწარ უნდა გაირკვეს.',
         ],
       },
+      {
+        h2: '9. კომერციული ფართი თეთრ კარკასში: რა უნდა შემოწმდეს რემონტამდე',
+        paragraphs: [
+          'ახალ კომერციულ ფართს ხშირად თეთრ კარკასში იღებენ. რემონტამდე ღირს შემოწმება, რამდენი ელექტროსიმძლავრეა გამოყოფილი, სად არის წყლის, კანალიზაციის და ვენტილაციის წერტილები, რა სიმაღლეა ჭერამდე და შეიძლება თუ არა ფასადზე ან სახურავზე კონდიციონერის გარე ბლოკების განთავსება.',
+          'ეს მონაცემები გეგმარების და ხარჯთაღრიცხვის საფუძველია. თუ სიმძლავრე ან წერტილები არ ყოფნის, ამის გამოსწორება მოპირკეთებამდე ბევრად იაფია, ვიდრე გახსნის შემდეგ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1399,9 +1407,13 @@ const ka: Guide[] = [
         q: 'რა ღირს ოფისის ან მაღაზიის რემონტი?',
         a: 'ფასი ფართის ზომაზე, მდგომარეობაზე, ინჟინერიასა და მასალებზეა დამოკიდებული. ობიექტის ნახვის შემდეგ ვამზადებთ ხარჯთაღრიცხვას, სადაც სამუშაოები და მასალები ცალ-ცალკეა.',
       },
+      {
+        q: 'რა შევამოწმო კომერციული ფართის თეთრ კარკასში მიღებისას?',
+        a: 'ელექტროსიმძლავრე, წყლის, კანალიზაციის და ვენტილაციის წერტილები, ჭერის სიმაღლე და კონდიციონერის გარე ბლოკების განთავსების შესაძლებლობა. ამის მიხედვით მზადდება გეგმა და ხარჯთაღრიცხვა.',
+      },
     ],
     service: 'commercial-construction',
-    updated: '2026-12-02',
+    updated: '2026-12-24',
     related: ['rented-space-renovation', 'office-renovation', 'reading-an-estimate'],
   },
   {
@@ -3879,7 +3891,7 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-12-22',
-    related: ['commercial-fit-out', 'restaurant-renovation', 'reading-an-estimate'],
+    related: ['office-building-construction', 'commercial-fit-out', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[39],
@@ -9613,6 +9625,99 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['restaurant-renovation', 'rented-space-renovation', 'commercial-fit-out'],
   },
+  {
+    slug: GUIDE_SLUGS[110],
+    metaTitle: 'საოფისე შენობის მშენებლობა: გეგმარება, კონსტრუქცია და ინჟინერია',
+    metaDescription:
+      'საოფისე ან მრავალფუნქციური შენობის მშენებლობა: ნაკვეთი და პარკინგი, მოქნილი გეგმარება და სვეტების ბადე, სართულის სიმაღლე, ფასადი და ბუნებრივი განათება, კონდიცირება, ვენტილაცია, ელექტროობა და ქსელი, ლიფტები და ხანძარსაწინააღმდეგო ზომები.',
+    h1: 'საოფისე შენობის მშენებლობა: გეგმარება, კონსტრუქცია და ინჟინერია',
+    lead: 'საოფისე შენობა საცხოვრებელ კორპუსზე სხვანაირად შენდება: იჯარის ან გაყიდვის ფართი მოქნილი უნდა იყოს, ინჟინერია უფრო მძლავრი, ხოლო საერთო სივრცეები და პარკინგი ბიზნესის მოთხოვნებს უნდა პასუხობდეს. ამ გვერდზე ავხსნით, რა უნდა გაითვალისწინოს დამკვეთმა საოფისე შენობის მშენებლობისას.',
+    published: '2026-12-24',
+    sections: [
+      {
+        h2: '1. ნაკვეთი, მისასვლელი და პარკინგი',
+        paragraphs: [
+          'საოფისე შენობისთვის მნიშვნელოვანია მდებარეობა, ტრანსპორტით მისადგომობა და ავტოსადგომი თანამშრომლებისთვის და სტუმრებისთვის. ნაკვეთის ფუნქცია, დასაშვები სიმაღლე და ფართი ადგილობრივი წესებით განისაზღვრება და პროექტამდე უნდა გაირკვეს.',
+          'მიწისქვეშა პარკინგი ნაკვეთს უკეთ იყენებს, მაგრამ მოითხოვს ღრმა ქვაბულს, ჰიდროიზოლაციას და ვენტილაციას, რაც გეოლოგიური კვლევის შედეგებზეა დამოკიდებული.',
+        ],
+      },
+      {
+        h2: '2. მოქნილი გეგმარება და სვეტების ბადე',
+        paragraphs: [
+          'ოფისის სართული ისე უნდა დაიგეგმოს, რომ ერთ დიდ კომპანიასაც მოერგოს და რამდენიმე პატარა მოიჯარესაც. ამისთვის მნიშვნელოვანია სვეტების ფართო ბადე, მინიმალური შიდა მზიდი კედლები და კომუნიკაციების ბირთვი, სადაც კიბე, ლიფტები, სანიტარიული კვანძები და საინჟინრო შახტებია.',
+          'სიღრმე ფასადიდან ბირთვამდე ისე უნდა შეირჩეს, რომ სამუშაო ადგილებს საკმარისი ბუნებრივი განათება ჰქონდეს.',
+        ],
+      },
+      {
+        h2: '3. სართულის სიმაღლე და კონსტრუქცია',
+        paragraphs: [
+          'საოფისე შენობაში ჭერის ზემოთ და იატაკის ქვეშ ადგილი სჭირდება ვენტილაციის არხებს, კაბელებს და სანათებს. ამიტომ სართულის სიმაღლე საცხოვრებელზე მეტი უნდა იყოს, ეს კი პროექტის დასაწყისშივე წყდება.',
+          'კონსტრუქცია, ჩვეულებრივ რკინაბეტონის კარკასი, სეისმური გაანგარიშებით პროექტდება. გადახურვის ფილები ოფისის დატვირთვას, მძიმე არქივს ან სერვერულს უნდა გაუძლოს.',
+        ],
+      },
+      {
+        h2: '4. ფასადი, განათება და ენერგოეფექტურობა',
+        paragraphs: [
+          'დიდი მინის ფასადი ლამაზია, მაგრამ ზაფხულში გადახურებას და ზამთარში სითბოს დაკარგვას იწვევს. მზისგან დაცვა, სწორი მინაპაკეტი, ღიობების პროპორცია და ფასადის თბოიზოლაცია ექსპლუატაციის ხარჯს პირდაპირ განსაზღვრავს.',
+        ],
+      },
+      {
+        h2: '5. კონდიცირება, ვენტილაცია და ჰაერის ხარისხი',
+        paragraphs: [
+          'ოფისში ბევრი ადამიანი და ტექნიკაა, ამიტომ საჭიროა სუფთა ჰაერის მიწოდება და კონდიცირება, რომელიც ცალკეულ ზონებს ან მოიჯარეებს ცალ-ცალკე მართვის საშუალებას აძლევს. სისტემის ტიპი და მოწყობილობების ადგილი, სახურავზე ან ტექნიკურ სართულზე, პროექტის ეტაპზე წყდება.',
+        ],
+      },
+      {
+        h2: '6. ელექტროობა, ქსელი და სარეზერვო კვება',
+        paragraphs: [
+          'ელექტროსიმძლავრე მომავალი მოიჯარეების საჭიროებით უნდა გაითვალოს, მრიცხველები კი თითოეული ფართისთვის ცალკე. ქსელის და ტელეკომუნიკაციის შახტები, სერვერული და, საჭიროების შემთხვევაში, სარეზერვო კვება წინასწარ უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '7. ლიფტები, უსაფრთხოება და საერთო სივრცეები',
+        paragraphs: [
+          'ლიფტების რაოდენობა და ზომა შენობის სიმაღლეზე და ადამიანების რაოდენობაზეა დამოკიდებული. ხანძარსაწინააღმდეგო ზომები, ევაკუაციის გზები, კიბის უჯრედები და სიგნალიზაცია სავალდებულო მოთხოვნებს ექვემდებარება და პროექტში უნდა აისახოს.',
+          'ფოიე, რეცეფცია, სანიტარიული კვანძები და ხელმისაწვდომობა შეზღუდული შესაძლებლობის მქონე ადამიანებისთვის შენობის ხარისხს და მოიჯარის არჩევანს განსაზღვრავს.',
+        ],
+      },
+      {
+        h2: '8. ჩაბარება: შავი კარკასი, თეთრი კარკასი თუ მზა ოფისი',
+        paragraphs: [
+          'დამკვეთმა წინასწარ უნდა გადაწყვიტოს, ჩააბარებს ფართს თეთრ კარკასში, რომ მოიჯარემ თავად მოაწყოს, თუ მზა ოფისის სახით. ეს ცვლის ბოლო ეტაპების სამუშაოს, ხარჯთაღრიცხვას და მოიჯარესთან ხელშეკრულების პირობებს.',
+        ],
+      },
+      {
+        h2: '9. როგორ ვმუშაობთ ჩვენ',
+        paragraphs: [
+          'BAU BILD საოფისე შენობის მშენებლობაზე დამკვეთთან ერთად განიხილავს ნაკვეთს, მიზნობრივ მოიჯარეებს და ბიუჯეტს, ეხმარება პროექტის და ნებართვის ეტაპზე და ამზადებს დეტალურ ხარჯთაღრიცხვას ეტაპების მიხედვით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით განსხვავდება საოფისე შენობის მშენებლობა საცხოვრებლისგან?',
+        a: 'საჭიროა მოქნილი გეგმარება სვეტების ფართო ბადით, მეტი სართულის სიმაღლე ინჟინერიისთვის, მძლავრი კონდიცირება და ელექტროობა, მეტი ლიფტი და პარკინგი.',
+      },
+      {
+        q: 'რა სართულის სიმაღლე სჭირდება ოფისს?',
+        a: 'საცხოვრებელზე მეტი, რადგან ჭერის ზემოთ და იატაკის ქვეშ ვენტილაციის არხები, კაბელები და სანათები თავსდება. ზუსტი სიმაღლე პროექტით განისაზღვრება.',
+      },
+      {
+        q: 'რა ჯობს ოფისისთვის, მინის ფასადი თუ ჩვეულებრივი?',
+        a: 'მინის ფასადს მზისგან დაცვა და კარგი მინაპაკეტი სჭირდება, თორემ ზაფხულში გადახურდება. ბევრ შემთხვევაში დაბალანსებული ფასადი ფანჯრებით და დათბუნებით უფრო ეკონომიურია.',
+      },
+      {
+        q: 'ფართი თეთრ კარკასში ჩავაბარო თუ მზა ოფისად?',
+        a: 'ეს მოიჯარეებზეა დამოკიდებული. თეთრი კარკასი მოიჯარეს საკუთარი მოწყობის საშუალებას აძლევს, მზა ოფისი კი უფრო სწრაფად ქირავდება.',
+      },
+      {
+        q: 'აშენებთ საოფისე შენობებს?',
+        a: 'დიახ. ვმუშაობთ დამკვეთთან ნაკვეთიდან ჩაბარებამდე: ვეხმარებით პროექტში და ნებართვაში, ვამზადებთ ხარჯთაღრიცხვას და ვაშენებთ.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['office-renovation', 'apartment-building-construction', 'commercial-fit-out'],
+  },
 ];
 
 const en: Guide[] = [
@@ -12676,7 +12781,7 @@ const en: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['commercial-fit-out', 'restaurant-renovation', 'reading-an-estimate'],
+    related: ['office-building-construction', 'commercial-fit-out', 'reading-an-estimate'],
   },
   {
     slug: GUIDE_SLUGS[39],
@@ -18275,6 +18380,99 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['restaurant-renovation', 'rented-space-renovation', 'commercial-fit-out'],
+  },
+  {
+    slug: GUIDE_SLUGS[110],
+    metaTitle: 'Office Building Construction: Layout, Structure and Services',
+    metaDescription:
+      'Building an office or mixed-use building: plot and parking, flexible layout and column grid, floor height, facade and daylight, air conditioning, ventilation, electrics and data, lifts and fire safety.',
+    h1: 'Office Building Construction: Layout, Structure and Services',
+    lead: 'An office building is built differently from an apartment block: lettable space must be flexible, services more powerful, and common areas and parking must meet business needs. This page explains what a client should consider when building an office building.',
+    published: '2026-12-24',
+    sections: [
+      {
+        h2: '1. Plot, access and parking',
+        paragraphs: [
+          'For an office building, location, public transport access and parking for staff and visitors matter. The plot’s permitted use, height and floor area are set by local rules and should be clarified before design.',
+          'Underground parking uses the plot better but needs deep excavation, waterproofing and ventilation, all of which depend on the geotechnical survey.',
+        ],
+      },
+      {
+        h2: '2. Flexible layout and column grid',
+        paragraphs: [
+          'An office floor should suit one large company or several small tenants. That calls for a wide column grid, minimal internal load-bearing walls and a core holding stairs, lifts, toilets and service shafts.',
+          'The depth from facade to core should be chosen so that workstations get enough daylight.',
+        ],
+      },
+      {
+        h2: '3. Floor height and structure',
+        paragraphs: [
+          'In an office building, the space above the ceiling and below the floor holds ventilation ducts, cables and lights. So floor-to-floor height must be greater than in housing, and this is decided at the start of design.',
+          'The structure, usually a reinforced concrete frame, is designed with seismic analysis. Floor slabs must carry office loads, heavy archives or server rooms.',
+        ],
+      },
+      {
+        h2: '4. Facade, daylight and energy efficiency',
+        paragraphs: [
+          'A large glass facade looks good but causes overheating in summer and heat loss in winter. Solar shading, the right glazing, window proportions and facade insulation directly decide running costs.',
+        ],
+      },
+      {
+        h2: '5. Air conditioning, ventilation and air quality',
+        paragraphs: [
+          'Offices hold many people and much equipment, so they need fresh air supply and air conditioning that lets separate zones or tenants control their own space. The system type and equipment location, on the roof or a plant floor, are decided at design stage.',
+        ],
+      },
+      {
+        h2: '6. Electrics, data and backup power',
+        paragraphs: [
+          'Electrical capacity should be sized for future tenants, with separate meters for each unit. Data and telecom risers, a server room and, where needed, backup power should be planned in advance.',
+        ],
+      },
+      {
+        h2: '7. Lifts, safety and common areas',
+        paragraphs: [
+          'The number and size of lifts depend on building height and occupancy. Fire safety measures, escape routes, stair cores and alarms are subject to mandatory requirements and must be in the design.',
+          'The lobby, reception, toilets and accessibility for people with disabilities shape the building’s quality and tenants’ choice.',
+        ],
+      },
+      {
+        h2: '8. Handover: shell, white frame or fitted office',
+        paragraphs: [
+          'The client should decide in advance whether to hand over space in white frame for tenants to fit out, or as a ready office. This changes the final stages of work, the estimate and the lease terms.',
+        ],
+      },
+      {
+        h2: '9. How we work',
+        paragraphs: [
+          'On an office building, BAU BILD reviews the plot, target tenants and budget with the client, helps through design and permitting, and prepares a detailed estimate by stage.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How is office building construction different from housing?',
+        a: 'It needs a flexible layout with a wide column grid, greater floor height for services, more powerful air conditioning and electrics, more lifts and parking.',
+      },
+      {
+        q: 'What floor height does an office need?',
+        a: 'More than housing, because ducts, cables and lights sit above the ceiling and below the floor. The exact height is set by the design.',
+      },
+      {
+        q: 'Glass facade or conventional for an office?',
+        a: 'A glass facade needs solar shading and good glazing or it overheats in summer. A balanced facade with windows and insulation is often more economical.',
+      },
+      {
+        q: 'Hand over space in white frame or as a fitted office?',
+        a: 'It depends on the tenants. White frame lets tenants fit out their own way; a fitted office lets faster.',
+      },
+      {
+        q: 'Do you build office buildings?',
+        a: 'Yes. We work with the client from plot to handover: we help with design and permits, prepare the estimate and build.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['office-renovation', 'apartment-building-construction', 'commercial-fit-out'],
   },
 ];
 
