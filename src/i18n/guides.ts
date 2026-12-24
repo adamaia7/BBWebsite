@@ -132,6 +132,7 @@ export const GUIDE_SLUGS = [
   'apartment-building-construction',
   'house-construction-dusheti',
   'car-service-construction',
+  'house-construction-tsalka',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -526,6 +527,13 @@ const ka: Guide[] = [
           'ასე დამკვეთმა ყოველთვის იცის, რამდენი დაიხარჯა და რა დარჩა, ხოლო მშენებლობის ბოლოს მოულოდნელი თანხა აღარ ჩნდება. როგორ შეიძლება ბიუჯეტის თავიდანვე სწორად დაზოგვა, წაიკითხეთ ჩვენს სტატიაში სახლის მშენებლობაზე დაზოგვის შესახებ.',
         ],
       },
+      {
+        h2: '11. ხარჯთაღრიცხვა თეთრ კარკასამდე და გასაღებამდე',
+        paragraphs: [
+          'კერძო სახლის მშენებლობის ხარჯთაღრიცხვა ხშირად ეტაპებად მზადდება: შავი კარკასი (საძირკველი, კედლები, გადახურვა, სახურავი), თეთრი კარკასი (ფანჯრები, ბათქაში, მოჭიმვა, ინჟინერიის გაყვანა, ფასადი) და მწვანე კარკასი ან გასაღები (მოპირკეთება, სანტექნიკა, კარები).',
+          'ასე დამკვეთი ხედავს, რა შედის თითოეულ ეტაპში, და შეუძლია გადაწყვიტოს, სად შეაჩეროს კომპანიის სამუშაო და რომელი ეტაპი გააკეთოს თავად. მთავარია, ხარჯთაღრიცხვაში ზუსტად ეწეროს, რა მდგომარეობაში ჩაბარდება სახლი თითოეული ეტაპის ბოლოს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -564,9 +572,13 @@ const ka: Guide[] = [
         q: 'რა ხდება, თუ მშენებლობის დროს ხარჯთაღრიცხვა იცვლება?',
         a: 'ცვლილება ან დამატებითი სამუშაო დაწყებამდე წერილობით უნდა შეთანხმდეს, ფასით და გავლენით გრაფიკზე, რომ მშენებლობის ბოლოს მოულოდნელი თანხა არ გაჩნდეს.',
       },
+      {
+        q: 'რას მოიცავს სახლის მშენებლობის ხარჯთაღრიცხვა თეთრ კარკასამდე?',
+        a: 'შავი კარკასის სამუშაოებს (საძირკველი, კედლები, გადახურვა, სახურავი) და თეთრი კარკასის სამუშაოებს: ფანჯრები, ბათქაში, მოჭიმვა, ინჟინერიის გაყვანა და ფასადი. ზუსტი ჩამონათვალი ხარჯთაღრიცხვაში უნდა ეწეროს.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-16',
+    updated: '2026-12-24',
     related: ['saving-on-construction', 'reading-an-estimate', 'house-construction-stages'],
   },
   {
@@ -7277,7 +7289,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'choosing-a-plot', 'house-construction-cost'],
+    related: ['house-construction-tsalka', 'country-house', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[82],
@@ -9417,6 +9429,87 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['garage-construction', 'warehouse-construction', 'commercial-fit-out'],
+  },
+  {
+    slug: GUIDE_SLUGS[108],
+    metaTitle: 'სახლის მშენებლობა წალკაში: მაღალმთიანი ზეგანი და გრძელი ზამთარი',
+    metaDescription:
+      'სახლის მშენებლობა წალკასა და ზეგნის სოფლებში: გრძელი და ცივი ზამთარი, ძლიერი ქარი, ღრმა გაყინვა და საძირკველი, თბოიზოლაცია და გათბობა, თოვლის დატვირთვა სახურავზე, მოკლე სამშენებლო სეზონი და აგარაკი ტბასთან.',
+    h1: 'სახლის მშენებლობა წალკაში: ზეგნის კლიმატი, ქარი და ყინვა',
+    lead: 'წალკა ქვემო ქართლის მაღალმთიან ზეგანზე მდებარეობს, წალკის წყალსაცავის გარშემო. ბევრისთვის ეს მშვიდი და ლამაზი ადგილია აგარაკისთვის ან სასტუმროსთვის, მაგრამ ზეგნის კლიმატი თბილისისგან ძალიან განსხვავდება: ზამთარი გრძელი და ცივია, ქარი ძლიერი, სამშენებლო სეზონი კი მოკლე. ამ გვერდზე ავხსნით, რა უნდა გაითვალისწინოთ წალკაში სახლის მშენებლობისას.',
+    published: '2026-12-24',
+    sections: [
+      {
+        h2: '1. კლიმატი: გრძელი ზამთარი და ძლიერი ქარი',
+        paragraphs: [
+          'ზეგანზე ზამთარი თბილისზე გაცილებით ცივი და ხანგრძლივია, ღია ადგილას კი ქარი სიცივეს კიდევ უფრო აძლიერებს. სახლის ფორმა, ორიენტაცია და ფანჯრების განლაგება ისე უნდა დაიგეგმოს, რომ ქარისგან დაცული მხარე გამოიყენოთ და სითბო არ დაიკარგოს.',
+          'კომპაქტური ფორმის სახლი, დაცული შესასვლელი და ფანჯრები მზიან მხარეს ზამთარში მნიშვნელოვნად ამცირებს გათბობის ხარჯს.',
+        ],
+      },
+      {
+        h2: '2. საძირკველი და ღრმა გაყინვა',
+        paragraphs: [
+          'ცივ ზეგანზე გრუნტი ღრმად იყინება, ამიტომ საძირკვლის ძირი გაყინვის სიღრმეზე ქვემოთ უნდა იყოს, ან გამოყენებულ იქნეს დათბუნებული საძირკვლის გადაწყვეტა. ამას კონსტრუქტორი გრუნტის და პროექტის მიხედვით წყვეტს.',
+          'ზეგნის ზოგ ნაწილში გრუნტი ქვიანია, ტბის და ჭაობიანი ადგილების ახლოს კი შეიძლება სველი იყოს. გეოლოგიური კვლევა აჩვენებს, რა საძირკველი სჭირდება კონკრეტულ ნაკვეთს.',
+        ],
+      },
+      {
+        h2: '3. თბოიზოლაცია, ფანჯრები და გათბობა',
+        paragraphs: [
+          'წალკაში სახლის კომფორტი პირველ რიგში დათბუნებაზეა დამოკიდებული: კედლები, სახურავი, პირველი სართულის იატაკი და საძირკვლის ზედა ნაწილი უწყვეტად უნდა იყოს დათბუნებული, თბოხიდების გარეშე. ფანჯრები კარგი მინაპაკეტით და სწორი მონტაჟით უნდა იყოს.',
+          'გათბობის სისტემა ისე უნდა შეირჩეს, რომ ხანგრძლივ ზამთარს გაუძლოს და სახლის ცარიელი დგომისას მილები არ გაიყინოს. ზოგ სოფელში ბუნებრივი აირი შეიძლება არ იყოს, ამიტომ ენერგიის წყარო წინასწარ უნდა გაირკვეს.',
+        ],
+      },
+      {
+        h2: '4. სახურავი, თოვლი და ქარი',
+        paragraphs: [
+          'სახურავი თოვლის დიდ დატვირთვას და ძლიერ ქარს უნდა გაუძლოს. ამისთვის მნიშვნელოვანია კონსტრუქციის გაანგარიშება, გადახურვის საიმედო დამაგრება, ქარნიზის და ღარების სწორი დეტალები და თოვლის შემაკავებლები შესასვლელის თავზე.',
+        ],
+      },
+      {
+        h2: '5. მოკლე სამშენებლო სეზონი',
+        paragraphs: [
+          'ზეგანზე გარე სამუშაოების სეზონი მოკლეა, ამიტომ პროექტი, ნებართვა, ხარჯთაღრიცხვა და მასალების მიწოდება წინასწარ, ზამთარში უნდა მომზადდეს. თბილი თვეების დადგომისთანავე საძირკველი და კარკასი უნდა დაიწყოს, რომ სახლი ზამთრამდე დაიხუროს.',
+          'შიდა სამუშაოები შეიძლება ზამთარშიც გაგრძელდეს, თუ სახლი დახურულია და თბება.',
+        ],
+      },
+      {
+        h2: '6. აგარაკი, სასტუმრო თუ მუდმივი სახლი',
+        paragraphs: [
+          'ტბასთან ახლოს ბევრი აშენებს აგარაკს ან საოჯახო სასტუმროს. ზაფხულის აგარაკისთვის მოთხოვნები უფრო მარტივია, მთელი წლის სახლისთვის ან სასტუმროსთვის კი საჭიროა სრული დათბუნება, საიმედო გათბობა, წყალმომარაგება და ზამთარში მისადგომი გზა.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ წალკაში',
+        paragraphs: [
+          'BAU BILD სამუშაოს ნაკვეთის დათვალიერებით იწყებს: ვამოწმებთ გრუნტს, ქარის მიმართულებას, მისასვლელს და კომუნიკაციებს, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. სამუშაო გრაფიკს ზეგნის სეზონს ვუსადაგებთ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას წალკაში?',
+        a: 'გრძელი და ცივი ზამთარი, ძლიერი ქარი, ღრმა გაყინვა, თოვლის დატვირთვა სახურავზე და მოკლე სამშენებლო სეზონი. საჭიროა კარგი დათბუნება, სწორი საძირკველი და წინასწარი დაგეგმვა.',
+      },
+      {
+        q: 'როდის ჯობს მშენებლობის დაწყება წალკაში?',
+        a: 'გარე სამუშაოები თბილ სეზონზე უნდა დაიწყოს, ხოლო პროექტი, ნებართვა და ხარჯთაღრიცხვა ზამთარში მომზადდეს, რომ სახლი ზამთრამდე დაიხუროს.',
+      },
+      {
+        q: 'როგორ დავიცვა სახლი ქარისგან და სიცივისგან?',
+        a: 'კომპაქტური ფორმით, ქარისგან დაცული შესასვლელით, ფანჯრებით მზიან მხარეს, უწყვეტი დათბუნებით და კარგი ფანჯრებით.',
+      },
+      {
+        q: 'შეიძლება წალკაში მთელი წლის სახლის აშენება?',
+        a: 'დიახ, თუ სახლი სრულად დათბუნებულია, აქვს საიმედო გათბობა და წყალმომარაგება, და ზამთარში მისადგომია.',
+      },
+      {
+        q: 'მუშაობთ წალკაში?',
+        a: 'დიახ. ვაშენებთ სახლებს და საოჯახო სასტუმროებს ქვემო ქართლში და საქართველოს მთიან რეგიონებში. ვიწყებთ ნაკვეთის დათვალიერებით და ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-marneuli', 'house-construction-khashuri', 'energy-efficient-house'],
   },
 ];
 
@@ -15770,7 +15863,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'choosing-a-plot', 'house-construction-cost'],
+    related: ['house-construction-tsalka', 'country-house', 'house-construction-cost'],
   },
   {
     slug: GUIDE_SLUGS[82],
@@ -17910,6 +18003,87 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['garage-construction', 'warehouse-construction', 'commercial-fit-out'],
+  },
+  {
+    slug: GUIDE_SLUGS[108],
+    metaTitle: 'House Construction in Tsalka: High Plateau and Long Winters',
+    metaDescription:
+      'Building a house in Tsalka and the plateau villages: long cold winters, strong winds, deep frost and foundations, insulation and heating, snow loads on the roof, a short building season, and country houses by the lake.',
+    h1: 'House Construction in Tsalka: Plateau Climate, Wind and Frost',
+    lead: 'Tsalka lies on the high plateau of Kvemo Kartli, around the Tsalka reservoir. For many it is a calm, beautiful place for a country house or guesthouse, but the plateau climate is very different from Tbilisi: winters are long and cold, winds are strong and the building season is short. This page explains what to consider when building a house in Tsalka.',
+    published: '2026-12-24',
+    sections: [
+      {
+        h2: '1. Climate: long winters and strong wind',
+        paragraphs: [
+          'On the plateau, winter is much colder and longer than in Tbilisi, and in open places the wind makes it feel colder still. The shape, orientation and window layout of the house should use the sheltered side and keep heat in.',
+          'A compact house, a sheltered entrance and windows on the sunny side significantly reduce heating costs in winter.',
+        ],
+      },
+      {
+        h2: '2. Foundations and deep frost',
+        paragraphs: [
+          'On a cold plateau the ground freezes deeply, so the base of the foundation must sit below frost depth, or an insulated foundation solution must be used. The structural engineer decides this based on the soil and design.',
+          'In parts of the plateau the ground is stony, while near the lake and marshy areas it can be wet. A geotechnical survey shows what foundation a specific plot needs.',
+        ],
+      },
+      {
+        h2: '3. Insulation, windows and heating',
+        paragraphs: [
+          'In Tsalka a house’s comfort depends first of all on insulation: walls, roof, ground floor and the top of the foundation should be insulated continuously, without thermal bridges. Windows need good glazing and correct installation.',
+          'The heating system should be chosen to cope with a long winter and to keep pipes from freezing when the house stands empty. Some villages may have no natural gas, so the energy source should be clarified in advance.',
+        ],
+      },
+      {
+        h2: '4. Roof, snow and wind',
+        paragraphs: [
+          'The roof must carry heavy snow loads and strong winds. Structural calculation, secure fixing of the roofing, correct eaves and gutter details, and snow guards over the entrance all matter.',
+        ],
+      },
+      {
+        h2: '5. A short building season',
+        paragraphs: [
+          'On the plateau the season for outdoor work is short, so the design, permit, estimate and material deliveries should be prepared in advance, in winter. As soon as the warm months arrive, foundations and frame should start so the house is closed in before winter.',
+          'Interior work can continue in winter if the house is closed in and heated.',
+        ],
+      },
+      {
+        h2: '6. Country house, guesthouse or permanent home',
+        paragraphs: [
+          'Near the lake many people build a country house or a family guesthouse. A summer house has simpler needs; a year-round home or guesthouse needs full insulation, reliable heating, water supply and winter road access.',
+        ],
+      },
+      {
+        h2: '7. How we work in Tsalka',
+        paragraphs: [
+          'BAU BILD starts with a plot visit: we check the ground, wind direction, access and utilities, listen to your goals and prepare a detailed estimate. We fit the work schedule to the plateau season.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Tsalka?',
+        a: 'Long cold winters, strong wind, deep frost, snow loads on the roof and a short building season. You need good insulation, the right foundation and early planning.',
+      },
+      {
+        q: 'When is the best time to start building in Tsalka?',
+        a: 'Outdoor work should start in the warm season, while the design, permit and estimate are prepared in winter, so the house is closed in before the next winter.',
+      },
+      {
+        q: 'How do I protect a house from wind and cold?',
+        a: 'With a compact shape, a sheltered entrance, windows on the sunny side, continuous insulation and good windows.',
+      },
+      {
+        q: 'Can I build a year-round home in Tsalka?',
+        a: 'Yes, if the house is fully insulated, has reliable heating and water supply, and can be reached in winter.',
+      },
+      {
+        q: 'Do you work in Tsalka?',
+        a: 'Yes. We build houses and family guesthouses in Kvemo Kartli and Georgia’s mountain regions, starting with a plot visit and an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-marneuli', 'house-construction-khashuri', 'energy-efficient-house'],
   },
 ];
 
