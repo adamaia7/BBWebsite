@@ -136,6 +136,7 @@ export const GUIDE_SLUGS = [
   'bakery-renovation',
   'office-building-construction',
   'house-construction-chakvi',
+  'winter-interior-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1939,6 +1940,13 @@ const ka: Guide[] = [
           'ასევე ცალკე შეიძლება იყოს მასალები, სანტექნიკის და კარების მონტაჟი, ფანჯრები და ავეჯი. ამიტომ ორი „კვადრატულობით“ ფასი ერთმანეთს მხოლოდ მაშინ შეადარეთ, როცა ორივე შეთავაზებაში სამუშაოების ერთნაირი ჩამონათვალია.',
         ],
       },
+      {
+        h2: '10. რემონტი კვადრატულობით: როგორ შევადაროთ ორი შეთავაზება',
+        paragraphs: [
+          'როცა ორი კომპანია რემონტს კვადრატულობით აფასებს, ჯერ გაარკვიეთ, ერთსა და იმავე ფართს ზომავენ თუ არა: ბინის იატაკის ფართს თუ კედლების და ჭერის ზედაპირს. შემდეგ შეადარეთ, რომელი სამუშაოები შედის თითოეულ შეთავაზებაში: ინჟინერია, სველი წერტილები, მოჭიმვა, ნაგვის გატანა და მასალები.',
+          'ყველაზე სანდო შედარება დეტალური ხარჯთაღრიცხვაა, სადაც თითოეული სამუშაო ცალკე წერია. ასე ჩანს, რა არის კოსმეტიკური და რა კაპიტალური რემონტის ნაწილი, და რა შეიძლება მოგვიანებით დამატებით ხარჯად იქცეს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1973,9 +1981,13 @@ const ka: Guide[] = [
         q: 'რა არ შედის ხშირად რემონტის ფასში კვადრატულობით?',
         a: 'ხშირად ცალკე ითვლება დაშლა და ნარჩენების გატანა, ელექტროგაყვანილობა და წყალსადენი, კედლების გასწორება, ჰიდროიზოლაცია, მასალები და მონტაჟის ზოგი სამუშაო. ეს წინასწარ უნდა დაზუსტდეს.',
       },
+      {
+        q: 'როგორ შევადარო რემონტის ფასი კვადრატულობით ორ კომპანიაში?',
+        a: 'შეამოწმეთ, რომელ ფართს ზომავს თითოეული და რომელი სამუშაოები და მასალები შედის ფასში. საუკეთესო შედარებას დეტალური ხარჯთაღრიცხვა იძლევა.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-18',
+    updated: '2026-12-25',
     related: ['renovation-timeline-factors', 'renovation-cost-factors', 'common-renovation-mistakes'],
   },
   {
@@ -2540,7 +2552,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-09',
-    related: ['house-construction-borjomi-bakuriani', 'house-construction-stages', 'roof-repair'],
+    related: ['winter-interior-renovation', 'house-construction-borjomi-bakuriani', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[25],
@@ -9811,6 +9823,86 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['renovation-construction-batumi', 'house-on-slope', 'house-drainage'],
   },
+  {
+    slug: GUIDE_SLUGS[112],
+    metaTitle: 'რემონტი ზამთარში: რა შიდა სამუშაოები შეიძლება და როგორ',
+    metaDescription:
+      'ბინის და სახლის შიდა რემონტი ზამთარში: რომელი სამუშაოები გამოდის კარგად, გათბობა და ტენი, მოჭიმვის და ბათქაშის შრობა, ვენტილაცია, ფანჯრების შეცვლა და მასალების შენახვა.',
+    h1: 'რემონტი ზამთარში: შიდა სამუშაოები, გათბობა და შრობა',
+    lead: 'ბევრს ჰგონია, რომ რემონტი ზამთარში უნდა გადაიდოს. სინამდვილეში შიდა სამუშაოების დიდი ნაწილი ზამთარშიც კარგად კეთდება, თუ ოთახი თბება, ტენი კონტროლდება და მასალები სწორად ინახება. ზამთარი ხშირად მოსახერხებელიც არის: შემსრულებლები ნაკლებად დატვირთულები არიან და გაზაფხულისთვის ბინა მზად იქნება.',
+    published: '2026-12-25',
+    sections: [
+      {
+        h2: '1. რომელი სამუშაოები გამოდის ზამთარში',
+        paragraphs: [
+          'ზამთარში კარგად კეთდება ელექტროობა და სანტექნიკა, თაბაშირ-მუყაოს ტიხრები და ჭერები, კედლების მომზადება, კაფელი, ლამინატი და პარკეტი, შეღებვა, კარები და სამზარეულოს ავეჯის მონტაჟი.',
+          'სველი პროცესები, როგორიცაა ბათქაში, მოჭიმვა და ფითხი, ზამთარშიც შეიძლება, მაგრამ მათ სჭირდება სტაბილური სითბო და კარგი ვენტილაცია, რომ სწორად გაშრეს.',
+        ],
+      },
+      {
+        h2: '2. გათბობა რემონტის დროს',
+        paragraphs: [
+          'მასალების უმეტესობას დამუშავებისა და შრობისას დადებითი ტემპერატურა სჭირდება. თუ ბინაში გათბობა ჯერ არ არის, საჭიროა დროებითი გამათბობლები და ოთახის ტემპერატურის მუდმივი კონტროლი, ღამითაც.',
+          'ცეცხლოვანი ან აირის გამათბობლები დახურულ სივრცეში ტენს და წვის პროდუქტებს გამოყოფს, ამიტომ ელექტრო გამათბობლები და განიავება უფრო უსაფრთხოა.',
+        ],
+      },
+      {
+        h2: '3. ტენი და შრობა',
+        paragraphs: [
+          'ზამთარში ფანჯრები დახურულია და სველი სამუშაოების ტენი ოთახში რჩება. ეს ანელებს შრობას და ზრდის ობის და კონდენსატის რისკს ფანჯრებსა და კუთხეებში.',
+          'შრობას ეხმარება მოკლე, ხშირი განიავება, ტენის შთამნთქმელი მოწყობილობა და იმის მოთმენა, რომ მოჭიმვა და ბათქაში მწარმოებლის მითითებისამებრ გაშრეს, სანამ მასზე იატაკს ან საღებავს დაადებთ.',
+        ],
+      },
+      {
+        h2: '4. ფანჯრების და კარების შეცვლა',
+        paragraphs: [
+          'ფანჯრის შეცვლა ზამთარშიც შეიძლება, თუ სამუშაო ოთახ-ოთახ კეთდება და ღიობი დიდხანს არ რჩება ღია. სამონტაჟო ქაფს და ჰერმეტიკებს აქვთ ტემპერატურის ზღვარი, რომელიც უნდა დაცული იყოს.',
+        ],
+      },
+      {
+        h2: '5. მასალების მიტანა და შენახვა',
+        paragraphs: [
+          'საღებავები, წებოები, ფითხი და ზოგი ნარევი ყინვას ვერ იტანს. ისინი თბილ ოთახში უნდა ინახებოდეს და გამოყენებამდე ოთახის ტემპერატურას მიეჩვიოს. ლამინატს და პარკეტს მონტაჟამდე ოთახში დაყოვნება სჭირდება.',
+        ],
+      },
+      {
+        h2: '6. რემონტი ბინაში ცხოვრებისას ზამთარში',
+        paragraphs: [
+          'თუ რემონტის დროს ბინაში ცხოვრობთ, სამუშაო ზონები ცალკე უნდა გამოიყოს, ერთი ოთახი თბილი და სუფთა უნდა დარჩეს, ხოლო ცენტრალური გათბობის ან ქვაბის გამორთვა წინასწარ დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვგეგმავთ ზამთრის რემონტს',
+        paragraphs: [
+          'BAU BILD ზამთრის რემონტს ობიექტის დათვალიერებით იწყებს: ვამოწმებთ გათბობას, ფანჯრებს, ელექტროობის სიმძლავრეს გამათბობლებისთვის და ვადგენთ სამუშაოების თანმიმდევრობას, რომ სველი და მშრალი სამუშაოები ერთმანეთს არ შეუშალოს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება რემონტი ზამთარში?',
+        a: 'დიახ. შიდა სამუშაოების უმეტესობა ზამთარშიც კეთდება, თუ ოთახი თბება, ტენი კონტროლდება და მასალები სწორად ინახება.',
+      },
+      {
+        q: 'რომელი სამუშაოებია ზამთარში რთული?',
+        a: 'სველი პროცესები, როგორიცაა ბათქაში და მოჭიმვა, რომლებსაც სტაბილური სითბო და ვენტილაცია სჭირდება, და გარე სამუშაოები.',
+      },
+      {
+        q: 'როგორ გავაშრო მოჭიმვა ზამთარში?',
+        a: 'სტაბილური გათბობით, მოკლე და ხშირი განიავებით და საჭიროებისას ტენის შთამნთქმელით. იატაკის დაგება მხოლოდ სრული შრობის შემდეგ.',
+      },
+      {
+        q: 'შეიძლება ფანჯრების შეცვლა ზამთარში?',
+        a: 'დიახ, თუ სამუშაო ოთახ-ოთახ კეთდება და სამონტაჟო მასალების ტემპერატურის მოთხოვნები დაცულია.',
+      },
+      {
+        q: 'აკეთებთ რემონტს ზამთარში?',
+        a: 'დიახ. ვიწყებთ დათვალიერებით, ვამოწმებთ გათბობას და ვამზადებთ ხარჯთაღრიცხვას და სამუშაოების გეგმას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['winter-construction', 'renovating-while-living', 'floor-screed'],
+  },
 ];
 
 const en: Guide[] = [
@@ -11721,7 +11813,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-borjomi-bakuriani', 'house-construction-stages', 'roof-repair'],
+    related: ['winter-interior-renovation', 'house-construction-borjomi-bakuriani', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[25],
@@ -18646,6 +18738,86 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-batumi', 'house-on-slope', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[112],
+    metaTitle: 'Renovating in Winter: Which Interior Work Is Possible and How',
+    metaDescription:
+      'Interior renovation of an apartment or house in winter: which work goes well, heating and humidity, drying screed and plaster, ventilation, window replacement and storing materials.',
+    h1: 'Renovating in Winter: Interior Work, Heating and Drying',
+    lead: 'Many people think renovation should wait until spring. In fact most interior work goes well in winter, as long as the space is heated, humidity is controlled and materials are stored properly. Winter can even be convenient: contractors are less busy and the home is ready by spring.',
+    published: '2026-12-25',
+    sections: [
+      {
+        h2: '1. Which work goes well in winter',
+        paragraphs: [
+          'Electrical and plumbing work, plasterboard partitions and ceilings, wall preparation, tiling, laminate and parquet, painting, doors and kitchen installation all go well in winter.',
+          'Wet trades such as plaster, screed and filler are possible too, but they need steady heat and good ventilation to dry properly.',
+        ],
+      },
+      {
+        h2: '2. Heating during renovation',
+        paragraphs: [
+          'Most materials need above-freezing temperatures while being applied and drying. If the apartment has no heating yet, temporary heaters and constant temperature control, including at night, are needed.',
+          'Flame or gas heaters release moisture and combustion products indoors, so electric heaters and airing are safer.',
+        ],
+      },
+      {
+        h2: '3. Humidity and drying',
+        paragraphs: [
+          'In winter windows stay closed and moisture from wet work stays inside. That slows drying and raises the risk of mould and condensation on windows and in corners.',
+          'Short, frequent airing, a dehumidifier and patience help: let screed and plaster dry as the manufacturer specifies before laying flooring or paint on top.',
+        ],
+      },
+      {
+        h2: '4. Replacing windows and doors',
+        paragraphs: [
+          'Windows can be replaced in winter if the work goes room by room and openings are not left open for long. Fitting foam and sealants have temperature limits that must be respected.',
+        ],
+      },
+      {
+        h2: '5. Delivering and storing materials',
+        paragraphs: [
+          'Paints, adhesives, fillers and some mixes cannot tolerate frost. Keep them in a heated room and let them reach room temperature before use. Laminate and parquet need to acclimatise in the room before installation.',
+        ],
+      },
+      {
+        h2: '6. Living at home during a winter renovation',
+        paragraphs: [
+          'If you live in the apartment during the work, separate the work zones, keep one room warm and clean, and plan any shutdown of central heating or the boiler in advance.',
+        ],
+      },
+      {
+        h2: '7. How we plan a winter renovation',
+        paragraphs: [
+          'BAU BILD starts a winter renovation with a site visit: we check heating, windows and electrical capacity for heaters, and set the order of work so wet and dry trades do not get in each other’s way.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can you renovate in winter?',
+        a: 'Yes. Most interior work can be done in winter if the space is heated, humidity is controlled and materials are stored properly.',
+      },
+      {
+        q: 'Which work is harder in winter?',
+        a: 'Wet trades such as plaster and screed, which need steady heat and ventilation, and exterior work.',
+      },
+      {
+        q: 'How do I dry screed in winter?',
+        a: 'With steady heating, short and frequent airing and a dehumidifier if needed. Lay flooring only once it is fully dry.',
+      },
+      {
+        q: 'Can windows be replaced in winter?',
+        a: 'Yes, if the work goes room by room and the fitting materials’ temperature requirements are met.',
+      },
+      {
+        q: 'Do you renovate in winter?',
+        a: 'Yes. We start with a site visit, check the heating and prepare an estimate and work plan.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['winter-construction', 'renovating-while-living', 'floor-screed'],
   },
 ];
 
