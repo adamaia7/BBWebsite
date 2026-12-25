@@ -135,6 +135,7 @@ export const GUIDE_SLUGS = [
   'house-construction-tsalka',
   'bakery-renovation',
   'office-building-construction',
+  'house-construction-chakvi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3313,7 +3314,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[33],
-    metaTitle: 'რემონტი და მშენებლობა ბათუმში | BAU BILD',
+    metaTitle: 'რემონტი და მშენებლობა ბათუმში: ნესტი, ზღვა და ახალი კორპუსები | BAU BILD',
     metaDescription:
       'ბინის რემონტი და სახლის მშენებლობა ბათუმში: ტენიანი კლიმატი და ბევრი ნალექი, ზღვის მარილიანი ჰაერი, ვენტილაცია და ობი, ახალ კორპუსებში რემონტი და გასაქირავებელი ბინები.',
     h1: 'რემონტი და მშენებლობა ბათუმში: რით განსხვავდება ზღვისპირა ქალაქი',
@@ -3369,6 +3370,13 @@ const ka: Guide[] = [
           'თუ ბინის მეპატრონე სხვა ქალაქში ან ქვეყანაშია, სამუშაოს მიმდინარეობის შესახებ ინფორმაციას რეგულარულად ვაწვდით.',
         ],
       },
+      {
+        h2: '8. ბინის რემონტი ბათუმში: რა ეტაპებით მიმდინარეობს',
+        paragraphs: [
+          'ბათუმში ბინის რემონტი ჩვეულებრივ დათვალიერებით იწყება: ვამოწმებთ ნესტის კვალს, ფანჯრებს, ვენტილაციას და დეველოპერის დატოვებულ კომუნიკაციებს. შემდეგ მზადდება გეგმა და ხარჯთაღრიცხვა, სადაც ტენმედეგი მასალები და ვენტილაციის გადაწყვეტები ცალკეა გათვალისწინებული.',
+          'სამუშაო ინჟინერიით იწყება, მერე კედლები, მოჭიმვა და სველი წერტილების ჰიდროიზოლაცია, ბოლოს კი მოპირკეთება და ავეჯი. ნესტიან კლიმატში შრობის დრო უნდა დაცული იყოს, რომ მოპირკეთების ქვეშ ტენი არ დარჩეს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3387,9 +3395,14 @@ const ka: Guide[] = [
         q: 'აკეთებთ რემონტს და მშენებლობას ბათუმში?',
         a: 'დიახ. BAU BILD მუშაობს თბილისში და საქართველოს სხვა ქალაქებში, მათ შორის ბათუმში. დაგვიკავშირდით, ვნახავთ ობიექტს და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რა თანმიმდევრობით კეთდება ბინის რემონტი ბათუმში?',
+        a: 'დათვალიერება და ხარჯთაღრიცხვა, ინჟინერია, კედლები და მოჭიმვა, სველი წერტილების ჰიდროიზოლაცია და ბოლოს მოპირკეთება. ნესტიან კლიმატში შრობის დრო განსაკუთრებით უნდა დაიცვას.',
+      },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-poti', 'renovation-construction-kutaisi', 'new-build-renovation'],
+    updated: '2026-12-25',
+    related: ['house-construction-chakvi', 'renovation-construction-poti', 'new-build-renovation'],
   },
   {
     slug: GUIDE_SLUGS[34],
@@ -9718,6 +9731,86 @@ const ka: Guide[] = [
     service: 'commercial-construction',
     related: ['office-renovation', 'apartment-building-construction', 'commercial-fit-out'],
   },
+  {
+    slug: GUIDE_SLUGS[111],
+    metaTitle: 'სახლის მშენებლობა ჩაქვსა და მახინჯაურში: ზღვა, ფერდობი და წვიმა',
+    metaDescription:
+      'სახლის მშენებლობა ჩაქვში, მახინჯაურში და ბათუმის ჩრდილოეთ სანაპიროზე: ძლიერი ნალექი და ნესტი, ფერდობები და საყრდენი კედლები, წყლის არინება, ზღვის მარილიანი ჰაერი, ვენტილაცია, მასალები და გასაქირავებელი სახლი.',
+    h1: 'სახლის მშენებლობა ჩაქვსა და მახინჯაურში: ზღვის კლიმატი და ფერდობები',
+    lead: 'ჩაქვი და მახინჯაური ბათუმის ჩრდილოეთით, ზღვასა და მწვანე ფერდობებს შორის მდებარეობს. აქ ბევრი აშენებს სახლს ცხოვრებისთვის, დასასვენებლად ან გასაქირავებლად, მაგრამ ადგილის კლიმატი და რელიეფი მშენებლობას თავის მოთხოვნებს უყენებს: ძლიერი წვიმა, მუდმივი ნესტი, ფერდობიანი ნაკვეთები და ზღვის მარილიანი ჰაერი.',
+    published: '2026-12-25',
+    sections: [
+      {
+        h2: '1. ნალექი და მუდმივი ნესტი',
+        paragraphs: [
+          'აჭარის სანაპირო საქართველოს ერთ-ერთი ყველაზე წვიმიანი ადგილია. ეს ნიშნავს, რომ სახურავი, ფასადი, ფანჯრები და საძირკველი წყლისგან განსაკუთრებით კარგად უნდა იყოს დაცული, ხოლო ღარები და წყალსაწრეტი მილები დიდ ნაკადს უნდა იტევდეს.',
+          'მაღალი ტენიანობის გამო კედლებმა და იატაკმა ტენი არ უნდა დააგროვოს. მასალები და ფენების თანმიმდევრობა ისე უნდა შეირჩეს, რომ კონსტრუქციაში კონდენსაცია არ წარმოიქმნას.',
+        ],
+      },
+      {
+        h2: '2. ფერდობები და საყრდენი კედლები',
+        paragraphs: [
+          'ჩაქვის და მახინჯაურის ბევრი ნაკვეთი ფერდობზეა. ასეთ ადგილას საჭიროა გეოლოგიური კვლევა, საძირკვლის სწორი ტიპი და ხშირად საყრდენი კედლები, რომლებიც გრუნტს და წყალს უძლებს.',
+          'წვიმიან კლიმატში ფერდობის მდგრადობა პირველ რიგში წყლის არინებაზეა დამოკიდებული: ნაკვეთის ზედა მხარეს წყალგამყვანი არხი, საყრდენი კედლის უკან დრენაჟი და წყლის უსაფრთხოდ გაყვანა.',
+        ],
+      },
+      {
+        h2: '3. წყლის არინება და დრენაჟი',
+        paragraphs: [
+          'სახლის გარშემო დრენაჟი, საძირკვლის ჰიდროიზოლაცია და ეზოს ქანობი სახლიდან გარეთ აუცილებელია. ძლიერი წვიმის დროს წყალი ეზოში არ უნდა ჩერდებოდეს და არც მეზობლის ნაკვეთზე უნდა მიედინებოდეს.',
+        ],
+      },
+      {
+        h2: '4. ზღვის ჰაერი და მასალები',
+        paragraphs: [
+          'ზღვასთან ახლოს მარილიანი ჰაერი ლითონს კოროზიას აჩქარებს. ლითონის კონსტრუქციები, მოაჯირები, სამაგრები და სახურავის ელემენტები კოროზიისგან დაცული უნდა იყოს, ფასადის საღებავი და ბათქაში კი ტენს და მარილს უნდა უძლებდეს.',
+        ],
+      },
+      {
+        h2: '5. ვენტილაცია და ობის პრევენცია',
+        paragraphs: [
+          'ნესტიან კლიმატში ვენტილაცია მთავარი დაცვაა ობისგან. საჭიროა გამწოვი აბაზანაში და სამზარეულოში, ოთახების რეგულარული განიავება და, დახურული სახლისთვის, ტენის მართვის მოწყობილობა.',
+          'თუ სახლი ზამთარში დიდხანს დაკეტილია, ვენტილაცია და მცირე გათბობა ობის და ნესტის გაჩენას აფერხებს.',
+        ],
+      },
+      {
+        h2: '6. სახლი ცხოვრებისთვის თუ გასაქირავებლად',
+        paragraphs: [
+          'სანაპიროზე ბევრი სახლი ნაწილობრივ ან მთლიანად გასაქირავებლად შენდება. ასეთ შემთხვევაში ღირს ცალკე შესასვლელები, მარტივად მოსავლელი და გამძლე მასალები და ტერასა ან აივანი ზღვის ხედით.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ აჭარის სანაპიროზე',
+        paragraphs: [
+          'BAU BILD სამუშაოს ნაკვეთის დათვალიერებით იწყებს: ვამოწმებთ ფერდობს, წყლის მოძრაობას, მისასვლელს და კომუნიკაციებს, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. ვაძლევთ რეკომენდაციას გეოლოგიური კვლევისა და პროექტის შესახებ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას ჩაქვში?',
+        a: 'ძლიერი ნალექი და ნესტი, ფერდობიანი ნაკვეთები, წყლის არინება, ზღვის მარილიანი ჰაერი და ვენტილაცია. პირველი ნაბიჯი გეოლოგიური კვლევაა.',
+      },
+      {
+        q: 'სჭირდება ფერდობზე სახლს საყრდენი კედელი?',
+        a: 'ხშირად დიახ. საყრდენი კედელი გრუნტს აკავებს, მის უკან კი დრენაჟი წყალს აშორებს. ზუსტ გადაწყვეტას გეოლოგიური კვლევა და პროექტი განსაზღვრავს.',
+      },
+      {
+        q: 'როგორ დავიცვა სახლი ნესტისგან ზღვასთან?',
+        a: 'საძირკვლის ჰიდროიზოლაციით, დრენაჟით, კარგი სახურავით და ღარებით, ტენგამტარი მასალებით და კარგი ვენტილაციით.',
+      },
+      {
+        q: 'რა მასალები ჯობს ზღვასთან?',
+        a: 'კოროზიისგან დაცული ლითონი, ტენის და მარილის მიმართ მედეგი ფასადის საღებავი და ბათქაში, და ტენმედეგი შიდა მოპირკეთება.',
+      },
+      {
+        q: 'მუშაობთ ჩაქვსა და მახინჯაურში?',
+        a: 'დიახ. ვაშენებთ სახლებს და ვაკეთებთ რემონტს აჭარაში. ვიწყებთ ნაკვეთის დათვალიერებით და ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-batumi', 'house-on-slope', 'house-drainage'],
+  },
 ];
 
 const en: Guide[] = [
@@ -12365,7 +12458,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-construction-poti', 'renovation-construction-kutaisi', 'new-build-renovation'],
+    related: ['house-construction-chakvi', 'renovation-construction-poti', 'new-build-renovation'],
   },
   {
     slug: GUIDE_SLUGS[34],
@@ -18473,6 +18566,86 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['office-renovation', 'apartment-building-construction', 'commercial-fit-out'],
+  },
+  {
+    slug: GUIDE_SLUGS[111],
+    metaTitle: 'House Construction in Chakvi and Makhinjauri: Sea, Slopes and Rain',
+    metaDescription:
+      'Building a house in Chakvi, Makhinjauri and on the coast north of Batumi: heavy rainfall and damp, slopes and retaining walls, drainage, salty sea air, ventilation, materials and rental houses.',
+    h1: 'House Construction in Chakvi and Makhinjauri: Coastal Climate and Slopes',
+    lead: 'Chakvi and Makhinjauri lie north of Batumi, between the sea and green hillsides. Many people build here to live, holiday or rent out, but the climate and terrain set their own demands: heavy rain, constant damp, sloping plots and salty sea air.',
+    published: '2026-12-25',
+    sections: [
+      {
+        h2: '1. Rainfall and constant damp',
+        paragraphs: [
+          'The Adjara coast is one of the rainiest places in Georgia. That means the roof, facade, windows and foundation must be especially well protected from water, and gutters and downpipes must handle large flows.',
+          'Because of high humidity, walls and floors must not trap moisture. Materials and layer order should be chosen so that condensation does not form inside the structure.',
+        ],
+      },
+      {
+        h2: '2. Slopes and retaining walls',
+        paragraphs: [
+          'Many plots in Chakvi and Makhinjauri are on slopes. Such sites need a geotechnical survey, the right foundation type and often retaining walls that withstand soil and water pressure.',
+          'In a rainy climate, slope stability depends first of all on drainage: a cut-off drain on the upper side of the plot, drainage behind retaining walls and safe discharge of the water.',
+        ],
+      },
+      {
+        h2: '3. Drainage and water management',
+        paragraphs: [
+          'Drainage around the house, foundation waterproofing and a yard sloping away from the house are essential. In heavy rain, water must not pool in the yard or run onto the neighbour’s plot.',
+        ],
+      },
+      {
+        h2: '4. Sea air and materials',
+        paragraphs: [
+          'Near the sea, salty air speeds up corrosion of metal. Steel structures, railings, fixings and roof elements must be protected from corrosion, and facade paint and render must withstand moisture and salt.',
+        ],
+      },
+      {
+        h2: '5. Ventilation and mould prevention',
+        paragraphs: [
+          'In a damp climate, ventilation is the main defence against mould. You need extractors in the bathroom and kitchen, regular airing and, for a house that is closed up, humidity control.',
+          'If the house stays locked for long periods in winter, ventilation and low background heating slow the appearance of mould and damp.',
+        ],
+      },
+      {
+        h2: '6. A home or a rental house',
+        paragraphs: [
+          'On the coast, many houses are built partly or fully for rent. In that case separate entrances, durable easy-care materials and a terrace or balcony with a sea view are worth planning.',
+        ],
+      },
+      {
+        h2: '7. How we work on the Adjara coast',
+        paragraphs: [
+          'BAU BILD starts with a plot visit: we check the slope, water flow, access and utilities, listen to your goals and prepare a detailed estimate. We advise on the geotechnical survey and design.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Chakvi?',
+        a: 'Heavy rain and damp, sloping plots, drainage, salty sea air and ventilation. The first step is a geotechnical survey.',
+      },
+      {
+        q: 'Does a house on a slope need a retaining wall?',
+        a: 'Often, yes. A retaining wall holds the soil and drainage behind it carries water away. The exact solution comes from the geotechnical survey and design.',
+      },
+      {
+        q: 'How do I protect a house from damp by the sea?',
+        a: 'With foundation waterproofing, drainage, a good roof and gutters, vapour-open materials and good ventilation.',
+      },
+      {
+        q: 'Which materials are best near the sea?',
+        a: 'Corrosion-protected metal, facade paint and render resistant to moisture and salt, and moisture-resistant interior finishes.',
+      },
+      {
+        q: 'Do you work in Chakvi and Makhinjauri?',
+        a: 'Yes. We build and renovate houses in Adjara, starting with a plot visit and an estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-batumi', 'house-on-slope', 'house-drainage'],
   },
 ];
 
