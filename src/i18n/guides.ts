@@ -137,6 +137,7 @@ export const GUIDE_SLUGS = [
   'office-building-construction',
   'house-construction-chakvi',
   'winter-interior-renovation',
+  'january-construction-planning',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -765,6 +766,13 @@ const ka: Guide[] = [
           'როცა სამუშაოს ერთი კომპანია იღებს, ერთი პასუხისმგებელი პირი გყავთ, ხოლო ეტაპების კოორდინაცია და ხარისხის კონტროლი მის ვალდებულებაა. ცალკეულ ბრიგადებთან მუშაობისას ეს კოორდინაცია თქვენზე გადმოდის. აირჩიეთ ის ფორმატი, რომელიც თქვენს დროს და გამოცდილებას შეესაბამება.',
         ],
       },
+      {
+        h2: '11. სამშენებლო კომპანია თბილისში: რა ჰკითხოთ პირველ შეხვედრაზე',
+        paragraphs: [
+          'პირველ შეხვედრაზე ჰკითხეთ, ვინ ნახავს ობიექტს და ვინ მოამზადებს ხარჯთაღრიცხვას, ვინ იქნება ობიექტზე პასუხისმგებელი და როგორ მიიღებთ ინფორმაციას სამუშაოს მსვლელობაზე. ასევე გაარკვიეთ, რომელ სამუშაოებს ასრულებს კომპანია თავად და რომელს გადასცემს ქვეკონტრაქტორს.',
+          'სანდო სამშენებლო კომპანია ამ კითხვებს მშვიდად და კონკრეტულად პასუხობს და მზად არის ყველაფერი ხელშეკრულებაში ჩაწეროს. თუ პასუხები ზოგადია, ეს ნიშანია, რომ სჯობს სხვა შეთავაზებაც ნახოთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -791,9 +799,13 @@ const ka: Guide[] = [
         q: 'რით განსხვავდება სამშენებლო კომპანია ცალკეული ბრიგადისგან?',
         a: 'კომპანია მთელ პროცესს ერთი ხელშეკრულებით იღებს და ეტაპების კოორდინაციას და ხარისხის კონტროლს თავად უზრუნველყოფს, ბრიგადებთან კი ეს კოორდინაცია დამკვეთზე გადადის.',
       },
+      {
+        q: 'რა ვკითხო სამშენებლო კომპანიას თბილისში პირველ შეხვედრაზე?',
+        a: 'ვინ მოამზადებს ხარჯთაღრიცხვას, ვინ იქნება ობიექტზე პასუხისმგებელი, როგორ მიიღებთ ინფორმაციას და რომელ სამუშაოებს ასრულებს კომპანია თავად.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-18',
+    updated: '2026-12-25',
     related: ['construction-contract', 'construction-supervision', 'reading-an-estimate'],
   },
   {
@@ -1864,7 +1876,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-13',
-    related: ['choosing-a-plot', 'house-construction-stages', 'apartment-building-construction'],
+    related: ['january-construction-planning', 'choosing-a-plot', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[17],
@@ -9903,6 +9915,84 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['winter-construction', 'renovating-while-living', 'floor-screed'],
   },
+  {
+    slug: GUIDE_SLUGS[113],
+    metaTitle: 'მშენებლობის დაგეგმვა ზამთარში: რა მოვამზადოთ სეზონამდე',
+    metaDescription:
+      'როგორ გამოვიყენოთ ზამთარი სახლის მშენებლობის მოსამზადებლად: ნაკვეთი და გეოლოგია, პროექტი და ნებართვა, ხარჯთაღრიცხვა, შემსრულებლის შერჩევა, მასალები და სამუშაოების გრაფიკი გაზაფხულისთვის.',
+    h1: 'მშენებლობის დაგეგმვა ზამთარში: მზადება გაზაფხულის სეზონისთვის',
+    lead: 'სახლის მშენებლობა ხშირად გაზაფხულზე იწყება, მაგრამ მისი წარმატება ზამთარში წყდება. თუ იანვარ-თებერვალში პროექტი, ნებართვა, ხარჯთაღრიცხვა და შემსრულებელი მზად გაქვთ, სეზონის დასაწყისში პირდაპირ სამუშაოზე გადახვალთ და არა ქაღალდებზე.',
+    published: '2026-12-25',
+    sections: [
+      {
+        h2: '1. ნაკვეთი და გეოლოგიური კვლევა',
+        paragraphs: [
+          'პირველი ნაბიჯი ნაკვეთის შემოწმებაა: საზღვრები, მისასვლელი, კომუნიკაციები და გრუნტი. გეოლოგიური კვლევა საძირკვლის ტიპს და ხარჯს განსაზღვრავს, ამიტომ ის პროექტამდე უნდა გაკეთდეს.',
+          'ზამთარი კარგი დროა იმის სანახავად, სად დგება წყალი ნაკვეთზე და როგორ მოძრაობს ნალექი.',
+        ],
+      },
+      {
+        h2: '2. პროექტი და დიზაინი',
+        paragraphs: [
+          'არქიტექტურული და კონსტრუქციული პროექტი დროს მოითხოვს, განსაკუთრებით თუ რამდენიმე ვარიანტს ადარებთ. ზამთარში შეგიძლიათ მშვიდად გადაწყვიტოთ ოთახების განლაგება, სართულიანობა, მასალები და ინჟინერია.',
+        ],
+      },
+      {
+        h2: '3. ნებართვა და დოკუმენტები',
+        paragraphs: [
+          'მშენებლობის ნებართვას და საჭირო დოკუმენტებს დრო სჭირდება. სჯობს ეს პროცესი ზამთარში დაიწყოთ, რომ გაზაფხულზე სამუშაო დოკუმენტების მოლოდინში არ შეჩერდეს. კონკრეტულ მოთხოვნებს თქვენი მუნიციპალიტეტის პირობები განსაზღვრავს.',
+        ],
+      },
+      {
+        h2: '4. ხარჯთაღრიცხვა და ბიუჯეტი',
+        paragraphs: [
+          'პროექტის საფუძველზე მომზადებული დეტალური ხარჯთაღრიცხვა გაჩვენებთ, რა ღირს თითოეული ეტაპი: საძირკველი, კარკასი, სახურავი, ინჟინერია და მოპირკეთება. ასე შეგიძლიათ დაგეგმოთ ეტაპობრივი დაფინანსება და გადაწყვიტოთ, რომელ ეტაპამდე ააშენოთ პირველ სეზონზე.',
+        ],
+      },
+      {
+        h2: '5. შემსრულებლის შერჩევა',
+        paragraphs: [
+          'ზამთარში სამშენებლო კომპანიები ნაკლებად დატვირთულები არიან და მეტი დრო აქვთ ობიექტის სანახავად და დეტალური შეთავაზების მოსამზადებლად. შეადარეთ შეთავაზებები ერთნაირი სამუშაოს მოცულობით და შეათანხმეთ ხელშეკრულება სეზონის დაწყებამდე.',
+        ],
+      },
+      {
+        h2: '6. მასალები და გრაფიკი',
+        paragraphs: [
+          'გრაფიკი ეტაპების თანმიმდევრობას და ამინდზე დამოკიდებულ სამუშაოებს უნდა ითვალისწინებდეს: მიწის სამუშაოები და ბეტონი თბილ ამინდს სჭირდება, ზოგი მასალის მიწოდებას კი წინასწარი შეკვეთა. ამიტომ მთავარი მასალები და მიწოდების დრო წინასწარ უნდა შეთანხმდეს.',
+        ],
+      },
+      {
+        h2: '7. როგორ გეხმარებით მომზადებაში',
+        paragraphs: [
+          'BAU BILD მშენებლობის მომზადებას ნაკვეთის დათვალიერებით იწყებს. ვგეგმავთ ეტაპებს, ვამზადებთ დეტალურ ხარჯთაღრიცხვას და ვაძლევთ რეკომენდაციას გეოლოგიური კვლევის, პროექტის და ნებართვის შესახებ, რომ სეზონი დროულად დაიწყოს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რატომ ღირს მშენებლობის დაგეგმვა ზამთარში?',
+        a: 'პროექტს, ნებართვას, ხარჯთაღრიცხვას და შემსრულებლის შერჩევას დრო სჭირდება. თუ ეს ზამთარში მზად არის, გაზაფხულზე პირდაპირ სამუშაოს იწყებთ.',
+      },
+      {
+        q: 'რა უნდა გაკეთდეს პირველ რიგში?',
+        a: 'ნაკვეთის შემოწმება და გეოლოგიური კვლევა, რადგან ისინი საძირკველს და პროექტს განსაზღვრავს.',
+      },
+      {
+        q: 'როდის დავიწყო ნებართვის მომზადება?',
+        a: 'რაც შეიძლება ადრე, პროექტის მზადყოფნისთანავე. კონკრეტულ მოთხოვნებს მუნიციპალიტეტი განსაზღვრავს.',
+      },
+      {
+        q: 'შეიძლება მშენებლობის დაწყება ზამთარში?',
+        a: 'ზოგი სამუშაო, მაგალითად მომზადება და შიდა სამუშაოები დახურულ კარკასში, შესაძლებელია, მაგრამ მიწის სამუშაოებს და ბეტონს თბილი ამინდი ჯობს.',
+      },
+      {
+        q: 'გვეხმარებით მშენებლობის დაგეგმვაში?',
+        a: 'დიახ. ვიწყებთ ნაკვეთის დათვალიერებით, ვგეგმავთ ეტაპებს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-stages', 'building-permit-tbilisi', 'house-design'],
+  },
 ];
 
 const en: Guide[] = [
@@ -11202,7 +11292,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['choosing-a-plot', 'house-construction-stages', 'apartment-building-construction'],
+    related: ['january-construction-planning', 'choosing-a-plot', 'house-construction-stages'],
   },
   {
     slug: GUIDE_SLUGS[17],
@@ -18818,6 +18908,84 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['winter-construction', 'renovating-while-living', 'floor-screed'],
+  },
+  {
+    slug: GUIDE_SLUGS[113],
+    metaTitle: 'Planning Construction in Winter: What to Prepare Before the Season',
+    metaDescription:
+      'How to use winter to prepare a house build: plot and geotechnical survey, design and permit, estimate, choosing a contractor, materials and a work schedule for spring.',
+    h1: 'Planning Construction in Winter: Getting Ready for the Spring Season',
+    lead: 'House construction often starts in spring, but its success is decided in winter. If the design, permit, estimate and contractor are ready in January and February, you move straight to work at the start of the season instead of waiting on paperwork.',
+    published: '2026-12-25',
+    sections: [
+      {
+        h2: '1. Plot and geotechnical survey',
+        paragraphs: [
+          'The first step is checking the plot: boundaries, access, utilities and soil. A geotechnical survey determines the foundation type and cost, so it should come before the design.',
+          'Winter is a good time to see where water collects on the plot and how runoff moves.',
+        ],
+      },
+      {
+        h2: '2. Design',
+        paragraphs: [
+          'Architectural and structural design takes time, especially if you compare several options. In winter you can calmly decide the layout, number of floors, materials and building services.',
+        ],
+      },
+      {
+        h2: '3. Permit and documents',
+        paragraphs: [
+          'The building permit and required documents take time. It is better to start in winter so spring work does not stall waiting for paperwork. Specific requirements depend on your municipality.',
+        ],
+      },
+      {
+        h2: '4. Estimate and budget',
+        paragraphs: [
+          'A detailed estimate based on the design shows what each stage costs: foundation, frame, roof, services and finishes. That lets you plan staged financing and decide how far to build in the first season.',
+        ],
+      },
+      {
+        h2: '5. Choosing a contractor',
+        paragraphs: [
+          'In winter construction companies are less busy and have more time to visit the site and prepare a detailed offer. Compare offers on the same scope of work and agree the contract before the season starts.',
+        ],
+      },
+      {
+        h2: '6. Materials and schedule',
+        paragraphs: [
+          'The schedule should reflect the order of stages and weather-dependent work: earthworks and concrete need warm weather, and some materials need ordering in advance. Agree key materials and delivery times early.',
+        ],
+      },
+      {
+        h2: '7. How we help you prepare',
+        paragraphs: [
+          'BAU BILD starts construction planning with a plot visit. We plan the stages, prepare a detailed estimate and advise on the geotechnical survey, design and permit so the season starts on time.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Why plan construction in winter?',
+        a: 'Design, permit, estimate and choosing a contractor all take time. If they are ready in winter, you start work straight away in spring.',
+      },
+      {
+        q: 'What should be done first?',
+        a: 'Checking the plot and a geotechnical survey, because they determine the foundation and design.',
+      },
+      {
+        q: 'When should I start preparing the permit?',
+        a: 'As early as possible, once the design is ready. Specific requirements are set by the municipality.',
+      },
+      {
+        q: 'Can construction start in winter?',
+        a: 'Some work, such as site preparation and interior work in a closed frame, is possible, but earthworks and concrete are better done in warm weather.',
+      },
+      {
+        q: 'Do you help with construction planning?',
+        a: 'Yes. We start with a plot visit, plan the stages and prepare a detailed estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-stages', 'building-permit-tbilisi', 'house-design'],
   },
 ];
 
