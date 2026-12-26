@@ -140,6 +140,7 @@ export const GUIDE_SLUGS = [
   'january-construction-planning',
   'house-construction-kaspi',
   'outdoor-stairs-ramp',
+  'shop-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -884,6 +885,13 @@ const ka: Guide[] = [
           'ორივე შემთხვევაში სახლის მშენებლობა გრუნტის კვლევით, პროექტით და დეტალური ხარჯთაღრიცხვით უნდა დაიწყოს.',
         ],
       },
+      {
+        h2: '9. რომელი ბლოკი ავირჩიოთ სახლის მშენებლობისთვის',
+        paragraphs: [
+          'საქართველოში სახლის კედლებისთვის ყველაზე ხშირად იყენებენ ბეტონის ბლოკს, აერირებულ (გაზ)ბლოკს, კერამიკულ ბლოკს და აგურს. ბეტონის ბლოკი მყარია, მაგრამ სითბოს ცუდად ინახავს და იზოლაციას საჭიროებს. გაზბლოკი მსუბუქია და სითბოს უკეთ ინახავს, მაგრამ ტენისგან დაცვა და სწორი სამაგრები სჭირდება. კერამიკული ბლოკი სითბოს და სიმტკიცეს კარგად აერთიანებს.',
+          'ბლოკის არჩევანი სახლის კონსტრუქციულ პროექტთან და სეისმურ მოთხოვნებთან უნდა იყოს შეთანხმებული: რკინაბეტონის კარკასში ბლოკი შემავსებელია, ხოლო მზიდ კედლებში მის სიმტკიცეს და წყობის ხარისხს გადამწყვეტი მნიშვნელობა აქვს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -906,9 +914,13 @@ const ka: Guide[] = [
         q: 'დამეხმარებით არჩევანში?',
         a: 'დიახ. ვნახულობთ ნაკვეთს, განვიხილავთ თქვენს გეგმებს და გეტყვით, რომელი ვარიანტი ერგება უკეთ, შემდეგ კი სახლს საძირკვლიდან ჩაბარებამდე ვაშენებთ.',
       },
+      {
+        q: 'რომელი ბლოკი ჯობს სახლის მშენებლობისთვის?',
+        a: 'ეს კლიმატზე, კონსტრუქციაზე და იზოლაციის გეგმაზეა დამოკიდებული. გაზბლოკი და კერამიკული ბლოკი სითბოს უკეთ ინახავს, ბეტონის ბლოკი მყარია, მაგრამ იზოლაციას საჭიროებს. არჩევანი პროექტთან უნდა შეთანხმდეს.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-01',
+    updated: '2026-12-26',
     related: ['wall-blocks', 'earthquake-resistant-house', 'one-or-two-storey-house'],
   },
   {
@@ -9515,7 +9527,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['garage-construction', 'warehouse-construction', 'commercial-fit-out'],
+    related: ['shop-construction', 'garage-construction', 'warehouse-construction'],
   },
   {
     slug: GUIDE_SLUGS[108],
@@ -10175,6 +10187,84 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['terrace-construction', 'yard-landscaping', 'house-on-slope'],
+  },
+  {
+    slug: GUIDE_SLUGS[116],
+    metaTitle: 'მაღაზიის მშენებლობა: ნაკვეთიდან გახსნამდე',
+    metaDescription:
+      'მაღაზიის შენობის მშენებლობა: ადგილი და მისასვლელი, ავტოსადგომი, კონსტრუქცია და დიდი მალები, ვიტრინა და ფასადი, საწყობი და მიღება, ინჟინერია, ხანძარსაწინააღმდეგო მოთხოვნები და შიდა მოწყობა.',
+    h1: 'მაღაზიის მშენებლობა: ეტაპები და რა უნდა დაიგეგმოს',
+    lead: 'მაღაზიის შენობა კერძო სახლისგან ძალიან განსხვავდება: მას სჭირდება თავისუფალი სავაჭრო დარბაზი, კარგად ხილული ფასადი, მოსახერხებელი მისასვლელი და ავტოსადგომი, საქონლის მიღების ზონა და საწყობი. თუ ეს ყველაფერი თავიდანვე სწორად დაიგეგმა, მაღაზია უფრო ეფექტიანად იმუშავებს და მოგვიანებით გადაკეთება აღარ დაგჭირდებათ.',
+    published: '2026-12-26',
+    sections: [
+      {
+        h2: '1. ადგილი, მისასვლელი და ავტოსადგომი',
+        paragraphs: [
+          'მაღაზიისთვის მთავარია, რამდენად ადვილად მიდის მასთან მყიდველი. ნაკვეთის შერჩევისას შეაფასეთ ქუჩიდან ხილვადობა, ფეხით და მანქანით მისვლა, ავტოსადგომის ადგილი და საქონლის მიმწოდებელი მანქანის მოძრაობა.',
+          'მყიდველის და მიწოდების ნაკადები სასურველია ერთმანეთისგან გამოიყოს.',
+        ],
+      },
+      {
+        h2: '2. კონსტრუქცია და დიდი მალები',
+        paragraphs: [
+          'სავაჭრო დარბაზს რაც შეიძლება ნაკლები სვეტი სჭირდება, რომ თაროები და ვიტრინები თავისუფლად განლაგდეს. ამისთვის იყენებენ რკინაბეტონის კარკასს დიდი მალებით ან ლითონის კონსტრუქციას. არჩევანს შენობის ზომა, სართულიანობა და გეოლოგია განსაზღვრავს.',
+        ],
+      },
+      {
+        h2: '3. ფასადი და ვიტრინა',
+        paragraphs: [
+          'ფასადი მაღაზიის რეკლამაა. დიდი ვიტრინა, შესასვლელი და აბრისთვის ადგილი პროექტშივე უნდა გათვალისწინდეს. მინის დიდ ზედაპირს კარგი თბოიზოლაცია და მზისგან დაცვა სჭირდება, რომ ზაფხულში დარბაზი არ გადახურდეს.',
+        ],
+      },
+      {
+        h2: '4. საწყობი და საქონლის მიღება',
+        paragraphs: [
+          'საქონლის მიღების ზონა, საწყობი და პერსონალის ოთახი დარბაზთან მოკლე გზით უნდა იყოს დაკავშირებული. იატაკი მძიმე ტვირთს და ურიკების მოძრაობას უნდა უძლებდეს.',
+        ],
+      },
+      {
+        h2: '5. ინჟინერია',
+        paragraphs: [
+          'მაღაზიას სჭირდება საკმარისი ელექტრო სიმძლავრე განათებისთვის, მაცივრებისთვის და სალაროებისთვის, ვენტილაცია და კონდიცირება, წყალი და კანალიზაცია. საკვების მაღაზიაში სამაცივრე აღჭურვილობის ადგილი და კვება წინასწარ უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '6. უსაფრთხოება და ნებართვები',
+        paragraphs: [
+          'საზოგადოებრივ შენობას ხანძარსაწინააღმდეგო და ევაკუაციის მოთხოვნები აქვს: გასასვლელები, ხანძარსაწინააღმდეგო სისტემები და უსაფრთხო მასალები. ნებართვის და კონკრეტული მოთხოვნების შესახებ ინფორმაცია მუნიციპალიტეტთან და პროექტის ავტორთან უნდა დაზუსტდეს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD მაღაზიის მშენებლობას ნაკვეთის დათვალიერებით და თქვენი ბიზნესის საჭიროებების მოსმენით იწყებს. ვგეგმავთ ეტაპებს, ვამზადებთ დეტალურ ხარჯთაღრიცხვას და ვაშენებთ შავი კარკასიდან შიდა მოწყობამდე.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით იწყება მაღაზიის მშენებლობა?',
+        a: 'ნაკვეთის შეფასებით: ხილვადობა, მისასვლელი, ავტოსადგომი და მიწოდება. შემდეგ გეოლოგიური კვლევა, პროექტი და ხარჯთაღრიცხვა.',
+      },
+      {
+        q: 'რომელი კონსტრუქცია ჯობს მაღაზიისთვის?',
+        a: 'რკინაბეტონის კარკასი დიდი მალებით ან ლითონის კონსტრუქცია. არჩევანი შენობის ზომაზე, სართულიანობაზე და გრუნტზეა დამოკიდებული.',
+      },
+      {
+        q: 'რა უნდა გავითვალისწინო ვიტრინისთვის?',
+        a: 'ადგილი პროექტშივე, კარგი თბოიზოლაცია და მზისგან დაცვა, და აბრისთვის ადგილი.',
+      },
+      {
+        q: 'რა ინჟინერია სჭირდება მაღაზიას?',
+        a: 'საკმარისი ელექტრო სიმძლავრე, ვენტილაცია და კონდიცირება, წყალი და კანალიზაცია, საკვების მაღაზიაში კი სამაცივრე აღჭურვილობის კვება.',
+      },
+      {
+        q: 'აშენებთ მაღაზიებს?',
+        a: 'დიახ. ვაშენებთ კომერციულ შენობებს და ვაკეთებთ შიდა მოწყობას. ვიწყებთ დათვალიერებით და დეტალური ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'car-service-construction', 'warehouse-construction'],
   },
 ];
 
@@ -18667,7 +18757,7 @@ const en: Guide[] = [
       },
     ],
     service: 'commercial-construction',
-    related: ['garage-construction', 'warehouse-construction', 'commercial-fit-out'],
+    related: ['shop-construction', 'garage-construction', 'warehouse-construction'],
   },
   {
     slug: GUIDE_SLUGS[108],
@@ -19327,6 +19417,84 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['terrace-construction', 'yard-landscaping', 'house-on-slope'],
+  },
+  {
+    slug: GUIDE_SLUGS[116],
+    metaTitle: 'Shop Construction: From Plot to Opening',
+    metaDescription:
+      'Building a shop: location and access, parking, structure and long spans, shopfront and facade, storage and deliveries, building services, fire safety and fit-out.',
+    h1: 'Shop Construction: Stages and What to Plan',
+    lead: 'A shop building is very different from a private house: it needs an open sales floor, a visible facade, easy access and parking, a delivery zone and storage. When all of this is planned correctly from the start, the shop works better and later alterations are not needed.',
+    published: '2026-12-26',
+    sections: [
+      {
+        h2: '1. Location, access and parking',
+        paragraphs: [
+          'For a shop, what matters most is how easily customers reach it. When choosing a plot, assess visibility from the street, access on foot and by car, room for parking and how delivery vehicles will move.',
+          'Ideally customer and delivery flows are kept separate.',
+        ],
+      },
+      {
+        h2: '2. Structure and long spans',
+        paragraphs: [
+          'The sales floor needs as few columns as possible so shelving and displays can be arranged freely. A reinforced concrete frame with long spans or a steel structure is used. The choice depends on building size, number of floors and soil.',
+        ],
+      },
+      {
+        h2: '3. Facade and shopfront',
+        paragraphs: [
+          'The facade is the shop’s advertisement. A large shopfront, entrance and space for signage should be in the design. Large glazed areas need good insulation and sun protection so the sales floor does not overheat in summer.',
+        ],
+      },
+      {
+        h2: '4. Storage and deliveries',
+        paragraphs: [
+          'The delivery zone, storeroom and staff room should connect to the sales floor by a short route. Floors must withstand heavy loads and trolley traffic.',
+        ],
+      },
+      {
+        h2: '5. Building services',
+        paragraphs: [
+          'A shop needs enough electrical capacity for lighting, refrigeration and tills, plus ventilation and air conditioning, water and drainage. In a food shop, space and power for refrigeration equipment must be planned in advance.',
+        ],
+      },
+      {
+        h2: '6. Safety and permits',
+        paragraphs: [
+          'Public buildings have fire safety and evacuation requirements: exits, fire protection systems and safe materials. Confirm permits and specific requirements with the municipality and the designer.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD starts shop construction with a plot visit and a conversation about your business needs. We plan the stages, prepare a detailed estimate and build from the shell to the fit-out.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where does shop construction start?',
+        a: 'With assessing the plot: visibility, access, parking and deliveries. Then a geotechnical survey, design and estimate.',
+      },
+      {
+        q: 'Which structure is best for a shop?',
+        a: 'A reinforced concrete frame with long spans or a steel structure, depending on size, floors and soil.',
+      },
+      {
+        q: 'What should I plan for the shopfront?',
+        a: 'Space in the design, good insulation and sun protection, and room for signage.',
+      },
+      {
+        q: 'What services does a shop need?',
+        a: 'Enough electrical capacity, ventilation and air conditioning, water and drainage, and power for refrigeration in a food shop.',
+      },
+      {
+        q: 'Do you build shops?',
+        a: 'Yes. We build commercial buildings and do fit-outs, starting with a site visit and a detailed estimate.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'car-service-construction', 'warehouse-construction'],
   },
 ];
 
