@@ -139,6 +139,7 @@ export const GUIDE_SLUGS = [
   'winter-interior-renovation',
   'january-construction-planning',
   'house-construction-kaspi',
+  'outdoor-stairs-ramp',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -8551,6 +8552,13 @@ const ka: Guide[] = [
           'გეგმარების შემდეგ მზადდება არქიტექტურული და კონსტრუქციული ნაწილი და საინჟინრო გადაწყვეტები, ხოლო მათ საფუძველზე დეტალური ხარჯთაღრიცხვა. ასე მშენებლობამდე იცით, რას აშენებთ და რა დაჯდება ყოველი ნაწილი.',
         ],
       },
+      {
+        h2: '9. აგარაკის პროექტი: რა ნახაზები და დოკუმენტები გჭირდებათ',
+        paragraphs: [
+          'სრული აგარაკის პროექტი მხოლოდ სახლის სურათი არ არის. მასში შედის სართულების გეგმები, ჭრილები და ფასადები, კონსტრუქციული ნაწილი საძირკვლით და გადახურვით, და ინჟინერიის სქემები: ელექტროობა, წყალი, კანალიზაცია და გათბობა.',
+          'რაც უფრო დეტალურია პროექტი, მით უფრო ზუსტია აგარაკის მშენებლობის ხარჯთაღრიცხვა და მით ნაკლებია ცვლილებები ობიექტზე. თუ ნებართვა გჭირდებათ, საჭირო დოკუმენტებს თქვენი მუნიციპალიტეტის მოთხოვნები განსაზღვრავს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -8573,8 +8581,13 @@ const ka: Guide[] = [
         q: 'გვეხმარებით აგარაკის პროექტში და მშენებლობაში?',
         a: 'დიახ. ვნახავთ ნაკვეთს, განვიხილავთ თქვენს მოთხოვნებს და მოგიმზადებთ პროექტზე დაფუძნებულ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რა შედის სრულ აგარაკის პროექტში?',
+        a: 'სართულების გეგმები, ჭრილები და ფასადები, კონსტრუქციული ნაწილი და ინჟინერიის სქემები. დეტალური პროექტი ხარჯთაღრიცხვას უფრო ზუსტს ხდის.',
+      },
     ],
     service: 'residential-construction',
+    updated: '2026-12-26',
     related: ['country-house', 'country-house-renovation', 'house-design'],
   },
   {
@@ -8743,7 +8756,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-drainage', 'terrace-construction', 'fence-construction'],
+    related: ['outdoor-stairs-ramp', 'house-drainage', 'terrace-construction'],
   },
   {
     slug: GUIDE_SLUGS[99],
@@ -10083,6 +10096,85 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-gori', 'house-construction-khashuri', 'house-construction-mtskheta'],
+  },
+  {
+    slug: GUIDE_SLUGS[115],
+    metaTitle: 'გარე კიბე და პანდუსი კერძო სახლთან: მშენებლობა და უსაფრთხოება',
+    metaDescription:
+      'გარე კიბის და პანდუსის მშენებლობა კერძო სახლთან: ადგილი და ზომები, საძირკველი, ბეტონი ან ქვა, მოცურების საწინააღმდეგო ზედაპირი, მოაჯირი, წყლის არინება, ყინვა და განათება.',
+    h1: 'გარე კიბე და პანდუსი სახლთან: როგორ ავაშენოთ უსაფრთხოდ',
+    lead: 'გარე კიბე სახლის შესასვლელთან, ტერასასთან ან ეზოს დონეებს შორის ყოველდღიურად გამოიყენება და ამინდის ყველა გავლენას განიცდის: წვიმას, ყინვას და მზეს. პანდუსი კი აუცილებელია, თუ ოჯახში ხანდაზმული ადამიანი, ეტლით მოსარგებლე ან პატარა ბავშვი ცხოვრობს. ორივე თავიდანვე სწორად უნდა დაიგეგმოს.',
+    published: '2026-12-26',
+    sections: [
+      {
+        h2: '1. ადგილი და დაგეგმვა',
+        paragraphs: [
+          'კიბე ან პანდუსი სახლის და ეზოს პროექტთან ერთად უნდა დაიგეგმოს: სად არის შესასვლელი, რა სიმაღლეა გადასალახი და როგორ მოძრაობს წყალი ეზოში. პანდუსს კიბეზე მეტი სიგრძე სჭირდება, ამიტომ მისთვის ადგილი წინასწარ უნდა დარჩეს.',
+          'სასურველია, რომ კიბის ყველა საფეხური ერთნაირი სიმაღლის და სიღრმის იყოს. განსხვავებული საფეხური ყველაზე ხშირი მიზეზია წაბორძიკების.',
+        ],
+      },
+      {
+        h2: '2. საძირკველი',
+        paragraphs: [
+          'გარე კიბე და პანდუსი საკუთარ საძირკველზე უნდა იდგეს, რომელიც ყინვის სიღრმეს და გრუნტს ითვალისწინებს. თუ კიბე უბრალოდ გრუნტზე ან ნაყარზე ასხმულია, დროთა განმავლობაში ჯდება, სკდება და სახლის კედელს შორდება.',
+        ],
+      },
+      {
+        h2: '3. მასალები',
+        paragraphs: [
+          'ყველაზე გავრცელებულია მონოლითური რკინაბეტონის კიბე, რომელსაც შემდეგ ქვით, ფილით ან კლინკერით აპირკეთებენ. გარე მოპირკეთება ყინვაგამძლე და მოცურების საწინააღმდეგო უნდა იყოს. გაპრიალებული ქვა ან შიდა კაფელი სველ ამინდში საშიშია.',
+        ],
+      },
+      {
+        h2: '4. მოაჯირი და უსაფრთხოება',
+        paragraphs: [
+          'მოაჯირი საჭიროა, როცა კიბე რამდენიმე საფეხურზე მაღალია, და პანდუსზე ყოველთვის. ის მყარად უნდა იყოს დამაგრებული და ხელისთვის მოსახერხებელი. ლითონის მოაჯირი კოროზიისგან დაცული უნდა იყოს.',
+          'ღამით უსაფრთხოებას საფეხურების ან კიბის გვერდის განათება ზრდის.',
+        ],
+      },
+      {
+        h2: '5. წყალი და ყინვა',
+        paragraphs: [
+          'საფეხურებს და პანდუსს მცირე ქანობი უნდა ჰქონდეს, რომ წყალი არ დადგეს. კიბის ქვეშ და გვერდით წყალი სახლის საძირკვლისკენ არ უნდა მიედინებოდეს. ზამთარში დამდგარი წყალი ყინულად იქცევა და მოპირკეთებას ანგრევს.',
+        ],
+      },
+      {
+        h2: '6. პანდუსი: რა უნდა გავითვალისწინოთ',
+        paragraphs: [
+          'პანდუსის დახრილობა რაც ნაკლებია, მით უფრო მარტივია მასზე ასვლა ეტლით ან ბავშვის ეტლით. გრძელ პანდუსს შუაში ბაქანი სჭირდება დასასვენებლად, ზედა და ქვედა ნაწილში კი ბრტყელი მოედანი. ზედაპირი მოუცურებელი უნდა იყოს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD გარე კიბეს და პანდუსს სახლის და ეზოს სამუშაოებთან ერთად გეგმავს: ვზომავთ სიმაღლეებს, ვამოწმებთ გრუნტს და წყლის მოძრაობას და ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'სჭირდება გარე კიბეს საძირკველი?',
+        a: 'დიახ. საკუთარი საძირკველი ყინვის სიღრმის გათვალისწინებით იცავს კიბეს ჯდომისგან, ბზარებისგან და კედლისგან დაშორებისგან.',
+      },
+      {
+        q: 'რომელი მოპირკეთება ჯობს გარე კიბეზე?',
+        a: 'ყინვაგამძლე და მოცურების საწინააღმდეგო: დამუშავებული ბუნებრივი ქვა, გარე ფილა ან კლინკერი. გაპრიალებული ზედაპირი სველ ამინდში საშიშია.',
+      },
+      {
+        q: 'როდის არის საჭირო მოაჯირი?',
+        a: 'როცა კიბე რამდენიმე საფეხურზე მაღალია, და პანდუსზე ყოველთვის.',
+      },
+      {
+        q: 'რატომ სკდება გარე კიბე ზამთარში?',
+        a: 'ხშირად იმიტომ, რომ წყალი ზედაპირზე ან მოპირკეთების ქვეშ დგება და იყინება, ან კიბეს საკმარისი საძირკველი არ აქვს.',
+      },
+      {
+        q: 'აშენებთ გარე კიბეს და პანდუსს?',
+        a: 'დიახ, სახლის და ეზოს სამუშაოებთან ერთად. ვიწყებთ დათვალიერებით და დეტალური ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['terrace-construction', 'yard-landscaping', 'house-on-slope'],
   },
 ];
 
@@ -17816,7 +17908,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-drainage', 'terrace-construction', 'fence-construction'],
+    related: ['outdoor-stairs-ramp', 'house-drainage', 'terrace-construction'],
   },
   {
     slug: GUIDE_SLUGS[99],
@@ -19156,6 +19248,85 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-gori', 'house-construction-khashuri', 'house-construction-mtskheta'],
+  },
+  {
+    slug: GUIDE_SLUGS[115],
+    metaTitle: 'Outdoor Stairs and Ramps at a Private House: Construction and Safety',
+    metaDescription:
+      'Building outdoor stairs and a ramp at a private house: location and sizing, foundation, concrete or stone, slip-resistant surfaces, handrails, drainage, frost and lighting.',
+    h1: 'Outdoor Stairs and Ramps at a House: How to Build Them Safely',
+    lead: 'Outdoor stairs at the entrance, the terrace or between yard levels are used every day and face all weather: rain, frost and sun. A ramp is essential if an older person, a wheelchair user or a small child lives in the house. Both should be planned properly from the start.',
+    published: '2026-12-26',
+    sections: [
+      {
+        h2: '1. Location and planning',
+        paragraphs: [
+          'Plan stairs or a ramp together with the house and yard design: where the entrance is, what height has to be climbed and how water moves across the yard. A ramp needs more length than stairs, so leave room for it early.',
+          'Every step should have the same height and depth. An uneven step is the most common cause of tripping.',
+        ],
+      },
+      {
+        h2: '2. Foundation',
+        paragraphs: [
+          'Outdoor stairs and ramps need their own foundation that accounts for frost depth and soil. Stairs poured straight onto soil or fill settle, crack and pull away from the house wall over time.',
+        ],
+      },
+      {
+        h2: '3. Materials',
+        paragraphs: [
+          'The most common choice is cast-in-place reinforced concrete stairs, finished with stone, paving or clinker. Exterior finishes must be frost-resistant and slip-resistant. Polished stone or indoor tiles are dangerous in wet weather.',
+        ],
+      },
+      {
+        h2: '4. Handrails and safety',
+        paragraphs: [
+          'A handrail is needed once stairs are more than a few steps high, and always on a ramp. It must be firmly fixed and comfortable to grip. Metal handrails must be protected from corrosion.',
+          'Step or side lighting improves safety at night.',
+        ],
+      },
+      {
+        h2: '5. Water and frost',
+        paragraphs: [
+          'Steps and ramps need a slight fall so water does not pool. Water under and beside the stairs must not flow toward the house foundation. In winter standing water turns to ice and breaks the finish.',
+        ],
+      },
+      {
+        h2: '6. Ramps: what to consider',
+        paragraphs: [
+          'The gentler the slope, the easier a ramp is for a wheelchair or pushchair. A long ramp needs an intermediate landing to rest, and flat landings at the top and bottom. The surface must be slip-resistant.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD plans outdoor stairs and ramps together with house and yard works: we measure the heights, check the soil and water flow and prepare a detailed estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do outdoor stairs need a foundation?',
+        a: 'Yes. A dedicated foundation that accounts for frost depth protects the stairs from settling, cracking and pulling away from the wall.',
+      },
+      {
+        q: 'Which finish is best for outdoor stairs?',
+        a: 'Frost-resistant and slip-resistant: textured natural stone, exterior paving or clinker. Polished surfaces are dangerous when wet.',
+      },
+      {
+        q: 'When is a handrail needed?',
+        a: 'When the stairs are more than a few steps high, and always on a ramp.',
+      },
+      {
+        q: 'Why do outdoor stairs crack in winter?',
+        a: 'Often because water pools on the surface or under the finish and freezes, or because the stairs lack an adequate foundation.',
+      },
+      {
+        q: 'Do you build outdoor stairs and ramps?',
+        a: 'Yes, together with house and yard works. We start with a site visit and a detailed estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['terrace-construction', 'yard-landscaping', 'house-on-slope'],
   },
 ];
 
