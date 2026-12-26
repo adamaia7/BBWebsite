@@ -138,6 +138,7 @@ export const GUIDE_SLUGS = [
   'house-construction-chakvi',
   'winter-interior-renovation',
   'january-construction-planning',
+  'house-construction-kaspi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -401,6 +402,13 @@ const ka: Guide[] = [
           'შემდეგ დაადგინეთ, რა შედეგი გინდათ, და მხოლოდ ამის შემდეგ მოითხოვეთ ხარჯთაღრიცხვა. ასე რემონტის დაწყება სწორი თანმიმდევრობით ხდება და მოულოდნელი სამუშაოები ნაკლებია. დაწვრილებით წაიკითხეთ ჩვენს სახელმძღვანელოში რემონტის დაწყების შესახებ.',
         ],
       },
+      {
+        h2: '11. რემონტის ფასები: რა განსაზღვრავს ბინის რემონტის ფასს',
+        paragraphs: [
+          'ბინის რემონტის ფასს ოთხი რამ განსაზღვრავს: ბინის მდგომარეობა, სამუშაოების მოცულობა, მასალების დონე და ინჟინერიის შეცვლის საჭიროება. ახალ კორპუსში შავი კარკასიდან რემონტი და ძველ ბინაში კაპიტალური რემონტი სულ სხვადასხვა სამუშაოს მოიცავს.',
+          'ამიტომ რემონტის ფასები ინტერნეტში ზოგადია და თქვენს ბინას იშვიათად ასახავს. ზუსტ სურათს დათვალიერების შემდეგ მომზადებული დეტალური ხარჯთაღრიცხვა იძლევა, სადაც თითოეული სამუშაო და მასალა ცალკე წერია.',
+        ],
+      },
     ],
     faq: [
       {
@@ -447,9 +455,13 @@ const ka: Guide[] = [
         q: 'საიდან დავიწყო რემონტი ახლად ნაყიდ ბინაში?',
         a: 'ბინის ტექნიკური შეფასებით: კედლები, ნესტი, ფანჯრები, ელექტროობა და მილები. შემდეგ განსაზღვრეთ სასურველი შედეგი და მოითხოვეთ დეტალური ხარჯთაღრიცხვა.',
       },
+      {
+        q: 'რატომ განსხვავდება რემონტის ფასები სხვადასხვა კომპანიაში?',
+        a: 'იმიტომ, რომ ფასში სხვადასხვა სამუშაო და მასალა შედის. შეადარეთ დეტალური ხარჯთაღრიცხვები ერთნაირი სამუშაოს მოცულობით.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-18',
+    updated: '2026-12-26',
     related: ['renovation-vake', 'renovating-while-living', 'bathroom-renovation'],
   },
   {
@@ -4564,7 +4576,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['construction-renovation-rustavi', 'house-construction-khashuri', 'old-apartment-renovation'],
+    related: ['house-construction-kaspi', 'construction-renovation-rustavi', 'house-construction-khashuri'],
   },
   {
     slug: GUIDE_SLUGS[46],
@@ -9993,6 +10005,85 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['house-construction-stages', 'building-permit-tbilisi', 'house-design'],
   },
+  {
+    slug: GUIDE_SLUGS[114],
+    metaTitle: 'სახლის მშენებლობა კასპში: მტკვრის ხეობის კლიმატი და გრუნტი',
+    metaDescription:
+      'სახლის მშენებლობა და რემონტი კასპში და მის სოფლებში: კონტინენტური კლიმატი, მდინარის ნაპირის გრუნტი და გრუნტის წყალი, სეისმურობა, ქარი, ძველი სახლების გაძლიერება და ეზოს სამეურნეო ნაგებობები.',
+    h1: 'სახლის მშენებლობა კასპში: კლიმატი, გრუნტი და სეისმურობა',
+    lead: 'კასპი შიდა ქართლში, მტკვრის ხეობაში მდებარეობს, თბილისსა და გორს შორის. ქალაქში და მის სოფლებში ბევრი აშენებს ახალ კერძო სახლს ან აახლებს ძველ ოჯახურ სახლს. ადგილის კლიმატი, მდინარის სიახლოვე და გრუნტი მშენებლობას თავის მოთხოვნებს უყენებს.',
+    published: '2026-12-26',
+    sections: [
+      {
+        h2: '1. კონტინენტური კლიმატი',
+        paragraphs: [
+          'კასპში ზაფხული ცხელი და მშრალია, ზამთარი კი ცივი, ყინვით. ტემპერატურის დიდი სხვაობა კედლებს, სახურავს და ფასადს ტვირთავს, ამიტომ თბოიზოლაცია და ყინვაგამძლე მასალები ორივე სეზონისთვის მნიშვნელოვანია.',
+          'ზაფხულში სახლის გადახურებას ამცირებს კარგი სახურავის იზოლაცია, ჩრდილი სამხრეთ და დასავლეთ მხარეს და ჯვარედინი ვენტილაცია.',
+        ],
+      },
+      {
+        h2: '2. მდინარის ნაპირის გრუნტი და გრუნტის წყალი',
+        paragraphs: [
+          'მტკვრის და მისი შენაკადების ახლოს გრუნტი შეიძლება იყოს ალუვიური, სადაც გრუნტის წყალი მაღლა დგას. ასეთ ადგილას გეოლოგიური კვლევა აუცილებელია: ის განსაზღვრავს საძირკვლის ტიპს, სიღრმეს და საჭიროა თუ არა დრენაჟი.',
+          'სარდაფის ან მიწისქვეშა სართულის დაგეგმვამდე გაარკვიეთ გრუნტის წყლის დონე. ხშირად სჯობს სარდაფის ნაცვლად მიწისზედა სამეურნეო ოთახი.',
+        ],
+      },
+      {
+        h2: '3. სეისმურობა',
+        paragraphs: [
+          'შიდა ქართლი სეისმურად აქტიური რეგიონია. სახლის კონსტრუქციული პროექტი სეისმური მოთხოვნების გათვალისწინებით უნდა შედგეს: მონოლითური სარტყლები, სწორად დაარმატურებული კოლონები და ფილები და კედლების სწორი წყობა.',
+        ],
+      },
+      {
+        h2: '4. ქარი და სახურავი',
+        paragraphs: [
+          'მტკვრის ხეობაში ქარი ხშირია. სახურავის კონსტრუქცია და გადახურვის მასალა კარგად უნდა იყოს დამაგრებული, ღარები და საფარი ქარის დატვირთვას უნდა უძლებდეს.',
+        ],
+      },
+      {
+        h2: '5. ძველი სახლის რემონტი და გაძლიერება',
+        paragraphs: [
+          'კასპის სოფლებში ბევრი ძველი ქვის ან აგურის სახლია. მათი რემონტი კონსტრუქციის შემოწმებით უნდა დაიწყოს: ბზარები, საძირკველი, გადახურვა და ხის კოჭები. ხშირად საჭიროა გაძლიერება, ტენისგან დაცვა და ინჟინერიის სრული შეცვლა.',
+        ],
+      },
+      {
+        h2: '6. ეზო და სამეურნეო ნაგებობები',
+        paragraphs: [
+          'კასპის მხარეში სახლთან ხშირად შენდება მარანი, სათავსო, ფარდული ან ავტოფარეხი. ისინი თავიდანვე ერთ გენგეგმაში უნდა დაიგეგმოს, წყლის არინებით და მისასვლელით.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ კასპში',
+        paragraphs: [
+          'BAU BILD სამუშაოს ნაკვეთის ან სახლის დათვალიერებით იწყებს. ვამოწმებთ გრუნტს, წყალს, მისასვლელს და კომუნიკაციებს, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. კასპი თბილისიდან ახლოსაა, ამიტომ ობიექტზე რეგულარულად მისვლა მარტივია.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას კასპში?',
+        a: 'კონტინენტური კლიმატი, მდინარის ნაპირის გრუნტი და გრუნტის წყალი, სეისმურობა და ქარი. პირველი ნაბიჯი გეოლოგიური კვლევაა.',
+      },
+      {
+        q: 'ღირს სარდაფის აშენება მტკვართან ახლოს?',
+        a: 'მხოლოდ გრუნტის წყლის დონის შემოწმების შემდეგ. თუ წყალი მაღლა დგას, ხშირად სჯობს მიწისზედა სამეურნეო ოთახი.',
+      },
+      {
+        q: 'როგორ დავიცვა სახლი მიწისძვრისგან?',
+        a: 'სეისმური მოთხოვნების გათვალისწინებით შედგენილი კონსტრუქციული პროექტით და მისი ზუსტი შესრულებით ობიექტზე.',
+      },
+      {
+        q: 'აკეთებთ ძველი სახლის რემონტს კასპის სოფლებში?',
+        a: 'დიახ. ვიწყებთ კონსტრუქციის შემოწმებით და ვამზადებთ გაძლიერების და რემონტის გეგმას.',
+      },
+      {
+        q: 'მუშაობთ კასპში?',
+        a: 'დიახ. ვაშენებთ სახლებს და ვაკეთებთ რემონტს კასპში და შიდა ქართლის სხვა ადგილებში.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-gori', 'house-construction-khashuri', 'house-construction-mtskheta'],
+  },
 ];
 
 const en: Guide[] = [
@@ -13632,7 +13723,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['construction-renovation-rustavi', 'house-construction-khashuri', 'old-apartment-renovation'],
+    related: ['house-construction-kaspi', 'construction-renovation-rustavi', 'house-construction-khashuri'],
   },
   {
     slug: GUIDE_SLUGS[46],
@@ -18986,6 +19077,85 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-stages', 'building-permit-tbilisi', 'house-design'],
+  },
+  {
+    slug: GUIDE_SLUGS[114],
+    metaTitle: 'House Construction in Kaspi: Mtkvari Valley Climate and Soil',
+    metaDescription:
+      'Building and renovating a house in Kaspi and its villages: continental climate, riverside soil and groundwater, seismic design, wind, strengthening old houses and outbuildings.',
+    h1: 'House Construction in Kaspi: Climate, Soil and Seismic Design',
+    lead: 'Kaspi lies in Shida Kartli, in the Mtkvari valley between Tbilisi and Gori. In the town and its villages many people build new private houses or renovate old family homes. The local climate, the nearby river and the soil all set their own demands.',
+    published: '2026-12-26',
+    sections: [
+      {
+        h2: '1. Continental climate',
+        paragraphs: [
+          'Kaspi has hot, dry summers and cold, frosty winters. The wide temperature range stresses walls, roofs and facades, so insulation and frost-resistant materials matter for both seasons.',
+          'In summer, good roof insulation, shade on the south and west sides and cross ventilation reduce overheating.',
+        ],
+      },
+      {
+        h2: '2. Riverside soil and groundwater',
+        paragraphs: [
+          'Near the Mtkvari and its tributaries the soil can be alluvial with a high water table. A geotechnical survey is essential there: it sets the foundation type and depth and shows whether drainage is needed.',
+          'Check the groundwater level before planning a basement. Often an above-ground utility room is the better choice.',
+        ],
+      },
+      {
+        h2: '3. Seismic design',
+        paragraphs: [
+          'Shida Kartli is seismically active. The structural design must follow seismic requirements: reinforced concrete ring beams, properly reinforced columns and slabs, and correct masonry.',
+        ],
+      },
+      {
+        h2: '4. Wind and the roof',
+        paragraphs: [
+          'Wind is common in the Mtkvari valley. The roof structure and covering must be well fixed, and gutters and cladding must withstand wind loads.',
+        ],
+      },
+      {
+        h2: '5. Renovating and strengthening old houses',
+        paragraphs: [
+          'Kaspi’s villages have many old stone or brick houses. Renovation should start with a structural check: cracks, foundation, roof and timber beams. Strengthening, damp protection and full replacement of services are often needed.',
+        ],
+      },
+      {
+        h2: '6. Yard and outbuildings',
+        paragraphs: [
+          'Around Kaspi, a wine cellar, storeroom, shed or garage is often built next to the house. Plan them in one site plan from the start, with drainage and access.',
+        ],
+      },
+      {
+        h2: '7. How we work in Kaspi',
+        paragraphs: [
+          'BAU BILD starts with a visit to the plot or house. We check the soil, water, access and utilities, listen to your goals and prepare a detailed estimate. Kaspi is close to Tbilisi, so regular site visits are easy.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Kaspi?',
+        a: 'The continental climate, riverside soil and groundwater, seismic activity and wind. The first step is a geotechnical survey.',
+      },
+      {
+        q: 'Is a basement worth building near the Mtkvari?',
+        a: 'Only after checking the groundwater level. If the water table is high, an above-ground utility room is often better.',
+      },
+      {
+        q: 'How do I protect a house from earthquakes?',
+        a: 'With a structural design that follows seismic requirements and careful execution on site.',
+      },
+      {
+        q: 'Do you renovate old houses in Kaspi’s villages?',
+        a: 'Yes. We start with a structural check and prepare a strengthening and renovation plan.',
+      },
+      {
+        q: 'Do you work in Kaspi?',
+        a: 'Yes. We build and renovate houses in Kaspi and elsewhere in Shida Kartli.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-gori', 'house-construction-khashuri', 'house-construction-mtskheta'],
   },
 ];
 
