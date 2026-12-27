@@ -141,6 +141,7 @@ export const GUIDE_SLUGS = [
   'house-construction-kaspi',
   'outdoor-stairs-ramp',
   'shop-construction',
+  'renovation-sololaki',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3821,6 +3822,13 @@ const ka: Guide[] = [
           'ასევე მნიშვნელოვანია ვენტილაცია: დახურულ, გაუთბობელ სახლში ნესტი გროვდება. ამიტომ აგარაკის მშენებლობისას ჯობს, წინასწარ დაიგეგმოს წყლის სისტემის დაცლის წერტილები და სავენტილაციო ხვრელები.',
         ],
       },
+      {
+        h2: '10. აგარაკის მშენებლობა ეტაპობრივად: რა გავაკეთოთ პირველ რიგში',
+        paragraphs: [
+          'თუ ბიუჯეტი ერთბაშად არ გყოფნით, აგარაკის მშენებლობა ეტაპებად შეიძლება დაიგეგმოს. პირველ რიგში კეთდება ის, რაც მოგვიანებით ძნელად იცვლება: საძირკველი, კარკასი, სახურავი, ფანჯრები და ძირითადი კომუნიკაციების ტრასები. ასე სახლი ზამთარში დაცულია და შიდა სამუშაოების გაგრძელება ნებისმიერ დროს შეიძლება.',
+          'შემდეგ ეტაპებზე მოდის ინჟინერია, შიდა მოპირკეთება, ტერასა და ეზო. მთავარია, რომ ყველა ეტაპი ერთ პროექტს და ხარჯთაღრიცხვას ეყრდნობოდეს, რომ შემდეგ ეტაპზე წინა სამუშაოს გადაკეთება არ დაგჭირდეთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3847,9 +3855,13 @@ const ka: Guide[] = [
         q: 'როგორ მოვამზადოთ აგარაკი ზამთრისთვის?',
         a: 'დაცალეთ წყლის მილები ან დატოვეთ გათბობა მინიმალურ რეჟიმზე, და უზრუნველყავით ვენტილაცია, რომ ნესტი არ დაგროვდეს. ეს ყველაფერი აგარაკის მშენებლობისას წინასწარ უნდა დაიგეგმოს.',
       },
+      {
+        q: 'შეიძლება აგარაკის მშენებლობა ეტაპებად?',
+        a: 'დიახ. ჯერ საძირკველი, კარკასი, სახურავი და ფანჯრები, შემდეგ ინჟინერია, მოპირკეთება და ეზო. ყველა ეტაპი ერთ პროექტს და ხარჯთაღრიცხვას უნდა ეყრდნობოდეს.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-15',
+    updated: '2026-12-27',
     related: ['country-house-design', 'house-construction-marneuli', 'choosing-a-plot'],
   },
   {
@@ -7031,7 +7043,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-chughureti-didube', 'old-apartment-renovation', 'renovation-vake'],
+    related: ['renovation-sololaki', 'renovation-chughureti-didube', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[77],
@@ -10265,6 +10277,85 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'car-service-construction', 'warehouse-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[117],
+    metaTitle: 'ბინის რემონტი სოლოლაკში: ისტორიული სახლები და მაღალი ჭერი',
+    metaDescription:
+      'ბინის რემონტი სოლოლაკში: XIX-XX საუკუნის აგურის სახლები, მაღალი ჭერი და ჭერის ორნამენტები, ხის კოჭები და იატაკი, ძველი ელექტროობა და წყალი, ნესტიანი სარდაფები, საერთო სადარბაზო და მეზობლები.',
+    h1: 'ბინის რემონტი სოლოლაკში: ისტორიული სახლის თავისებურებები',
+    lead: 'სოლოლაკი თბილისის ერთ-ერთი ყველაზე ლამაზი ისტორიული უბანია: აგურის მრავალბინიანი სახლები, მაღალი ჭერი, ორნამენტული ჭერები, ხის კიბეები და აივნები. ასეთ ბინაში რემონტი ახალი კორპუსისგან სრულიად განსხვავდება. აქ მთავარია ძველი კონსტრუქციის გაგება და იმის შენარჩუნება, რაც ბინას ღირებულს ხდის.',
+    published: '2026-12-27',
+    sections: [
+      {
+        h2: '1. რით განსხვავდება სოლოლაკის ბინა',
+        paragraphs: [
+          'სოლოლაკის სახლების დიდი ნაწილი XIX საუკუნის ბოლოს და XX საუკუნის დასაწყისში აშენდა. კედლები სქელი აგურისაა, გადახურვა ხშირად ხის კოჭებზეა, ჭერი კი სამ მეტრზე მაღალიც შეიძლება იყოს. ბევრ ბინაში შემორჩენილია თაბაშირის კარნიზები, როზეტები და ხის იატაკი.',
+          'რემონტის დაგეგმვამდე საჭიროა ბინის დეტალური დათვალიერება: კედლები, კოჭები, იატაკი, ფანჯრები და კომუნიკაციები.',
+        ],
+      },
+      {
+        h2: '2. ხის კოჭები და იატაკი',
+        paragraphs: [
+          'ხის გადახურვა დროთა განმავლობაში შეიძლება დაზიანდეს ტენისგან, მწერებისგან ან ძველი ცვლილებებისგან. ახალი მოჭიმვა ან მძიმე კაფელი ძველ კოჭებს დამატებით წონას აკისრებს, ამიტომ ჯერ მათი მდგომარეობა და მზიდუნარიანობა უნდა შემოწმდეს.',
+          'ძველი ხის იატაკი ხშირად აღდგენას ექვემდებარება: გახეხვა, დაზიანებული ფიცრების შეცვლა და ლაქით ან ზეთით დამუშავება.',
+        ],
+      },
+      {
+        h2: '3. ჭერი, კარნიზები და დეკორი',
+        paragraphs: [
+          'თაბაშირის ორნამენტები ბინის ხასიათს ქმნის. რემონტის დროს მათი დაცვა, გაწმენდა და აღდგენა ბევრად უკეთესია, ვიდრე ჩამოშლა და შეკიდული ჭერის გაკეთება. მაღალ ჭერში განათება და კაბელები ისე უნდა დაიგეგმოს, რომ დეკორი არ დაზიანდეს.',
+        ],
+      },
+      {
+        h2: '4. ელექტროობა, წყალი და გათბობა',
+        paragraphs: [
+          'სოლოლაკის ბევრ ბინაში ძველი გაყვანილობა და მილებია, რომლებიც ხშირად სრულ შეცვლას საჭიროებს. სქელ აგურის კედლებში ღარების გაჭრა შრომატევადია, ამიტომ ახალი ტრასები წინასწარ უნდა დაიგეგმოს. მაღალი ჭერის და დიდი ფანჯრების გამო გათბობის სისტემას საკმარისი სიმძლავრე სჭირდება.',
+        ],
+      },
+      {
+        h2: '5. ნესტი და სარდაფები',
+        paragraphs: [
+          'ძველ სახლებში ქვედა სართულები და სარდაფები ხშირად ნესტიანია: წყალი გრუნტიდან ან დაზიანებული მილებიდან ამოდის. კედლების გაშრობა, ტენგამტარი ბათქაში და მიზეზის აღმოფხვრა ჯობს, ვიდრე ნესტის ახალი მოპირკეთებით დაფარვა.',
+        ],
+      },
+      {
+        h2: '6. ფანჯრები, აივნები და ფასადი',
+        paragraphs: [
+          'ძველი ხის ფანჯრები და აივნები უბნის იერსახის ნაწილია. ხშირად შესაძლებელია მათი აღდგენა და დათბუნება. ფასადზე, აივნებზე და საერთო სივრცეებზე ცვლილებები შეიძლება დამატებით შეთანხმებას საჭიროებდეს, განსაკუთრებით კულტურული მემკვიდრეობის ძეგლის სტატუსის მქონე შენობებში. ეს წინასწარ უნდა დაზუსტდეს.',
+        ],
+      },
+      {
+        h2: '7. მეზობლები და საერთო სადარბაზო',
+        paragraphs: [
+          'სოლოლაკის სახლებში სადარბაზო, კიბე და ეზო ხშირად საერთოა. მასალის ატანა, ნაგვის გატანა და ხმაურიანი სამუშაოები მეზობლებთან უნდა შეთანხმდეს. BAU BILD რემონტს ბინის დათვალიერებით იწყებს, ვამოწმებთ კონსტრუქციას და კომუნიკაციებს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით განსხვავდება ბინის რემონტი სოლოლაკში?',
+        a: 'ძველი აგურის კედლებით, ხის კოჭებით, მაღალი ჭერით და დეკორით. ჯერ კონსტრუქციის და კომუნიკაციების შემოწმებაა საჭირო.',
+      },
+      {
+        q: 'შეიძლება ძველი ხის იატაკის შენარჩუნება?',
+        a: 'ხშირად დიახ: გახეხვით, დაზიანებული ფიცრების შეცვლით და დამუშავებით, თუ კოჭები კარგ მდგომარეობაშია.',
+      },
+      {
+        q: 'რა ვუყო თაბაშირის ორნამენტებს ჭერზე?',
+        a: 'სჯობს მათი დაცვა და აღდგენა. ისინი ბინის ღირებულებას და ხასიათს ქმნიან.',
+      },
+      {
+        q: 'სჭირდება ნებართვა ფასადის ან აივნის შეცვლას?',
+        a: 'ფასადზე და საერთო სივრცეებზე ცვლილებები შეიძლება შეთანხმებას საჭიროებდეს, განსაკუთრებით ძეგლის სტატუსის შენობებში. წინასწარ დააზუსტეთ.',
+      },
+      {
+        q: 'აკეთებთ რემონტს სოლოლაკში?',
+        a: 'დიახ. ვიწყებთ ბინის დათვალიერებით და ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-vera-mtatsminda', 'old-apartment-renovation', 'stairwell-renovation'],
   },
 ];
 
@@ -16273,7 +16364,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-chughureti-didube', 'old-apartment-renovation', 'renovation-vake'],
+    related: ['renovation-sololaki', 'renovation-chughureti-didube', 'old-apartment-renovation'],
   },
   {
     slug: GUIDE_SLUGS[77],
@@ -19495,6 +19586,85 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     related: ['commercial-fit-out', 'car-service-construction', 'warehouse-construction'],
+  },
+  {
+    slug: GUIDE_SLUGS[117],
+    metaTitle: 'Apartment Renovation in Sololaki: Historic Buildings and High Ceilings',
+    metaDescription:
+      'Renovating an apartment in Sololaki: 19th–20th century brick buildings, high ceilings and plaster mouldings, timber beams and floors, old wiring and pipes, damp basements, shared stairwells and neighbours.',
+    h1: 'Apartment Renovation in Sololaki: What Makes Historic Buildings Different',
+    lead: 'Sololaki is one of Tbilisi’s most beautiful historic districts: brick apartment buildings, high ceilings, ornamental plasterwork, timber staircases and balconies. Renovating here is nothing like a new build. The key is understanding the old structure and keeping what makes the apartment valuable.',
+    published: '2026-12-27',
+    sections: [
+      {
+        h2: '1. What makes a Sololaki apartment different',
+        paragraphs: [
+          'Many Sololaki buildings date from the late 19th and early 20th centuries. Walls are thick brick, floors often sit on timber beams, and ceilings can be over three metres high. Many apartments still have plaster cornices, ceiling roses and timber floors.',
+          'Before planning, the apartment needs a detailed survey: walls, beams, floors, windows and services.',
+        ],
+      },
+      {
+        h2: '2. Timber beams and floors',
+        paragraphs: [
+          'Timber floors can deteriorate over time from damp, insects or past alterations. A new screed or heavy tiles add load to old beams, so their condition and capacity must be checked first.',
+          'Old timber floors can often be restored: sanding, replacing damaged boards and finishing with lacquer or oil.',
+        ],
+      },
+      {
+        h2: '3. Ceilings, cornices and decoration',
+        paragraphs: [
+          'Plaster mouldings give the apartment its character. Protecting, cleaning and restoring them is far better than knocking them down and fitting a suspended ceiling. Lighting and cables in high ceilings should be planned so the decoration is not damaged.',
+        ],
+      },
+      {
+        h2: '4. Electrics, plumbing and heating',
+        paragraphs: [
+          'Many Sololaki apartments have old wiring and pipes that usually need full replacement. Chasing thick brick walls is laborious, so new routes should be planned in advance. High ceilings and large windows mean the heating system needs enough capacity.',
+        ],
+      },
+      {
+        h2: '5. Damp and basements',
+        paragraphs: [
+          'Lower floors and basements in old buildings are often damp, with moisture rising from the ground or leaking pipes. Drying the walls, using breathable plaster and fixing the cause is better than covering damp with new finishes.',
+        ],
+      },
+      {
+        h2: '6. Windows, balconies and facade',
+        paragraphs: [
+          'Old timber windows and balconies are part of the district’s character, and can often be restored and draught-proofed. Changes to the facade, balconies and shared areas may need additional approval, especially in buildings with cultural heritage status. Check this in advance.',
+        ],
+      },
+      {
+        h2: '7. Neighbours and the shared stairwell',
+        paragraphs: [
+          'In Sololaki buildings the entrance, stairs and courtyard are often shared. Deliveries, waste removal and noisy work should be agreed with neighbours. BAU BILD starts with an apartment survey, checks the structure and services and prepares a detailed estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How is renovating in Sololaki different?',
+        a: 'Old brick walls, timber beams, high ceilings and decoration. The structure and services need checking first.',
+      },
+      {
+        q: 'Can the old timber floor be kept?',
+        a: 'Often yes: by sanding, replacing damaged boards and refinishing, if the beams are in good condition.',
+      },
+      {
+        q: 'What should I do with plaster mouldings?',
+        a: 'Protect and restore them. They create the apartment’s value and character.',
+      },
+      {
+        q: 'Do facade or balcony changes need approval?',
+        a: 'Changes to the facade and shared areas may need approval, especially in heritage-listed buildings. Check in advance.',
+      },
+      {
+        q: 'Do you renovate in Sololaki?',
+        a: 'Yes. We start with an apartment survey and prepare a detailed estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-vera-mtatsminda', 'old-apartment-renovation', 'stairwell-renovation'],
   },
 ];
 
