@@ -142,6 +142,7 @@ export const GUIDE_SLUGS = [
   'outdoor-stairs-ramp',
   'shop-construction',
   'renovation-sololaki',
+  'pool-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3533,6 +3534,13 @@ const ka: Guide[] = [
           'შემდეგ მოდის გათბობა და თბოიზოლაცია, ბოლოს კი შიდა მოპირკეთება ოთახების მიხედვით. ასე თითოეული ეტაპი შემდეგს არ აზიანებს და უკვე გაკეთებული სამუშაოს თავიდან გაკეთება არ გიწევთ.',
         ],
       },
+      {
+        h2: '11. სახლის რემონტი თუ ახალი სახლის მშენებლობა: როგორ გადავწყვიტოთ',
+        paragraphs: [
+          'ზოგჯერ ძველი სახლის რემონტი იმდენ სამუშაოს მოითხოვს, რომ ჩნდება კითხვა: ხომ არ ჯობს ახალი სახლის მშენებლობა? გადაწყვეტილება კონსტრუქციის მდგომარეობაზეა დამოკიდებული: თუ საძირკველი და კედლები მყარია, სახლის რემონტი და გაძლიერება ხშირად გამართლებულია. თუ საძირკველი დაზიანებულია, კედლები დაბზარულია და ყველაფერი შესაცვლელია, ახალი მშენებლობა შეიძლება უფრო გონივრული იყოს.',
+          'სწორი პასუხისთვის საჭიროა სახლის კონსტრუქციული შემოწმება და ორივე ვარიანტის დეტალური ხარჯთაღრიცხვა. ასე ნათლად ჩანს, რა ღირს რემონტი და რას იღებთ ახალი სახლით.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3563,9 +3571,13 @@ const ka: Guide[] = [
         q: 'შეიძლება სახლის რემონტი ეტაპებად გავაკეთოთ?',
         a: 'დიახ. ჯერ კეთდება ის, რაც სახლს იცავს: სახურავი, წყლის არინება, ნესტი და ელექტროობა. შემდეგ გათბობა და თბოიზოლაცია, ბოლოს კი ოთახების მოპირკეთება.',
       },
+      {
+        q: 'როდის ჯობს ახალი სახლის მშენებლობა ძველის რემონტს?',
+        a: 'როცა საძირკველი და კედლები სერიოზულად არის დაზიანებული და თითქმის ყველაფერი შესაცვლელია. სწორ გადაწყვეტილებას კონსტრუქციული შემოწმება და ორივე ვარიანტის ხარჯთაღრიცხვა იძლევა.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-12',
+    updated: '2026-12-27',
     related: ['underfloor-heating', 'energy-efficient-house', 'roof-repair'],
   },
   {
@@ -6028,7 +6040,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'fence-construction', 'yard-landscaping'],
+    related: ['pool-construction', 'country-house', 'yard-landscaping'],
   },
   {
     slug: GUIDE_SLUGS[63],
@@ -10356,6 +10368,83 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-vera-mtatsminda', 'old-apartment-renovation', 'stairwell-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[118],
+    metaTitle: 'აუზის მშენებლობა კერძო სახლთან: რა უნდა იცოდეთ',
+    metaDescription:
+      'აუზის მშენებლობა ეზოში: ადგილის შერჩევა, გეოლოგია და გრუნტის წყალი, მონოლითური ბეტონის თასი, ჰიდროიზოლაცია, ფილტრაცია და ტექნიკური ოთახი, ელექტრო უსაფრთხოება, ზამთრისთვის მომზადება.',
+    h1: 'აუზის მშენებლობა კერძო სახლთან: ეტაპები და მთავარი გადაწყვეტილებები',
+    lead: 'აუზი ეზოს ერთ-ერთი ყველაზე რთული ნაგებობაა. ის მუდმივად წყლით სავსე რეზერვუარია, რომელიც გრუნტის წნევას, ყინვას და ქიმიურ დამუშავებას უძლებს, და სჭირდება ფილტრაცია, ელექტროობა და მოვლა. თუ აუზის აშენება გსურთ, ის სახლის და ეზოს გეგმასთან ერთად უნდა დაიგეგმოს.',
+    published: '2026-12-27',
+    sections: [
+      {
+        h2: '1. ადგილის შერჩევა',
+        paragraphs: [
+          'აუზისთვის საუკეთესოა მზიანი, ქარისგან დაცული ადგილი, ხეებისგან მოშორებით, რომ ფოთლები წყალში არ ცვიოდეს. გაითვალისწინეთ ხედი სახლიდან, ტერასასთან კავშირი და ტექნიკის მისასვლელი მშენებლობისთვის.',
+        ],
+      },
+      {
+        h2: '2. გეოლოგია და გრუნტის წყალი',
+        paragraphs: [
+          'აუზის ქვაბულის გათხრამდე გეოლოგიური კვლევა აუცილებელია. მაღალი გრუნტის წყალი ცარიელ აუზს ზემოთ ამოსწევს, ფერდობზე კი გრუნტის წნევა განსაკუთრებულ კონსტრუქციას მოითხოვს. კვლევა განსაზღვრავს კედლების და ფსკერის კონსტრუქციას და დრენაჟის საჭიროებას.',
+        ],
+      },
+      {
+        h2: '3. აუზის კონსტრუქცია',
+        paragraphs: [
+          'ყველაზე გამძლეა მონოლითური რკინაბეტონის აუზი, რომლის ფორმა და ზომა თავისუფლად შეირჩევა. არსებობს ასევე კომპოზიტური და ჩარჩოიანი აუზები, რომლებიც უფრო სწრაფად მონტაჟდება, მაგრამ ფორმა შეზღუდულია. არჩევანი ბიუჯეტზე, გრუნტზე და სასურველ ფორმაზეა დამოკიდებული.',
+        ],
+      },
+      {
+        h2: '4. ჰიდროიზოლაცია და მოპირკეთება',
+        paragraphs: [
+          'ბეტონის თასს სჭირდება საიმედო ჰიდროიზოლაცია, რომელიც წყალს არც შიგნიდან უშვებს გარეთ და არც გრუნტის წყალს შიგნით. მოპირკეთებად იყენებენ აუზის ფილას, მოზაიკას ან სპეციალურ მემბრანას. ყველა მასალა წყლის მუდმივ ზემოქმედებას და ქიმიურ დამუშავებას უნდა უძლებდეს.',
+        ],
+      },
+      {
+        h2: '5. ფილტრაცია და ტექნიკური ოთახი',
+        paragraphs: [
+          'აუზის წყალს მუდმივი ფილტრაცია და დამუშავება სჭირდება. ტუმბოს, ფილტრს და მართვის სისტემას თავისი ტექნიკური ოთახი ან ორმო სჭირდება აუზის ახლოს. მილების ტრასები და სკიმერები ან გადმოსადინარი ღარი ბეტონის ჩასხმამდე უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '6. ელექტრო უსაფრთხოება',
+        paragraphs: [
+          'წყალი და ელექტროობა საშიში კომბინაციაა. აუზის განათება, ტუმბოები და გათბობა სპეციალური დაცვით და დამიწებით უნდა შესრულდეს, კვალიფიციური ელექტრიკოსის მიერ. ეზოში ბავშვების უსაფრთხოებისთვის ღირს ღობე ან გადასაფარებელი.',
+        ],
+      },
+      {
+        h2: '7. ზამთარი და მოვლა',
+        paragraphs: [
+          'საქართველოს უმეტეს რეგიონში აუზი ზამთრისთვის უნდა მომზადდეს: წყლის დონის დაწევა, მილების დაცლა და გადაფარება, რომ ყინვამ კონსტრუქცია და აღჭურვილობა არ დააზიანოს. BAU BILD აუზის მშენებლობას ნაკვეთის დათვალიერებით იწყებს და ამზადებს დეტალურ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით იწყება აუზის მშენებლობა?',
+        a: 'ადგილის შერჩევით და გეოლოგიური კვლევით. შემდეგ პროექტი, ფილტრაციის სისტემის შერჩევა და ხარჯთაღრიცხვა.',
+      },
+      {
+        q: 'რომელი აუზი ჯობს, ბეტონის თუ კომპოზიტური?',
+        a: 'ბეტონის აუზი ყველაზე გამძლეა და ფორმა თავისუფლად შეირჩევა. კომპოზიტური უფრო სწრაფად მონტაჟდება, მაგრამ ფორმა შეზღუდულია.',
+      },
+      {
+        q: 'რატომ არის მნიშვნელოვანი გრუნტის წყალი?',
+        a: 'მაღალი გრუნტის წყალი ცარიელ აუზს ზემოთ ამოსწევს და ჰიდროიზოლაციას ტვირთავს. ამიტომ გეოლოგიური კვლევა აუცილებელია.',
+      },
+      {
+        q: 'როგორ მოვამზადო აუზი ზამთრისთვის?',
+        a: 'წყლის დონის დაწევით, მილების დაცლით და გადაფარებით, რომ ყინვამ კონსტრუქცია და აღჭურვილობა არ დააზიანოს.',
+      },
+      {
+        q: 'აშენებთ აუზს კერძო სახლთან?',
+        a: 'დიახ, სახლის და ეზოს სამუშაოებთან ერთად. ვიწყებთ დათვალიერებით და დეტალური ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['terrace-construction', 'yard-landscaping', 'house-drainage'],
   },
 ];
 
@@ -15385,7 +15474,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['country-house', 'fence-construction', 'yard-landscaping'],
+    related: ['pool-construction', 'country-house', 'yard-landscaping'],
   },
   {
     slug: GUIDE_SLUGS[63],
@@ -19665,6 +19754,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-vera-mtatsminda', 'old-apartment-renovation', 'stairwell-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[118],
+    metaTitle: 'Building a Swimming Pool at a Private House: What to Know',
+    metaDescription:
+      'Building a pool in the yard: choosing the location, soil and groundwater, cast concrete shell, waterproofing, filtration and plant room, electrical safety and winterising.',
+    h1: 'Building a Pool at a Private House: Stages and Key Decisions',
+    lead: 'A pool is one of the most complex structures in a yard. It is a permanently filled tank that must withstand soil pressure, frost and water treatment, and it needs filtration, electrics and maintenance. If you want a pool, plan it together with the house and yard.',
+    published: '2026-12-27',
+    sections: [
+      {
+        h2: '1. Choosing the location',
+        paragraphs: [
+          'The best spot is sunny, sheltered from wind and away from trees so leaves do not fall in. Consider the view from the house, the link to the terrace and machine access for construction.',
+        ],
+      },
+      {
+        h2: '2. Soil and groundwater',
+        paragraphs: [
+          'A geotechnical survey is essential before digging. High groundwater can lift an empty pool, and on a slope soil pressure needs a special structure. The survey sets the wall and floor design and whether drainage is needed.',
+        ],
+      },
+      {
+        h2: '3. Pool structure',
+        paragraphs: [
+          'The most durable option is a cast reinforced concrete pool, with free choice of shape and size. Composite and framed pools install faster but limit the shape. The choice depends on budget, soil and the shape you want.',
+        ],
+      },
+      {
+        h2: '4. Waterproofing and finish',
+        paragraphs: [
+          'A concrete shell needs reliable waterproofing that keeps water in and groundwater out. Finishes include pool tiles, mosaic or a special membrane. All materials must withstand constant water and chemical treatment.',
+        ],
+      },
+      {
+        h2: '5. Filtration and plant room',
+        paragraphs: [
+          'Pool water needs continuous filtration and treatment. The pump, filter and controls need their own plant room or pit near the pool. Pipe routes and skimmers or an overflow channel must be planned before the concrete is poured.',
+        ],
+      },
+      {
+        h2: '6. Electrical safety',
+        paragraphs: [
+          'Water and electricity are a dangerous combination. Pool lighting, pumps and heating must be installed with special protection and earthing by a qualified electrician. A fence or cover is worth considering for children’s safety.',
+        ],
+      },
+      {
+        h2: '7. Winter and maintenance',
+        paragraphs: [
+          'In most of Georgia a pool must be prepared for winter: lowering the water level, draining pipes and covering it so frost does not damage the structure and equipment. BAU BILD starts pool construction with a site visit and a detailed estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where does pool construction start?',
+        a: 'With choosing the location and a geotechnical survey, then the design, choosing the filtration system and the estimate.',
+      },
+      {
+        q: 'Which is better, concrete or composite?',
+        a: 'Concrete is the most durable and allows any shape. Composite installs faster but limits the shape.',
+      },
+      {
+        q: 'Why does groundwater matter?',
+        a: 'High groundwater can lift an empty pool and stress the waterproofing, so a geotechnical survey is essential.',
+      },
+      {
+        q: 'How do I winterise a pool?',
+        a: 'Lower the water level, drain the pipes and cover the pool so frost does not damage the structure and equipment.',
+      },
+      {
+        q: 'Do you build pools at private houses?',
+        a: 'Yes, together with house and yard works. We start with a site visit and a detailed estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['terrace-construction', 'yard-landscaping', 'house-drainage'],
   },
 ];
 
