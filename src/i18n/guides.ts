@@ -143,6 +143,7 @@ export const GUIDE_SLUGS = [
   'shop-construction',
   'renovation-sololaki',
   'pool-construction',
+  'laundry-storage-room',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1245,6 +1246,13 @@ const ka: Guide[] = [
           'თუმცა ის, რაც უსაფრთხოებას ეხება, ჯობს შეიცვალოს: ძველი ელექტროგაყვანილობა, ცვეთილი მილები და დაზიანებული ჰიდროიზოლაცია. სწორი ბალანსი ძველი ბინის რემონტისას ბიუჯეტსაც ზოგავს და შედეგსაც აუმჯობესებს.',
         ],
       },
+      {
+        h2: '11. გათბობა ძველ ბინაში: რა ავირჩიოთ რემონტისას',
+        paragraphs: [
+          'ძველ ბინებში ცენტრალური გათბობა ხშირად აღარ მუშაობს, ძველი რადიატორები და მილები კი დაზიანებულია. რემონტი საუკეთესო დროა ინდივიდუალური გათბობის მოსაწყობად: გაზის ქვაბი რადიატორებით ან იატაკის გათბობით, ან ელექტრო სისტემა, თუ გაზი არ არის. არჩევანი ბინის ფართზე, ფანჯრებზე, თბოიზოლაციაზე და შენობის შესაძლებლობებზეა დამოკიდებული.',
+          'ქვაბის ადგილი, ბოლსადენი და ვენტილაცია წინასწარ უნდა დაიგეგმოს და გაზის სისტემაზე სამუშაოები მხოლოდ ავტორიზებულმა სპეციალისტმა უნდა შეასრულოს. მილები და რადიატორების ადგილები მოჭიმვამდე და ბათქაშამდე უნდა გადაწყდეს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1275,9 +1283,13 @@ const ka: Guide[] = [
         q: 'რა შეიძლება დარჩეს ძველი ბინის რემონტისას?',
         a: 'ხშირად აღდგება მასიური ხის კარები, ძველი პარკეტი და ხარისხიანი რადიატორები. ელექტროგაყვანილობა, ძველი მილები და დაზიანებული ჰიდროიზოლაცია კი ჯობს შეიცვალოს.',
       },
+      {
+        q: 'რა გათბობა ავირჩიო ძველი ბინის რემონტისას?',
+        a: 'ხშირად ინდივიდუალური გაზის ქვაბი რადიატორებით ან იატაკის გათბობით, გაზის არქონისას კი ელექტრო სისტემა. არჩევანი ფართზე, ფანჯრებზე და იზოლაციაზეა დამოკიდებული.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-14',
+    updated: '2026-12-27',
     related: ['floor-screed', 'wall-leveling', 'electrical-rewiring'],
   },
   {
@@ -3173,7 +3185,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-15',
-    related: ['new-build-renovation', 'apartment-renovation', 'bathroom-renovation'],
+    related: ['laundry-storage-room', 'new-build-renovation', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[31],
@@ -10446,6 +10458,83 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['terrace-construction', 'yard-landscaping', 'house-drainage'],
   },
+  {
+    slug: GUIDE_SLUGS[119],
+    metaTitle: 'სამრეცხაო და საკუჭნაო ოთახი: როგორ მოვაწყოთ რემონტისას',
+    metaDescription:
+      'სამრეცხაო და საკუჭნაო ოთახის მოწყობა ბინის ან სახლის რემონტისას: ადგილის შერჩევა, წყალი და კანალიზაცია, ჰიდროიზოლაცია, ვენტილაცია და გაშრობა, ელექტროობა, თაროები და შენახვის სისტემები.',
+    h1: 'სამრეცხაო და საკუჭნაო ოთახი რემონტისას: დაგეგმვა და ინჟინერია',
+    lead: 'სარეცხი მანქანა აბაზანაში, საშრობი დერეფანში და ნივთები ყველა კარადაში: ეს ბევრი ბინისთვის ნაცნობი სურათია. რემონტი საუკეთესო დროა, რომ სარეცხს და შენახვას თავისი ადგილი მიეცეს, თუნდაც პატარა. მთავარია, ეს ოთახი თავიდანვე დაიგეგმოს, რადგან მას წყალი, კანალიზაცია, ვენტილაცია და ელექტროობა სჭირდება.',
+    published: '2026-12-27',
+    sections: [
+      {
+        h2: '1. სად მოვაწყოთ',
+        paragraphs: [
+          'ბინაში სამრეცხაოსთვის ხშირად იყენებენ დერეფნის ნიშას, აბაზანის ნაწილს, სამზარეულოს გვერდით ოთახს ან დათბუნებულ ლოჯიას. სახლში კი შესაძლებელია ცალკე ოთახი პირველ სართულზე ან სარდაფში. ადგილი კანალიზაციის დგართთან ახლოს უნდა იყოს, რომ ჩამდინარე წყალს სწორი ქანობი ჰქონდეს.',
+        ],
+      },
+      {
+        h2: '2. წყალი და კანალიზაცია',
+        paragraphs: [
+          'სარეცხ და საშრობ მანქანას სჭირდება ცივი წყალი, ჩამდინარე მილი სიფონით და ვენტილის მისადგომი. ხელსაბანი ან ნიჟარა სამრეცხაოში ძალიან მოსახერხებელია ხელით რეცხვისთვის. ყველა მილი ტიხრებში ან კედელში ისე უნდა გაიყვანოს, რომ ავარიისას მისადგომი იყოს.',
+        ],
+      },
+      {
+        h2: '3. ჰიდროიზოლაცია',
+        paragraphs: [
+          'სარეცხი მანქანის შლანგის გაჟონვა ხშირი ავარიაა, რომელიც მეზობელს ქვემოთ აზიანებს. სამრეცხაოს იატაკს აბაზანის მსგავსი ჰიდროიზოლაცია სჭირდება, კედელზე ასვლით, ხოლო სასურველია ტრაპი ან გაჟონვის სენსორი.',
+        ],
+      },
+      {
+        h2: '4. ვენტილაცია და გაშრობა',
+        paragraphs: [
+          'რეცხვა და გაშრობა დიდ ტენს გამოყოფს. სამრეცხაოს სჭირდება გამწოვი ვენტილაცია, ხოლო თუ საშრობ მანქანას იყენებთ, მისი ტიპის მიხედვით საჭიროა ჰაერის გამოყვანა ან კონდენსატის არინება. ვენტილაციის გარეშე ოთახში ობი ჩნდება.',
+        ],
+      },
+      {
+        h2: '5. ელექტროობა',
+        paragraphs: [
+          'სარეცხ და საშრობ მანქანას, უთოს და წყლის გამაცხელებელს ცალკე ხაზები და დაცვა სჭირდება. სველ ოთახში როზეტები ტენისგან დაცული უნდა იყოს და დიფერენციალური დაცვით უნდა შესრულდეს.',
+        ],
+      },
+      {
+        h2: '6. საკუჭნაო და შენახვა',
+        paragraphs: [
+          'საკუჭნაო ოთახი ან ჩაშენებული კარადა ბინაში ადგილს ათავისუფლებს. მისთვის კარგია მყარი, რეგულირებადი თაროები, განათება და ვენტილაცია, ხოლო სახლში, სადაც საკვები ინახება, გრილი და მშრალი ადგილი. მტვერსასრუტის, უთოს დაფის და საწმენდი საშუალებების ადგილი წინასწარ დაგეგმეთ.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვგეგმავთ',
+        paragraphs: [
+          'BAU BILD სამრეცხაოს და საკუჭნაოს რემონტის საერთო გეგმაში რთავს: ვამოწმებთ კანალიზაციის დგართის მდებარეობას, ვენტილაციას და ელექტროსიმძლავრეს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'სად მოვაწყო სამრეცხაო პატარა ბინაში?',
+        a: 'დერეფნის ნიშაში, აბაზანის ნაწილში ან დათბუნებულ ლოჯიაზე, კანალიზაციის დგართთან ახლოს.',
+      },
+      {
+        q: 'სჭირდება სამრეცხაოს ჰიდროიზოლაცია?',
+        a: 'დიახ. სარეცხი მანქანის გაჟონვა ხშირი ავარიაა, ამიტომ იატაკს აბაზანის მსგავსი ჰიდროიზოლაცია სჭირდება.',
+      },
+      {
+        q: 'რატომ ჩნდება ობი სამრეცხაოში?',
+        a: 'რეცხვა და გაშრობა დიდ ტენს გამოყოფს. გამწოვი ვენტილაცია და საშრობის სწორი მიერთება ამას აფერხებს.',
+      },
+      {
+        q: 'რა ელექტროობა სჭირდება სამრეცხაოს?',
+        a: 'ცალკე ხაზები მანქანებისთვის, ტენისგან დაცული როზეტები და დიფერენციალური დაცვა.',
+      },
+      {
+        q: 'გეგმავთ სამრეცხაოს რემონტისას?',
+        a: 'დიახ, ბინის ან სახლის რემონტის საერთო გეგმაში. ვიწყებთ დათვალიერებით და დეტალური ხარჯთაღრიცხვით.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-renovation', 'kitchen-renovation', 'bathroom-waterproofing'],
+  },
 ];
 
 const en: Guide[] = [
@@ -12853,7 +12942,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['new-build-renovation', 'apartment-renovation', 'bathroom-renovation'],
+    related: ['laundry-storage-room', 'new-build-renovation', 'bathroom-renovation'],
   },
   {
     slug: GUIDE_SLUGS[31],
@@ -19831,6 +19920,83 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['terrace-construction', 'yard-landscaping', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[119],
+    metaTitle: 'Laundry and Storage Room: How to Plan Them in a Renovation',
+    metaDescription:
+      'Planning a laundry and storage room during an apartment or house renovation: location, water and drainage, waterproofing, ventilation and drying, electrics, shelving and storage.',
+    h1: 'Laundry and Storage Room in a Renovation: Planning and Services',
+    lead: 'A washing machine in the bathroom, a clothes horse in the hallway and things in every cupboard: a familiar picture in many homes. A renovation is the best time to give laundry and storage their own place, even a small one. Plan it from the start, because it needs water, drainage, ventilation and power.',
+    published: '2026-12-27',
+    sections: [
+      {
+        h2: '1. Where to put it',
+        paragraphs: [
+          'In apartments, laundries often go in a hallway niche, part of the bathroom, a room next to the kitchen or an insulated loggia. In a house, a separate room on the ground floor or in the basement is possible. Keep it close to the drainage stack so the waste pipe has the right fall.',
+        ],
+      },
+      {
+        h2: '2. Water and drainage',
+        paragraphs: [
+          'A washer and dryer need cold water, a trapped waste connection and an accessible valve. A utility sink is very handy for hand washing. Run all pipes so they can be reached in an emergency.',
+        ],
+      },
+      {
+        h2: '3. Waterproofing',
+        paragraphs: [
+          'A leaking washing machine hose is a common accident that damages the neighbour below. The laundry floor needs bathroom-style waterproofing turned up the walls, ideally with a floor drain or a leak sensor.',
+        ],
+      },
+      {
+        h2: '4. Ventilation and drying',
+        paragraphs: [
+          'Washing and drying release a lot of moisture. A laundry needs extract ventilation, and a dryer needs either an air vent or condensate drainage depending on type. Without ventilation, mould appears.',
+        ],
+      },
+      {
+        h2: '5. Electrics',
+        paragraphs: [
+          'Washer, dryer, iron and water heater need dedicated circuits and protection. In a wet room, sockets must be moisture-protected and on residual-current protection.',
+        ],
+      },
+      {
+        h2: '6. Pantry and storage',
+        paragraphs: [
+          'A storage room or built-in cupboard frees up space in an apartment. Sturdy adjustable shelves, lighting and ventilation help, and in a house where food is stored, a cool dry spot. Plan space for the vacuum cleaner, ironing board and cleaning supplies.',
+        ],
+      },
+      {
+        h2: '7. How we plan it',
+        paragraphs: [
+          'BAU BILD builds the laundry and storage room into the overall renovation plan: we check the drainage stack position, ventilation and electrical capacity and prepare a detailed estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where can a laundry go in a small apartment?',
+        a: 'In a hallway niche, part of the bathroom or an insulated loggia, close to the drainage stack.',
+      },
+      {
+        q: 'Does a laundry need waterproofing?',
+        a: 'Yes. Washing machine leaks are common, so the floor needs bathroom-style waterproofing.',
+      },
+      {
+        q: 'Why does mould appear in a laundry?',
+        a: 'Washing and drying release lots of moisture. Extract ventilation and a correctly connected dryer prevent it.',
+      },
+      {
+        q: 'What electrics does a laundry need?',
+        a: 'Dedicated circuits for appliances, moisture-protected sockets and residual-current protection.',
+      },
+      {
+        q: 'Do you plan laundries during renovation?',
+        a: 'Yes, as part of the overall apartment or house renovation plan. We start with a site visit and a detailed estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-renovation', 'kitchen-renovation', 'bathroom-waterproofing'],
   },
 ];
 
