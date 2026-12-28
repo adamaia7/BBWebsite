@@ -144,6 +144,7 @@ export const GUIDE_SLUGS = [
   'renovation-sololaki',
   'pool-construction',
   'laundry-storage-room',
+  'house-construction-akhmeta',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -669,6 +670,13 @@ const ka: Guide[] = [
           'თუ ეს ჩამონათვალი ზოგადია, ჩაბარებისას რთულია იმის მტკიცება, რომ რაღაც აკლია. ბინის მიღებამდე შეადარეთ შესრულებული სამუშაო ხელშეკრულებას და შენიშვნები წერილობით დააფიქსირეთ. ეს შემდეგი რემონტის დაგეგმვასაც ამარტივებს.',
         ],
       },
+      {
+        h2: '9. კერძო სახლის მშენებლობა თეთრი კარკასით: რა შევამოწმოთ ჩაბარებისას',
+        paragraphs: [
+          'როცა კერძო სახლი თეთრ კარკასამდე შენდება, ჩაბარებისას შეამოწმეთ, რომ სახურავი და ფანჯრები დახურულია და არ ჟონავს, კედლები და ჭერი შელესილია, იატაკზე მოჭიმვაა, ხოლო ელექტროობის, წყლის, კანალიზაციის და გათბობის ტრასები ხელშეკრულების მიხედვით არის გაყვანილი.',
+          'სასურველია, ჩაბარებას თან ახლდეს ფარული სამუშაოების ფოტოები და აქტები: არმატურა, ჰიდროიზოლაცია, მილები და კაბელები კედლებში. ასე შემდეგ ეტაპზე, მწვანე კარკასზე და მოპირკეთებაზე, აღარ მოგიწევთ უკვე დასრულებული სამუშაოს დანგრევა.',
+        ],
+      },
     ],
     faq: [
       {
@@ -699,9 +707,13 @@ const ka: Guide[] = [
         q: 'რა უნდა ეწეროს ხელშეკრულებაში თეთრი კარკასის ბინის ყიდვისას?',
         a: 'რა სამუშაოები შედის თეთრ კარკასში: ბათქაში, იატაკის მოჭიმვა, ფანჯრები და კარი, ელექტროობის, წყლის და გათბობის წერტილები და მრიცხველები. ზოგადი ფორმულირება ჩაბარებისას დავის საფუძველი ხდება.',
       },
+      {
+        q: 'რა შევამოწმო კერძო სახლის თეთრი კარკასის ჩაბარებისას?',
+        a: 'სახურავი და ფანჯრები, შელესილი კედლები და ჭერი, მოჭიმვა და ინჟინერიის ტრასები ხელშეკრულების მიხედვით. სასურველია ფარული სამუშაოების ფოტოები და აქტებიც.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-20',
+    updated: '2026-12-28',
     related: ['new-build-renovation', 'apartment-renovation', 'cosmetic-vs-full-renovation'],
   },
   {
@@ -4345,7 +4357,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-akhaltsikhe', 'earthquake-resistant-house', 'country-house'],
+    related: ['house-construction-akhmeta', 'earthquake-resistant-house', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[43],
@@ -10535,6 +10547,84 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['bathroom-renovation', 'kitchen-renovation', 'bathroom-waterproofing'],
   },
+  {
+    slug: GUIDE_SLUGS[120],
+    metaTitle: 'სახლის მშენებლობა ახმეტაში: ალაზნის ზემო წელი და მთის მდინარეები',
+    metaDescription:
+      'სახლის მშენებლობა ახმეტაში და მის სოფლებში: კავკასიონის ძირის კლიმატი და თოვლი, მთის მდინარეები და წყალდიდობის რისკი, ხრეშიანი გრუნტი, სეისმურობა, მარანი და ძველი სახლების რემონტი.',
+    h1: 'სახლის მშენებლობა ახმეტაში: კლიმატი, მდინარეები და გრუნტი',
+    lead: 'ახმეტა კახეთის ჩრდილოეთით, ალაზნის ზემო წელზე, კავკასიონის ქედის ძირას მდებარეობს. აქ ბევრი აშენებს ახალ სახლს ან აახლებს ძველ ოჯახურ სახლს და მარანს. მთასთან სიახლოვე, მთის მდინარეები და ქვემო კახეთზე ცივი ზამთარი მშენებლობას თავის მოთხოვნებს უყენებს.',
+    published: '2026-12-28',
+    sections: [
+      {
+        h2: '1. კლიმატი კავკასიონის ძირას',
+        paragraphs: [
+          'ახმეტაში ზამთარი კახეთის დაბლობზე უფრო ცივი და თოვლიანია, ზაფხული კი თბილი. სახურავი თოვლის დატვირთვაზე უნდა იყოს გათვლილი, კედლები და იატაკი კი კარგად დათბუნებული, რომ სახლი ზამთარში ეკონომიურად გათბეს.',
+        ],
+      },
+      {
+        h2: '2. მთის მდინარეები და წყალი',
+        paragraphs: [
+          'ალაზანი და მისი შენაკადები მთიდან ჩამოედინება და ძლიერი წვიმის ან თოვლის დნობისას შეიძლება სწრაფად ადიდდეს. ნაკვეთის შერჩევისას გაარკვიეთ, რამდენად ახლოსაა მდინარე ან ხევი და ხომ არ არის ადგილი წყალდიდობის ან ღვარცოფის ზონაში.',
+          'ნაკვეთზე წყლის არინება, სახლის ირგვლივ დრენაჟი და საძირკვლის ჰიდროიზოლაცია აქ განსაკუთრებით მნიშვნელოვანია.',
+        ],
+      },
+      {
+        h2: '3. გრუნტი',
+        paragraphs: [
+          'მდინარის ხეობებში გრუნტი ხშირად ხრეშიანი და ქვიანია, რაც საძირკვლისთვის კარგ საყრდენს იძლევა, მაგრამ ზოგ ადგილას შეიძლება შეგხვდეთ ნაყარი ან ტენიანი ფენები. გეოლოგიური კვლევა გაჩვენებთ, რა საძირკველი სჭირდება სახლს.',
+        ],
+      },
+      {
+        h2: '4. სეისმურობა',
+        paragraphs: [
+          'კახეთი სეისმურად აქტიური რეგიონია. სახლის კონსტრუქციული პროექტი სეისმური მოთხოვნების გათვალისწინებით უნდა შედგეს, ხოლო ობიექტზე რკინაბეტონის სარტყლები, კოლონები და კედლების წყობა ზუსტად უნდა შესრულდეს.',
+        ],
+      },
+      {
+        h2: '5. მარანი და სამეურნეო ნაგებობები',
+        paragraphs: [
+          'ახმეტის მხარეში სახლთან ხშირად შენდება მარანი, საწნახელი, სათავსო ან ფარდული. მარანს სჭირდება სტაბილური ტემპერატურა, ვენტილაცია და ტენისგან დაცვა, ამიტომ მისი ადგილი და კონსტრუქცია სახლთან ერთად უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '6. ძველი სახლის რემონტი',
+        paragraphs: [
+          'ბევრ სოფელში ძველი ქვის ან აგურის სახლებია ხის აივნებით. მათი რემონტი კონსტრუქციის შემოწმებით უნდა დაიწყოს: ბზარები, საძირკველი, ხის კოჭები და სახურავი. ხშირად საჭიროა გაძლიერება, ნესტისგან დაცვა და ინჟინერიის შეცვლა.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ახმეტაში',
+        paragraphs: [
+          'BAU BILD სამუშაოს ნაკვეთის ან სახლის დათვალიერებით იწყებს. ვამოწმებთ წყლის მოძრაობას, გრუნტს, მისასვლელს და კომუნიკაციებს, ვისმენთ თქვენს მიზანს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას ახმეტაში?',
+        a: 'ცივი და თოვლიანი ზამთარი, მთის მდინარეები და წყალდიდობის რისკი, გრუნტი და სეისმურობა. პირველი ნაბიჯი ნაკვეთის შეფასება და გეოლოგიური კვლევაა.',
+      },
+      {
+        q: 'როგორ დავიცვა სახლი მდინარის ადიდებისგან?',
+        a: 'ნაკვეთი მდინარიდან და ხევიდან უსაფრთხო მანძილზე უნდა იყოს, ხოლო სახლს სჭირდება წყლის არინება, დრენაჟი და საძირკვლის ჰიდროიზოლაცია.',
+      },
+      {
+        q: 'რა სჭირდება მარანს?',
+        a: 'სტაბილური ტემპერატურა, ვენტილაცია და ტენისგან დაცვა. მისი ადგილი სახლთან ერთად უნდა დაიგეგმოს.',
+      },
+      {
+        q: 'აკეთებთ ძველი სახლის რემონტს ახმეტის სოფლებში?',
+        a: 'დიახ. ვიწყებთ კონსტრუქციის შემოწმებით და ვამზადებთ გაძლიერების და რემონტის გეგმას.',
+      },
+      {
+        q: 'მუშაობთ ახმეტაში?',
+        a: 'დიახ. ვაშენებთ სახლებს და ვაკეთებთ რემონტს კახეთში, მათ შორის ახმეტაში და მის სოფლებში.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-telavi', 'house-drainage', 'earthquake-resistant-house'],
+  },
 ];
 
 const en: Guide[] = [
@@ -13918,7 +14008,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-akhaltsikhe', 'earthquake-resistant-house', 'country-house'],
+    related: ['house-construction-akhmeta', 'earthquake-resistant-house', 'country-house'],
   },
   {
     slug: GUIDE_SLUGS[43],
@@ -19997,6 +20087,84 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bathroom-renovation', 'kitchen-renovation', 'bathroom-waterproofing'],
+  },
+  {
+    slug: GUIDE_SLUGS[120],
+    metaTitle: 'House Construction in Akhmeta: Upper Alazani Valley and Mountain Rivers',
+    metaDescription:
+      'Building a house in Akhmeta and its villages: climate at the foot of the Caucasus and snow, mountain rivers and flood risk, gravelly soil, seismic design, wine cellars and renovating old houses.',
+    h1: 'House Construction in Akhmeta: Climate, Rivers and Soil',
+    lead: 'Akhmeta lies in northern Kakheti, on the upper Alazani at the foot of the Greater Caucasus. Many people build new houses here or renovate old family homes and wine cellars. The nearby mountains, mountain rivers and colder winters than lower Kakheti set their own demands.',
+    published: '2026-12-28',
+    sections: [
+      {
+        h2: '1. Climate at the foot of the Caucasus',
+        paragraphs: [
+          'Winters in Akhmeta are colder and snowier than on the Kakheti plain, and summers are warm. The roof must be designed for snow loads, and walls and floors well insulated so the house heats economically in winter.',
+        ],
+      },
+      {
+        h2: '2. Mountain rivers and water',
+        paragraphs: [
+          'The Alazani and its tributaries come down from the mountains and can rise quickly after heavy rain or snowmelt. When choosing a plot, check how close a river or gully is and whether the site lies in a flood or mudflow zone.',
+          'Site drainage, drainage around the house and foundation waterproofing are especially important here.',
+        ],
+      },
+      {
+        h2: '3. Soil',
+        paragraphs: [
+          'In river valleys the soil is often gravelly and stony, which gives foundations good support, but some places have fill or wet layers. A geotechnical survey shows what foundation the house needs.',
+        ],
+      },
+      {
+        h2: '4. Seismic design',
+        paragraphs: [
+          'Kakheti is seismically active. The structural design must follow seismic requirements, and reinforced concrete ring beams, columns and masonry must be built precisely on site.',
+        ],
+      },
+      {
+        h2: '5. Wine cellar and outbuildings',
+        paragraphs: [
+          'Around Akhmeta a wine cellar, press house, storeroom or shed is often built next to the house. A cellar needs stable temperature, ventilation and damp protection, so plan its location and structure together with the house.',
+        ],
+      },
+      {
+        h2: '6. Renovating old houses',
+        paragraphs: [
+          'Many villages have old stone or brick houses with timber balconies. Renovation should start with a structural check: cracks, foundation, timber beams and roof. Strengthening, damp protection and replacement of services are often needed.',
+        ],
+      },
+      {
+        h2: '7. How we work in Akhmeta',
+        paragraphs: [
+          'BAU BILD starts with a visit to the plot or house. We check water flow, soil, access and utilities, listen to your goals and prepare a detailed estimate.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building a house in Akhmeta?',
+        a: 'Cold, snowy winters, mountain rivers and flood risk, soil and seismic activity. The first step is assessing the plot and a geotechnical survey.',
+      },
+      {
+        q: 'How do I protect a house from river flooding?',
+        a: 'Keep a safe distance from rivers and gullies, and give the house site drainage, perimeter drainage and foundation waterproofing.',
+      },
+      {
+        q: 'What does a wine cellar need?',
+        a: 'Stable temperature, ventilation and damp protection. Plan its location together with the house.',
+      },
+      {
+        q: 'Do you renovate old houses in Akhmeta’s villages?',
+        a: 'Yes. We start with a structural check and prepare a strengthening and renovation plan.',
+      },
+      {
+        q: 'Do you work in Akhmeta?',
+        a: 'Yes. We build and renovate houses in Kakheti, including Akhmeta and its villages.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-telavi', 'house-drainage', 'earthquake-resistant-house'],
   },
 ];
 
