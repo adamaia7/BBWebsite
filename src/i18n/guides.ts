@@ -145,6 +145,7 @@ export const GUIDE_SLUGS = [
   'pool-construction',
   'laundry-storage-room',
   'house-construction-akhmeta',
+  'apartment-layout-change',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -7900,7 +7901,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['bedroom-renovation', 'kitchen-renovation', 'electrical-rewiring'],
+    related: ['apartment-layout-change', 'kitchen-renovation', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[88],
@@ -10624,6 +10625,84 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-telavi', 'house-drainage', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[121],
+    metaTitle: 'ბინის გადაგეგმარება რემონტისას: ტიხრები, მზიდი კედლები და სველი წერტილები',
+    metaDescription:
+      'ბინის გადაგეგმარება რემონტის დროს: რომელი კედლის მოხსნა შეიძლება, მზიდი კედლები და ფილები, სველი წერტილების გადატანა, ვენტილაცია და გათბობა, ახალი ტიხრები და რა უნდა შეთანხმდეს.',
+    h1: 'ბინის გადაგეგმარება რემონტისას: რა შეიძლება და რა არა',
+    lead: 'ბევრი ძველი ბინა პატარა, ჩაკეტილი ოთახებით და ვიწრო დერეფნებით არის დაგეგმარებული. რემონტი კარგი შანსია, რომ ბინა თანამედროვე ცხოვრებას მოერგოს: გაერთიანდეს სამზარეულო და მისაღები, გაჩნდეს გარდერობი ან დამატებითი საძინებელი. მაგრამ გადაგეგმარება კედლების მოხსნით არ იწყება. ის იწყება იმის გარკვევით, რომელი კედელი იტვირთავს შენობას.',
+    published: '2026-12-28',
+    sections: [
+      {
+        h2: '1. მზიდი და არამზიდი კედლები',
+        paragraphs: [
+          'მზიდი კედელი და სვეტი შენობის კონსტრუქციის ნაწილია და ზემოთა სართულების წონას ატარებს. მათი მოხსნა ან მათში დიდი ღიობის გაჭრა შეიძლება მთელი შენობის უსაფრთხოებას დაემუქროს. არამზიდი ტიხრები მხოლოდ სივრცეს ყოფს და მათი მოხსნა, როგორც წესი, უფრო მარტივია.',
+          'ის, თუ რომელი კედელია მზიდი, ბინის და შენობის ტიპზეა დამოკიდებული: პანელურ, ბლოკურ, აგურის თუ მონოლითურ კორპუსში ეს სხვადასხვანაირადაა. გადაწყვეტილებამდე საჭიროა კონსტრუქტორის შეფასება და, თუ არსებობს, შენობის პროექტის ნახვა.',
+        ],
+      },
+      {
+        h2: '2. რა უნდა შეთანხმდეს',
+        paragraphs: [
+          'მზიდ კონსტრუქციაზე ნებისმიერი ჩარევა, ფასადის შეცვლა ან საერთო საკუთრების გამოყენება შეიძლება ნებართვას ან მეზობლების თანხმობას საჭიროებდეს. კონკრეტულ მოთხოვნებს მუნიციპალიტეტი და შენობის მდგომარეობა განსაზღვრავს, ამიტომ ეს სამუშაოს დაწყებამდე უნდა დაზუსტდეს.',
+        ],
+      },
+      {
+        h2: '3. სველი წერტილების გადატანა',
+        paragraphs: [
+          'აბაზანის ან სამზარეულოს სხვა ადგილას გადატანა შესაძლებელია, მაგრამ კანალიზაციას ქანობი სჭირდება და კანალიზაციის დგართიდან დაშორებისას იატაკის აწევა ხდება საჭირო. სველი წერტილი ქვედა მეზობლის საცხოვრებელ ოთახზე მაღლა დამატებით რისკს ქმნის, ამიტომ ჰიდროიზოლაცია განსაკუთრებით საიმედო უნდა იყოს.',
+        ],
+      },
+      {
+        h2: '4. ვენტილაცია, გათბობა და ელექტროობა',
+        paragraphs: [
+          'ოთახების გაერთიანებისას ან გაყოფისას ყველა ოთახს უნდა დარჩეს ფანჯარა ან ვენტილაცია, რადიატორები და როზეტები კი ახალ გეგმას უნდა მოერგოს. ეს ყველაფერი გადაგეგმარების ნახაზზე უნდა აისახოს, სანამ ტიხრები აშენდება.',
+        ],
+      },
+      {
+        h2: '5. ახალი ტიხრები',
+        paragraphs: [
+          'ახალი ტიხრებისთვის ხშირად იყენებენ თაბაშირ-მუყაოს, გაზბლოკს ან თაბაშირის ფილას. მსუბუქი ტიხარი ფილას ნაკლებად ტვირთავს. საძინებლებს შორის ხმის იზოლაცია მნიშვნელოვანია, ამიტომ ტიხარში საიზოლაციო მასალა უნდა ჩაიდოს.',
+        ],
+      },
+      {
+        h2: '6. როგორ დავგეგმოთ',
+        paragraphs: [
+          'კარგი გადაგეგმარება იწყება ზუსტი აზომვით და რამდენიმე ვარიანტის ნახაზით: სად იქნება ავეჯი, როგორ იმოძრავებთ ბინაში, სად მოხვდება დღის სინათლე. დიზაინერთან და კონსტრუქტორთან ერთად შედგენილი გეგმა გაჩვენებთ, რა არის რეალური და რა ღირს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD გადაგეგმარებას ბინის დათვალიერებით იწყებს: ვამოწმებთ კედლებს, კომუნიკაციებს და კანალიზაციის დგართებს, ვგეგმავთ ახალ სივრცეს და ვამზადებთ დეტალურ ხარჯთაღრიცხვას. მზიდ კონსტრუქციაზე სამუშაოს მხოლოდ კონსტრუქტორის დასკვნის საფუძველზე ვგეგმავთ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება კედლის მოხსნა ბინაში?',
+        a: 'არამზიდი ტიხრის მოხსნა, როგორც წესი, შესაძლებელია. მზიდ კედელზე ჩარევა კონსტრუქტორის შეფასებას და ხშირად შეთანხმებას საჭიროებს.',
+      },
+      {
+        q: 'როგორ გავიგო, მზიდია თუ არა კედელი?',
+        a: 'ეს შენობის ტიპზეა დამოკიდებული. სანდო პასუხს კონსტრუქტორის შეფასება და შენობის პროექტი იძლევა.',
+      },
+      {
+        q: 'შეიძლება აბაზანის ან სამზარეულოს გადატანა?',
+        a: 'დიახ, მაგრამ კანალიზაციას ქანობი სჭირდება და ხშირად იატაკის აწევაა საჭირო. ჰიდროიზოლაცია განსაკუთრებით საიმედო უნდა იყოს.',
+      },
+      {
+        q: 'რა მასალით ავაშენო ახალი ტიხარი?',
+        a: 'ხშირად თაბაშირ-მუყაოთი, გაზბლოკით ან თაბაშირის ფილით, საძინებლებს შორის კი ხმის იზოლაციით.',
+      },
+      {
+        q: 'აკეთებთ ბინის გადაგეგმარებას?',
+        a: 'დიახ, რემონტის ნაწილად. ვიწყებთ დათვალიერებით და ვამზადებთ გეგმას და დეტალურ ხარჯთაღრიცხვას.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'living-room-renovation', 'construction-supervision'],
   },
 ];
 
@@ -14268,9 +14347,9 @@ const en: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[46],
-    metaTitle: 'How to Remodel Electrical in a Renovation: Rewiring Guide | BAU BILD',
+    metaTitle: 'How to Remodel Electrical: Step-by-Step Guide and Ideas | BAU BILD',
     metaDescription:
-      'How to remodel electrical during a renovation: when to rewire, planning sockets and circuits, the panel and earthing, old aluminium wiring, and the order of work before plastering.',
+      'How to remodel electrical, step by step: when to rewire, planning sockets and circuits, the panel and earthing, and practical electrical renovation ideas for kitchens, bathrooms and outdoors.',
     h1: 'How to remodel electrical during a renovation: rewiring guide',
     lead: 'Wiring is the part of a renovation you no longer see when it is done, but it works every day. In an old apartment replacing it is often necessary; in a new one, good planning is what matters. Here is when wiring is replaced, how it is planned and in what order it is done.',
     published: '2026-12-03',
@@ -14336,6 +14415,13 @@ const en: Guide[] = [
           'Many older apartments in Georgia still have aluminium wiring. It becomes brittle with age, its connections loosen and it was not designed for today’s appliances. In a full renovation, replacing it with copper cables and a new panel is usually the best solution.',
         ],
       },
+      {
+        h2: '10. Electrical renovation ideas worth planning',
+        paragraphs: [
+          'A renovation is the cheapest moment to add electrical features you would otherwise retrofit later. Popular ideas include under-cabinet lighting in the kitchen, sockets inside drawers or wardrobes for chargers, USB sockets by the bed, dimmable and zoned lighting in the living room, and a heated towel rail or underfloor heating in the bathroom.',
+          'Also consider dedicated circuits for the oven, hob, washing machine and air conditioning, a spare circuit and empty conduits for future needs, network cabling to the TV and desk, outdoor weatherproof sockets and lighting, and a pre-wired spot for a car charger in a house. Each idea should be on the electrical plan before the walls are closed.',
+        ],
+      },
     ],
     faq: [
       {
@@ -14362,9 +14448,13 @@ const en: Guide[] = [
         q: 'Should I replace aluminium wiring in an old apartment?',
         a: 'In a full renovation, usually yes. Old aluminium wiring becomes brittle and its connections loosen, so replacing it with copper and a new panel is the safer choice.',
       },
+      {
+        q: 'What are good electrical renovation ideas?',
+        a: 'Under-cabinet and zoned lighting, sockets in drawers and wardrobes, USB sockets by the bed, dedicated circuits for big appliances, spare conduits, network cabling, outdoor sockets and a pre-wired car charger spot.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-22',
+    updated: '2026-12-28',
     related: ['socket-switch-planning', 'old-apartment-renovation', 'renovation-sequence'],
   },
   {
@@ -17453,7 +17543,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['bedroom-renovation', 'kitchen-renovation', 'electrical-rewiring'],
+    related: ['apartment-layout-change', 'kitchen-renovation', 'electrical-rewiring'],
   },
   {
     slug: GUIDE_SLUGS[88],
@@ -20165,6 +20255,84 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-telavi', 'house-drainage', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[121],
+    metaTitle: 'Changing an Apartment Layout During Renovation: Partitions, Load-Bearing Walls and Wet Rooms',
+    metaDescription:
+      'Replanning an apartment in a renovation: which walls can go, load-bearing walls and slabs, moving bathrooms and kitchens, ventilation and heating, new partitions and what needs approval.',
+    h1: 'Changing an Apartment Layout in a Renovation: What You Can and Cannot Do',
+    lead: 'Many older apartments have small, closed rooms and narrow corridors. A renovation is a chance to fit the home to modern life: an open kitchen-living room, a walk-in wardrobe or an extra bedroom. But a new layout does not start with knocking walls down. It starts with finding out which walls carry the building.',
+    published: '2026-12-28',
+    sections: [
+      {
+        h2: '1. Load-bearing and non-load-bearing walls',
+        paragraphs: [
+          'Load-bearing walls and columns are part of the structure and carry the floors above. Removing them or cutting large openings can threaten the safety of the whole building. Non-load-bearing partitions only divide space and are usually simpler to remove.',
+          'Which walls are load-bearing depends on the building type: panel, block, brick or cast-in-place concrete all differ. Before deciding, get a structural engineer’s assessment and, if available, see the building drawings.',
+        ],
+      },
+      {
+        h2: '2. What needs approval',
+        paragraphs: [
+          'Any work on load-bearing elements, changes to the facade or use of shared property may need a permit or the neighbours’ consent. Specific requirements depend on the municipality and the building, so confirm them before work starts.',
+        ],
+      },
+      {
+        h2: '3. Moving bathrooms and kitchens',
+        paragraphs: [
+          'A bathroom or kitchen can be moved, but drainage needs a fall, and moving away from the stack often means raising the floor. A wet room above a neighbour’s living room adds risk, so waterproofing must be especially reliable.',
+        ],
+      },
+      {
+        h2: '4. Ventilation, heating and electrics',
+        paragraphs: [
+          'When rooms are merged or split, each must keep a window or ventilation, and radiators and sockets must suit the new plan. All of this should be on the layout drawing before partitions go up.',
+        ],
+      },
+      {
+        h2: '5. New partitions',
+        paragraphs: [
+          'New partitions are often plasterboard, aerated block or gypsum panels. Lighter partitions load the slab less. Between bedrooms sound insulation matters, so put insulation inside the partition.',
+        ],
+      },
+      {
+        h2: '6. How to plan it',
+        paragraphs: [
+          'A good layout starts with accurate measurements and several drawn options: where furniture goes, how you move through the home, where daylight falls. A plan made with a designer and a structural engineer shows what is realistic and what it costs.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD starts a layout change with a site visit: we check walls, services and drainage stacks, plan the new space and prepare a detailed estimate. We plan work on load-bearing elements only on the basis of a structural engineer’s report.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can I remove a wall in my apartment?',
+        a: 'Removing a non-load-bearing partition is usually possible. Work on a load-bearing wall needs a structural assessment and often approval.',
+      },
+      {
+        q: 'How do I know if a wall is load-bearing?',
+        a: 'It depends on the building type. A structural engineer’s assessment and the building drawings give a reliable answer.',
+      },
+      {
+        q: 'Can a bathroom or kitchen be moved?',
+        a: 'Yes, but drainage needs a fall and the floor often has to be raised. Waterproofing must be especially reliable.',
+      },
+      {
+        q: 'What should new partitions be made of?',
+        a: 'Often plasterboard, aerated block or gypsum panels, with sound insulation between bedrooms.',
+      },
+      {
+        q: 'Do you change apartment layouts?',
+        a: 'Yes, as part of a renovation. We start with a site visit and prepare a plan and a detailed estimate.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'living-room-renovation', 'construction-supervision'],
   },
 ];
 
