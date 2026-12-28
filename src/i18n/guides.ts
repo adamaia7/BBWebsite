@@ -146,6 +146,7 @@ export const GUIDE_SLUGS = [
   'laundry-storage-room',
   'house-construction-akhmeta',
   'apartment-layout-change',
+  'house-foundation-types',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1144,6 +1145,13 @@ const ka: Guide[] = [
           'სახლის მშენებლობის კომპანიისთვის ეს ინფორმაცია ხარჯთაღრიცხვისა და სამუშაოების თანმიმდევრობის დაგეგმვის საფუძველია. რაც უფრო მკაფიოა პროექტი, მით ნაკლები ცვლილებაა მშენებლობის დროს.',
         ],
       },
+      {
+        h2: '10. როგორ ზოგავს კარგი პროექტი სახლის მშენებლობის ხარჯს',
+        paragraphs: [
+          'დეტალური პროექტი თავიდან ძვირად ჩანს, მაგრამ ის სახლის მშენებლობის დროს ბევრ ხარჯს გიზოგავთ. როცა ყველა ზომა, კვანძი და ინჟინერიის ტრასა წინასწარ არის დახაზული, ხარჯთაღრიცხვა ზუსტია, მასალა ზედმეტად აღარ იყიდება და ობიექტზე გადაკეთება აღარ ხდება.',
+          'პროექტი ასევე საშუალებას გაძლევთ, შეადაროთ სამშენებლო კომპანიების შეთავაზებები ერთნაირი სამუშაოს მოცულობით და აკონტროლოთ, რომ სახლი ზუსტად ისე აშენდეს, როგორც დაგეგმეთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1174,9 +1182,13 @@ const ka: Guide[] = [
         q: 'რა არის სახლის პროექტის ტექსტური ნაწილი?',
         a: 'ეს არის ნაწილი, რომელიც ნახაზებს ხსნის: აღწერს შენობის დანიშნულებას, კონსტრუქციას, საინჟინრო სისტემებს და ძირითად მასალებს. მას ხშირად განმარტებით ბარათს უწოდებენ.',
       },
+      {
+        q: 'ღირს დეტალური პროექტი სახლის მშენებლობამდე?',
+        a: 'დიახ. ის ხარჯთაღრიცხვას ზუსტს ხდის, ზედმეტ მასალას და გადაკეთებას აგარიდებთ და შეთავაზებების შედარებას გიადვილებთ.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-13',
+    updated: '2026-12-28',
     related: ['house-project-explanatory-note', 'one-or-two-storey-house', 'building-permit-tbilisi'],
   },
   {
@@ -3706,7 +3718,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-19',
-    related: ['frame-vs-block-house', 'house-construction-racha', 'one-or-two-storey-house'],
+    related: ['house-foundation-types', 'frame-vs-block-house', 'house-construction-racha'],
   },
   {
     slug: GUIDE_SLUGS[36],
@@ -10704,6 +10716,83 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'living-room-renovation', 'construction-supervision'],
   },
+  {
+    slug: GUIDE_SLUGS[122],
+    metaTitle: 'საძირკვლის ტიპები კერძო სახლის მშენებლობისთვის: ლენტური, ფილა თუ ხიმინჯები',
+    metaDescription:
+      'რომელი საძირკველი ავირჩიოთ კერძო სახლისთვის: ლენტური, ფილისებრი, ხიმინჯოვანი და სვეტისებრი საძირკველი, გეოლოგიური კვლევა, ყინვის სიღრმე, გრუნტის წყალი, ჰიდროიზოლაცია და სეისმური მოთხოვნები.',
+    h1: 'საძირკვლის ტიპები სახლის მშენებლობისთვის: როგორ ავირჩიოთ',
+    lead: 'საძირკველი სახლის ის ნაწილია, რომელსაც მშენებლობის შემდეგ ვეღარ ხედავთ და ვეღარც მარტივად შეცვლით. მის არჩევანზეა დამოკიდებული, რამდენად მყარად იდგება სახლი, დაბზარდება თუ არა კედლები და იქნება თუ არა სარდაფი მშრალი. სწორ საძირკველს არა ჩვევა ან მეზობლის მაგალითი, არამედ გრუნტი და სახლის პროექტი განსაზღვრავს.',
+    published: '2026-12-28',
+    sections: [
+      {
+        h2: '1. ყველაფერი გეოლოგიით იწყება',
+        paragraphs: [
+          'გეოლოგიური კვლევა გაჩვენებთ, რა გრუნტია ნაკვეთზე, რა სიღრმეზეა მყარი ფენა და გრუნტის წყალი. ამის გარეშე საძირკვლის არჩევა ვარაუდია. კონსტრუქტორი კვლევის შედეგებს და სახლის წონას ერთად ითვალისწინებს და ირჩევს ტიპს, სიღრმეს და არმირებას.',
+        ],
+      },
+      {
+        h2: '2. ლენტური საძირკველი',
+        paragraphs: [
+          'ლენტური საძირკველი რკინაბეტონის ზოლია, რომელიც ყველა მზიდი კედლის ქვეშ გადის. ეს კერძო სახლისთვის ყველაზე გავრცელებული გადაწყვეტაა მყარ და საშუალო გრუნტზე. ის კარგად ერგება სარდაფიან სახლსაც, რადგან ლენტი სარდაფის კედლად შეიძლება იქცეს.',
+        ],
+      },
+      {
+        h2: '3. ფილისებრი საძირკველი',
+        paragraphs: [
+          'ფილისებრი საძირკველი ერთიანი რკინაბეტონის ფილაა მთელი სახლის ქვეშ. ის წონას დიდ ფართზე ანაწილებს და კარგია სუსტ ან არათანაბარ გრუნტზე, სადაც ლენტური საძირკველი შეიძლება არათანაბრად დაჯდეს. ფილა ხშირად პირველი სართულის იატაკის საფუძველიც ხდება.',
+        ],
+      },
+      {
+        h2: '4. ხიმინჯოვანი და სვეტისებრი საძირკველი',
+        paragraphs: [
+          'როცა მყარი ფენა ღრმადაა, ხოლო ზედა ფენები სუსტია ან წყალგაჯერებული, იყენებენ ხიმინჯებს, რომლებიც დატვირთვას ღრმა ფენებს გადასცემს. ხიმინჯებს ზემოდან რკინაბეტონის როსტვერკი აერთიანებს. სვეტისებრი საძირკველი მსუბუქი ნაგებობებისთვის, ტერასებისთვის ან ფარდულებისთვის გამოიყენება.',
+        ],
+      },
+      {
+        h2: '5. ყინვა და გრუნტის წყალი',
+        paragraphs: [
+          'საძირკვლის ძირი იმ სიღრმეზე ქვემოთ უნდა იყოს, სადაც გრუნტი ზამთარში იყინება, თორემ გაყინული გრუნტი საძირკველს ზემოთ ამოსწევს. ეს სიღრმე რეგიონის კლიმატზეა დამოკიდებული. მაღალი გრუნტის წყლისას საჭიროა დრენაჟი და საიმედო ჰიდროიზოლაცია.',
+        ],
+      },
+      {
+        h2: '6. სეისმურობა',
+        paragraphs: [
+          'საქართველოში საძირკველი და კედლები ერთიან სეისმომედეგ სისტემად უნდა მუშაობდეს. საძირკვლის არმირება, მისი კავშირი სარტყლებთან და კოლონებთან და ბეტონის ხარისხი პროექტის მიხედვით ზუსტად უნდა შესრულდეს.',
+        ],
+      },
+      {
+        h2: '7. ხშირი შეცდომები და როგორ ვმუშაობთ',
+        paragraphs: [
+          'ყველაზე ხშირი შეცდომებია: საძირკვლის ჩასხმა კვლევის გარეშე, არასაკმარისი სიღრმე, ჰიდროიზოლაციის გამოტოვება და ბეტონის ჩასხმა ცივ ამინდში დაცვის გარეშე. BAU BILD საძირკველს მხოლოდ გეოლოგიური კვლევის და კონსტრუქციული პროექტის საფუძველზე აშენებს და ფარული სამუშაოების ფოტოებს და აქტებს გადმოგცემთ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი საძირკველი ჯობს კერძო სახლისთვის?',
+        a: 'ეს გრუნტზე და სახლის პროექტზეა დამოკიდებული. მყარ გრუნტზე ხშირად ლენტური, სუსტ ან არათანაბარ გრუნტზე ფილისებრი, ღრმა მყარი ფენისას კი ხიმინჯოვანი.',
+      },
+      {
+        q: 'სჭირდება საძირკველს გეოლოგიური კვლევა?',
+        a: 'დიახ. კვლევის გარეშე საძირკვლის ტიპის და სიღრმის არჩევა ვარაუდია.',
+      },
+      {
+        q: 'რა სიღრმის უნდა იყოს საძირკველი?',
+        a: 'ყინვის სიღრმეზე ქვემოთ და მყარ ფენამდე. ზუსტ სიღრმეს კვლევა და კონსტრუქტორი განსაზღვრავს.',
+      },
+      {
+        q: 'სჭირდება საძირკველს ჰიდროიზოლაცია?',
+        a: 'დიახ, განსაკუთრებით სარდაფიან სახლში და მაღალი გრუნტის წყლისას.',
+      },
+      {
+        q: 'აშენებთ საძირკველს?',
+        a: 'დიახ, სახლის მშენებლობის ნაწილად, გეოლოგიური კვლევის და პროექტის საფუძველზე.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'basement-construction', 'earthquake-resistant-house'],
+  },
 ];
 
 const en: Guide[] = [
@@ -13517,7 +13606,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['frame-vs-block-house', 'house-construction-racha', 'building-in-georgia-foreigner'],
+    related: ['house-foundation-types', 'frame-vs-block-house', 'house-construction-racha'],
   },
   {
     slug: GUIDE_SLUGS[36],
@@ -20333,6 +20422,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'living-room-renovation', 'construction-supervision'],
+  },
+  {
+    slug: GUIDE_SLUGS[122],
+    metaTitle: 'Foundation Types for a Private House: Strip, Slab or Piles',
+    metaDescription:
+      'Which foundation to choose for a private house: strip, raft slab, pile and pad foundations, geotechnical survey, frost depth, groundwater, waterproofing and seismic requirements.',
+    h1: 'Foundation Types for House Construction: How to Choose',
+    lead: 'The foundation is the part of a house you no longer see after construction and cannot easily change. It decides how firmly the house stands, whether walls crack and whether the basement stays dry. The right foundation is chosen by the soil and the design, not by habit or a neighbour’s example.',
+    published: '2026-12-28',
+    sections: [
+      {
+        h2: '1. It all starts with the soil',
+        paragraphs: [
+          'A geotechnical survey shows the soil type, the depth of firm ground and groundwater. Without it, choosing a foundation is guesswork. The structural engineer combines the survey results with the weight of the house to choose the type, depth and reinforcement.',
+        ],
+      },
+      {
+        h2: '2. Strip foundation',
+        paragraphs: [
+          'A strip foundation is a reinforced concrete strip under every load-bearing wall. It is the most common choice for private houses on firm and medium soils, and it suits houses with basements, since the strip can become the basement wall.',
+        ],
+      },
+      {
+        h2: '3. Raft slab foundation',
+        paragraphs: [
+          'A raft is a single reinforced concrete slab under the whole house. It spreads the load over a large area and suits weak or uneven soils where strip foundations might settle unevenly. The slab often doubles as the ground floor base.',
+        ],
+      },
+      {
+        h2: '4. Pile and pad foundations',
+        paragraphs: [
+          'When firm ground is deep and the upper layers are weak or waterlogged, piles transfer the load to deeper strata, tied together at the top by a reinforced concrete grade beam. Pad foundations are used for light structures, terraces or sheds.',
+        ],
+      },
+      {
+        h2: '5. Frost and groundwater',
+        paragraphs: [
+          'The foundation base must sit below the depth to which soil freezes in winter, or frozen ground will heave it. That depth depends on the regional climate. With high groundwater, drainage and reliable waterproofing are needed.',
+        ],
+      },
+      {
+        h2: '6. Seismic design',
+        paragraphs: [
+          'In Georgia the foundation and walls must work as one earthquake-resistant system. Reinforcement, connections to ring beams and columns, and concrete quality must follow the design precisely.',
+        ],
+      },
+      {
+        h2: '7. Common mistakes and how we work',
+        paragraphs: [
+          'The most common mistakes are pouring without a survey, insufficient depth, skipping waterproofing and pouring concrete in cold weather without protection. BAU BILD builds foundations only on the basis of a geotechnical survey and structural design, and hands over photos and records of hidden work.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which foundation is best for a private house?',
+        a: 'It depends on the soil and design: often strip on firm soil, raft on weak or uneven soil, and piles when firm ground is deep.',
+      },
+      {
+        q: 'Does a foundation need a geotechnical survey?',
+        a: 'Yes. Without it, choosing the type and depth is guesswork.',
+      },
+      {
+        q: 'How deep should a foundation be?',
+        a: 'Below frost depth and down to firm ground. The survey and engineer set the exact depth.',
+      },
+      {
+        q: 'Does a foundation need waterproofing?',
+        a: 'Yes, especially with a basement or high groundwater.',
+      },
+      {
+        q: 'Do you build foundations?',
+        a: 'Yes, as part of house construction, based on a geotechnical survey and design.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-on-slope', 'basement-construction', 'earthquake-resistant-house'],
   },
 ];
 
