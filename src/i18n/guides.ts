@@ -147,6 +147,7 @@ export const GUIDE_SLUGS = [
   'house-construction-akhmeta',
   'apartment-layout-change',
   'house-foundation-types',
+  'hallway-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1583,6 +1584,13 @@ const ka: Guide[] = [
           'რომ ბიუჯეტი არ აგცდეთ, ხარჯთაღრიცხვაში მიუთითეთ, რა ვადით მოქმედებს ფასი და რომელი მასალების ფასი შეიძლება შეიცვალოს. ძირითადი მასალების დროულად შეძენა და სამუშაოს ეტაპების მკაფიო გრაფიკი ფასის ცვლილების რისკს ამცირებს.',
         ],
       },
+      {
+        h2: '12. რემონტის ფასები ოთახების მიხედვით: სად არის ხარჯი ყველაზე დიდი',
+        paragraphs: [
+          'ბინის რემონტის ღირებულება ოთახებს შორის თანაბრად არ ნაწილდება. ყველაზე ძვირი კვადრატული მეტრი ჩვეულებრივ აბაზანასა და სამზარეულოშია, რადგან იქ თავს იყრის სანტექნიკა, ჰიდროიზოლაცია, ფილა, ავეჯი და ტექნიკა. საცხოვრებელი ოთახები და საძინებლები შედარებით მარტივია: იქ მთავარია კედლები, იატაკი, ჭერი და ელექტროობა.',
+          'დერეფანი და შესასვლელი ხშირად ავიწყდებათ, თუმცა ჩაშენებული კარადები და გამძლე იატაკი იქაც მნიშვნელოვან ხარჯს ქმნის. ამიტომ რემონტის ფასის შედარებისას ყოველთვის უყურეთ ხარჯთაღრიცხვას ოთახების და სამუშაოების მიხედვით და არა მხოლოდ საერთო თანხას.',
+        ],
+      },
     ],
     faq: [
       {
@@ -1617,9 +1625,13 @@ const ka: Guide[] = [
         q: 'რატომ იცვლება რემონტის ფასები?',
         a: 'მასალების ფასი იცვლება იმპორტის და ვალუტის კურსის მიხედვით, სამუშაოს ღირებულება კი სეზონისა და ხელოსნების დატვირთულობის მიხედვით. ამიტომ ხარჯთაღრიცხვაში ღირს ფასის მოქმედების ვადის მითითება.',
       },
+      {
+        q: 'რომელ ოთახში ჯდება რემონტი ყველაზე ძვირი?',
+        a: 'ჩვეულებრივ აბაზანასა და სამზარეულოში, სადაც სანტექნიკა, ჰიდროიზოლაცია, ფილა და ავეჯი თავს იყრის.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-20',
+    updated: '2026-12-29',
     related: ['buying-materials', 'cosmetic-vs-full-renovation', 'office-renovation'],
   },
   {
@@ -7913,7 +7925,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['apartment-layout-change', 'kitchen-renovation', 'electrical-rewiring'],
+    related: ['hallway-renovation', 'apartment-layout-change', 'kitchen-renovation'],
   },
   {
     slug: GUIDE_SLUGS[88],
@@ -10792,6 +10804,83 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-on-slope', 'basement-construction', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[123],
+    metaTitle: 'დერეფნის და შესასვლელის რემონტი ბინაში: შენახვა, განათება და იატაკი',
+    metaDescription:
+      'დერეფნის რემონტი: როგორ დავგეგმოთ ბინის შესასვლელი, ჩაშენებული კარადები, განათება, გამძლე იატაკი, კედლების დაცვა, კარები და ფარი, ვიწრო და ბნელი დერეფნის გადაწყვეტები.',
+    h1: 'დერეფნის რემონტი: როგორ გავხადოთ შესასვლელი მოხერხებული და ნათელი',
+    lead: 'დერეფანი ბინის პირველი სივრცეა, რომელსაც სტუმარი ხედავს, და ყველაზე დატვირთული ადგილი ყოველდღიური მოძრაობისთვის. აქ ტოვებთ ფეხსაცმელს, ქურთუკებს და ჩანთებს, აქ შემოდის ქუჩის ტალახი და ტენი. კარგად დაგეგმილი დერეფნის რემონტი შესასვლელს მოწესრიგებულს, ნათელს და გამძლეს ხდის.',
+    published: '2026-12-29',
+    sections: [
+      {
+        h2: '1. დაიწყეთ იმით, რას ინახავთ',
+        paragraphs: [
+          'დერეფნის რემონტამდე ჩამოწერეთ, რა უნდა იყოს შესასვლელთან: ფეხსაცმელი, გარე ტანსაცმელი, ქოლგები, ჩანთები, საწმენდი ინვენტარი. ამ სიიდან ჩანს, რამდენი კარადა გჭირდებათ და სად. შენახვის ადგილის გარეშე ყველაზე ლამაზი დერეფანიც სწრაფად გადაიტვირთება.',
+        ],
+      },
+      {
+        h2: '2. ჩაშენებული კარადები და ნიშები',
+        paragraphs: [
+          'ჩაშენებული კარადა იატაკიდან ჭერამდე ყველაზე მეტ სივრცეს იყენებს და კედელთან ერთიან ზედაპირს ქმნის. თუ დერეფანში ნიშაა, ის კარადისთვის იდეალური ადგილია. ვიწრო დერეფანში უმჯობესია ზედაპირული კარადები და სარკისებრი ან ღია ფერის კარები, რომლებიც სივრცეს არ აპატარავებს.',
+        ],
+      },
+      {
+        h2: '3. იატაკი, რომელიც ტალახს და ტენს უძლებს',
+        paragraphs: [
+          'შესასვლელთან იატაკი ყველაზე მეტად ზიანდება, ამიტომ აქ ფილა ან სხვა ტენგამძლე, ადვილად საწმენდი საფარი ჯობს. ხშირად კარის მახლობლად ფილას ვაგებთ, დერეფნის სიღრმეში კი ლამინატს ან პარკეტს, და გადასვლას ზღურბლის გარეშე, ერთ დონეზე ვაკეთებთ.',
+        ],
+      },
+      {
+        h2: '4. განათება ბნელი დერეფნისთვის',
+        paragraphs: [
+          'დერეფანს ხშირად ფანჯარა არ აქვს, ამიტომ განათება წინასწარ უნდა დაიგეგმოს. ჭერის წერტილოვანი სანათები თანაბარ შუქს იძლევა, სარკესთან კი ცალკე სანათი გჭირდებათ. მოსახერხებელია ჩამრთველები ორივე ბოლოში ან მოძრაობის სენსორი. სანათების და როზეტების ადგილი ელექტროსამუშაოებამდე უნდა გადაწყდეს.',
+        ],
+      },
+      {
+        h2: '5. კედლები და ჭერი',
+        paragraphs: [
+          'დერეფნის კედლებს ჩანთები და ფეხსაცმელი ხშირად ეხება, ამიტომ გამოიყენეთ გამძლე, რეცხვადი საღებავი ან დეკორატიული ბათქაში. ღია ფერები ვიწრო სივრცეს აფართოებს. თუ ჭერი დაბალია, ზედმეტი დონეები და მძიმე კონსტრუქციები არ გჭირდებათ.',
+        ],
+      },
+      {
+        h2: '6. კარები, ფარი და ინჟინერია',
+        paragraphs: [
+          'დერეფანში ხშირად არის შესასვლელი კარი, ელექტროფარი, დომოფონი და ინტერნეტის როუტერი. რემონტისას ფარი და ქსელის მოწყობილობები შეიძლება ნიშაში ან კარადაში დაიმალოს, ოღონდ ისე, რომ მათთან მისვლა მარტივი დარჩეს. შიდა კარები ერთ სტილში და ერთ სიმაღლეზე დერეფანს მოწესრიგებულ სახეს აძლევს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD დერეფნის რემონტს ბინის რემონტის ნაწილად ან ცალკე აკეთებს: ვზომავთ სივრცეს, ვგეგმავთ შენახვას და განათებას, ვამზადებთ ხარჯთაღრიცხვას და ვასრულებთ სამუშაოს ერთი გუნდით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რით დავიწყოთ დერეფნის რემონტი?',
+        a: 'იმის ჩამოწერით, რა უნდა ინახებოდეს შესასვლელთან, და განათების და როზეტების დაგეგმვით.',
+      },
+      {
+        q: 'რომელი იატაკი ჯობს დერეფანში?',
+        a: 'კართან ტენგამძლე და ადვილად საწმენდი საფარი, მაგალითად ფილა; სიღრმეში შეიძლება ლამინატი ან პარკეტი.',
+      },
+      {
+        q: 'როგორ გავადიდოთ ვიწრო დერეფანი ვიზუალურად?',
+        a: 'ღია ფერებით, სარკისებრი კარებით, ზედაპირული ჩაშენებული კარადებით და კარგი განათებით.',
+      },
+      {
+        q: 'სად დავმალო ელექტროფარი დერეფანში?',
+        a: 'ნიშაში ან კარადაში, ისე, რომ მასთან მისვლა მარტივი დარჩეს.',
+      },
+      {
+        q: 'აკეთებთ მხოლოდ დერეფნის რემონტს?',
+        a: 'დიახ, ცალკეც და ბინის სრული რემონტის ნაწილადაც.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['living-room-renovation', 'apartment-layout-change', 'electrical-rewiring'],
   },
 ];
 
@@ -17632,7 +17721,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['apartment-layout-change', 'kitchen-renovation', 'electrical-rewiring'],
+    related: ['hallway-renovation', 'apartment-layout-change', 'kitchen-renovation'],
   },
   {
     slug: GUIDE_SLUGS[88],
@@ -20499,6 +20588,83 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-on-slope', 'basement-construction', 'earthquake-resistant-house'],
+  },
+  {
+    slug: GUIDE_SLUGS[123],
+    metaTitle: 'Hallway and Entrance Renovation: Storage, Lighting and Flooring',
+    metaDescription:
+      'Hallway renovation in an apartment: planning the entrance, built-in wardrobes, lighting, durable flooring, wall protection, doors and the electrical panel, and solutions for narrow, dark hallways.',
+    h1: 'Hallway renovation: how to make the entrance practical and bright',
+    lead: 'The hallway is the first space a guest sees and the busiest route in daily life. Shoes, coats and bags are left here, and street dirt and moisture come in here. A well-planned hallway renovation makes the entrance tidy, bright and hard-wearing.',
+    published: '2026-12-29',
+    sections: [
+      {
+        h2: '1. Start with what you store',
+        paragraphs: [
+          'Before renovating, list what has to live at the entrance: shoes, outerwear, umbrellas, bags, cleaning tools. That list shows how much storage you need and where. Without storage, even a beautiful hallway fills up quickly.',
+        ],
+      },
+      {
+        h2: '2. Built-in wardrobes and niches',
+        paragraphs: [
+          'A floor-to-ceiling built-in wardrobe uses the most space and forms one surface with the wall. A niche is the ideal place for one. In a narrow hallway, shallow units with mirrored or light-coloured doors keep the space from shrinking.',
+        ],
+      },
+      {
+        h2: '3. Flooring that handles dirt and moisture',
+        paragraphs: [
+          'The floor near the door takes the most wear, so tiles or another moisture-resistant, easy-clean surface work best. Often we tile near the door and lay laminate or parquet further in, with a flush transition and no threshold.',
+        ],
+      },
+      {
+        h2: '4. Lighting for a dark hallway',
+        paragraphs: [
+          'Hallways often have no window, so lighting must be planned. Ceiling downlights give even light, and the mirror needs its own fitting. Switches at both ends or a motion sensor are convenient. Fitting and socket positions must be settled before electrical work.',
+        ],
+      },
+      {
+        h2: '5. Walls and ceiling',
+        paragraphs: [
+          'Bags and shoes often brush hallway walls, so use durable washable paint or decorative plaster. Light colours widen a narrow space. With a low ceiling, skip extra levels and heavy constructions.',
+        ],
+      },
+      {
+        h2: '6. Doors, panel and services',
+        paragraphs: [
+          'The hallway often holds the front door, electrical panel, intercom and router. During renovation, the panel and network equipment can be hidden in a niche or wardrobe while staying easy to reach. Interior doors in one style and height give the hallway a tidy look.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD renovates hallways as part of an apartment renovation or on their own: we measure, plan storage and lighting, prepare an estimate and do the work with one team.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Where should a hallway renovation start?',
+        a: 'With a list of what must be stored at the entrance and a plan for lighting and sockets.',
+      },
+      {
+        q: 'Which flooring is best for a hallway?',
+        a: 'A moisture-resistant, easy-clean surface such as tile near the door; laminate or parquet can go further in.',
+      },
+      {
+        q: 'How can a narrow hallway look bigger?',
+        a: 'Light colours, mirrored doors, shallow built-in storage and good lighting.',
+      },
+      {
+        q: 'Where can I hide the electrical panel?',
+        a: 'In a niche or wardrobe, keeping it easy to reach.',
+      },
+      {
+        q: 'Do you renovate just the hallway?',
+        a: 'Yes, on its own or as part of a full apartment renovation.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['living-room-renovation', 'apartment-layout-change', 'electrical-rewiring'],
   },
 ];
 
