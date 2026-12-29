@@ -148,6 +148,7 @@ export const GUIDE_SLUGS = [
   'apartment-layout-change',
   'house-foundation-types',
   'hallway-renovation',
+  'house-construction-kobuleti',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -9943,7 +9944,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['renovation-construction-batumi', 'house-on-slope', 'house-drainage'],
+    related: ['house-construction-kobuleti', 'renovation-construction-batumi', 'house-on-slope'],
   },
   {
     slug: GUIDE_SLUGS[112],
@@ -10881,6 +10882,83 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['living-room-renovation', 'apartment-layout-change', 'electrical-rewiring'],
+  },
+  {
+    slug: GUIDE_SLUGS[124],
+    metaTitle: 'სახლის მშენებლობა ქობულეთში: ქვიშა, მაღალი გრუნტის წყალი და ზღვა',
+    metaDescription:
+      'სახლის მშენებლობა ქობულეთში და ზღვისპირა სოფლებში: ქვიშიანი და ჭარბტენიანი გრუნტი, მაღალი გრუნტის წყალი, საძირკველი, დრენაჟი, ზღვის ჰაერი, ნესტი და სეზონური სახლის დაგეგმვა.',
+    h1: 'სახლის მშენებლობა ქობულეთში: რა განსხვავდება ზღვისპირა დაბლობზე',
+    lead: 'ქობულეთი ბრტყელ ზღვისპირა დაბლობზე მდებარეობს, ჩაქვისა და მახინჯაურის ფერდობებისგან განსხვავებით. აქ მთავარი გამოწვევა რელიეფი კი არა, გრუნტი და წყალია: ქვიშა, ჭაობიანი ფენები და მიწის ზედაპირთან ახლოს მდგარი გრუნტის წყალი. ამიტომ ქობულეთში სახლის მშენებლობა გრუნტის კვლევით და წყლის კონტროლით იწყება.',
+    published: '2026-12-29',
+    sections: [
+      {
+        h2: '1. ქვიშიანი და ჭარბტენიანი გრუნტი',
+        paragraphs: [
+          'ზღვასთან ახლოს გრუნტი ხშირად ქვიშიანია, შიდა ნაწილებში კი ტორფიანი ან თიხიანი ჭაობიანი ფენები გვხვდება. ასეთი გრუნტი დატვირთვას არათანაბრად იღებს, ამიტომ გეოლოგიური კვლევის გარეშე საძირკვლის არჩევა სარისკოა. ერთ ქუჩაზეც კი ნაკვეთები შეიძლება ძალიან განსხვავდებოდეს.',
+        ],
+      },
+      {
+        h2: '2. საძირკველი მაღალი გრუნტის წყლისას',
+        paragraphs: [
+          'როცა გრუნტის წყალი ზედაპირთან ახლოსაა, ღრმა სარდაფი ხშირად არ ღირს, ხოლო ფილისებრი საძირკველი ან ხიმინჯები უფრო საიმედოა. საძირკველს სჭირდება საიმედო ჰიდროიზოლაცია და პირველი სართულის იატაკის აწევა მიწის დონიდან, რომ ტენი კედლებში არ ავიდეს.',
+        ],
+      },
+      {
+        h2: '3. დრენაჟი და წვიმის წყალი',
+        paragraphs: [
+          'ქობულეთში ბევრი წვიმა მოდის, ბრტყელ ნაკვეთზე კი წყალი თავისით არ მიდის. საჭიროა სახურავის წყლის სწორი არინება, ნაკვეთის დაქანება სახლიდან მოშორებით და, საჭიროების შემთხვევაში, დრენაჟის სისტემა. ეს სამუშაოები საძირკვლის ეტაპზევე უნდა დაიგეგმოს.',
+        ],
+      },
+      {
+        h2: '4. ზღვის ჰაერი და მასალები',
+        paragraphs: [
+          'მარილიანი ჰაერი ლითონს სწრაფად აზიანებს. ღია ლითონის ელემენტებისთვის, სამაგრებისთვის და სახურავისთვის საჭიროა კოროზიისგან დაცული მასალები, ფასადისთვის კი ტენგამძლე, სუნთქვადი საფარი.',
+        ],
+      },
+      {
+        h2: '5. ნესტი, ვენტილაცია და გათბობა',
+        paragraphs: [
+          'მაღალი ტენიანობის გამო სახლს სჭირდება კარგი ვენტილაცია და თბოიზოლაცია ისე მოწყობილი, რომ კონდენსატი კედლებში არ დარჩეს. ზამთარში რბილი, მაგრამ ნესტიანი ჰაერი გათბობის სწორ დაგეგმვას მოითხოვს, განსაკუთრებით თუ სახლი მუდმივად არ არის დასახლებული.',
+        ],
+      },
+      {
+        h2: '6. საზაფხულო სახლი თუ მუდმივი საცხოვრებელი',
+        paragraphs: [
+          'ქობულეთში ბევრი სახლი შენდება ზაფხულის სეზონისთვის ან გასაქირავებლად. ასეთი სახლი უნდა გაუძლოს ზამთარს ცარიელ მდგომარეობაში: წყლის სისტემის დაცლის შესაძლებლობა, ფანჯრების და კარების საიმედო დაცვა და ვენტილაცია, რომელიც ობს არ აჩენს. სასტუმრო სახლისთვის მნიშვნელოვანია ცალკე სველი წერტილები და გამძლე მოპირკეთება.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ქობულეთში',
+        paragraphs: [
+          'BAU BILD სახლის მშენებლობას ქობულეთში და მის მიმდებარე სოფლებში ნაკვეთის დათვალიერებით და გეოლოგიური კვლევით იწყებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას და ვაშენებთ ეტაპობრივად, ფარული სამუშაოების ფოტოებით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას ქობულეთში?',
+        a: 'გრუნტი, გრუნტის წყლის დონე, დრენაჟი, ზღვის ჰაერისადმი მდგრადი მასალები და ვენტილაცია.',
+      },
+      {
+        q: 'რომელი საძირკველი ჯობს ქობულეთში?',
+        a: 'ეს გეოლოგიურ კვლევაზეა დამოკიდებული. მაღალი გრუნტის წყლისას ხშირად ფილისებრი საძირკველი ან ხიმინჯები ჯობს.',
+      },
+      {
+        q: 'შეიძლება ქობულეთში სარდაფის აშენება?',
+        a: 'ხშირად მაღალი გრუნტის წყალი ღრმა სარდაფს ძვირს და სარისკოს ხდის. ამას კვლევა აჩვენებს.',
+      },
+      {
+        q: 'როგორ დავიცვა საზაფხულო სახლი ზამთარში?',
+        a: 'წყლის სისტემის დაცლის შესაძლებლობით, ვენტილაციით და კარ-ფანჯრების საიმედო დაცვით.',
+      },
+      {
+        q: 'მუშაობთ ქობულეთში?',
+        a: 'დიახ, ქობულეთში და მის მიმდებარე ზღვისპირა სოფლებში.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-chakvi', 'house-foundation-types', 'house-drainage'],
   },
 ];
 
@@ -19727,7 +19805,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['renovation-construction-batumi', 'house-on-slope', 'house-drainage'],
+    related: ['house-construction-kobuleti', 'renovation-construction-batumi', 'house-on-slope'],
   },
   {
     slug: GUIDE_SLUGS[112],
@@ -20665,6 +20743,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['living-room-renovation', 'apartment-layout-change', 'electrical-rewiring'],
+  },
+  {
+    slug: GUIDE_SLUGS[124],
+    metaTitle: 'House Construction in Kobuleti: Sand, High Groundwater and the Sea',
+    metaDescription:
+      'Building a house in Kobuleti and nearby coastal villages: sandy and waterlogged soil, high groundwater, foundations, drainage, salt air, damp and planning a seasonal home.',
+    h1: 'House construction in Kobuleti: what is different on the coastal lowland',
+    lead: 'Kobuleti sits on a flat coastal lowland, unlike the slopes of Chakvi and Makhinjauri. The main challenge here is not terrain but soil and water: sand, marshy layers and groundwater close to the surface. That is why building a house in Kobuleti starts with a soil survey and water control.',
+    published: '2026-12-29',
+    sections: [
+      {
+        h2: '1. Sandy and waterlogged soil',
+        paragraphs: [
+          'Near the sea the soil is often sandy, while further inland peaty or clayey marshy layers occur. Such soil takes load unevenly, so choosing a foundation without a geotechnical survey is risky. Plots on the same street can differ a lot.',
+        ],
+      },
+      {
+        h2: '2. Foundations with high groundwater',
+        paragraphs: [
+          'When groundwater is close to the surface, a deep basement is often not worth it, and a raft slab or piles are more reliable. The foundation needs reliable waterproofing, and the ground floor should be raised above ground level so moisture does not rise into the walls.',
+        ],
+      },
+      {
+        h2: '3. Drainage and rainwater',
+        paragraphs: [
+          'Kobuleti gets a lot of rain, and on a flat plot water does not drain away by itself. Correct roof drainage, grading away from the house and, where needed, a drainage system are required, planned at the foundation stage.',
+        ],
+      },
+      {
+        h2: '4. Sea air and materials',
+        paragraphs: [
+          'Salty air corrodes metal fast. Exposed metal, fixings and roofing need corrosion-protected materials, and the facade needs a moisture-resistant, breathable finish.',
+        ],
+      },
+      {
+        h2: '5. Damp, ventilation and heating',
+        paragraphs: [
+          'High humidity means the house needs good ventilation and insulation arranged so condensation does not stay in the walls. Mild but damp winters call for well-planned heating, especially if the house is not lived in all year.',
+        ],
+      },
+      {
+        h2: '6. Summer house or permanent home',
+        paragraphs: [
+          'Many houses in Kobuleti are built for the summer season or for rent. Such a house must survive winter empty: a water system that can be drained, secure windows and doors, and ventilation that prevents mould. A guesthouse needs separate bathrooms and durable finishes.',
+        ],
+      },
+      {
+        h2: '7. How we work in Kobuleti',
+        paragraphs: [
+          'BAU BILD starts house construction in Kobuleti and nearby villages with a site visit and soil survey, then prepares an estimate and builds in stages with photos of hidden work.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building in Kobuleti?',
+        a: 'Soil, groundwater level, drainage, salt-resistant materials and ventilation.',
+      },
+      {
+        q: 'Which foundation is best in Kobuleti?',
+        a: 'It depends on the survey. With high groundwater, a raft slab or piles are often better.',
+      },
+      {
+        q: 'Can I build a basement in Kobuleti?',
+        a: 'High groundwater often makes a deep basement costly and risky. The survey will show.',
+      },
+      {
+        q: 'How do I protect a summer house in winter?',
+        a: 'With a drainable water system, ventilation and secure doors and windows.',
+      },
+      {
+        q: 'Do you work in Kobuleti?',
+        a: 'Yes, in Kobuleti and nearby coastal villages.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-chakvi', 'house-foundation-types', 'house-drainage'],
   },
 ];
 
