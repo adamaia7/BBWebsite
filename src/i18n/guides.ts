@@ -149,6 +149,7 @@ export const GUIDE_SLUGS = [
   'house-foundation-types',
   'hallway-renovation',
   'house-construction-kobuleti',
+  'renovation-after-flood',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1388,7 +1389,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'facade-roofing',
-    related: ['winter-construction', 'roof-repair', 'roofing-materials'],
+    related: ['renovation-after-flood', 'roof-repair', 'roofing-materials'],
   },
   {
     slug: GUIDE_SLUGS[11],
@@ -2902,6 +2903,13 @@ const ka: Guide[] = [
           'ამის თავიდან ასაცილებლად ავეჯის, ტექნიკის და განათების განლაგება რემონტის დაწყებამდე უნდა გადაწყდეს და ნახაზზე აისახოს. თუ ცვლილება მაინც საჭიროა, ის წერილობით უნდა შეთანხმდეს და მისი ღირებულება სამუშაოს დაწყებამდე უნდა ცნობილი იყოს.',
         ],
       },
+      {
+        h2: '10. ბინის რემონტი თბილისში: შეცდომები ძველ და ახალ კორპუსებში',
+        paragraphs: [
+          'ძველ კორპუსში ბინის რემონტისას ყველაზე ხშირი შეცდომაა საერთო სისტემების უგულებელყოფა: ძველი სადგარები, კანალიზაციის მილები და გათბობის ხაზები, რომლებიც ბინის მილებთან ერთად არ იცვლება. ასეთ დროს ახალი რემონტი შეიძლება მეზობლის ან სადგარის ჟონვამ დააზიანოს, ამიტომ რემონტამდე საერთო ხაზების მდგომარეობაც უნდა შემოწმდეს.',
+          'ახალ კორპუსში, თეთრ ან შავ კარკასში, შეცდომა ხშირად ის არის, რომ მოჭიმვას და ბათქაშს გაშრობის დრო არ ეძლევა, ან ფანჯრების და ფასადთან მიერთების დეტალები არ მოწმდება. ორივე შემთხვევაში დეტალური ხარჯთაღრიცხვა და სწორი თანმიმდევრობა ბინის რემონტს ზედმეტი ხარჯისგან იცავს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2924,9 +2932,13 @@ const ka: Guide[] = [
         q: 'შეიძლება გეგმის შეცვლა უკვე დაწყებულ რემონტში?',
         a: 'შეიძლება, მაგრამ რაც უფრო გვიან, მით უფრო ძვირია, რადგან ხშირად დასრულებული სამუშაოს დანგრევას მოითხოვს. ამიტომ ავეჯის, ტექნიკის და განათების განლაგება წინასწარ უნდა გადაწყდეს, ხოლო ყოველი ცვლილება წერილობით შეთანხმდეს.',
       },
+      {
+        q: 'რა შევამოწმო ძველ კორპუსში ბინის რემონტამდე?',
+        a: 'ელექტროგაყვანილობა, წყლის და კანალიზაციის სადგარები, გათბობის ხაზები და კედლების და ჭერის მდგომარეობა.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-06',
+    updated: '2026-12-29',
     related: ['renovation-sequence', 'apartment-renovation', 'reading-an-estimate'],
   },
   {
@@ -10960,6 +10972,83 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['house-construction-chakvi', 'house-foundation-types', 'house-drainage'],
   },
+  {
+    slug: GUIDE_SLUGS[125],
+    metaTitle: 'რემონტი დატბორვის შემდეგ: გაშრობა, შემოწმება და აღდგენა',
+    metaDescription:
+      'ბინის ან სახლის რემონტი დატბორვის შემდეგ: პირველი ნაბიჯები, ელექტროობის უსაფრთხოება, გაშრობა, ობის პრევენცია, რა უნდა მოიხსნას და რა შეიძლება დარჩეს, იატაკის, კედლების და ჭერის აღდგენა.',
+    h1: 'რემონტი დატბორვის შემდეგ: როგორ აღვადგინოთ ბინა ან სახლი',
+    lead: 'დატბორვა ბინაში შეიძლება მოხდეს მეზობლის მილის გასკდომით, სახურავის ჟონვით, წვიმის წყლით ან კანალიზაციის პრობლემით. წყალი სწრაფად შედის იატაკში, კედლებში და ჭერში, ხოლო დაზიანება ხშირად მოგვიანებით ჩანს: ბზარებით, ლაქებით და ობით. სწორად ორგანიზებული რემონტი დატბორვის შემდეგ ამ ფარულ ზიანს თავიდან გაცილებთ.',
+    published: '2026-12-29',
+    sections: [
+      {
+        h2: '1. პირველი ნაბიჯები',
+        paragraphs: [
+          'ჯერ შეწყვიტეთ წყლის მიწოდება და გამორთეთ ელექტროობა დაზიანებულ ზონაში. ამის შემდეგ გადაიღეთ ფოტოები და ვიდეო, რაც მეზობელთან, მმართველ კომპანიასთან ან სადაზღვეოსთან საუბარში დაგეხმარებათ. მოაშორეთ ავეჯი და ნივთები სველ ზედაპირებს.',
+        ],
+      },
+      {
+        h2: '2. ელექტროობა და უსაფრთხოება',
+        paragraphs: [
+          'წყალი, რომელიც გაყვანილობაში ან როზეტებში მოხვდა, საშიშია. სანამ ელექტრიკოსი ხაზებს არ შეამოწმებს, დაზიანებული ზონა არ ჩართოთ. ხშირად საჭიროა სველი როზეტების, ჩამრთველების და ზოგჯერ კაბელის ნაწილის შეცვლა.',
+        ],
+      },
+      {
+        h2: '3. გაშრობა სწორად',
+        paragraphs: [
+          'ზედაპირის გაშრობა ჯერ არ ნიშნავს, რომ კედელი ან მოჭიმვა გამშრალია. საჭიროა ვენტილაცია, ზოგჯერ გამაშრობი მოწყობილობები და ტენიანობის გაზომვა. თუ მოპირკეთებას ადრე დააბრუნებთ, ტენი შიგნით ჩარჩება და საღებავი აიშლება, ხოლო ობი გამოჩნდება.',
+        ],
+      },
+      {
+        h2: '4. რა უნდა მოიხსნას',
+        paragraphs: [
+          'წყლით გაჟღენთილი თაბაშირმუყაოს ფილები, დათბუნება, ლამინატი და მისი ქვესაგები ხშირად ვეღარ აღდგება და შეცვლას საჭიროებს. ფილა, ბეტონი და ცემენტის ბათქაში ჩვეულებრივ რჩება, თუ სწორად გაშრა. პარკეტი შეიძლება შეკეთდეს ან შეიცვალოს, დაზიანების მიხედვით.',
+        ],
+      },
+      {
+        h2: '5. ობის პრევენცია',
+        paragraphs: [
+          'ობი სველ და თბილ ზედაპირებზე სწრაფად ჩნდება. გაშრობის შემდეგ ზედაპირებს ანტისეპტიკური საშუალებით ვამუშავებთ, ხოლო ობით დაზიანებულ თაბაშირმუყაოს და დათბუნებას ვცვლით. ობის უბრალოდ შეღებვა პრობლემას არ აგვარებს.',
+        ],
+      },
+      {
+        h2: '6. მიზეზის აღმოფხვრა',
+        paragraphs: [
+          'რემონტამდე უნდა გამოსწორდეს ის, რამაც დატბორვა გამოიწვია: მილი, სახურავი, ჰიდროიზოლაცია ან დრენაჟი. სხვაგვარად ახალი რემონტი ისევ საფრთხეში იქნება. ამ დროს ღირს სველ წერტილებში ჰიდროიზოლაციის განახლებაც.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD დატბორვის შემდეგ ადგილზე აფასებს დაზიანებას, ამზადებს ხარჯთაღრიცხვას და აღადგენს ბინას ან სახლს ეტაპობრივად: ელექტროობის შემოწმება, გაშრობა, დაზიანებული ფენების მოხსნა, ობის დამუშავება და ახალი მოპირკეთება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა გავაკეთო დატბორვისთანავე?',
+        a: 'შეწყვიტეთ წყალი, გამორთეთ ელექტროობა, გადაიღეთ ფოტოები და მოაშორეთ ნივთები სველ ზედაპირებს.',
+      },
+      {
+        q: 'როდის შეიძლება რემონტის დაწყება დატბორვის შემდეგ?',
+        a: 'როცა კედლები და იატაკი სრულად გაშრება, რაც ტენიანობის გაზომვით მოწმდება და არა მხოლოდ შეხედვით.',
+      },
+      {
+        q: 'უნდა შეიცვალოს ლამინატი დატბორვის შემდეგ?',
+        a: 'ხშირად დიახ, რადგან ის და მისი ქვესაგები წყალს ცუდად იტანს.',
+      },
+      {
+        q: 'როგორ ავიცილო თავიდან ობი?',
+        a: 'სწორი გაშრობით, ზედაპირების დამუშავებით და ობით დაზიანებული მასალების შეცვლით.',
+      },
+      {
+        q: 'აკეთებთ რემონტს დატბორვის შემდეგ?',
+        a: 'დიახ, ბინებში და სახლებში, შეფასებიდან სრულ აღდგენამდე.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['roof-leak', 'bathroom-waterproofing', 'electrical-rewiring'],
+  },
 ];
 
 const en: Guide[] = [
@@ -11803,7 +11892,7 @@ const en: Guide[] = [
       },
     ],
     service: 'facade-roofing',
-    related: ['winter-construction', 'roof-repair', 'roofing-materials'],
+    related: ['renovation-after-flood', 'roof-repair', 'roofing-materials'],
   },
   {
     slug: GUIDE_SLUGS[11],
@@ -20820,6 +20909,83 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-chakvi', 'house-foundation-types', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[125],
+    metaTitle: 'Renovation After a Flood: Drying, Inspection and Repair',
+    metaDescription:
+      'Renovating an apartment or house after water damage: first steps, electrical safety, proper drying, mould prevention, what must be removed and what can stay, and restoring floors, walls and ceilings.',
+    h1: 'Renovation after a flood: how to restore an apartment or house',
+    lead: 'Water damage can come from a neighbour’s burst pipe, a roof leak, rainwater or a sewer problem. Water quickly gets into floors, walls and ceilings, and the damage often shows later as cracks, stains and mould. A well-organised renovation after flooding prevents that hidden damage.',
+    published: '2026-12-29',
+    sections: [
+      {
+        h2: '1. First steps',
+        paragraphs: [
+          'Shut off the water and switch off electricity in the affected area. Then take photos and video, which help when talking to a neighbour, the building manager or an insurer. Move furniture and belongings off wet surfaces.',
+        ],
+      },
+      {
+        h2: '2. Electricity and safety',
+        paragraphs: [
+          'Water in wiring or sockets is dangerous. Do not switch the area back on until an electrician has checked the circuits. Wet sockets, switches and sometimes sections of cable often need replacing.',
+        ],
+      },
+      {
+        h2: '3. Drying properly',
+        paragraphs: [
+          'A dry surface does not mean a dry wall or screed. Ventilation, sometimes dehumidifiers, and moisture measurement are needed. Refinishing too early traps moisture, so paint peels and mould appears.',
+        ],
+      },
+      {
+        h2: '4. What must be removed',
+        paragraphs: [
+          'Soaked plasterboard, insulation, laminate and its underlay usually cannot be saved. Tile, concrete and cement plaster usually stay if dried properly. Parquet may be repaired or replaced depending on the damage.',
+        ],
+      },
+      {
+        h2: '5. Preventing mould',
+        paragraphs: [
+          'Mould grows quickly on wet, warm surfaces. After drying we treat surfaces with an antiseptic and replace mouldy plasterboard and insulation. Painting over mould does not solve it.',
+        ],
+      },
+      {
+        h2: '6. Fixing the cause',
+        paragraphs: [
+          'Before renovating, fix what caused the flood: the pipe, roof, waterproofing or drainage. Otherwise the new finish is at risk again. It is also a good time to renew waterproofing in wet areas.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'After a flood BAU BILD assesses the damage on site, prepares an estimate and restores the apartment or house in stages: electrical check, drying, removing damaged layers, mould treatment and new finishes.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I do right after a flood?',
+        a: 'Shut off the water, switch off electricity, take photos and move belongings off wet surfaces.',
+      },
+      {
+        q: 'When can renovation start after a flood?',
+        a: 'When walls and floors are fully dry, checked by moisture measurement rather than by eye.',
+      },
+      {
+        q: 'Does laminate need replacing after a flood?',
+        a: 'Often yes, because it and its underlay tolerate water poorly.',
+      },
+      {
+        q: 'How do I prevent mould?',
+        a: 'By drying properly, treating surfaces and replacing mouldy materials.',
+      },
+      {
+        q: 'Do you renovate after water damage?',
+        a: 'Yes, in apartments and houses, from assessment to full restoration.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['roof-leak', 'bathroom-waterproofing', 'electrical-rewiring'],
   },
 ];
 
