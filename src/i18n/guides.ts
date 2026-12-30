@@ -152,6 +152,7 @@ export const GUIDE_SLUGS = [
   'renovation-after-flood',
   'renovation-dighomi-massive',
   'interior-insulation',
+  'tile-installation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3119,6 +3120,13 @@ const ka: Guide[] = [
           'ფანჯრების შეცვლა ზამთარში შესაძლებელია, თუ თითო ფანჯარა ერთ დღეში ჩაიდგმება და ღიობი დიდხანს ღია არ დარჩება.',
         ],
       },
+      {
+        h2: '9. რა ხდება ყოველ დღე, როცა რემონტი ბინაში ცხოვრებისას მიმდინარეობს',
+        paragraphs: [
+          'როცა ბინაში ცხოვრობთ, ყოველ სამუშაო დღეს მკაფიო დასაწყისი და დასასრული უნდა ჰქონდეს. დილით ბრიგადა ხსნის მხოლოდ იმ ოთახს, სადაც მუშაობს, ხოლო დღის ბოლოს ასუფთავებს გასასვლელებს, ხსნის საშიშ ხელსაწყოებს და ამოწმებს, რომ წყალი და ელექტროობა ჩართულია ოჯახისთვის საჭირო ზონებში.',
+          'კარგი სამშენებლო კომპანია წინასწარ გეუბნებათ, რომელ დღეს გაითიშება წყალი ან შუქი და როდის იქნება ყველაზე ხმაურიანი სამუშაო. ასე ბინის რემონტი ცხოვრებისას გაცილებით მშვიდად მიდის და მეზობლებთანაც ნაკლები კონფლიქტი ჩნდება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3141,9 +3149,13 @@ const ka: Guide[] = [
         q: 'შეიძლება ბინის რემონტი ზამთარში, თუ ბინაში ვცხოვრობთ?',
         a: 'შეიძლება, თუ სველი სამუშაოები ცალკე ოთახებში იგეგმება, გათბობა მთელ ბინაში არ ითიშება და ვენტილაცია კონტროლდება. ზამთრის რემონტს წინასწარ ვგეგმავთ ისე, რომ საცხოვრებელი ოთახები თბილი დარჩეს.',
       },
+      {
+        q: 'როგორ ვიცოდე, როდის გაითიშება წყალი ან შუქი რემონტის დროს?',
+        a: 'წინასწარ შეთანხმებული გრაფიკით: ბრიგადა გაფრთხილებთ, რომელ დღეს იქნება გათიშული, რომ დღე დაგეგმოთ.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-07',
+    updated: '2026-12-30',
     related: ['renovation-neighbors', 'kitchen-renovation', 'bathroom-renovation'],
   },
   {
@@ -6715,7 +6727,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['bathroom-renovation', 'renovation-handover-checklist', 'renovation-sequence'],
+    related: ['tile-installation', 'bathroom-renovation', 'renovation-handover-checklist'],
   },
   {
     slug: GUIDE_SLUGS[71],
@@ -11226,6 +11238,83 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'renovation-dighomi-massive', 'winter-interior-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[128],
+    metaTitle: 'კაფელის დაგება რემონტისას: მომზადება, წებო და ხარისხის შემოწმება',
+    metaDescription:
+      'კაფელის და მეტლახის დაგება ბინის რემონტისას: ზედაპირის მომზადება, წებოს არჩევა, განლაგება, ნაკერები, დიდი ფორმატის ფილა, სველი წერტილები და როგორ შევამოწმოთ ხარისხი ჩაბარებისას.',
+    h1: 'კაფელის დაგება: როგორ უნდა გაკეთდეს და როგორ შევამოწმოთ',
+    lead: 'კაფელი და მეტლახი აბაზანის, სამზარეულოს და შესასვლელის რემონტის მთავარი მასალაა. ის წლობით ძლებს, მაგრამ მხოლოდ მაშინ, თუ სწორად არის დაგებული. ცუდად დაგებული ფილა ღრუდ ჟღერს, იბზარება, ნაკერები შავდება, ხოლო წყალი ქვეშ ხვდება. ამ სტატიაში აგიხსნით, რას მოიცავს ხარისხიანი კაფელის დაგება და რა უნდა შეამოწმოთ.',
+    published: '2026-12-30',
+    sections: [
+      {
+        h2: '1. ზედაპირის მომზადება',
+        paragraphs: [
+          'ფილა იმდენად სწორია, რამდენადაც სწორია მისი საფუძველი. კედელი და იატაკი უნდა იყოს მყარი, სუფთა, მშრალი და სწორი, ძველი საღებავი და ფხვიერი ბათქაში მოხსნილი. საჭიროების შემთხვევაში კედელი სწორდება, იატაკზე კი მოჭიმვა კეთდება და შრება. ბოლოს ზედაპირს გრუნტი ესმება.',
+        ],
+      },
+      {
+        h2: '2. ჰიდროიზოლაცია სველ წერტილებში',
+        paragraphs: [
+          'აბაზანაში და შხაპის ზონაში ფილის ქვეშ ჰიდროიზოლაციის ფენა აუცილებელია, კუთხეებში და მილების გარშემო გამაგრებითი ლენტით. ფილა და ნაკერი თავისთავად წყალგაუმტარი არ არის, ამიტომ მხოლოდ კაფელზე დაყრდნობა შეცდომაა.',
+        ],
+      },
+      {
+        h2: '3. წებოს არჩევა და წასმა',
+        paragraphs: [
+          'წებო ფილის ზომაზე, ტიპზე და ზედაპირზე შეირჩევა: დიდი ფორმატის ან ფაიფურის ფილას და იატაკის გათბობას უფრო ელასტიური წებო სჭირდება. წებო კბილანა სალესით ესმება, ხოლო დიდ ფილაზე ორივე მხარეს, რომ ქვეშ სიცარიელე არ დარჩეს.',
+        ],
+      },
+      {
+        h2: '4. განლაგება და დაჭრა',
+        paragraphs: [
+          'დაგებამდე ფილა ინიშნება ისე, რომ ვიწრო ნაჭრები შესამჩნევ ადგილებში არ მოხვდეს, ხოლო ნაკერები კედლებთან, კარებთან და ტრაპთან ერთ ხაზზე იყოს. ეს განსაკუთრებით მნიშვნელოვანია ნიშებში, ფანჯრის ფერდებზე და სანტექნიკის გარშემო.',
+        ],
+      },
+      {
+        h2: '5. ნაკერები და დეფორმაციული ნაკერები',
+        paragraphs: [
+          'ნაკერი თანაბარი სიგანის უნდა იყოს, ჯვრებით ან სისტემით. კედლისა და იატაკის შეხვედრის ადგილას და დიდ ზედაპირებზე საჭიროა ელასტიური დეფორმაციული ნაკერი, რომ ფილა მოძრაობისას არ დაიბზაროს. სველ ზონაში ნაკერებისთვის ტენგამძლე ან ეპოქსიდური ფუგა ჯობს.',
+        ],
+      },
+      {
+        h2: '6. როგორ შევამოწმოთ ხარისხი',
+        paragraphs: [
+          'ფილაზე ფრთხილად დაკაკუნეთ: ღრუ ხმა ქვეშ სიცარიელეზე მიუთითებს. გადაამოწმეთ ზედაპირი გრძელი თარაზოთი, ნახეთ, რომ ფილის კიდეები ერთ დონეზეა და ნაკერები სწორია. შხაპის ზონაში და აივანზე წყალი ტრაპისკენ ან გარეთ უნდა მიდიოდეს და არა გუბდებოდეს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD კაფელს ბინის რემონტის ნაწილად აგებს: ზედაპირის მომზადებით, ჰიდროიზოლაციით, განლაგების წინასწარი შეთანხმებით და ჩაბარებისას ხარისხის ერთობლივი შემოწმებით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება კაფელის დაგება ძველ ფილაზე?',
+        a: 'ზოგჯერ, თუ ძველი ფილა მყარად დგას და ზედაპირი სწორია, მაგრამ ხშირად უმჯობესია მოხსნა და საფუძვლის შემოწმება.',
+      },
+      {
+        q: 'რატომ ჟღერს ფილა ღრუდ?',
+        a: 'ქვეშ წებო არათანაბრად არის, რაც დროთა განმავლობაში ფილის აწევას ან დაბზარვას იწვევს.',
+      },
+      {
+        q: 'რომელი ფუგა ჯობს აბაზანაში?',
+        a: 'ტენგამძლე ცემენტის ან ეპოქსიდური ფუგა, რომელიც ნაკლებად შავდება და ადვილად იწმინდება.',
+      },
+      {
+        q: 'სჭირდება ჰიდროიზოლაცია, თუ კაფელი იგება?',
+        a: 'დიახ, სველ ზონებში ფილის ქვეშ ჰიდროიზოლაცია აუცილებელია.',
+      },
+      {
+        q: 'აგებთ კაფელს რემონტისას?',
+        a: 'დიახ, აბაზანის, სამზარეულოს და მთელი ბინის რემონტის ნაწილად.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-waterproofing', 'bathroom-renovation', 'floor-screed'],
   },
 ];
 
@@ -16831,7 +16920,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['bathroom-renovation', 'renovation-handover-checklist', 'renovation-sequence'],
+    related: ['tile-installation', 'bathroom-renovation', 'renovation-handover-checklist'],
   },
   {
     slug: GUIDE_SLUGS[71],
@@ -21318,6 +21407,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['old-apartment-renovation', 'renovation-dighomi-massive', 'winter-interior-renovation'],
+  },
+  {
+    slug: GUIDE_SLUGS[128],
+    metaTitle: 'Tile Installation During Renovation: Preparation, Adhesive and Quality Checks',
+    metaDescription:
+      'Laying wall and floor tiles in an apartment renovation: surface preparation, choosing adhesive, layout, joints, large-format tiles, wet areas and how to check quality at handover.',
+    h1: 'Tile installation: how it should be done and how to check it',
+    lead: 'Tiles are the main material in bathroom, kitchen and hallway renovations. They last for years, but only if laid correctly. Badly laid tiles sound hollow, crack, joints darken and water gets underneath. Here is what good tiling involves and what to check.',
+    published: '2026-12-30',
+    sections: [
+      {
+        h2: '1. Surface preparation',
+        paragraphs: [
+          'A tile is only as flat as its base. Walls and floors must be sound, clean, dry and level, with old paint and loose plaster removed. Walls are levelled where needed, floors screeded and dried, and finally primed.',
+        ],
+      },
+      {
+        h2: '2. Waterproofing in wet areas',
+        paragraphs: [
+          'In bathrooms and showers a waterproofing layer under the tiles is essential, reinforced with tape at corners and around pipes. Tiles and grout are not waterproof on their own.',
+        ],
+      },
+      {
+        h2: '3. Choosing and applying adhesive',
+        paragraphs: [
+          'Adhesive is chosen for tile size, type and substrate: large-format or porcelain tiles and underfloor heating need a more flexible adhesive. It is applied with a notched trowel, and on large tiles to both surfaces so no voids remain.',
+        ],
+      },
+      {
+        h2: '4. Layout and cutting',
+        paragraphs: [
+          'Before laying, tiles are set out so thin cuts do not land in visible places and joints line up with walls, doors and drains, especially in niches, window reveals and around fixtures.',
+        ],
+      },
+      {
+        h2: '5. Joints and movement joints',
+        paragraphs: [
+          'Joints should be even width, using spacers or a levelling system. Flexible movement joints are needed where walls meet floors and across large areas so tiles do not crack. In wet zones moisture-resistant or epoxy grout is better.',
+        ],
+      },
+      {
+        h2: '6. How to check quality',
+        paragraphs: [
+          'Tap the tiles gently: a hollow sound means voids. Check flatness with a long level, make sure tile edges are flush and joints straight. In showers and on balconies water must run to the drain or outside, not pool.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD lays tiles as part of a renovation: surface preparation, waterproofing, agreed layout in advance and a joint quality check at handover.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can new tiles go over old ones?',
+        a: 'Sometimes, if the old tiles are firm and flat, but removing them and checking the base is often better.',
+      },
+      {
+        q: 'Why does a tile sound hollow?',
+        a: 'The adhesive underneath is uneven, which can later lift or crack the tile.',
+      },
+      {
+        q: 'Which grout is best in a bathroom?',
+        a: 'Moisture-resistant cement or epoxy grout, which darkens less and cleans easily.',
+      },
+      {
+        q: 'Is waterproofing needed under tiles?',
+        a: 'Yes, in wet areas it is essential.',
+      },
+      {
+        q: 'Do you lay tiles?',
+        a: 'Yes, as part of bathroom, kitchen and full apartment renovations.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['bathroom-waterproofing', 'bathroom-renovation', 'floor-screed'],
   },
 ];
 
