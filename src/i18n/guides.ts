@@ -151,6 +151,7 @@ export const GUIDE_SLUGS = [
   'house-construction-kobuleti',
   'renovation-after-flood',
   'renovation-dighomi-massive',
+  'interior-insulation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1319,7 +1320,7 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     updated: '2026-12-27',
-    related: ['floor-screed', 'wall-leveling', 'electrical-rewiring'],
+    related: ['interior-insulation', 'floor-screed', 'wall-leveling'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -3410,6 +3411,13 @@ const ka: Guide[] = [
           'ორსართულიან სახლში ზედა სართულის სველი წერტილები ქვედა სართულის სველ წერტილებზე მაღლა უნდა დაიგეგმოს, რომ მილები მოკლე და მარტივი იყოს. ეს გადაწყვეტილება პროექტის ეტაპზე მიიღება და მშენებლობას ამარტივებს.',
         ],
       },
+      {
+        h2: '9. ერთსართულიანი თუ ორსართულიანი სახლის მშენებლობა სხვადასხვა რეგიონში',
+        paragraphs: [
+          'რეგიონი არჩევანზეც მოქმედებს. თბილისის შემოგარენში, სადაც ნაკვეთები უფრო პატარა და ხშირად დაქანებულია, ორსართულიანი სახლის მშენებლობა მიწას უკეთ იყენებს. კახეთსა და ქართლის ვაკეზე, სადაც ნაკვეთები უფრო ფართოა, ერთსართულიანი სახლი ხშირად მოსახერხებელია, განსაკუთრებით ხანდაზმულებიანი ოჯახისთვის.',
+          'მთიან რეგიონებში თოვლი და ქარი სახურავისა და სართულიანობის გადაწყვეტაზე მოქმედებს, ზღვისპირეთში კი მაღალი გრუნტის წყალი საძირკველზე. ამიტომ ერთი და იგივე სახლის პროექტი ყველგან ერთნაირად არ ჯდება, და საბოლოო გადაწყვეტილება ნაკვეთის დათვალიერების და ხარჯთაღრიცხვის შემდეგ მიიღება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3432,9 +3440,13 @@ const ka: Guide[] = [
         q: 'რა თანმიმდევრობით მიდის ორსართულიანი სახლის მშენებლობა?',
         a: 'პროექტი და ნებართვა, საძირკველი, პირველი სართულის კედლები და სართულშუა გადახურვა, მეორე სართულის კედლები, სახურავი, ფასადი, ინჟინერია და შიდა სამუშაოები. ყოველი ეტაპი წინას დასრულებისა და შემოწმების შემდეგ იწყება.',
       },
+      {
+        q: 'მოქმედებს რეგიონი იმაზე, ერთსართულიანი სახლი ავაშენო თუ ორსართულიანი?',
+        a: 'დიახ: ნაკვეთის ზომა, რელიეფი, თოვლი, ქარი და გრუნტის წყალი რეგიონების მიხედვით განსხვავდება და არჩევანზე მოქმედებს.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-08',
+    updated: '2026-12-30',
     related: ['house-project-explanatory-note', 'adding-a-floor', 'country-house'],
   },
   {
@@ -11138,6 +11150,83 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['renovation-didi-digomi', 'old-apartment-renovation', 'apartment-layout-change'],
   },
+  {
+    slug: GUIDE_SLUGS[127],
+    metaTitle: 'ბინის დათბუნება შიგნიდან რემონტისას: მასალები, ორთქლი და ობი',
+    metaDescription:
+      'ბინის შიდა დათბუნება რემონტისას: როდის ღირს შიგნიდან დათბუნება, რომელი მასალა ავირჩიოთ, ორთქლიზოლაცია და კონდენსატი, ცივი კუთხეები, ფანჯრის ფერდები, აივანი და ხშირი შეცდომები.',
+    h1: 'ბინის დათბუნება შიგნიდან: როგორ გავათბოთ ბინა რემონტისას',
+    lead: 'ბევრ კორპუსში ფასადის დათბუნება ერთი ბინის მფლობელის გადაწყვეტილებით შეუძლებელია, ამიტომ ცივი გარე კედლების პრობლემას ხშირად შიგნიდან ვწყვეტთ. ბინის შიდა დათბუნება რემონტისას ზამთარში სითბოს ინარჩუნებს და ცივ კუთხეებს აქრობს, მაგრამ მხოლოდ მაშინ, თუ ორთქლი და კონდენსატი სწორად არის გათვალისწინებული.',
+    published: '2026-12-30',
+    sections: [
+      {
+        h2: '1. როდის ღირს შიგნიდან დათბუნება',
+        paragraphs: [
+          'შიდა დათბუნება ღირს, როცა გარე კედელი ცივია, კუთხეებში ობი ჩნდება, ხოლო ფასადის დათბუნება შეუძლებელია ან მეზობლებთან შეთანხმება ვერ ხერხდება. ჯერ უნდა გაირკვეს ცივი კედლის მიზეზი: დაზიანებული პანელის ნაკერი, ჟონვა ან ცუდი ფანჯარა. ზოგჯერ ამის გამოსწორება დათბუნებაზე მეტს იძლევა.',
+        ],
+      },
+      {
+        h2: '2. მინუსები, რაც წინასწარ უნდა იცოდეთ',
+        paragraphs: [
+          'შიდა დათბუნება ოთახის ფართს ოდნავ ამცირებს და კედელს ცივ მხარეს ტოვებს. თუ თბილი, ნესტიანი ჰაერი დათბუნების ქვეშ მოხვდა, ის ცივ კედელზე კონდენსირდება და ობს წარმოქმნის. ამიტომ შიდა დათბუნება ფასადის დათბუნებაზე ნაკლებად შემწყნარებელია შეცდომების მიმართ.',
+        ],
+      },
+      {
+        h2: '3. მასალები',
+        paragraphs: [
+          'შიდა დათბუნებისთვის იყენებენ მინერალურ ბამბას თაბაშირმუყაოს სისტემაში, ექსტრუდირებულ პოლისტიროლს, ან სპეციალურ სუნთქვად თბოსაიზოლაციო ფილებს და ბათქაშს. მასალის არჩევა დამოკიდებულია კედლის ტიპზე, ტენიანობაზე და იმაზე, რამდენი სივრცის დათმობა შეგიძლიათ.',
+        ],
+      },
+      {
+        h2: '4. ორთქლიზოლაცია და კონდენსატი',
+        paragraphs: [
+          'მინერალური ბამბის სისტემაში ოთახის მხრიდან უწყვეტი ორთქლიზოლაციის ფენა აუცილებელია, ნაკერების და ღიობების გადაბმით. როზეტები და მილები ამ ფენას არ უნდა არღვევდეს. სუნთქვადი სისტემები სხვა პრინციპით მუშაობს და ორთქლიზოლაციას არ საჭიროებს, ამიტომ ფენებს ერთმანეთში არ ურევთ.',
+        ],
+      },
+      {
+        h2: '5. ცივი კუთხეები, ფერდები და ფილები',
+        paragraphs: [
+          'სითბო ყველაზე მეტად კუთხეებში, ფანჯრის ფერდებზე და გადახურვის ფილასთან იკარგება. დათბუნება მომიჯნავე კედლებზე და ჭერზე ცოტა შორს უნდა გაგრძელდეს, ხოლო ფანჯრის ფერდები ცალკე დათბუნდეს. სხვაგვარად ცივი ზოლი რჩება და ობი იქ გადაინაცვლებს.',
+        ],
+      },
+      {
+        h2: '6. ვენტილაცია',
+        paragraphs: [
+          'დათბუნების და ახალი ფანჯრების შემდეგ ბინა ჰერმეტული ხდება და ტენი ვეღარ გადის. საჭიროა რეგულარული განიავება, სამზარეულოსა და აბაზანაში მუშა ვენტილაცია, ზოგჯერ კი ფანჯრის სავენტილაციო სარქველი.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD ბინის დათბუნებას რემონტის ნაწილად აკეთებს: ვამოწმებთ ცივი კედლის მიზეზს, ვარჩევთ სისტემას კედლის ტიპის მიხედვით და ორთქლიზოლაციას, ფერდებს და კუთხეებს დეტალურად ვასრულებთ, ფარული სამუშაოების ფოტოებით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'ღირს ბინის დათბუნება შიგნიდან?',
+        a: 'როცა ფასადის დათბუნება შეუძლებელია, დიახ, თუ ორთქლიზოლაცია და კუთხეები სწორად კეთდება.',
+      },
+      {
+        q: 'რატომ ჩნდება ობი დათბუნების შემდეგ?',
+        a: 'ხშირად დაზიანებული ორთქლიზოლაციის, ცივი კუთხეების ან ცუდი ვენტილაციის გამო.',
+      },
+      {
+        q: 'რომელი მასალით დავათბუნო ბინა შიგნიდან?',
+        a: 'ეს კედლის ტიპზე და ტენიანობაზეა დამოკიდებული: მინერალური ბამბა ორთქლიზოლაციით, პოლისტიროლი ან სუნთქვადი სისტემა.',
+      },
+      {
+        q: 'რამდენ ფართს წაიღებს შიდა დათბუნება?',
+        a: 'ცოტას, სისტემის სისქის მიხედვით. ზუსტ სისქეს ადგილზე ვთანხმდებით.',
+      },
+      {
+        q: 'აკეთებთ ბინის დათბუნებას?',
+        a: 'დიახ, ბინის რემონტის ნაწილად ან ცალკე.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'renovation-dighomi-massive', 'winter-interior-renovation'],
+  },
 ];
 
 const en: Guide[] = [
@@ -11910,7 +11999,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['floor-screed', 'wall-leveling', 'electrical-rewiring'],
+    related: ['interior-insulation', 'floor-screed', 'wall-leveling'],
   },
   {
     slug: GUIDE_SLUGS[10],
@@ -21152,6 +21241,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['renovation-didi-digomi', 'old-apartment-renovation', 'apartment-layout-change'],
+  },
+  {
+    slug: GUIDE_SLUGS[127],
+    metaTitle: 'Insulating an Apartment from Inside: Materials, Vapour and Mould',
+    metaDescription:
+      'Interior insulation during an apartment renovation: when it is worth it, which material to choose, vapour barriers and condensation, cold corners, window reveals, balconies and common mistakes.',
+    h1: 'Insulating an apartment from inside during renovation',
+    lead: 'In many apartment blocks one owner cannot insulate the facade, so cold outer walls are often solved from inside. Interior insulation keeps heat in winter and removes cold corners, but only if vapour and condensation are handled correctly.',
+    published: '2026-12-30',
+    sections: [
+      {
+        h2: '1. When interior insulation is worth it',
+        paragraphs: [
+          'It makes sense when an outer wall is cold, mould appears in corners and facade insulation is impossible or neighbours will not agree. First find the cause: a damaged panel joint, a leak or a poor window. Sometimes fixing that does more than insulation.',
+        ],
+      },
+      {
+        h2: '2. Downsides to know in advance',
+        paragraphs: [
+          'Interior insulation slightly reduces room size and leaves the wall on the cold side. If warm, humid air gets behind the insulation it condenses on the cold wall and grows mould, so interior insulation tolerates mistakes less than facade insulation.',
+        ],
+      },
+      {
+        h2: '3. Materials',
+        paragraphs: [
+          'Options include mineral wool in a plasterboard system, extruded polystyrene, or special breathable insulating boards and plasters. The choice depends on the wall type, humidity and how much space you can give up.',
+        ],
+      },
+      {
+        h2: '4. Vapour barrier and condensation',
+        paragraphs: [
+          'A mineral wool system needs a continuous vapour barrier on the room side, with taped joints and sealed openings. Sockets and pipes must not break it. Breathable systems work differently and need no vapour barrier, so the two are never mixed.',
+        ],
+      },
+      {
+        h2: '5. Cold corners, reveals and slabs',
+        paragraphs: [
+          'Heat escapes most at corners, window reveals and the floor slab junction. Insulation should continue a little onto adjoining walls and the ceiling, and reveals insulated separately; otherwise a cold strip remains and mould moves there.',
+        ],
+      },
+      {
+        h2: '6. Ventilation',
+        paragraphs: [
+          'After insulation and new windows the apartment becomes airtight and moisture cannot escape. Regular airing, working kitchen and bathroom extraction, and sometimes window trickle vents are needed.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD insulates apartments as part of a renovation: we find the cause of the cold wall, choose the system for the wall type and detail the vapour barrier, reveals and corners carefully, with photos of hidden work.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is it worth insulating an apartment from inside?',
+        a: 'When facade insulation is impossible, yes, provided the vapour barrier and corners are done right.',
+      },
+      {
+        q: 'Why does mould appear after insulation?',
+        a: 'Usually a broken vapour barrier, cold corners or poor ventilation.',
+      },
+      {
+        q: 'Which material should I use?',
+        a: 'It depends on the wall and humidity: mineral wool with a vapour barrier, polystyrene or a breathable system.',
+      },
+      {
+        q: 'How much space will it take?',
+        a: 'A little, depending on system thickness, agreed on site.',
+      },
+      {
+        q: 'Do you insulate apartments?',
+        a: 'Yes, as part of a renovation or on its own.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['old-apartment-renovation', 'renovation-dighomi-massive', 'winter-interior-renovation'],
   },
 ];
 
