@@ -150,6 +150,7 @@ export const GUIDE_SLUGS = [
   'hallway-renovation',
   'house-construction-kobuleti',
   'renovation-after-flood',
+  'renovation-dighomi-massive',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2286,6 +2287,13 @@ const ka: Guide[] = [
           'ბინის რემონტის ხარჯთაღრიცხვაში მთავარია ოთახების და ზედაპირების მიხედვით დაყოფა: დაშლა, ტიხრები, ელექტროობა და სანტექნიკა, ბათქაში და მოჭიმვა, ფილა, შეღებვა, იატაკი და მონტაჟი. ორივე შემთხვევაში ერთი და იგივე წესი მოქმედებს: სამუშაოები და მასალები ცალ-ცალკე, ერთეულებით და რაოდენობებით.',
         ],
       },
+      {
+        h2: '8. ხარჯთაღრიცხვის წითელი დროშები: რას უნდა მიაქციოთ ყურადღება',
+        paragraphs: [
+          'ფრთხილად იყავით, თუ რემონტის ან მშენებლობის ხარჯთაღრიცხვაში სამუშაოები ერთ ხაზად არის გაერთიანებული, მაგალითად „აბაზანის რემონტი“ რაოდენობების და მასალების გარეშე. ასევე საეჭვოა, როცა მასალა მხოლოდ ზოგადად წერია, ბრენდისა და ტიპის მითითების გარეშე, ან როცა ნაგვის გატანა, დამცავი სამუშაოები და მასალის ატანა სართულზე საერთოდ არ ჩანს.',
+          'კიდევ ერთი ნიშანი ზედმეტად დაბალი ფასია, რომელიც ხშირად იმას ნიშნავს, რომ ნაწილი სამუშაოს მოგვიანებით „დამატებით“ მოგთხოვენ. კარგი სამშენებლო კომპანია ხარჯთაღრიცხვას დეტალურად ხსნის და ნებისმიერ ხაზზე კითხვას პასუხობს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2308,9 +2316,13 @@ const ka: Guide[] = [
         q: 'რით განსხვავდება სახლის მშენებლობის ხარჯთაღრიცხვა რემონტის ხარჯთაღრიცხვისგან?',
         a: 'სახლის მშენებლობის ხარჯთაღრიცხვა მშენებლობის ეტაპებად იყოფა, საძირკვლიდან სახურავამდე და ინჟინერიამდე, რემონტისა კი ოთახებად და ზედაპირებად. ორივეში სამუშაოები და მასალები ცალ-ცალკე უნდა იყოს ჩამოწერილი.',
       },
+      {
+        q: 'როგორ მივხვდე, რომ ხარჯთაღრიცხვა არასრულია?',
+        a: 'თუ სამუშაოები გაერთიანებულია რაოდენობების გარეშე, მასალა ზოგადად წერია, ან ნაგვის გატანა და დამცავი სამუშაოები არ ჩანს.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-08',
+    updated: '2026-12-30',
     related: ['buying-materials', 'common-construction-mistakes', 'house-construction-cost'],
   },
   {
@@ -6177,7 +6189,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-isani-samgori', 'renovation-saburtalo', 'old-apartment-renovation'],
+    related: ['renovation-dighomi-massive', 'renovation-isani-samgori', 'renovation-saburtalo'],
   },
   {
     slug: GUIDE_SLUGS[64],
@@ -11048,6 +11060,83 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['roof-leak', 'bathroom-waterproofing', 'electrical-rewiring'],
+  },
+  {
+    slug: GUIDE_SLUGS[126],
+    metaTitle: 'ბინის რემონტი დიღმის მასივში: საბჭოთა კორპუსები, პანელები და აივნები',
+    metaDescription:
+      'ბინის რემონტი დიღმის მასივში: საბჭოთა პანელური და ბლოკური კორპუსები, პანელის ნაკერები, კედლების დათბუნება, აივნები და მიშენებები, ძველი დგარები, პირველი სართულის ნესტი და გადაგეგმარების შეზღუდვები.',
+    h1: 'ბინის რემონტი დიღმის მასივში: რა უნდა იცოდეთ საბჭოთა კორპუსზე',
+    lead: 'დიღმის მასივი თბილისის ერთ-ერთი დიდი საცხოვრებელი რაიონია, სადაც ბინების უმეტესობა საბჭოთა პერიოდის მრავალსართულიან პანელურ და ბლოკურ კორპუსებშია. ახალი კომპლექსებისგან განსხვავებით, აქ რემონტი ხშირად ძველი სისტემების გამოცვლით, კედლების დათბუნებით და შენობის თავისებურებების გათვალისწინებით იწყება.',
+    published: '2026-12-30',
+    sections: [
+      {
+        h2: '1. პანელური და ბლოკური კორპუსი',
+        paragraphs: [
+          'პანელურ კორპუსში კედლების დიდი ნაწილი მზიდია, მათ შორის შიდა კედლებიც. ასეთ კედელში ღიობის გაჭრა ან მისი მოხსნა შენობის კონსტრუქციას ასუსტებს და დაუშვებელია კონსტრუქტორის შეფასების გარეშე. ამიტომ დიღმის მასივში ბინის გადაგეგმარება უფრო შეზღუდულია, ვიდრე ახალ კარკასულ შენობაში.',
+        ],
+      },
+      {
+        h2: '2. პანელის ნაკერები და ცივი კედლები',
+        paragraphs: [
+          'ძველ პანელურ შენობებში პანელებს შორის ნაკერები დროთა განმავლობაში ზიანდება, რაც წვიმის წყალს და სიცივეს ატარებს. ასეთ ბინაში კუთხეები ზამთარში ცივდება და ობი ჩნდება. რემონტამდე უნდა შემოწმდეს გარე ნაკერები, ხოლო ცივი გარე კედლები შიგნიდან ან გარედან დათბუნდეს, ორთქლიზოლაციის სწორი მოწყობით.',
+        ],
+      },
+      {
+        h2: '3. აივნები, ლოჯიები და მიშენებები',
+        paragraphs: [
+          'დიღმის მასივში ბევრ ბინას აქვს შეშუშული აივანი ან მოგვიანებით გაკეთებული მიშენება. რემონტისას საჭიროა აივნის ფილის და მიშენების კონსტრუქციის მდგომარეობის შემოწმება, ხოლო აივნის ოთახთან გაერთიანებამდე მისი დათბუნება და გათბობის საკითხის გადაწყვეტა.',
+        ],
+      },
+      {
+        h2: '4. ძველი დგარები და ინჟინერია',
+        paragraphs: [
+          'წყლის, კანალიზაციის და გათბობის საერთო დგარები ხშირად ორიგინალურია. ბინის მილების შეცვლისას ღირს დგართან მიერთების განახლება და, შესაძლებლობის შემთხვევაში, მეზობლებთან ერთად დგარის შეცვლა. ძველი ალუმინის გაყვანილობა თანამედროვე ტექნიკის დატვირთვას ვერ უძლებს და სრულ გამოცვლას საჭიროებს.',
+        ],
+      },
+      {
+        h2: '5. პირველი და ბოლო სართული',
+        paragraphs: [
+          'პირველ სართულზე ხშირია სარდაფიდან ამომავალი ნესტი, ამიტომ იატაკის ჰიდროიზოლაცია და დათბუნება მნიშვნელოვანია. ბოლო სართულზე რემონტამდე სახურავის მდგომარეობა უნდა შემოწმდეს, რომ ახალი ჭერი ჟონვამ არ დააზიანოს.',
+        ],
+      },
+      {
+        h2: '6. ხმაური და იატაკი',
+        paragraphs: [
+          'ძველ კორპუსებში გადახურვის ფილები ხმას კარგად ატარებს. მოჭიმვის ქვეშ ხმის იზოლაციის ფენა და კედლებთან დემპფერული ლენტი ქვედა მეზობლისთვის ხმაურს ამცირებს. ძველი ფილები ხშირად არათანაბარია, ამიტომ მოჭიმვა სხვადასხვა სისქისაა და ეს ხარჯთაღრიცხვაში წინასწარ უნდა ჩაიწეროს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ დიღმის მასივში',
+        paragraphs: [
+          'BAU BILD ბინის რემონტს დიღმის მასივში ადგილზე დათვალიერებით იწყებს: ვამოწმებთ კედლებს, ნაკერებს, აივანს და საერთო დგარებს, შემდეგ ვამზადებთ დეტალურ ხარჯთაღრიცხვას და ვასრულებთ სამუშაოს ერთი გუნდით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'შეიძლება კედლის მოხსნა პანელურ კორპუსში?',
+        a: 'ხშირად არა, რადგან პანელურ შენობაში შიდა კედლებიც მზიდია. ეს მხოლოდ კონსტრუქტორის შეფასების შემდეგ წყდება.',
+      },
+      {
+        q: 'რატომ ცივდება და ობდება კუთხეები ძველ ბინაში?',
+        a: 'ხშირად დაზიანებული პანელის ნაკერების და დაუთბუნებელი გარე კედლების გამო.',
+      },
+      {
+        q: 'შეიძლება აივნის ოთახთან გაერთიანება?',
+        a: 'მხოლოდ აივნის კონსტრუქციის შემოწმების, დათბუნების და საჭირო შეთანხმების შემდეგ.',
+      },
+      {
+        q: 'უნდა შეიცვალოს ძველი გაყვანილობა?',
+        a: 'დიახ, ძველი ალუმინის გაყვანილობა თანამედროვე დატვირთვას ვერ უძლებს.',
+      },
+      {
+        q: 'მუშაობთ დიღმის მასივში?',
+        a: 'დიახ, დიღმის მასივში და თბილისის სხვა რაიონებში.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-didi-digomi', 'old-apartment-renovation', 'apartment-layout-change'],
   },
 ];
 
@@ -16163,7 +16252,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-isani-samgori', 'renovation-saburtalo', 'old-apartment-renovation'],
+    related: ['renovation-dighomi-massive', 'renovation-isani-samgori', 'renovation-saburtalo'],
   },
   {
     slug: GUIDE_SLUGS[64],
@@ -20986,6 +21075,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['roof-leak', 'bathroom-waterproofing', 'electrical-rewiring'],
+  },
+  {
+    slug: GUIDE_SLUGS[126],
+    metaTitle: 'Apartment Renovation in Dighomi Massive: Soviet Blocks, Panels and Balconies',
+    metaDescription:
+      'Renovating an apartment in Dighomi Massive: Soviet-era panel and block buildings, panel joints, wall insulation, balconies and extensions, old risers, ground-floor damp and layout limits.',
+    h1: 'Apartment renovation in Dighomi Massive: what to know about Soviet-era blocks',
+    lead: 'Dighomi Massive is one of Tbilisi’s large residential districts, where most apartments are in Soviet-era multi-storey panel and block buildings. Unlike new complexes, renovation here often starts with replacing old systems, insulating walls and working around the building’s particular structure.',
+    published: '2026-12-30',
+    sections: [
+      {
+        h2: '1. Panel and block buildings',
+        paragraphs: [
+          'In a panel building many walls are load-bearing, including interior ones. Cutting openings in or removing such a wall weakens the structure and is not acceptable without a structural engineer. Layout changes in Dighomi Massive are therefore more limited than in a new frame building.',
+        ],
+      },
+      {
+        h2: '2. Panel joints and cold walls',
+        paragraphs: [
+          'In old panel buildings the joints between panels deteriorate and let in rain and cold. Corners get cold in winter and mould appears. Before renovating, external joints should be checked, and cold outer walls insulated inside or outside with a correct vapour barrier.',
+        ],
+      },
+      {
+        h2: '3. Balconies, loggias and extensions',
+        paragraphs: [
+          'Many apartments have glazed balconies or later extensions. Check the condition of the balcony slab and the extension structure, and insulate and plan heating before merging a balcony with a room.',
+        ],
+      },
+      {
+        h2: '4. Old risers and services',
+        paragraphs: [
+          'Shared water, sewer and heating risers are often original. When replacing apartment pipes, renew the riser connections and, where possible, replace the riser together with neighbours. Old aluminium wiring cannot handle modern loads and needs full replacement.',
+        ],
+      },
+      {
+        h2: '5. Ground and top floors',
+        paragraphs: [
+          'Ground floors often suffer damp rising from the basement, so floor waterproofing and insulation matter. On top floors, check the roof before renovating so a leak does not ruin the new ceiling.',
+        ],
+      },
+      {
+        h2: '6. Noise and floors',
+        paragraphs: [
+          'Old floor slabs carry sound well. Acoustic underlay below the screed and edge strips along walls reduce noise for neighbours below. Old slabs are often uneven, so screed thickness varies and should be in the estimate from the start.',
+        ],
+      },
+      {
+        h2: '7. How we work in Dighomi Massive',
+        paragraphs: [
+          'BAU BILD starts with a site visit: we check walls, joints, the balcony and shared risers, then prepare a detailed estimate and do the work with one team.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Can I remove a wall in a panel building?',
+        a: 'Often not, because interior walls are load-bearing too. Only a structural engineer can decide.',
+      },
+      {
+        q: 'Why do corners get cold and mouldy in old apartments?',
+        a: 'Usually damaged panel joints and uninsulated outer walls.',
+      },
+      {
+        q: 'Can a balcony be merged with a room?',
+        a: 'Only after checking the structure, insulating it and getting the required approval.',
+      },
+      {
+        q: 'Does old wiring need replacing?',
+        a: 'Yes, old aluminium wiring cannot handle modern loads.',
+      },
+      {
+        q: 'Do you work in Dighomi Massive?',
+        a: 'Yes, in Dighomi Massive and other Tbilisi districts.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['renovation-didi-digomi', 'old-apartment-renovation', 'apartment-layout-change'],
   },
 ];
 
