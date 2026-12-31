@@ -153,6 +153,7 @@ export const GUIDE_SLUGS = [
   'renovation-dighomi-massive',
   'interior-insulation',
   'tile-installation',
+  'house-construction-lagodekhi',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -4431,7 +4432,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-akhmeta', 'earthquake-resistant-house', 'country-house'],
+    related: ['house-construction-lagodekhi', 'house-construction-akhmeta', 'earthquake-resistant-house'],
   },
   {
     slug: GUIDE_SLUGS[43],
@@ -4539,7 +4540,7 @@ const ka: Guide[] = [
   },
   {
     slug: GUIDE_SLUGS[44],
-    metaTitle: 'მშენებლობის ზედამხედველობა: რა უნდა შეამოწმოს დამკვეთმა | BAU BILD',
+    metaTitle: 'სამშენებლო ზედამხედველობა: რა უნდა შეამოწმოს დამკვეთმა | BAU BILD',
     metaDescription:
       'სახლის მშენებლობის ზედამხედველობა დამკვეთის მხრიდან: რა შევამოწმოთ საძირკველზე, არმატურაზე, ბეტონზე, კედლებზე, სახურავზე და ინჟინერიაზე, და როდის მოვიწვიოთ დამოუკიდებელი სპეციალისტი.',
     h1: 'მშენებლობის ზედამხედველობა: რას ამოწმებს დამკვეთი',
@@ -4607,6 +4608,13 @@ const ka: Guide[] = [
           'ასეთი ჩანაწერი დამკვეთს აძლევს სახლის „რუკას“: სად გადის მილები და კაბელები, როგორ არის არმირებული სარტყლები და რა მასალა გამოიყენეს. ის ეხმარება მომავალ რემონტს და დავის შემთხვევაში ფაქტების დადგენასაც.',
         ],
       },
+      {
+        h2: '10. სამშენებლო ზედამხედველობა სახლის მშენებლობისა და რემონტის დროს',
+        paragraphs: [
+          'სამშენებლო ზედამხედველობა მხოლოდ დიდ ობიექტებს არ ეხება. კერძო სახლის მშენებლობისას ის ყველაზე მეტად საძირკველზე, არმირებაზე, სარტყლებზე და სახურავზეა საჭირო, ბინის რემონტისას კი ელექტროგაყვანილობაზე, მილებზე და ჰიდროიზოლაციაზე, სანამ ისინი კედელში ან მოჭიმვაში დაიმალება.',
+          'კარგი სამშენებლო კომპანია ზედამხედველობას არ ერიდება: წინასწარ გეუბნებათ, როდის მოდის ფარული სამუშაოს ეტაპი, გიწვევთ ან დამოუკიდებელ ზედამხედველს შემოწმებაზე და აფიქსირებს შედეგს ფოტოებით და აქტით.',
+        ],
+      },
     ],
     faq: [
       {
@@ -4629,9 +4637,13 @@ const ka: Guide[] = [
         q: 'რატომ უნდა დაფიქსირდეს ფარული სამუშაოები?',
         a: 'არმატურა, ჰიდროიზოლაცია, მილები და კაბელები შემდეგ იმალება. ფოტო და ჩანაწერი დამალვამდე ადასტურებს, რომ სამუშაო სწორად შესრულდა, და გამოგადგებათ მომავალი რემონტისას.',
       },
+      {
+        q: 'რას მოიცავს სამშენებლო ზედამხედველობა კერძო სახლის მშენებლობისას?',
+        a: 'საძირკვლის, არმირების, ბეტონის, სარტყლების, სახურავის და ინჟინერიის შემოწმებას დაფარვამდე, შედეგის ფოტოებით და ჩანაწერით.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-19',
+    updated: '2026-12-31',
     related: ['house-construction-stages', 'apartment-building-construction', 'common-construction-mistakes'],
   },
   {
@@ -11316,6 +11328,83 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['bathroom-waterproofing', 'bathroom-renovation', 'floor-screed'],
   },
+  {
+    slug: GUIDE_SLUGS[129],
+    metaTitle: 'სახლის მშენებლობა ლაგოდეხში: წვიმა, მთის მდინარეები და ტყის პირას',
+    metaDescription:
+      'სახლის მშენებლობა ლაგოდეხში და მის სოფლებში: კახეთის ყველაზე ნალექიანი კუთხე, მთის მდინარეები და ღვარცოფის რისკი, ალაზნის ველის გრუნტი, სეისმურობა, ნესტი და სასტუმრო სახლები ნაკრძალთან.',
+    h1: 'სახლის მშენებლობა ლაგოდეხში: რით განსხვავდება კახეთის სხვა კუთხეებისგან',
+    lead: 'ლაგოდეხი კავკასიონის ტყიან კალთებსა და ალაზნის ველს შორის მდებარეობს. თელავისა და ახმეტისგან განსხვავებით, აქ ბევრად მეტი ნალექი მოდის, ჰაერი უფრო ნესტიანია, ხოლო მთიდან ჩამომავალი მდინარეები ძლიერ წვიმებში ადიდდება. ამიტომ ლაგოდეხში სახლის მშენებლობა ნაკვეთის ადგილმდებარეობით და წყლის კონტროლით იწყება.',
+    published: '2026-12-31',
+    sections: [
+      {
+        h2: '1. ნალექი და ნესტი',
+        paragraphs: [
+          'ლაგოდეხი კახეთის ერთ-ერთი ყველაზე ნალექიანი კუთხეა. სახლს სჭირდება საიმედო სახურავი ფართო კარნიზებით, წყალსაწრეტი სისტემა და ფასადი, რომელიც ტენს უძლებს. სარდაფი და პირველი სართული ჰიდროიზოლაციით და ვენტილაციით უნდა იყოს დაცული.',
+        ],
+      },
+      {
+        h2: '2. მთის მდინარეები და ღვარცოფი',
+        paragraphs: [
+          'ნაკვეთის არჩევისას გაარკვიეთ, რამდენად ახლოსაა მდინარე ან ხევი და იტბორება თუ არა ტერიტორია ძლიერი წვიმისას. მდინარის კალაპოტთან და ხევის გამოსასვლელთან მშენებლობა სარისკოა. თუ ნაკვეთი დაქანებულია, საჭიროა წყლის არინება, დრენაჟი და ზოგჯერ საყრდენი კედელი.',
+        ],
+      },
+      {
+        h2: '3. გრუნტი: კალთები და ველი',
+        paragraphs: [
+          'კალთებზე გრუნტი ხშირად ქვიან-თიხნარია, ალაზნის ველზე კი უფრო რბილი და ზოგ ადგილას მაღალი გრუნტის წყლით. ერთი და იგივე საძირკველი ორივე ადგილას არ ჯდება, ამიტომ გეოლოგიური კვლევა და კონსტრუქციული პროექტი აუცილებელია.',
+        ],
+      },
+      {
+        h2: '4. სეისმურობა',
+        paragraphs: [
+          'კახეთის მთისწინეთი სეისმურად აქტიური ზონაა. საძირკველი, სარტყლები და კოლონები ერთიან სეისმომედეგ სისტემად უნდა მუშაობდეს, ხოლო ძველ ქვის და აგურის სახლებზე მიშენება ან სართულის დამატება კონსტრუქტორის შეფასების გარეშე არ კეთდება.',
+        ],
+      },
+      {
+        h2: '5. მასალები ნესტიან კლიმატში',
+        paragraphs: [
+          'ხე ლაგოდეხში ხელმისაწვდომი და ტრადიციული მასალაა, მაგრამ ნესტიან ჰაერში მას დამუშავება და ვენტილაცია სჭირდება. ფასადისთვის ჯობს სუნთქვადი ბათქაში და ტენგამძლე საღებავი, ლითონის ელემენტებისთვის კი კოროზიისგან დაცვა.',
+        ],
+      },
+      {
+        h2: '6. სასტუმრო სახლები და მეურნეობა',
+        paragraphs: [
+          'ნაკრძალთან და ტურისტულ მარშრუტებთან ბევრი ოჯახი სასტუმრო სახლს აშენებს ან ძველ სახლს გარდაქმნის. ასეთ სახლში თითოეულ ოთახს ცალკე სველი წერტილი, კარგი ხმის იზოლაცია და გამძლე მოპირკეთება სჭირდება. მეურნეობის შენობები, მარანი და სათავსო ცალკე იგეგმება.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ ლაგოდეხში',
+        paragraphs: [
+          'BAU BILD სახლის მშენებლობას ლაგოდეხში და მის სოფლებში ნაკვეთის დათვალიერებით, მდინარის და წყლის არინების შეფასებით და გეოლოგიური კვლევით იწყებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას და ვაშენებთ ეტაპობრივად, ფარული სამუშაოების ფოტოებით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას ლაგოდეხში?',
+        a: 'ნალექი, მდინარის ან ხევის სიახლოვე, გრუნტი, სეისმურობა და ნესტისადმი მდგრადი მასალები.',
+      },
+      {
+        q: 'შეიძლება მდინარესთან ახლოს სახლის აშენება?',
+        a: 'სარისკოა. საჭიროა ტერიტორიის დატბორვის და ღვარცოფის რისკის შეფასება, ხოლო ზოგ ადგილას მშენებლობა არ ღირს.',
+      },
+      {
+        q: 'სჭირდება ლაგოდეხში გრუნტის კვლევა?',
+        a: 'დიახ, რადგან კალთებზე და ველზე გრუნტი ძალიან განსხვავდება.',
+      },
+      {
+        q: 'აშენებთ სასტუმრო სახლებს?',
+        a: 'დიახ, ახალსაც და ძველი სახლის გარდაქმნითაც.',
+      },
+      {
+        q: 'მუშაობთ ლაგოდეხში?',
+        a: 'დიახ, ლაგოდეხში და მის სოფლებში, ისევე როგორც კახეთის სხვა კუთხეებში.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-telavi', 'house-construction-akhmeta', 'house-drainage'],
+  },
 ];
 
 const en: Guide[] = [
@@ -14699,7 +14788,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-akhmeta', 'earthquake-resistant-house', 'country-house'],
+    related: ['house-construction-lagodekhi', 'house-construction-akhmeta', 'earthquake-resistant-house'],
   },
   {
     slug: GUIDE_SLUGS[43],
@@ -21484,6 +21573,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['bathroom-waterproofing', 'bathroom-renovation', 'floor-screed'],
+  },
+  {
+    slug: GUIDE_SLUGS[129],
+    metaTitle: 'House Construction in Lagodekhi: Rain, Mountain Rivers and the Forest Edge',
+    metaDescription:
+      'Building a house in Lagodekhi and nearby villages: Kakheti’s wettest corner, mountain rivers and flash-flood risk, Alazani valley soils, seismic design, damp and guesthouses near the reserve.',
+    h1: 'House construction in Lagodekhi: how it differs from the rest of Kakheti',
+    lead: 'Lagodekhi sits between the forested slopes of the Greater Caucasus and the Alazani valley. Unlike Telavi and Akhmeta it gets much more rain, the air is damper and mountain rivers swell in heavy rain. Building here starts with the plot’s location and water control.',
+    published: '2026-12-31',
+    sections: [
+      {
+        h2: '1. Rain and damp',
+        paragraphs: [
+          'Lagodekhi is one of Kakheti’s wettest areas. A house needs a reliable roof with wide eaves, gutters and a moisture-resistant facade. Basements and ground floors must be protected with waterproofing and ventilation.',
+        ],
+      },
+      {
+        h2: '2. Mountain rivers and flash floods',
+        paragraphs: [
+          'When choosing a plot, check how close it is to a river or gully and whether it floods in heavy rain. Building by a riverbed or at a gully mouth is risky. Sloping plots need water diversion, drainage and sometimes a retaining wall.',
+        ],
+      },
+      {
+        h2: '3. Soil: slopes and valley',
+        paragraphs: [
+          'Slopes often have stony clay soils, while the valley is softer with high groundwater in places. One foundation does not suit both, so a soil survey and structural design are essential.',
+        ],
+      },
+      {
+        h2: '4. Seismic design',
+        paragraphs: [
+          'The Kakheti foothills are seismically active. Foundations, ring beams and columns must work as one earthquake-resistant system, and extending old stone or brick houses requires a structural assessment.',
+        ],
+      },
+      {
+        h2: '5. Materials in a damp climate',
+        paragraphs: [
+          'Timber is local and traditional, but in damp air it needs treatment and ventilation. Breathable plaster and moisture-resistant paint suit facades, and metal needs corrosion protection.',
+        ],
+      },
+      {
+        h2: '6. Guesthouses and farm buildings',
+        paragraphs: [
+          'Near the reserve and tourist routes many families build or convert guesthouses. Each room needs its own bathroom, good sound insulation and durable finishes. Farm buildings, wine cellars and storage are planned separately.',
+        ],
+      },
+      {
+        h2: '7. How we work in Lagodekhi',
+        paragraphs: [
+          'BAU BILD starts with a site visit, an assessment of rivers and drainage, and a soil survey, then prepares an estimate and builds in stages with photos of hidden work.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building in Lagodekhi?',
+        a: 'Rainfall, nearby rivers or gullies, soil, seismic design and damp-resistant materials.',
+      },
+      {
+        q: 'Can I build near a river?',
+        a: 'It is risky. Flood and flash-flood risk must be assessed, and in some places building is not worth it.',
+      },
+      {
+        q: 'Is a soil survey needed in Lagodekhi?',
+        a: 'Yes, soils differ a lot between slopes and valley.',
+      },
+      {
+        q: 'Do you build guesthouses?',
+        a: 'Yes, new ones and conversions of old houses.',
+      },
+      {
+        q: 'Do you work in Lagodekhi?',
+        a: 'Yes, in Lagodekhi and nearby villages, as well as across Kakheti.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-telavi', 'house-construction-akhmeta', 'house-drainage'],
   },
 ];
 
