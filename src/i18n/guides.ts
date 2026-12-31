@@ -154,6 +154,7 @@ export const GUIDE_SLUGS = [
   'interior-insulation',
   'tile-installation',
   'house-construction-lagodekhi',
+  'wall-cracks',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3028,6 +3029,13 @@ const ka: Guide[] = [
           'შიდა ქსელებიც წინასწარ დაგეგმეთ: სად გაივლის მილები და კაბელები, სად იქნება ქვაბი და ფარი. როცა ეს კედლების აშენებისას არ არის გათვალისწინებული, მოგვიანებით ახალი ღარების გაჭრა და დამატებითი სამუშაო გარდაუვალი ხდება.',
         ],
       },
+      {
+        h2: '10. ბეტონის და ბლოკის სამუშაოები ცივ ან ცხელ ამინდში',
+        paragraphs: [
+          'სახლის მშენებლობის ერთ-ერთი ხშირი შეცდომაა ბეტონის ჩასხმა ყინვაში დაცვის გარეშე ან ცხელ დღეს მორწყვის გარეშე. ცივ ამინდში ბეტონი ვერ იმაგრებს სიმტკიცეს, ცხელ ამინდში კი ზედაპირი სწრაფად შრება და იბზარება. ორივე შემთხვევაში საძირკველი და გადახურვა სუსტდება.',
+          'ბლოკის წყობაზეც იგივე წესი მოქმედებს: ხსნარი სწორად უნდა მომზადდეს და ამინდისგან დაცული იყოს. კარგი სამშენებლო კომპანია სამუშაოებს ამინდის მიხედვით გეგმავს და საჭიროების შემთხვევაში ბეტონს ფარავს, ათბობს ან რწყავს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3050,9 +3058,13 @@ const ka: Guide[] = [
         q: 'როდის უნდა დავგეგმოთ კომუნიკაციების მიერთება სახლის მშენებლობისას?',
         a: 'მშენებლობის დაწყებამდე: მიერთების პირობები და სიმძლავრე პროექტზე და გრაფიკზე მოქმედებს, ხოლო შიდა ქსელები კედლების აშენებისას უნდა იყოს გათვალისწინებული.',
       },
+      {
+        q: 'შეიძლება ბეტონის ჩასხმა ზამთარში?',
+        a: 'შეიძლება, თუ ბეტონი ყინვისგან დაცულია: დაფარვით, დათბობით ან სპეციალური დანამატებით. დაცვის გარეშე ყინვაში ჩასხმა შეცდომაა.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-15',
+    updated: '2026-12-31',
     related: ['construction-supervision', 'choose-construction-company', 'house-construction-cost'],
   },
   {
@@ -10864,7 +10876,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-on-slope', 'basement-construction', 'earthquake-resistant-house'],
+    related: ['wall-cracks', 'house-on-slope', 'basement-construction'],
   },
   {
     slug: GUIDE_SLUGS[123],
@@ -11404,6 +11416,83 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-telavi', 'house-construction-akhmeta', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[130],
+    metaTitle: 'ბზარები კედელში: როდის არის საშიში და როგორ შევაკეთოთ რემონტისას',
+    metaDescription:
+      'ბზარები კედელში და ფასადზე: თმისებრი და კონსტრუქციული ბზარები, რა იწვევს მათ, როდის უნდა მოიწვიოთ კონსტრუქტორი, როგორ დავაკვირდეთ ბზარს და როგორ შევაკეთოთ ის სწორად რემონტისას.',
+    h1: 'ბზარები კედელში: როგორ გავარჩიოთ საშიში ბზარი უბრალოსგან',
+    lead: 'ბზარი კედელში ხშირი სურათია როგორც ძველ, ისე ახალ შენობებში. უმეტესობა ზედაპირულია და მარტივად სწორდება, მაგრამ ზოგი ბზარი საძირკვლის ჯდომაზე, კონსტრუქციის დაზიანებაზე ან წყლის პრობლემაზე მიუთითებს. სანამ ბზარს შეღებავთ, მნიშვნელოვანია გაარკვიოთ, რა გამოიწვია ის.',
+    published: '2026-12-31',
+    sections: [
+      {
+        h2: '1. თმისებრი ბზარები ბათქაშსა და საღებავში',
+        paragraphs: [
+          'წვრილი, ქსელისებრი ბზარები ჩვეულებრივ ბათქაშის ან შპაკლის შრობისას ჩნდება, განსაკუთრებით ახალ შენობაში ან როცა ფენა ზედმეტად სქელია. ისინი კონსტრუქციისთვის საშიში არ არის და რემონტისას ბადით და ახალი ფენით სწორდება.',
+        ],
+      },
+      {
+        h2: '2. ბზარები კარ-ფანჯრის კუთხეებიდან',
+        paragraphs: [
+          'ღიობების კუთხეებიდან დახრილად წასული ბზარი ხშირად კედლის მოძრაობაზე ან ზღუდარის პრობლემაზე მიუთითებს. თუ ის დროთა განმავლობაში იზრდება, ან კარი და ფანჯარა იჭედება, საჭიროა კონსტრუქტორის შეფასება.',
+        ],
+      },
+      {
+        h2: '3. კონსტრუქციული ბზარები',
+        paragraphs: [
+          'საშიშია ბზარი, რომელიც კედელს მთელ სისქეზე კვეთს, ფართოვდება, საფეხურისებურად მიუყვება ბლოკის ან აგურის ნაკერებს, ან ერთ მხარეს კედლის ჩაჯდომას აჩვენებს. ასეთ ბზარს ხშირად საძირკვლის არათანაბარი ჯდომა, გრუნტის გაჟღენთვა ან მიწისძვრის შედეგი იწვევს.',
+        ],
+      },
+      {
+        h2: '4. რა იწვევს ბზარებს',
+        paragraphs: [
+          'ბზარების ხშირი მიზეზებია: ახალი შენობის ჯდომა, ტემპერატურის და ტენის ცვლილება, საძირკვლის ქვეშ წყლის მოხვედრა, ხეების ფესვები, მიშენება ძველ საძირკველზე და სეისმური ზემოქმედება. სხვადასხვა მასალის, მაგალითად ბლოკისა და ბეტონის, შეხვედრის ადგილზეც ბზარი ხშირად ჩნდება.',
+        ],
+      },
+      {
+        h2: '5. როგორ დავაკვირდეთ ბზარს',
+        paragraphs: [
+          'ბზარის ორივე ბოლოს მონიშნეთ ფანქრით და თარიღით, გადაიღეთ ფოტო სახაზავთან ერთად და რამდენიმე კვირის განმავლობაში შეადარეთ. თუ ბზარი არ იზრდება, ის ხშირად სტაბილურია. თუ იზრდება ან ახალი ჩნდება, ეს კონსტრუქტორის მოწვევის ნიშანია.',
+        ],
+      },
+      {
+        h2: '6. როგორ შევაკეთოთ სწორად',
+        paragraphs: [
+          'ზედაპირულ ბზარს ვხსნით, ვასუფთავებთ, ვაგრუნტავთ და ელასტიური მასალით ან ბადით ვავსებთ. კონსტრუქციული ბზარის შემთხვევაში ჯერ მიზეზი უნდა აღმოიფხვრას: წყლის არინება, საძირკვლის გამაგრება ან კედლის აღდგენა, და მხოლოდ შემდეგ კეთდება მოპირკეთება. მიზეზის გარეშე შეკეთებული ბზარი ისევ გამოჩნდება.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD ბზარებს რემონტამდე ადგილზე აფასებს, საჭიროების შემთხვევაში კონსტრუქტორთან ერთად. შემდეგ ვამზადებთ ხარჯთაღრიცხვას, ვაღმოფხვრით მიზეზს და ვასრულებთ შეკეთებას და მოპირკეთებას.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'როდის არის ბზარი კედელში საშიში?',
+        a: 'როცა ის ფართოვდება, კედელს მთელ სისქეზე კვეთს, საფეხურისებურია ან კარ-ფანჯარა იჭედება.',
+      },
+      {
+        q: 'შეიძლება ბზარის უბრალოდ შეღებვა?',
+        a: 'თმისებრი ბზარის შემთხვევაში ბადით და ახალი ფენით კი, კონსტრუქციული ბზარის შემთხვევაში არა, ჯერ მიზეზი უნდა აღმოიფხვრას.',
+      },
+      {
+        q: 'რატომ ჩნდება ბზარები ახალ შენობაში?',
+        a: 'ხშირად შენობის ჯდომის, მასალების შრობის და სხვადასხვა მასალის შეხვედრის გამო.',
+      },
+      {
+        q: 'როგორ გავიგო, იზრდება თუ არა ბზარი?',
+        a: 'მონიშნეთ ბოლოები თარიღით, გადაიღეთ ფოტო სახაზავთან და რამდენიმე კვირაში შეადარეთ.',
+      },
+      {
+        q: 'ასწორებთ ბზარებს რემონტისას?',
+        a: 'დიახ, შეფასებიდან მიზეზის აღმოფხვრამდე და მოპირკეთებამდე.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['house-foundation-types', 'earthquake-resistant-house', 'wall-leveling'],
   },
 ];
 
@@ -21110,7 +21199,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-on-slope', 'basement-construction', 'earthquake-resistant-house'],
+    related: ['wall-cracks', 'house-on-slope', 'basement-construction'],
   },
   {
     slug: GUIDE_SLUGS[123],
@@ -21650,6 +21739,83 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-telavi', 'house-construction-akhmeta', 'house-drainage'],
+  },
+  {
+    slug: GUIDE_SLUGS[130],
+    metaTitle: 'Cracks in Walls: When They Are Dangerous and How to Repair Them',
+    metaDescription:
+      'Cracks in interior walls and facades: hairline and structural cracks, what causes them, when to call a structural engineer, how to monitor a crack and how to repair it properly during renovation.',
+    h1: 'Cracks in walls: telling a dangerous crack from a harmless one',
+    lead: 'Wall cracks are common in old and new buildings. Most are superficial and easy to fix, but some point to foundation settlement, structural damage or water problems. Before painting over a crack, find out what caused it.',
+    published: '2026-12-31',
+    sections: [
+      {
+        h2: '1. Hairline cracks in plaster and paint',
+        paragraphs: [
+          'Fine, web-like cracks usually appear as plaster or filler dries, especially in new buildings or where the layer is too thick. They are not a structural concern and are fixed with mesh and a new coat during renovation.',
+        ],
+      },
+      {
+        h2: '2. Cracks from door and window corners',
+        paragraphs: [
+          'Diagonal cracks from opening corners often point to wall movement or a lintel problem. If they grow over time or doors and windows start to stick, a structural assessment is needed.',
+        ],
+      },
+      {
+        h2: '3. Structural cracks',
+        paragraphs: [
+          'Dangerous cracks run through the full wall thickness, widen, step along block or brick joints, or show one side of the wall sinking. They are often caused by uneven foundation settlement, saturated soil or earthquakes.',
+        ],
+      },
+      {
+        h2: '4. What causes cracks',
+        paragraphs: [
+          'Common causes include settlement of a new building, temperature and moisture changes, water under the foundation, tree roots, extensions on old foundations and seismic movement. Cracks also form where different materials, such as block and concrete, meet.',
+        ],
+      },
+      {
+        h2: '5. How to monitor a crack',
+        paragraphs: [
+          'Mark both ends with a pencil and date, photograph it next to a ruler and compare over several weeks. A crack that does not grow is often stable; one that grows, or new cracks appearing, is a reason to call an engineer.',
+        ],
+      },
+      {
+        h2: '6. How to repair properly',
+        paragraphs: [
+          'A surface crack is opened, cleaned, primed and filled with a flexible material or mesh. For a structural crack the cause comes first: drainage, foundation strengthening or wall repair, and only then finishing. Repairing without fixing the cause means the crack returns.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD assesses cracks on site before renovating, with a structural engineer where needed, then prepares an estimate, fixes the cause and carries out the repair and finishing.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'When is a wall crack dangerous?',
+        a: 'When it widens, runs through the full wall, steps along joints or doors and windows stick.',
+      },
+      {
+        q: 'Can I just paint over a crack?',
+        a: 'For hairline cracks, with mesh and a new coat, yes; for structural cracks, no, fix the cause first.',
+      },
+      {
+        q: 'Why do cracks appear in new buildings?',
+        a: 'Usually settlement, materials drying and junctions between different materials.',
+      },
+      {
+        q: 'How do I know if a crack is growing?',
+        a: 'Mark its ends with a date, photograph it next to a ruler and compare after a few weeks.',
+      },
+      {
+        q: 'Do you repair cracks during renovation?',
+        a: 'Yes, from assessment through fixing the cause to finishing.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['house-foundation-types', 'earthquake-resistant-house', 'wall-leveling'],
   },
 ];
 
