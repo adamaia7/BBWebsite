@@ -155,6 +155,7 @@ export const GUIDE_SLUGS = [
   'tile-installation',
   'house-construction-lagodekhi',
   'wall-cracks',
+  'construction-schedule',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3244,6 +3245,13 @@ const ka: Guide[] = [
           'გაზის ქურის შემთხვევაში ღია სამზარეულოს მოწყობას უსაფრთხოების მოთხოვნები აქვს, ამიტომ ეს საკითხი გაზის მომწოდებელთან და სპეციალისტთან უნდა დაზუსტდეს. ღია სივრცეში ძლიერი გამწოვი და ზონების სწორი განათება კიდევ უფრო მნიშვნელოვანი ხდება.',
         ],
       },
+      {
+        h2: '10. სამუშაო ზედაპირი და ფარტუკი: მასალის არჩევა სამზარეულოს რემონტისას',
+        paragraphs: [
+          'სამზარეულოს სამუშაო ზედაპირი ყოველდღიურად ეხება წყალს, სითბოს და დანას, ამიტომ მასალა გამძლეობით უნდა შეირჩეს და არა მხოლოდ იერით. ქვის და კვარცის ზედაპირები გამძლეა, ლამინირებული უფრო ხელმისაწვდომია, მაგრამ ნაკერებთან წყალს ნაკლებად უძლებს, ხე კი რეგულარულ მოვლას საჭიროებს.',
+          'ფარტუკი ნიჟარასა და ქურასთან კედელს იცავს. ფილა, მინა ან სამუშაო ზედაპირის იგივე მასალა ყველაზე პრაქტიკულია. ზომა და როზეტების ადგილი ავეჯის პროექტთან ერთად უნდა დაზუსტდეს, რომ სამზარეულოს რემონტის ბოლოს არაფრის გადაკეთება არ მოგიწიოთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3270,9 +3278,13 @@ const ka: Guide[] = [
         q: 'შეიძლება სამზარეულოს მისაღებთან გაერთიანება რემონტისას?',
         a: 'ხშირად კი, მაგრამ ჯერ უნდა შემოწმდეს, არის თუ არა კედელი მზიდი, ხოლო გაზის ქურის შემთხვევაში უსაფრთხოების მოთხოვნები სპეციალისტთან დაზუსტდეს.',
       },
+      {
+        q: 'რომელი სამუშაო ზედაპირი ჯობს სამზარეულოში?',
+        a: 'ქვა ან კვარცი ყველაზე გამძლეა, ლამინირებული უფრო ხელმისაწვდომია, ხე კი მოვლას საჭიროებს. არჩევანი გამოყენებაზე და ბიუჯეტზეა დამოკიდებული.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-15',
+    updated: '2026-12-31',
     related: ['laundry-storage-room', 'new-build-renovation', 'bathroom-renovation'],
   },
   {
@@ -6532,7 +6544,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['construction-warranty', 'renovation-handover-checklist', 'choose-construction-company'],
+    related: ['construction-schedule', 'construction-warranty', 'renovation-handover-checklist'],
   },
   {
     slug: GUIDE_SLUGS[68],
@@ -11493,6 +11505,83 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['house-foundation-types', 'earthquake-resistant-house', 'wall-leveling'],
+  },
+  {
+    slug: GUIDE_SLUGS[131],
+    metaTitle: 'მშენებლობის გრაფიკი: როგორ ვაკონტროლოთ ეტაპები და ვადები დამკვეთად',
+    metaDescription:
+      'მშენებლობის და რემონტის სამუშაო გრაფიკი დამკვეთისთვის: ეტაპები და საკონტროლო წერტილები, სამუშაოების თანმიმდევრობა, მასალის მიწოდება, ამინდი, ანგარიშგება, დაგვიანების მიზეზები და გადახდის მიბმა ეტაპებზე.',
+    h1: 'მშენებლობის გრაფიკი: როგორ ვაკონტროლოთ ეტაპები და ვადები',
+    lead: 'სახლის მშენებლობის ან ბინის რემონტის დროს ყველაზე ხშირი კითხვაა: „როდის დამთავრდება?“ პასუხი კარგ სამუშაო გრაფიკშია. გრაფიკი არა მხოლოდ ბოლო თარიღია, არამედ ეტაპების სია, რომელიც გაჩვენებთ, რა უნდა გაკეთდეს, რა თანმიმდევრობით და რაზეა დამოკიდებული თითოეული ნაბიჯი. ამ სტატიაში აგიხსნით, როგორ წაიკითხოთ და გააკონტროლოთ ის დამკვეთად.',
+    published: '2026-12-31',
+    sections: [
+      {
+        h2: '1. რა უნდა ეწეროს კარგ გრაფიკში',
+        paragraphs: [
+          'კარგი გრაფიკი სამუშაოს ეტაპებად ყოფს: მოსამზადებელი სამუშაოები, საძირკველი, კარკასი, სახურავი, ინჟინერია, მოპირკეთება და ჩაბარება. თითოეულ ეტაპს აქვს დაწყება, დასრულება და ის, რაზეც ის დამოკიდებულია. გრაფიკი ხელშეკრულების დანართი უნდა იყოს და ხარჯთაღრიცხვას ემთხვეოდეს.',
+        ],
+      },
+      {
+        h2: '2. საკონტროლო წერტილები',
+        paragraphs: [
+          'გრაფიკში მონიშნეთ საკონტროლო წერტილები: საძირკვლის დასრულება, კარკასის დახურვა, ინჟინერიის გაყვანა დაფარვამდე და მოპირკეთების დაწყება. ამ მომენტებში ობიექტზე მისვლა ან დამოუკიდებელი ზედამხედველის მოწვევა ღირს, რადგან შემდეგ ბევრი რამ ვეღარ შემოწმდება.',
+        ],
+      },
+      {
+        h2: '3. სამუშაოების თანმიმდევრობა და დამოკიდებულებები',
+        paragraphs: [
+          'ზოგი სამუშაო ერთდროულად ვერ მიდის: მოჭიმვა გაშრობას საჭიროებს, ფილა ჰიდროიზოლაციის შემდეგ იგება, ავეჯი კი ზუსტი ზომების შემდეგ იზომება. თუ გრაფიკი ამ დამოკიდებულებებს არ ითვალისწინებს, ის ქაღალდზე სწრაფია, რეალობაში კი ჩამორჩება.',
+        ],
+      },
+      {
+        h2: '4. მასალის მიწოდება და შეკვეთები',
+        paragraphs: [
+          'ბევრი დაგვიანება მასალის დაგვიანებით იწყება. ფანჯრები, კარები, სამზარეულოს ავეჯი და შეკვეთით დამზადებული ელემენტები წინასწარ უნდა შეიკვეთოს. გრაფიკში ჩანდეს, როდის უნდა მიიღოთ გადაწყვეტილება მასალაზე, რომ შეკვეთა დროზე მოხდეს.',
+        ],
+      },
+      {
+        h2: '5. ამინდი და სეზონი',
+        paragraphs: [
+          'სახლის მშენებლობის გრაფიკი სეზონს უნდა ითვალისწინებდეს: ბეტონის სამუშაოებს ყინვაში დაცვა სჭირდება, სახურავს და ფასადს მშრალი ამინდი, ხოლო შიდა სამუშაოები ზამთარში გათბობის გარეშე ნელა შრება. რეალისტური გრაფიკი სეზონურ რეზერვს ტოვებს.',
+        ],
+      },
+      {
+        h2: '6. ანგარიშგება და დაგვიანება',
+        paragraphs: [
+          'შეთანხმდით რეგულარულ ანგარიშზე: რა გაკეთდა, რა არის შემდეგი და რამე ხომ არ ჩამორჩება. ფოტოები და მოკლე შეტყობინება საკმარისია. თუ ეტაპი ჩამორჩება, მიზეზი და ახალი თარიღი წერილობით უნდა დაფიქსირდეს, ისევე როგორც ცვლილებები, რომლებიც თავად დამკვეთმა მოითხოვა.',
+        ],
+      },
+      {
+        h2: '7. გადახდა ეტაპების მიხედვით',
+        paragraphs: [
+          'გადახდის მიბმა დასრულებულ და ჩაბარებულ ეტაპებზე ორივე მხარისთვის გამჭვირვალეა. BAU BILD გრაფიკს ხარჯთაღრიცხვასთან ერთად ამზადებს, ეტაპების მიხედვით ანგარიშს გაწვდით და ფარული სამუშაოების ფოტოებს ყოველი ეტაპის ბოლოს გადმოგცემთ.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა ეწეროს მშენებლობის გრაფიკში?',
+        a: 'ეტაპები, მათი დაწყება და დასრულება, დამოკიდებულებები, საკონტროლო წერტილები და მასალის შეკვეთის თარიღები.',
+      },
+      {
+        q: 'რატომ აგვიანებს მშენებლობა ხშირად?',
+        a: 'მასალის დაგვიანების, ამინდის, გაშრობის დროის უგულებელყოფის და სამუშაოს დროს შეტანილი ცვლილებების გამო.',
+      },
+      {
+        q: 'როდის უნდა მივიდე ობიექტზე?',
+        a: 'საკონტროლო წერტილებში, განსაკუთრებით ფარული სამუშაოების დაფარვამდე.',
+      },
+      {
+        q: 'უნდა იყოს გრაფიკი ხელშეკრულებაში?',
+        a: 'დიახ, ხელშეკრულების დანართად, ხარჯთაღრიცხვასთან ერთად.',
+      },
+      {
+        q: 'ამზადებთ სამუშაო გრაფიკს?',
+        a: 'დიახ, ყოველ ობიექტზე, ხარჯთაღრიცხვასთან ერთად.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-stages', 'construction-supervision', 'construction-contract'],
   },
 ];
 
@@ -16891,7 +16980,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['construction-warranty', 'renovation-handover-checklist', 'choose-construction-company'],
+    related: ['construction-schedule', 'construction-warranty', 'renovation-handover-checklist'],
   },
   {
     slug: GUIDE_SLUGS[68],
@@ -21816,6 +21905,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['house-foundation-types', 'earthquake-resistant-house', 'wall-leveling'],
+  },
+  {
+    slug: GUIDE_SLUGS[131],
+    metaTitle: 'Construction Schedule: How to Track Stages and Deadlines as a Client',
+    metaDescription:
+      'A construction or renovation schedule for clients: stages and milestones, work sequence, material lead times, weather, reporting, causes of delay and tying payments to stages.',
+    h1: 'Construction schedule: how to track stages and deadlines',
+    lead: 'During a house build or renovation the most common question is “when will it be finished?” The answer lies in a good schedule. It is not just an end date but a list of stages showing what must be done, in what order and what each step depends on. Here is how to read and track one as a client.',
+    published: '2026-12-31',
+    sections: [
+      {
+        h2: '1. What a good schedule contains',
+        paragraphs: [
+          'A good schedule splits the work into stages: preparation, foundation, frame, roof, services, finishes and handover. Each stage has a start, an end and its dependencies. It should be attached to the contract and match the estimate.',
+        ],
+      },
+      {
+        h2: '2. Milestones',
+        paragraphs: [
+          'Mark milestones in the schedule: foundation complete, frame closed, services installed before covering and finishes started. These are the moments to visit the site or bring an independent inspector, because much cannot be checked later.',
+        ],
+      },
+      {
+        h2: '3. Sequence and dependencies',
+        paragraphs: [
+          'Some work cannot run in parallel: screed needs to dry, tiles go on after waterproofing, and furniture is measured after final dimensions. A schedule that ignores this looks fast on paper and falls behind in reality.',
+        ],
+      },
+      {
+        h2: '4. Material deliveries and orders',
+        paragraphs: [
+          'Many delays begin with late materials. Windows, doors, kitchen units and made-to-order items must be ordered early. The schedule should show when material decisions are due so orders go in on time.',
+        ],
+      },
+      {
+        h2: '5. Weather and season',
+        paragraphs: [
+          'A house schedule must reflect the season: concrete needs frost protection, roofs and facades need dry weather, and interior work dries slowly in winter without heating. A realistic schedule leaves seasonal slack.',
+        ],
+      },
+      {
+        h2: '6. Reporting and delays',
+        paragraphs: [
+          'Agree on regular updates: what was done, what is next and whether anything is behind. Photos and a short message are enough. If a stage slips, the reason and new date should be recorded in writing, as should changes the client requested.',
+        ],
+      },
+      {
+        h2: '7. Payment by stage',
+        paragraphs: [
+          'Tying payments to completed and accepted stages is transparent for both sides. BAU BILD prepares the schedule with the estimate, reports by stage and hands over photos of hidden work at the end of each stage.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should a construction schedule include?',
+        a: 'Stages with start and end, dependencies, milestones and material order dates.',
+      },
+      {
+        q: 'Why are builds often delayed?',
+        a: 'Late materials, weather, ignored drying time and changes made during the work.',
+      },
+      {
+        q: 'When should I visit the site?',
+        a: 'At milestones, especially before hidden work is covered.',
+      },
+      {
+        q: 'Should the schedule be in the contract?',
+        a: 'Yes, as an annex together with the estimate.',
+      },
+      {
+        q: 'Do you prepare a work schedule?',
+        a: 'Yes, for every project, together with the estimate.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['house-construction-stages', 'construction-supervision', 'construction-contract'],
   },
 ];
 
