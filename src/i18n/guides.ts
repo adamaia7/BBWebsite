@@ -156,6 +156,7 @@ export const GUIDE_SLUGS = [
   'house-construction-lagodekhi',
   'wall-cracks',
   'construction-schedule',
+  'house-construction-sachkhere',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -5655,6 +5656,13 @@ const ka: Guide[] = [
           'BAU BILD საწყობის მშენებლობას ნაკვეთის დათვალიერებით და შემკვეთის პროცესის გაცნობით იწყებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას და ვაშენებთ ეტაპობრივად: საძირკველი, კარკასი, სახურავი და კედლები, იატაკი, ინჟინერია და ჩაბარება.',
         ],
       },
+      {
+        h2: '8. საწყობის მშენებლობა ეტაპებად: პროექტიდან ექსპლუატაციამდე',
+        paragraphs: [
+          'საწყობის მშენებლობა იწყება ტვირთის, პროცესის და ნაკვეთის ანალიზით, შემდეგ მზადდება პროექტი და ხარჯთაღრიცხვა. მშენებლობის ეტაპებია: მიწის სამუშაოები და საძირკველი, ლითონის ან რკინაბეტონის კარკასი, სახურავი და კედლის პანელები, იატაკი, ჭიშკარი და პანდუსები, ინჟინერია და ხანძარსაწინააღმდეგო სისტემები.',
+          'ბოლოს მოწმდება იატაკის სისწორე, ჭიშკრების მუშაობა, განათება და უსაფრთხოების სისტემები, რის შემდეგაც საწყობი ექსპლუატაციაში შედის. ეტაპების სწორი თანმიმდევრობა და თითოეულის ბოლოს შემოწმება ზედმეტ ხარჯს და გადაკეთებას აგაცილებთ.',
+        ],
+      },
     ],
     faq: [
       {
@@ -5673,8 +5681,13 @@ const ka: Guide[] = [
         q: 'რა ღირს საწყობის მშენებლობა?',
         a: 'ფასი ფართზე, სიმაღლეზე, კარკასის ტიპზე, იატაკზე, დათბუნებაზე და ინჟინერიაზეა დამოკიდებული. ნაკვეთის ნახვის და მოთხოვნების გაცნობის შემდეგ ვამზადებთ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რა ეტაპებისგან შედგება საწყობის მშენებლობა?',
+        a: 'პროექტი და ხარჯთაღრიცხვა, მიწის სამუშაოები და საძირკველი, კარკასი, სახურავი და კედლები, იატაკი, ჭიშკარი, ინჟინერია და ჩაბარება.',
+      },
     ],
     service: 'commercial-construction',
+    updated: '2027-01-01',
     related: ['car-service-construction', 'commercial-fit-out', 'construction-supervision'],
   },
   {
@@ -8408,7 +8421,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['renovation-construction-kutaisi', 'house-on-slope', 'old-apartment-renovation'],
+    related: ['house-construction-sachkhere', 'renovation-construction-kutaisi', 'house-on-slope'],
   },
   {
     slug: GUIDE_SLUGS[93],
@@ -11582,6 +11595,83 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-stages', 'construction-supervision', 'construction-contract'],
+  },
+  {
+    slug: GUIDE_SLUGS[132],
+    metaTitle: 'სახლის მშენებლობა საჩხერეში: მთის ხეობა, ფერდობები და თოვლი',
+    metaDescription:
+      'სახლის მშენებლობა საჩხერეში და ზემო იმერეთის სოფლებში: ვიწრო ხეობები და ფერდობები, მეწყრის რისკი, მდინარის ტერასები, თოვლი და ყინვა, სეისმურობა, ძველი ქვის სახლების აღდგენა და მშენებლობის ორგანიზება მთაში.',
+    h1: 'სახლის მშენებლობა საჩხერეში: რა უნდა გაითვალისწინოთ ზემო იმერეთში',
+    lead: 'საჩხერე ზემო იმერეთის მთიან ხეობაში, ყვირილას ნაპირებზე მდებარეობს. ქუთაისისა და ზესტაფონის ვაკისგან განსხვავებით, აქ ნაკვეთები ხშირად ფერდობებზეა, ზამთარი უფრო ცივი და თოვლიანია, ხოლო ზოგ სოფელში მისასვლელი გზა ვიწროა. ამიტომ საჩხერეში სახლის მშენებლობა ნაკვეთის, გრუნტის და ლოჯისტიკის შეფასებით იწყება.',
+    published: '2027-01-01',
+    sections: [
+      {
+        h2: '1. ფერდობები და მეწყრის რისკი',
+        paragraphs: [
+          'მთის ფერდობზე გრუნტი შეიძლება მოძრაობდეს, განსაკუთრებით ხანგრძლივი წვიმის ან თოვლის დნობის შემდეგ. ნაკვეთის არჩევამდე ღირს მეზობელი სახლების, ღობეების და გზის ბზარების დათვალიერება. ფერდობზე სახლს სჭირდება საყრდენი კედლები, დრენაჟი და ისეთი საძირკველი, რომელიც გრუნტის კვლევის მიხედვით არის შერჩეული.',
+        ],
+      },
+      {
+        h2: '2. მდინარის ტერასები',
+        paragraphs: [
+          'ყვირილას და მისი შენაკადების ტერასებზე გრუნტი ხშირად ხრეშიან-ქვიანია და საძირკვლისთვის კარგია, მაგრამ მდინარესთან ახლოს გრუნტის წყალი და დატბორვის რისკი მაღალია. საჭიროა სიმაღლის და წყლის არინების სწორი დაგეგმვა.',
+        ],
+      },
+      {
+        h2: '3. თოვლი და ყინვა',
+        paragraphs: [
+          'ზემო იმერეთის ზამთარი ქვემო იმერეთზე ცივია. სახურავი თოვლის დატვირთვაზე უნდა იყოს გათვლილი, საძირკველი ყინვის სიღრმეზე ქვემოთ, ხოლო წყლის მილები ყინვისგან დაცული. კარგი თბოიზოლაცია და გათბობის სისტემა აქ მოსახერხებლობის კი არა, აუცილებლობის საკითხია.',
+        ],
+      },
+      {
+        h2: '4. სეისმურობა',
+        paragraphs: [
+          'რეგიონი სეისმურად აქტიურია, ამიტომ კარკასი, სარტყლები და საძირკველი ერთიან სისტემად უნდა მუშაობდეს. ძველ ქვის სახლებზე მეორე სართულის ან მიშენების დამატება კონსტრუქტორის შეფასების გარეშე არ კეთდება.',
+        ],
+      },
+      {
+        h2: '5. ძველი ქვის სახლები',
+        paragraphs: [
+          'საჩხერის სოფლებში ბევრი ძველი ქვის და ხის სახლია, რომელთა აღდგენაც ახალ მშენებლობაზე ხშირად უფრო მიზანშეწონილია. აღდგენისას მნიშვნელოვანია კედლების გამაგრება, სახურავის განახლება, ნესტის მიზეზის აღმოფხვრა და თანამედროვე ინჟინერიის გაყვანა ისტორიული იერის შენარჩუნებით.',
+        ],
+      },
+      {
+        h2: '6. ლოჯისტიკა მთაში',
+        paragraphs: [
+          'ვიწრო და ციცაბო გზაზე დიდი სატვირთო მანქანა ან ბეტონის ტუმბო ყოველთვის ვერ მივა. ეს გავლენას ახდენს მასალის მიწოდებაზე, სამუშაოს თანმიმდევრობაზე და ხარჯთაღრიცხვაზე, ამიტომ მისასვლელი გზა ნაკვეთის დათვალიერებისას ფასდება.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ საჩხერეში',
+        paragraphs: [
+          'BAU BILD სახლის მშენებლობას საჩხერეში და ზემო იმერეთის სოფლებში ნაკვეთის დათვალიერებით, გრუნტის კვლევით და მისასვლელი გზის შეფასებით იწყებს. შემდეგ ვამზადებთ ხარჯთაღრიცხვას და ვაშენებთ ეტაპობრივად, ფარული სამუშაოების ფოტოებით.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რა უნდა გავითვალისწინო სახლის მშენებლობისას საჩხერეში?',
+        a: 'ფერდობი და მეწყრის რისკი, მდინარის სიახლოვე, თოვლი და ყინვა, სეისმურობა და მისასვლელი გზა.',
+      },
+      {
+        q: 'შეიძლება ფერდობზე სახლის აშენება?',
+        a: 'დიახ, გრუნტის კვლევის, საყრდენი კედლების და დრენაჟის სწორი დაგეგმვით.',
+      },
+      {
+        q: 'ღირს ძველი ქვის სახლის აღდგენა?',
+        a: 'ხშირად დიახ, თუ კედლები და საძირკველი აღდგენადია. ამას ადგილზე შეფასება აჩვენებს.',
+      },
+      {
+        q: 'მოქმედებს მისასვლელი გზა ხარჯთაღრიცხვაზე?',
+        a: 'დიახ, ვიწრო გზა მასალის მიწოდებას და ტექნიკის გამოყენებას ართულებს.',
+      },
+      {
+        q: 'მუშაობთ საჩხერეში?',
+        a: 'დიახ, საჩხერეში და ზემო იმერეთის სოფლებში.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-zestaponi', 'house-construction-racha', 'house-on-slope'],
   },
 ];
 
@@ -18820,7 +18910,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['renovation-construction-kutaisi', 'house-on-slope', 'old-apartment-renovation'],
+    related: ['house-construction-sachkhere', 'renovation-construction-kutaisi', 'house-on-slope'],
   },
   {
     slug: GUIDE_SLUGS[93],
@@ -21982,6 +22072,83 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['house-construction-stages', 'construction-supervision', 'construction-contract'],
+  },
+  {
+    slug: GUIDE_SLUGS[132],
+    metaTitle: 'House Construction in Sachkhere: Mountain Valleys, Slopes and Snow',
+    metaDescription:
+      'Building a house in Sachkhere and Upper Imereti villages: narrow valleys and slopes, landslide risk, river terraces, snow and frost, seismic design, restoring old stone houses and site logistics in the mountains.',
+    h1: 'House construction in Sachkhere: what to consider in Upper Imereti',
+    lead: 'Sachkhere lies in a mountain valley of Upper Imereti on the Kvirila river. Unlike the plains around Kutaisi and Zestaponi, plots here are often on slopes, winters are colder and snowier, and village access roads can be narrow. Building here starts with assessing the plot, the soil and logistics.',
+    published: '2027-01-01',
+    sections: [
+      {
+        h2: '1. Slopes and landslide risk',
+        paragraphs: [
+          'Soil on mountain slopes can move, especially after long rain or snowmelt. Before buying, look for cracks in neighbouring houses, fences and the road. A slope house needs retaining walls, drainage and a foundation chosen from a soil survey.',
+        ],
+      },
+      {
+        h2: '2. River terraces',
+        paragraphs: [
+          'Terraces along the Kvirila and its tributaries often have gravelly, stony soil that is good for foundations, but near the river groundwater and flood risk are high. Height and drainage must be planned correctly.',
+        ],
+      },
+      {
+        h2: '3. Snow and frost',
+        paragraphs: [
+          'Upper Imereti winters are colder than lower Imereti. The roof must be designed for snow load, the foundation must go below frost depth and water pipes must be frost-protected. Good insulation and heating are a necessity here.',
+        ],
+      },
+      {
+        h2: '4. Seismic design',
+        paragraphs: [
+          'The region is seismically active, so the frame, ring beams and foundation must work as one system. Adding a storey or extension to an old stone house requires a structural assessment.',
+        ],
+      },
+      {
+        h2: '5. Old stone houses',
+        paragraphs: [
+          'Sachkhere villages have many old stone and timber houses, and restoring them is often more sensible than building new. Restoration means strengthening walls, renewing the roof, fixing the cause of damp and installing modern services while keeping the historic character.',
+        ],
+      },
+      {
+        h2: '6. Logistics in the mountains',
+        paragraphs: [
+          'Large trucks or concrete pumps cannot always reach a plot on a narrow, steep road. This affects deliveries, work sequence and the estimate, so access is assessed during the site visit.',
+        ],
+      },
+      {
+        h2: '7. How we work in Sachkhere',
+        paragraphs: [
+          'BAU BILD starts with a site visit, a soil survey and an access assessment, then prepares an estimate and builds in stages with photos of hidden work.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What should I consider when building in Sachkhere?',
+        a: 'Slopes and landslide risk, river proximity, snow and frost, seismic design and access roads.',
+      },
+      {
+        q: 'Can I build on a slope?',
+        a: 'Yes, with a soil survey, retaining walls and proper drainage.',
+      },
+      {
+        q: 'Is restoring an old stone house worth it?',
+        a: 'Often yes, if walls and foundation can be restored; a site assessment will show.',
+      },
+      {
+        q: 'Does road access affect the estimate?',
+        a: 'Yes, narrow roads complicate deliveries and machinery.',
+      },
+      {
+        q: 'Do you work in Sachkhere?',
+        a: 'Yes, in Sachkhere and Upper Imereti villages.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['renovation-construction-zestaponi', 'house-construction-racha', 'house-on-slope'],
   },
 ];
 
