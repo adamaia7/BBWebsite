@@ -157,6 +157,7 @@ export const GUIDE_SLUGS = [
   'wall-cracks',
   'construction-schedule',
   'house-construction-sachkhere',
+  'spring-renovation-prep',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -3353,6 +3354,13 @@ const ka: Guide[] = [
           'თუ კორპუსში გათბობა ჯერ არ არის, დროებითი გათბობა და ვენტილაცია უნდა დაიგეგმოს, რომ ტენი გავიდეს და კედლები არ დაიორთქლოს. ფანჯრების დაყენება და გარე ღიობების დახურვა ზამთრის რემონტის პირველი ნაბიჯია.',
         ],
       },
+      {
+        h2: '9. ახალი ბინის რემონტი: შემოწმების სია ბინის მიღებისას',
+        paragraphs: [
+          'ახალი ბინის რემონტამდე დეველოპერისგან ბინის მიღებისას შეამოწმეთ კედლების და იატაკის სისწორე, ფანჯრების და შესასვლელი კარის მუშაობა, ბზარები ფილაზე და კედლებზე, გამანაწილებელი ფარი, წყლის და კანალიზაციის გამოსასვლელები და გათბობის სისტემა. ნაკლოვანებები ჩაწერეთ მიღება-ჩაბარების აქტში.',
+          'ეს სია ზოგავს დროს და ფულს: დეველოპერის მიერ გამოსასწორებელი ხარვეზი რემონტის დაწყებამდე უნდა გასწორდეს, წინააღმდეგ შემთხვევაში მისი გამოსწორება ახალი ბინის რემონტის ხარჯთაღრიცხვაში აღმოჩნდება.',
+        ],
+      },
     ],
     faq: [
       {
@@ -3379,9 +3387,13 @@ const ka: Guide[] = [
         q: 'აკეთებთ ახალი ბინის რემონტს თბილისში?',
         a: 'დიახ. BAU BILD აკეთებს ახალი და ძველი ბინების რემონტს თბილისში და მთელ საქართველოში, შავი კარკასიდან მზა ინტერიერამდე. დაგვიკავშირდით, ვნახავთ ბინას და მოგიმზადებთ დეტალურ ხარჯთაღრიცხვას.',
       },
+      {
+        q: 'რა შევამოწმო ახალი ბინის მიღებისას დეველოპერისგან?',
+        a: 'კედლების და იატაკის სისწორე, ფანჯრები და კარი, ბზარები, ელექტროფარი, წყლის და კანალიზაციის გამოსასვლელები და გათბობა. ხარვეზები აქტში ჩაწერეთ.',
+      },
     ],
     service: 'renovation-interior',
-    updated: '2026-12-03',
+    updated: '2027-01-01',
     related: ['kids-room-renovation', 'black-white-green-frame', 'apartment-renovation'],
   },
   {
@@ -10121,7 +10133,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['winter-construction', 'renovating-while-living', 'floor-screed'],
+    related: ['spring-renovation-prep', 'winter-construction', 'renovating-while-living'],
   },
   {
     slug: GUIDE_SLUGS[113],
@@ -11672,6 +11684,83 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-zestaponi', 'house-construction-racha', 'house-on-slope'],
+  },
+  {
+    slug: GUIDE_SLUGS[133],
+    metaTitle: 'რემონტი გაზაფხულზე: რა მოვამზადოთ ზამთარში, რომ დროზე დავიწყოთ',
+    metaDescription:
+      'გაზაფხულის რემონტის მომზადება ზამთარში: ბინის ან სახლის შეფასება, დიზაინი და გეგმარება, ხარჯთაღრიცხვა, სამშენებლო კომპანიის შერჩევა, მასალის და ავეჯის შეკვეთა, ნებართვები და მეზობლები.',
+    h1: 'რემონტი გაზაფხულზე: როგორ მოვემზადოთ ზამთარში',
+    lead: 'გაზაფხული რემონტის და მშენებლობის ყველაზე დატვირთული სეზონია: ბრიგადები და სამშენებლო კომპანიები გადატვირთულია, ხოლო ზოგიერთი მასალის და ავეჯის მიწოდება გვიანდება. ვინც ზამთარს მომზადებისთვის იყენებს, გაზაფხულზე რემონტს დროზე და ნაკლები სტრესით იწყებს. აი, რა შეიძლება ახლავე გაკეთდეს.',
+    published: '2027-01-01',
+    sections: [
+      {
+        h2: '1. ბინის ან სახლის შეფასება',
+        paragraphs: [
+          'ზამთარი საუკეთესო დროა იმის სანახავად, სად ცივა, სად ჩნდება ნესტი და ობი, სად ჟონავს სახურავი ან ფანჯარა. ჩაიწერეთ ეს პრობლემები და გადაიღეთ ფოტოები: ისინი რემონტის პრიორიტეტებს განსაზღვრავს და გაზაფხულზე, როცა ყველაფერი მშრალია, შეიძლება დაგავიწყდეთ.',
+        ],
+      },
+      {
+        h2: '2. რა გინდათ და რა გჭირდებათ',
+        paragraphs: [
+          'გადაწყვიტეთ, კოსმეტიკური რემონტია საჭირო თუ სრული, იცვლება თუ არა გეგმარება, სველი წერტილები და ელექტროგაყვანილობა. რაც უფრო ზუსტია ეს სია, მით ზუსტი იქნება ხარჯთაღრიცხვა და ნაკლები იქნება ცვლილებები რემონტის დროს.',
+        ],
+      },
+      {
+        h2: '3. დიზაინი და გეგმარება',
+        paragraphs: [
+          'დიზაინ-პროექტი ან მარტივი გეგმა, სადაც ჩანს ავეჯი, როზეტები, განათება და სანტექნიკა, ზამთარში მშვიდად მზადდება. გაზაფხულზე მისი მომზადება ხშირად რემონტის დაწყებას აგვიანებს.',
+        ],
+      },
+      {
+        h2: '4. ხარჯთაღრიცხვა და კომპანიის შერჩევა',
+        paragraphs: [
+          'ზამთარში სამშენებლო კომპანიებს ობიექტის დასათვალიერებლად და ხარჯთაღრიცხვის მოსამზადებლად მეტი დრო აქვთ. შეადარეთ რამდენიმე შეთავაზება ერთნაირი სამუშაოს მოცულობით, ნახეთ ხელშეკრულება და შეთანხმდით დაწყების თარიღზე, სანამ სეზონი დაიწყება.',
+        ],
+      },
+      {
+        h2: '5. მასალა და ავეჯი',
+        paragraphs: [
+          'ფანჯრები, კარები, სამზარეულოს ავეჯი და შეკვეთით დამზადებული ელემენტები წინასწარ უნდა შეიკვეთოს. ფილა და სანტექნიკა შეარჩიეთ და დაჯავშნეთ, რომ საჭირო მოდელი გაზაფხულზე ამოწურული არ დაგხვდეთ.',
+        ],
+      },
+      {
+        h2: '6. ნებართვები, კორპუსი და მეზობლები',
+        paragraphs: [
+          'თუ გეგმარება იცვლება ან მზიდ კონსტრუქციას ეხება, საჭირო შეთანხმებები წინასწარ უნდა მოგვარდეს. გაარკვიეთ კორპუსის წესები სამუშაო საათებზე, ლიფტის გამოყენებაზე და ნარჩენების გატანაზე და გააფრთხილეთ მეზობლები.',
+        ],
+      },
+      {
+        h2: '7. რა შეიძლება ზამთარშივე დაიწყოს',
+        paragraphs: [
+          'შიდა სამუშაოების ნაწილი, როგორიცაა დემონტაჟი, ელექტროობა და სანტექნიკა, გათბობის პირობებში ზამთარშიც შეიძლება დაიწყოს. BAU BILD ზამთარში ობიექტს ათვალიერებს, ამზადებს ხარჯთაღრიცხვას და გრაფიკს, რომ რემონტი გაზაფხულზე შეფერხების გარეშე დაიწყოს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'როდის უნდა დავიწყო გაზაფხულის რემონტის დაგეგმვა?',
+        a: 'ზამთარში, რომ დიზაინი, ხარჯთაღრიცხვა და მასალის შეკვეთა სეზონის დაწყებამდე მოასწროთ.',
+      },
+      {
+        q: 'რატომ ჯობს ხარჯთაღრიცხვა ზამთარში?',
+        a: 'კომპანიებს მეტი დრო აქვთ დეტალური შეფასებისთვის, და დაწყების თარიღის შეთანხმებაც უფრო ადვილია.',
+      },
+      {
+        q: 'რა უნდა შევუკვეთო წინასწარ?',
+        a: 'ფანჯრები, კარები, სამზარეულოს ავეჯი და შეკვეთით დამზადებული ელემენტები.',
+      },
+      {
+        q: 'შეიძლება რემონტი ზამთარში დავიწყო?',
+        a: 'შიდა სამუშაოების ნაწილი, თუ ბინა თბება, დიახ.',
+      },
+      {
+        q: 'ამზადებთ ხარჯთაღრიცხვას ზამთარში?',
+        a: 'დიახ, ობიექტის დათვალიერების შემდეგ, გაზაფხულის რემონტისთვის.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['winter-interior-renovation', 'renovation-sequence', 'buying-materials'],
   },
 ];
 
@@ -20598,7 +20687,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['winter-construction', 'renovating-while-living', 'floor-screed'],
+    related: ['spring-renovation-prep', 'winter-construction', 'renovating-while-living'],
   },
   {
     slug: GUIDE_SLUGS[113],
@@ -22149,6 +22238,83 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['renovation-construction-zestaponi', 'house-construction-racha', 'house-on-slope'],
+  },
+  {
+    slug: GUIDE_SLUGS[133],
+    metaTitle: 'Spring Renovation: What to Prepare in Winter to Start on Time',
+    metaDescription:
+      'Preparing a spring renovation in winter: assessing the apartment or house, design and layout, estimate, choosing a contractor, ordering materials and furniture, approvals and neighbours.',
+    h1: 'Spring renovation: how to prepare during winter',
+    lead: 'Spring is the busiest season for renovation and construction: crews and contractors are fully booked and some materials and furniture arrive late. Those who use winter to prepare start on time and with less stress. Here is what can be done now.',
+    published: '2027-01-01',
+    sections: [
+      {
+        h2: '1. Assess the apartment or house',
+        paragraphs: [
+          'Winter is the best time to see where it is cold, where damp and mould appear, where the roof or windows leak. Note and photograph these problems: they set renovation priorities and are easy to forget in a dry spring.',
+        ],
+      },
+      {
+        h2: '2. What you want and need',
+        paragraphs: [
+          'Decide whether you need a cosmetic or full renovation and whether the layout, wet areas or wiring change. The more precise the list, the more accurate the estimate and the fewer changes during the work.',
+        ],
+      },
+      {
+        h2: '3. Design and layout',
+        paragraphs: [
+          'A design project or simple plan showing furniture, sockets, lighting and plumbing is prepared calmly in winter. In spring it often delays the start.',
+        ],
+      },
+      {
+        h2: '4. Estimate and choosing a contractor',
+        paragraphs: [
+          'In winter contractors have more time to inspect and prepare estimates. Compare several offers for the same scope, review the contract and agree a start date before the season begins.',
+        ],
+      },
+      {
+        h2: '5. Materials and furniture',
+        paragraphs: [
+          'Windows, doors, kitchen units and made-to-order items should be ordered early. Choose and reserve tiles and sanitaryware so the model you want is not sold out in spring.',
+        ],
+      },
+      {
+        h2: '6. Approvals, building and neighbours',
+        paragraphs: [
+          'If the layout changes or affects load-bearing structure, sort out approvals in advance. Check building rules on working hours, lift use and waste removal, and tell the neighbours.',
+        ],
+      },
+      {
+        h2: '7. What can start in winter',
+        paragraphs: [
+          'Some interior work, such as demolition, electrics and plumbing, can start in winter if the home is heated. BAU BILD inspects in winter and prepares the estimate and schedule so renovation can start smoothly in spring.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'When should I start planning a spring renovation?',
+        a: 'In winter, so design, estimate and orders are done before the season.',
+      },
+      {
+        q: 'Why get an estimate in winter?',
+        a: 'Contractors have more time for a detailed assessment, and agreeing a start date is easier.',
+      },
+      {
+        q: 'What should I order in advance?',
+        a: 'Windows, doors, kitchen units and made-to-order items.',
+      },
+      {
+        q: 'Can I start renovating in winter?',
+        a: 'Some interior work, yes, if the home is heated.',
+      },
+      {
+        q: 'Do you prepare estimates in winter?',
+        a: 'Yes, after a site visit, for a spring renovation.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['winter-interior-renovation', 'renovation-sequence', 'buying-materials'],
   },
 ];
 
