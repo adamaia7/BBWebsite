@@ -158,6 +158,7 @@ export const GUIDE_SLUGS = [
   'construction-schedule',
   'house-construction-sachkhere',
   'spring-renovation-prep',
+  'plaster-types',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -2464,6 +2465,13 @@ const ka: Guide[] = [
           'გრუნტის კვლევა და ტოპოგრაფიული აზომვა ადრეულ ეტაპზევე გაჩვენებთ, რა ტიპის საძირკველი დაგჭირდებათ და სად ჯობს სახლის განთავსება ნაკვეთზე.',
         ],
       },
+      {
+        h2: '8. სახლის მშენებლობა მცხეთის სოფლებში: საგურამო, წეროვანი, ნატახტარი',
+        paragraphs: [
+          'მცხეთის მუნიციპალიტეტის სოფლებში სახლის მშენებლობის პირობები ერთმანეთისგან განსხვავდება. საგურამოს და ზედაზნის ფერდობებზე ნაკვეთები დაქანებულია და ტყის პირას მდებარეობს, ამიტომ წყლის არინება და საყრდენი კედლები მნიშვნელოვანია. წეროვნისა და ნატახტრის ვაკე ნაკვეთებზე მშენებლობა ტექნიკურად მარტივია, მაგრამ ქარი და მდინარის სიახლოვე გასათვალისწინებელია.',
+          'ყველა შემთხვევაში სახლის მშენებლობა მცხეთაში ნაკვეთის დათვალიერებით, გრუნტის კვლევით და კომუნიკაციების ხელმისაწვდომობის შემოწმებით იწყება. ამის მიხედვით სამშენებლო კომპანია ამზადებს ხარჯთაღრიცხვას და ეტაპების გრაფიკს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2486,9 +2494,13 @@ const ka: Guide[] = [
         q: 'რა დოკუმენტები მჭირდება მცხეთაში სახლის მშენებლობის დასაწყებად?',
         a: 'როგორც წესი, საკადასტრო ამონაწერი, ტოპოგრაფიული აზომვა, პროექტი და მუნიციპალიტეტის მიერ გაცემული მშენებლობის ნებართვა. ისტორიულ ზონაში შეიძლება დამატებითი შეთანხმება დაგჭირდეთ.',
       },
+      {
+        q: 'აშენებთ სახლებს მცხეთის სოფლებში?',
+        a: 'დიახ, მათ შორის საგურამოში, წეროვანსა და ნატახტარში. ყოველი ობიექტი ნაკვეთის დათვალიერებით იწყება.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-09',
+    updated: '2027-01-01',
     related: ['house-construction-dusheti', 'house-construction-telavi', 'house-near-tbilisi'],
   },
   {
@@ -7352,7 +7364,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'old-apartment-renovation'],
+    related: ['plaster-types', 'renovation-sequence', 'cosmetic-vs-full-renovation'],
   },
   {
     slug: GUIDE_SLUGS[79],
@@ -11761,6 +11773,83 @@ const ka: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['winter-interior-renovation', 'renovation-sequence', 'buying-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[134],
+    metaTitle: 'ბათქაშის სახეები შიდა რემონტისთვის: თაბაშირის, ცემენტის თუ კირის',
+    metaDescription:
+      'რომელი ბათქაში ავირჩიოთ ბინის ან სახლის რემონტისას: თაბაშირის, ცემენტის, კირის და დეკორატიული ბათქაში, სად გამოიყენება თითოეული, სველი წერტილები, ძველი კედლები, შრობა და ხშირი დეფექტები.',
+    h1: 'ბათქაშის სახეები: რომელი ავირჩიოთ შიდა რემონტისთვის',
+    lead: 'ბათქაში რემონტის ის ფენაა, რომელზეც საღებავი, შპალერი ან ფილა დაიდება. ბათქაშის სახეს დიდი მნიშვნელობა აქვს: არასწორად შერჩეული ბათქაში შეიძლება დაიბზაროს, ტენისგან აიშალოს ან ობი გააჩინოს. ამ სტატიაში აგიხსნით, რით განსხვავდება თაბაშირის, ცემენტის, კირის და დეკორატიული ბათქაში და სად რომელი ჯობს.',
+    published: '2027-01-01',
+    sections: [
+      {
+        h2: '1. თაბაშირის ბათქაში',
+        paragraphs: [
+          'თაბაშირის ბათქაში მშრალი ოთახებისთვის ყველაზე გავრცელებული არჩევანია: საცხოვრებელი ოთახები, საძინებლები, დერეფანი. ის ადვილად იგება, გლუვ ზედაპირს იძლევა და სწრაფად შრება. მისი სუსტი მხარე ტენია, ამიტომ აბაზანაში, შხაპის ზონაში და გარე კედლებზე არ გამოიყენება.',
+        ],
+      },
+      {
+        h2: '2. ცემენტის ბათქაში',
+        paragraphs: [
+          'ცემენტ-ქვიშის ბათქაში უფრო მაგარი და ტენგამძლეა. ის გამოიყენება აბაზანაში, სამზარეულოში ფილის ქვეშ, სარდაფში, აივანზე და ფასადზე. ნაკლია უფრო ხანგრძლივი შრობა, უფრო უხეში ზედაპირი და ის, რომ საღებავის ქვეშ ხშირად დამატებით შპაკლს საჭიროებს.',
+        ],
+      },
+      {
+        h2: '3. კირის და კირ-ცემენტის ბათქაში',
+        paragraphs: [
+          'კირის ბათქაში ორთქლგამტარია და კედელს „სუნთქვის“ საშუალებას აძლევს. ის კარგია ძველი ქვის და აგურის სახლებისთვის, სადაც ცემენტის მკვრივი ფენა ტენს კედელში ჩაკეტავს და ნესტს გააძლიერებს. კირ-ცემენტის ნარევი სიმტკიცეს და ორთქლგამტარობას აერთიანებს.',
+        ],
+      },
+      {
+        h2: '4. დეკორატიული ბათქაში',
+        paragraphs: [
+          'დეკორატიული ბათქაში საბოლოო ფენაა, რომელიც ტექსტურას ან ეფექტს ქმნის: ქვის, ბეტონის ან მარმარილოს იერს. ის ზედაპირის მომზადებას მოითხოვს და სწორ, დაგრუნტულ კედელზე იგება. ასეთი ბათქაში გამძლეა და ზოგი სახეობა ტენსაც კარგად უძლებს.',
+        ],
+      },
+      {
+        h2: '5. ძველი კედლები და ნესტიანი ოთახები',
+        paragraphs: [
+          'ძველ კედელზე ბათქაშის დადებამდე უნდა მოიხსნას ფხვიერი ფენები და გამოსწორდეს ნესტის მიზეზი. ნესტიან კედელზე თაბაშირის ბათქაში არ დაიჭერს, ხოლო ცემენტისა შეიძლება ტენი ჩაკეტოს. ასეთ შემთხვევაში სპეციალური სანაციო ან კირის ბათქაში ჯობს.',
+        ],
+      },
+      {
+        h2: '6. შრობა და ხშირი დეფექტები',
+        paragraphs: [
+          'ყველაზე ხშირი დეფექტები ბზარები, ქერქად აშლა და ლაქებია. მათი მიზეზია ზედმეტად სქელი ფენა, ზედაპირის არასწორი მომზადება, გრუნტის გამოტოვება და საღებავის დადება გაუშრობელ ბათქაშზე. შრობის დრო ფენის სისქეზე, ტემპერატურაზე და ვენტილაციაზეა დამოკიდებული და ზამთარში გათბობას საჭიროებს.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD ბათქაშის სახეს ოთახის, კედლის მასალის და ტენიანობის მიხედვით ირჩევს. ზედაპირს ვამზადებთ, ვაგრუნტავთ, ვლესავთ მაიაკებზე და ვაძლევთ საკმარის შრობის დროს, სანამ მოპირკეთება დაიწყება.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი ბათქაში ჯობს საცხოვრებელ ოთახში?',
+        a: 'ჩვეულებრივ თაბაშირის, რადგან გლუვია და სწრაფად შრება.',
+      },
+      {
+        q: 'რომელი ბათქაში გამოვიყენო აბაზანაში?',
+        a: 'ცემენტის ან ტენგამძლე ბათქაში, ფილის ქვეშ ჰიდროიზოლაციით.',
+      },
+      {
+        q: 'რა ბათქაში ჯობს ძველ ქვის სახლში?',
+        a: 'კირის ან კირ-ცემენტის, რადგან ის კედელს სუნთქვის საშუალებას აძლევს.',
+      },
+      {
+        q: 'რატომ იბზარება ბათქაში?',
+        a: 'ზედმეტად სქელი ფენის, ცუდი მომზადების ან სწრაფი შრობის გამო.',
+      },
+      {
+        q: 'აკეთებთ ბათქაშის სამუშაოებს რემონტისას?',
+        a: 'დიახ, ბინის და სახლის რემონტის ნაწილად.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['wall-leveling', 'wall-cracks', 'interior-insulation'],
   },
 ];
 
@@ -17918,7 +18007,7 @@ const en: Guide[] = [
       },
     ],
     service: 'renovation-interior',
-    related: ['renovation-sequence', 'cosmetic-vs-full-renovation', 'old-apartment-renovation'],
+    related: ['plaster-types', 'renovation-sequence', 'cosmetic-vs-full-renovation'],
   },
   {
     slug: GUIDE_SLUGS[79],
@@ -22315,6 +22404,83 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['winter-interior-renovation', 'renovation-sequence', 'buying-materials'],
+  },
+  {
+    slug: GUIDE_SLUGS[134],
+    metaTitle: 'Types of Plaster for Interior Renovation: Gypsum, Cement or Lime',
+    metaDescription:
+      'Which plaster to choose for an apartment or house renovation: gypsum, cement, lime and decorative plaster, where each is used, wet rooms, old walls, drying and common defects.',
+    h1: 'Types of plaster: which to choose for interior renovation',
+    lead: 'Plaster is the layer that paint, wallpaper or tiles go on. The type matters: the wrong plaster can crack, peel from moisture or grow mould. Here is how gypsum, cement, lime and decorative plasters differ and where each works best.',
+    published: '2027-01-01',
+    sections: [
+      {
+        h2: '1. Gypsum plaster',
+        paragraphs: [
+          'Gypsum plaster is the most common choice for dry rooms: living rooms, bedrooms and hallways. It is easy to apply, gives a smooth surface and dries quickly. Its weakness is moisture, so it is not used in bathrooms, showers or on exterior walls.',
+        ],
+      },
+      {
+        h2: '2. Cement plaster',
+        paragraphs: [
+          'Cement-sand plaster is stronger and moisture-resistant. It is used in bathrooms, behind kitchen tiles, in basements, on balconies and facades. Downsides are longer drying, a rougher surface and often the need for extra skim coat before painting.',
+        ],
+      },
+      {
+        h2: '3. Lime and lime-cement plaster',
+        paragraphs: [
+          'Lime plaster is vapour-permeable and lets walls breathe. It suits old stone and brick houses, where dense cement would trap moisture and worsen damp. Lime-cement mixes combine strength and permeability.',
+        ],
+      },
+      {
+        h2: '4. Decorative plaster',
+        paragraphs: [
+          'Decorative plaster is a finishing coat that creates texture or effects such as stone, concrete or marble. It needs a flat, primed wall. It is durable and some types handle moisture well.',
+        ],
+      },
+      {
+        h2: '5. Old walls and damp rooms',
+        paragraphs: [
+          'Before plastering an old wall, remove loose layers and fix the cause of damp. Gypsum will not bond to a damp wall, and cement may trap moisture. Special renovation plasters or lime are better here.',
+        ],
+      },
+      {
+        h2: '6. Drying and common defects',
+        paragraphs: [
+          'Common defects are cracks, peeling and stains, caused by overly thick coats, poor preparation, skipped primer and painting before the plaster dries. Drying depends on thickness, temperature and ventilation, and needs heating in winter.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD chooses the plaster for the room, wall material and humidity. We prepare and prime the surface, plaster on guides and allow enough drying time before finishing.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which plaster is best for a living room?',
+        a: 'Usually gypsum, as it is smooth and dries quickly.',
+      },
+      {
+        q: 'Which plaster should I use in a bathroom?',
+        a: 'Cement or a moisture-resistant plaster, with waterproofing under tiles.',
+      },
+      {
+        q: 'Which plaster suits an old stone house?',
+        a: 'Lime or lime-cement, which lets the wall breathe.',
+      },
+      {
+        q: 'Why does plaster crack?',
+        a: 'Overly thick coats, poor preparation or drying too fast.',
+      },
+      {
+        q: 'Do you do plastering during renovation?',
+        a: 'Yes, as part of apartment and house renovations.',
+      },
+    ],
+    service: 'renovation-interior',
+    related: ['wall-leveling', 'wall-cracks', 'interior-insulation'],
   },
 ];
 
