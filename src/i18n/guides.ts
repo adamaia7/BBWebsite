@@ -159,6 +159,7 @@ export const GUIDE_SLUGS = [
   'house-construction-sachkhere',
   'spring-renovation-prep',
   'plaster-types',
+  'roof-construction',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -816,6 +817,13 @@ const ka: Guide[] = [
           'სანდო სამშენებლო კომპანია ამ კითხვებს მშვიდად და კონკრეტულად პასუხობს და მზად არის ყველაფერი ხელშეკრულებაში ჩაწეროს. თუ პასუხები ზოგადია, ეს ნიშანია, რომ სჯობს სხვა შეთავაზებაც ნახოთ.',
         ],
       },
+      {
+        h2: '12. სამშენებლო კომპანიები თბილისში: როგორ შევადაროთ ისინი ერთმანეთს',
+        paragraphs: [
+          'როცა თბილისში რამდენიმე სამშენებლო კომპანიას ადარებთ, ყველას ერთი და იგივე ინფორმაცია მიაწოდეთ: ობიექტის მისამართი, ფართი, სასურველი სამუშაოები და მასალის დონე. ასე მიღებული ხარჯთაღრიცხვები ერთმანეთს პირდაპირ შეედრება და ჩანს, ვინ რა ჩართო ფასში და რა დატოვა გარეთ.',
+          'შეადარეთ არა მხოლოდ ჯამი, არამედ სამუშაოების ჩამონათვალი, ეტაპების გრაფიკი, გადახდის წესი, გარანტია და ის, თუ როგორ გაცნობებთ კომპანია სამუშაოს მსვლელობას. სახლის მშენებლობისას და ბინის რემონტისას ეს პუნქტები ხშირად უფრო მნიშვნელოვანია, ვიდრე ფასის მცირე სხვაობა.',
+        ],
+      },
     ],
     faq: [
       {
@@ -846,9 +854,13 @@ const ka: Guide[] = [
         q: 'რა ვკითხო სამშენებლო კომპანიას თბილისში პირველ შეხვედრაზე?',
         a: 'ვინ მოამზადებს ხარჯთაღრიცხვას, ვინ იქნება ობიექტზე პასუხისმგებელი, როგორ მიიღებთ ინფორმაციას და რომელ სამუშაოებს ასრულებს კომპანია თავად.',
       },
+      {
+        q: 'როგორ შევადარო თბილისში რამდენიმე სამშენებლო კომპანიის შეთავაზება?',
+        a: 'ყველას ერთნაირი ინფორმაცია მიაწოდეთ და შეადარეთ სამუშაოების ჩამონათვალი, გრაფიკი, გადახდის წესი და გარანტია, არა მხოლოდ ჯამი.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-25',
+    updated: '2027-01-02',
     related: ['construction-contract', 'construction-supervision', 'reading-an-estimate'],
   },
   {
@@ -2161,7 +2173,7 @@ const ka: Guide[] = [
       },
     ],
     service: 'facade-roofing',
-    related: ['solar-panels', 'roof-repair', 'roof-leak'],
+    related: ['roof-construction', 'solar-panels', 'roof-repair'],
   },
   {
     slug: GUIDE_SLUGS[19],
@@ -11851,6 +11863,89 @@ const ka: Guide[] = [
     service: 'renovation-interior',
     related: ['wall-leveling', 'wall-cracks', 'interior-insulation'],
   },
+  {
+    slug: GUIDE_SLUGS[135],
+    metaTitle: 'სახურავის მშენებლობა ახალ სახლზე: კონსტრუქცია, იზოლაცია და ეტაპები',
+    metaDescription:
+      'სახურავის მშენებლობა კერძო სახლზე: ბრტყელი თუ დახრილი, ხის ნივნივები, ორთქლის და ჰიდროიზოლაცია, დათბუნება, ვენტილაცია, თოვლი და ქარი, წყალსაწრეტები და სამუშაოების თანმიმდევრობა.',
+    h1: 'სახურავის მშენებლობა ახალ სახლზე: რა უნდა იცოდეთ',
+    lead: 'სახურავი სახლის ის ნაწილია, რომელიც წვიმას, თოვლს, ქარს და მზეს პირველი ხვდება. მისი მშენებლობა მხოლოდ საბურავი მასალის არჩევა არ არის: მნიშვნელოვანია კონსტრუქცია, ფენების სწორი თანმიმდევრობა, დათბუნება და ვენტილაცია. ამ სტატიაში ეტაპობრივად აგიხსნით, როგორ შენდება სახურავი ახალ სახლზე.',
+    published: '2027-01-02',
+    sections: [
+      {
+        h2: '1. ბრტყელი თუ დახრილი სახურავი',
+        paragraphs: [
+          'დახრილი სახურავი საქართველოს უმეტეს რეგიონში ყველაზე გავრცელებულია: წყალი და თოვლი თავისით ჩამოდის და სხვენის სივრცეც ჩნდება. ბრტყელი სახურავი თანამედროვე არქიტექტურაში გვხვდება და ტერასადაც გამოიყენება, მაგრამ უფრო ზუსტ ჰიდროიზოლაციას და ფერდს წყლის ჩასადენისკენ საჭიროებს. არჩევანი პროექტის ეტაპზე კეთდება, რადგან ის კედლებზე და გადახურვაზე დატვირთვას ცვლის.',
+        ],
+      },
+      {
+        h2: '2. კონსტრუქცია: ნივნივები და მაუერლატი',
+        paragraphs: [
+          'დახრილი სახურავის ჩონჩხი ჩვეულებრივ ხის ნივნივებისგან შედგება, რომლებიც კედლის ზედა ნაწილზე დამაგრებულ მაუერლატს ეყრდნობა. ხე უნდა იყოს მშრალი და ანტისეპტიკით და ცეცხლდამცავით დამუშავებული. ნივნივების კვეთა და ბიჯი სახურავის მალზე, დახრილობაზე, საბურავ მასალაზე და თოვლის დატვირთვაზეა დამოკიდებული და კონსტრუქტორის მიერ იანგარიშება.',
+        ],
+      },
+      {
+        h2: '3. ფენები: ორთქლის იზოლაცია, დათბუნება, ჰიდროიზოლაცია',
+        paragraphs: [
+          'თბილი სახურავი რამდენიმე ფენისგან შედგება. შიგნიდან იგება ორთქლის იზოლაცია, რომელიც ოთახის ტენს დათბუნებაში არ უშვებს. ნივნივებს შორის იგება დათბუნება, მაგალითად მინერალური ბამბა. მის ზემოთ იგება დიფუზიური მემბრანა, რომელიც წყალს არ ატარებს, მაგრამ ორთქლს გარეთ უშვებს. ფენების არასწორი თანმიმდევრობა კონდენსატს და ობს იწვევს.',
+        ],
+      },
+      {
+        h2: '4. ვენტილაცია და კონდენსატი',
+        paragraphs: [
+          'მემბრანასა და საბურავ მასალას შორის საჭიროა სავენტილაციო ღრეჩო, რომელსაც კონტრლარტყა ქმნის. ჰაერი ქიმიდან და კარნიზიდან მოძრაობს და ტენს აშრობს. ვენტილაციის გარეშე ზამთარში საბურავის ქვეშ კონდენსატი გროვდება, რაც ხის კონსტრუქციას და დათბუნებას აზიანებს.',
+        ],
+      },
+      {
+        h2: '5. თოვლი, ქარი და რეგიონი',
+        paragraphs: [
+          'მთიან რეგიონებში სახურავი თოვლის დიდ დატვირთვას უძლებს, ამიტომ მყარი კონსტრუქცია და თოვლდამჭერები საჭიროა. ზღვისპირეთში წვიმა და ქარი მთავარი ფაქტორია, ამიტომ კარნიზები, ფურცლების დამაგრება და წყალსაწრეტი სისტემა განსაკუთრებით მნიშვნელოვანია. ქარიან ადგილებში საბურავი მასალის დამაგრება მწარმოებლის ინსტრუქციით კეთდება.',
+        ],
+      },
+      {
+        h2: '6. წყალსაწრეტები და დეტალები',
+        paragraphs: [
+          'სახურავის სისუსტე ხშირად დეტალებშია: ენდოვები, მილების და სარკმლების გარშემო მიერთებები, ქიმი და კარნიზი. წყალსაწრეტი ღარები და მილები წყალს საძირკვლიდან მოშორებით უნდა ატარებდეს. ამ კვანძების ხარისხი განსაზღვრავს, გაჟონავს თუ არა სახურავი წლების შემდეგ.',
+        ],
+      },
+      {
+        h2: '7. სამუშაოების თანმიმდევრობა',
+        paragraphs: [
+          'სახურავის მშენებლობა კედლების და ზედა სარტყლის დასრულების შემდეგ იწყება: მაუერლატი, ნივნივები, მემბრანა, კონტრლარტყა და ლარტყა, საბურავი მასალა, წყალსაწრეტები. დათბუნება და ორთქლის იზოლაცია ხშირად შიგნიდან, სახურავის დახურვის შემდეგ იგება. სწორი თანმიმდევრობა სახლს ნალექისგან იცავს შიდა სამუშაოების დაწყებამდე.',
+        ],
+      },
+      {
+        h2: '8. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD სახურავის მშენებლობას სახლის პროექტთან და რეგიონის პირობებთან ერთად განიხილავს: ვარჩევთ სახურავის ფორმას, კონსტრუქციას, ფენებს და საბურავ მასალას, შემდეგ ვამზადებთ ხარჯთაღრიცხვას და ეტაპების გრაფიკს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი სახურავი ჯობს კერძო სახლზე, ბრტყელი თუ დახრილი?',
+        a: 'საქართველოს უმეტეს რეგიონში დახრილი, რადგან წყალი და თოვლი თავისით ჩამოდის. ბრტყელი შესაძლებელია სწორი ჰიდროიზოლაციით.',
+      },
+      {
+        q: 'რა ფენებისგან შედგება თბილი სახურავი?',
+        a: 'ორთქლის იზოლაცია, დათბუნება, დიფუზიური მემბრანა, სავენტილაციო ღრეჩო და საბურავი მასალა.',
+      },
+      {
+        q: 'რატომ ჩნდება კონდენსატი სახურავის ქვეშ?',
+        a: 'ჩვეულებრივ ვენტილაციის ან ორთქლის იზოლაციის ნაკლის გამო.',
+      },
+      {
+        q: 'როდის იწყება სახურავის მშენებლობა?',
+        a: 'კედლების და ზედა სარტყლის დასრულების შემდეგ, შიდა სამუშაოებამდე.',
+      },
+      {
+        q: 'აშენებთ სახურავს ახალ სახლზე?',
+        a: 'დიახ, სახლის მშენებლობის ნაწილად ან ცალკე სამუშაოდ.',
+      },
+    ],
+    service: 'facade-roofing',
+    related: ['roofing-materials', 'house-construction-stages', 'roof-repair'],
+  },
 ];
 
 const en: Guide[] = [
@@ -13307,7 +13402,7 @@ const en: Guide[] = [
       },
     ],
     service: 'facade-roofing',
-    related: ['solar-panels', 'roof-repair', 'roof-leak'],
+    related: ['roof-construction', 'solar-panels', 'roof-repair'],
   },
   {
     slug: GUIDE_SLUGS[19],
@@ -22481,6 +22576,89 @@ const en: Guide[] = [
     ],
     service: 'renovation-interior',
     related: ['wall-leveling', 'wall-cracks', 'interior-insulation'],
+  },
+  {
+    slug: GUIDE_SLUGS[135],
+    metaTitle: 'Building a Roof on a New House: Structure, Insulation and Stages',
+    metaDescription:
+      'Building a roof on a private house: flat or pitched, timber rafters, vapour barrier and membrane, insulation, ventilation, snow and wind, gutters and the order of work.',
+    h1: 'Building a roof on a new house: what to know',
+    lead: 'The roof is the first part of a house to face rain, snow, wind and sun. Building it is not just choosing a covering: the structure, the order of layers, insulation and ventilation all matter. Here is how a roof is built on a new house, stage by stage.',
+    published: '2027-01-02',
+    sections: [
+      {
+        h2: '1. Flat or pitched roof',
+        paragraphs: [
+          'Pitched roofs are the most common in most of Georgia: water and snow run off on their own and an attic space appears. Flat roofs appear in modern architecture and can double as terraces, but need more precise waterproofing and a fall towards drains. The choice is made at the design stage as it changes loads on walls and slabs.',
+        ],
+      },
+      {
+        h2: '2. Structure: rafters and wall plate',
+        paragraphs: [
+          'A pitched roof frame is usually timber rafters resting on a wall plate fixed to the top of the wall. Timber should be dry and treated with antiseptic and fire retardant. Rafter size and spacing depend on span, pitch, covering and snow load, and are calculated by a structural engineer.',
+        ],
+      },
+      {
+        h2: '3. Layers: vapour barrier, insulation, membrane',
+        paragraphs: [
+          'A warm roof has several layers. A vapour barrier on the inside keeps room moisture out of the insulation. Insulation such as mineral wool goes between rafters. Above it, a breathable membrane keeps water out but lets vapour escape. The wrong order causes condensation and mould.',
+        ],
+      },
+      {
+        h2: '4. Ventilation and condensation',
+        paragraphs: [
+          'A ventilated gap formed by counter-battens is needed between the membrane and the covering. Air moves from eaves to ridge and dries moisture. Without it, condensation builds up under the covering in winter, damaging timber and insulation.',
+        ],
+      },
+      {
+        h2: '5. Snow, wind and region',
+        paragraphs: [
+          'In mountain regions the roof carries heavy snow, so a strong structure and snow guards are needed. On the coast, rain and wind dominate, so eaves, fixing and gutters matter most. In windy places the covering is fixed according to the manufacturer.',
+        ],
+      },
+      {
+        h2: '6. Gutters and details',
+        paragraphs: [
+          'Weak points are often details: valleys, flashings around chimneys and roof windows, ridge and eaves. Gutters and downpipes should take water away from the foundation. These junctions decide whether a roof leaks years later.',
+        ],
+      },
+      {
+        h2: '7. Order of work',
+        paragraphs: [
+          'Roof work starts after the walls and top ring beam: wall plate, rafters, membrane, battens, covering, gutters. Insulation and vapour barrier are often fitted from inside after the roof is closed. The right order protects the house from rain before interior work begins.',
+        ],
+      },
+      {
+        h2: '8. How we work',
+        paragraphs: [
+          'BAU BILD plans the roof with the house design and regional conditions: roof shape, structure, layers and covering, followed by an estimate and stage schedule.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which is better for a private house, flat or pitched?',
+        a: 'In most of Georgia pitched, as water and snow run off. Flat works with proper waterproofing.',
+      },
+      {
+        q: 'What layers make up a warm roof?',
+        a: 'Vapour barrier, insulation, breathable membrane, ventilated gap and covering.',
+      },
+      {
+        q: 'Why does condensation appear under a roof?',
+        a: 'Usually from poor ventilation or vapour barrier.',
+      },
+      {
+        q: 'When does roof construction start?',
+        a: 'After the walls and top ring beam, before interior work.',
+      },
+      {
+        q: 'Do you build roofs on new houses?',
+        a: 'Yes, as part of house construction or as a separate job.',
+      },
+    ],
+    service: 'facade-roofing',
+    related: ['roofing-materials', 'house-construction-stages', 'roof-repair'],
   },
 ];
 
