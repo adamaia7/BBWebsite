@@ -160,6 +160,7 @@ export const GUIDE_SLUGS = [
   'spring-renovation-prep',
   'plaster-types',
   'roof-construction',
+  'construction-site-safety',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -293,6 +294,13 @@ const ka: Guide[] = [
           'ამიტომ სახლის მშენებლობის დაგეგმვისას ღირს იმ კომპანიასთან მუშაობა, რომელიც ადგილობრივ კლიმატს და გრუნტს ითვალისწინებს, და პროექტი და ხარჯთაღრიცხვა კონკრეტული ნაკვეთისთვის მზადდება, არა შაბლონით.',
         ],
       },
+      {
+        h2: '14. რომელი ეტაპები შეიძლება წარიმართოს პარალელურად',
+        paragraphs: [
+          'სახლის მშენებლობის ეტაპები ერთმანეთს მკაცრად მიჰყვება, მაგრამ ზოგი სამუშაო ნაწილობრივ გადაიბმება. მაგალითად, სახურავის დახურვისა და ფანჯრების ჩასმის შემდეგ შიგნით შეიძლება დაიწყოს ელექტროობის და სანტექნიკის შავი გაყვანილობა, ხოლო გარეთ ფასადის სამუშაოები.',
+          'ზოგი ეტაპის გადაბმა კი არ შეიძლება: ბეტონმა სიმტკიცე უნდა მოიკრიბოს, ბათქაში და მოჭიმვა უნდა გაშრეს, ხოლო დამალული კომუნიკაციები მოპირკეთებამდე უნდა შემოწმდეს. სწორად დაგეგმილი გრაფიკი სახლის მშენებლობას აჩქარებს ხარისხის დაკარგვის გარეშე.',
+        ],
+      },
     ],
     faq: [
       {
@@ -339,9 +347,13 @@ const ka: Guide[] = [
         q: 'განსხვავდება სახლის მშენებლობა თბილისში და რეგიონებში?',
         a: 'ეტაპები იგივეა, მაგრამ დეტალები იცვლება: თბილისში ხშირად ფერდობი და საყრდენი კედლებია მთავარი, დასავლეთ საქართველოში ნესტი და გრუნტის წყალი, მთაში კი თოვლი და ყინვა.',
       },
+      {
+        q: 'შეიძლება სახლის მშენებლობის ეტაპები პარალელურად წარიმართოს?',
+        a: 'ნაწილობრივ: კონტურის დახურვის შემდეგ შიდა კომუნიკაციები და ფასადი ერთდროულად შეიძლება. ბეტონის და ბათქაშის შრობას კი დრო სჭირდება.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-23',
+    updated: '2027-01-02',
     related: ['house-construction-mtskheta', 'house-design', 'house-construction-cost'],
   },
   {
@@ -4705,7 +4717,7 @@ const ka: Guide[] = [
     ],
     service: 'residential-construction',
     updated: '2026-12-31',
-    related: ['house-construction-stages', 'apartment-building-construction', 'common-construction-mistakes'],
+    related: ['construction-site-safety', 'house-construction-stages', 'apartment-building-construction'],
   },
   {
     slug: GUIDE_SLUGS[45],
@@ -11946,6 +11958,89 @@ const ka: Guide[] = [
     service: 'facade-roofing',
     related: ['roofing-materials', 'house-construction-stages', 'roof-repair'],
   },
+  {
+    slug: GUIDE_SLUGS[136],
+    metaTitle: 'უსაფრთხოება სამშენებლო ობიექტზე: რა უნდა მოითხოვოს დამკვეთმა',
+    metaDescription:
+      'უსაფრთხოება მშენებლობაზე და რემონტისას: შემოღობვა, ხარაჩოები, ქვაბულები, ელექტროობა, მასალების შენახვა, მეზობლები და დამკვეთის ვიზიტი ობიექტზე. რა უნდა ჰკითხოთ სამშენებლო კომპანიას.',
+    h1: 'უსაფრთხოება სამშენებლო ობიექტზე: რა უნდა იცოდეს დამკვეთმა',
+    lead: 'სახლის მშენებლობისას ან ბინის რემონტისას უსაფრთხოებაზე პასუხისმგებლობა შემსრულებელს ეკისრება, მაგრამ დამკვეთს სჭირდება იცოდეს, რას უნდა ელოდოს და რა ჰკითხოს. მოწესრიგებული ობიექტი ნიშნავს ნაკლებ ტრავმას, ნაკლებ შეფერხებას და ნაკლებ პრობლემას მეზობლებთან. ამ სტატიაში მიმოვიხილავთ ძირითად საკითხებს.',
+    published: '2027-01-02',
+    sections: [
+      {
+        h2: '1. შემოღობვა და ობიექტზე შესვლა',
+        paragraphs: [
+          'სამშენებლო ობიექტი უნდა იყოს შემოღობილი და უცხო პირები, განსაკუთრებით ბავშვები, შიგნით თავისუფლად არ უნდა შედიოდნენ. შესასვლელთან სასურველია გამაფრთხილებელი ნიშნები. ბინის რემონტისას ეს ნიშნავს, რომ სადარბაზოში და კიბის უჯრედში მასალები და ნარჩენები გასასვლელს არ უნდა კეტავდეს.',
+        ],
+      },
+      {
+        h2: '2. ხარაჩოები და სიმაღლეზე მუშაობა',
+        paragraphs: [
+          'ფასადზე, სახურავზე და მაღალ ჭერთან მუშაობა ყველაზე სარისკოა. ხარაჩოები მყარ საფუძველზე უნდა იდგეს, მოაჯირებით და კედელზე დამაგრებით. სიმაღლეზე მომუშავეს სჭირდება დამცავი აღჭურვილობა. დამკვეთს შეუძლია ჰკითხოს კომპანიას, როგორ აწყობს და ამოწმებს ხარაჩოებს.',
+        ],
+      },
+      {
+        h2: '3. ქვაბულები და მიწის სამუშაოები',
+        paragraphs: [
+          'საძირკვლისთვის ან სარდაფისთვის ამოთხრილი ქვაბულის კედლები შეიძლება ჩამოიშალოს, განსაკუთრებით წვიმის შემდეგ და ფხვიერ გრუნტზე. ღრმა ქვაბულს სჭირდება ფერდის სწორი დახრა ან გამაგრება, ხოლო კიდეებთან მძიმე ტექნიკა და მასალა არ უნდა იდგეს. ეს მეზობელი შენობების საძირკველსაც იცავს.',
+        ],
+      },
+      {
+        h2: '4. ელექტროობა და ხელსაწყოები',
+        paragraphs: [
+          'დროებითი ელექტრომომარაგება დაცული უნდა იყოს ტენისგან და დაზიანებისგან, ავტომატური ამომრთველებით. გაცვეთილი კაბელები და დაუმიწებელი ხელსაწყოები ხშირი საფრთხეა. რემონტისას ძველი გაყვანილობის დემონტაჟი ძაბვის გამორთვის შემდეგ უნდა დაიწყოს.',
+        ],
+      },
+      {
+        h2: '5. მასალების შენახვა და ნარჩენები',
+        paragraphs: [
+          'ცემენტი, ბლოკები, არმატურა და ფილები სტაბილურად და მოწესრიგებულად უნდა ეწყოს, რომ არ წაიქცეს. სამშენებლო ნარჩენები რეგულარულად უნდა გაიტანონ. მოუწესრიგებელი ობიექტი ფეხის წამოკვრის და დაზიანების მთავარი მიზეზია და სამუშაოსაც ანელებს.',
+        ],
+      },
+      {
+        h2: '6. მეზობლები, მტვერი და ხმაური',
+        paragraphs: [
+          'ბინის რემონტისას და ქალაქში მშენებლობისას მნიშვნელოვანია მეზობლების დაცვა: მტვრის შეზღუდვა, ხმაურიანი სამუშაოების გონივრულ დროს შესრულება და საერთო სივრცის სისუფთავე. ეს უსაფრთხოების და კარგი ურთიერთობის საკითხია ერთდროულად.',
+        ],
+      },
+      {
+        h2: '7. დამკვეთის ვიზიტი ობიექტზე',
+        paragraphs: [
+          'როცა ობიექტის სანახავად მიდიხართ, წინასწარ შეუთანხმდით პასუხისმგებელ პირს, ჩაიცვით დახურული ფეხსაცმელი და მიჰყევით მის მითითებებს. ნუ ახვალთ ხარაჩოებზე და ნუ მიუახლოვდებით ქვაბულის კიდეს. ბავშვები ობიექტზე არ უნდა წაიყვანოთ.',
+        ],
+      },
+      {
+        h2: '8. რა ჰკითხოთ სამშენებლო კომპანიას',
+        paragraphs: [
+          'ხელშეკრულებამდე ჰკითხეთ: ვინ არის ობიექტზე პასუხისმგებელი, როგორ არის ორგანიზებული შემოღობვა და ხარაჩოები, რა დამცავ აღჭურვილობას იყენებენ მუშები და როგორ ხდება ნარჩენების გატანა. BAU BILD ამ საკითხებს სამუშაოს დაწყებამდე განიხილავს დამკვეთთან.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'ვინ აგებს პასუხს უსაფრთხოებაზე სამშენებლო ობიექტზე?',
+        a: 'ძირითადად შემსრულებელი კომპანია, თუმცა დამკვეთმა უნდა იცოდეს, რა მოითხოვოს.',
+      },
+      {
+        q: 'შემიძლია ობიექტზე მისვლა მშენებლობის დროს?',
+        a: 'დიახ, პასუხისმგებელ პირთან შეთანხმებით და მისი მითითებების დაცვით.',
+      },
+      {
+        q: 'რა არის ყველაზე სარისკო სამუშაო მშენებლობაზე?',
+        a: 'სიმაღლეზე მუშაობა, ღრმა ქვაბულები და ელექტრო სამუშაოები.',
+      },
+      {
+        q: 'როგორ დავიცვათ მეზობლები ბინის რემონტისას?',
+        a: 'მტვრის შეზღუდვით, ხმაურიანი სამუშაოების დაგეგმვით და საერთო სივრცის სისუფთავით.',
+      },
+      {
+        q: 'განიხილავთ უსაფრთხოებას სამუშაოს დაწყებამდე?',
+        a: 'დიახ, ობიექტის ორგანიზებას დამკვეთთან წინასწარ ვათანხმებთ.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['construction-supervision', 'choose-construction-company', 'construction-contract'],
+  },
 ];
 
 const en: Guide[] = [
@@ -15506,7 +15601,7 @@ const en: Guide[] = [
       },
     ],
     service: 'residential-construction',
-    related: ['house-construction-stages', 'apartment-building-construction', 'common-construction-mistakes'],
+    related: ['construction-site-safety', 'house-construction-stages', 'apartment-building-construction'],
   },
   {
     slug: GUIDE_SLUGS[45],
@@ -22659,6 +22754,89 @@ const en: Guide[] = [
     ],
     service: 'facade-roofing',
     related: ['roofing-materials', 'house-construction-stages', 'roof-repair'],
+  },
+  {
+    slug: GUIDE_SLUGS[136],
+    metaTitle: 'Construction Site Safety: What the Client Should Ask For',
+    metaDescription:
+      'Safety during construction and renovation: fencing, scaffolding, excavations, electrics, material storage, neighbours and client site visits. What to ask your construction company.',
+    h1: 'Construction site safety: what the client should know',
+    lead: 'Safety on a house build or apartment renovation is the contractor’s responsibility, but the client should know what to expect and what to ask. A well-organised site means fewer injuries, fewer delays and fewer problems with neighbours.',
+    published: '2027-01-02',
+    sections: [
+      {
+        h2: '1. Fencing and access',
+        paragraphs: [
+          'A site should be fenced, and strangers, especially children, should not wander in. Warning signs at the entrance help. In an apartment renovation, materials and waste should not block stairwells and exits.',
+        ],
+      },
+      {
+        h2: '2. Scaffolding and work at height',
+        paragraphs: [
+          'Work on facades, roofs and high ceilings carries the most risk. Scaffolding should stand on firm ground, with guard rails and ties to the wall, and workers at height need protective equipment. You can ask how the company erects and checks scaffolding.',
+        ],
+      },
+      {
+        h2: '3. Excavations and earthworks',
+        paragraphs: [
+          'Excavation walls for foundations or basements can collapse, especially after rain or in loose soil. Deep pits need proper slopes or shoring, and heavy machinery and materials should stay away from edges. This also protects neighbouring foundations.',
+        ],
+      },
+      {
+        h2: '4. Electrics and tools',
+        paragraphs: [
+          'Temporary power should be protected from moisture and damage, with circuit breakers. Worn cables and ungrounded tools are common hazards. Old wiring should be removed only after the power is off.',
+        ],
+      },
+      {
+        h2: '5. Material storage and waste',
+        paragraphs: [
+          'Cement, blocks, rebar and tiles should be stacked stably so they cannot fall. Waste should be removed regularly. A messy site causes trips and injuries and slows work.',
+        ],
+      },
+      {
+        h2: '6. Neighbours, dust and noise',
+        paragraphs: [
+          'In renovations and city builds, protect neighbours by limiting dust, scheduling noisy work reasonably and keeping shared areas clean. It is both a safety and a relationship issue.',
+        ],
+      },
+      {
+        h2: '7. Client site visits',
+        paragraphs: [
+          'Arrange visits with the person in charge, wear closed shoes and follow their instructions. Do not climb scaffolding or approach excavation edges, and do not bring children.',
+        ],
+      },
+      {
+        h2: '8. What to ask your construction company',
+        paragraphs: [
+          'Before signing, ask who is responsible on site, how fencing and scaffolding are organised, what protective equipment workers use and how waste is removed. BAU BILD discusses these points with the client before work starts.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Who is responsible for safety on a construction site?',
+        a: 'Mainly the contractor, though the client should know what to ask for.',
+      },
+      {
+        q: 'Can I visit the site during construction?',
+        a: 'Yes, by arrangement with the person in charge and following their instructions.',
+      },
+      {
+        q: 'What is the riskiest work on a building site?',
+        a: 'Work at height, deep excavations and electrical work.',
+      },
+      {
+        q: 'How can neighbours be protected during a renovation?',
+        a: 'By limiting dust, scheduling noisy work and keeping shared areas clean.',
+      },
+      {
+        q: 'Do you discuss safety before starting?',
+        a: 'Yes, we agree site organisation with the client in advance.',
+      },
+    ],
+    service: 'residential-construction',
+    related: ['construction-supervision', 'choose-construction-company', 'construction-contract'],
   },
 ];
 
