@@ -161,6 +161,7 @@ export const GUIDE_SLUGS = [
   'plaster-types',
   'roof-construction',
   'construction-site-safety',
+  'gym-renovation',
 ] as const;
 
 export function guideUrl(lang: Lang, slug?: string): string {
@@ -1528,7 +1529,7 @@ const ka: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-12-24',
-    related: ['rented-space-renovation', 'office-renovation', 'reading-an-estimate'],
+    related: ['gym-renovation', 'rented-space-renovation', 'office-renovation'],
   },
   {
     slug: GUIDE_SLUGS[12],
@@ -2672,6 +2673,13 @@ const ka: Guide[] = [
           'ზამთარში მნიშვნელოვანია, რომ ბათქაში და მოჭიმვა არ გაიყინოს და ძალიან სწრაფადაც არ გაშრეს გამათბობლებისგან. ამიტომ სითბო თანაბრად ნაწილდება, ფანჯრები კი მოკლე დროით იღება.',
         ],
       },
+      {
+        h2: '9. მშენებლობა ზამთარში თბილისში და დაბლობ რეგიონებში',
+        paragraphs: [
+          'თბილისში და დაბლობ რეგიონებში ზამთარი შედარებით რბილია, ამიტომ სახლის მშენებლობა ხშირად არ ჩერდება. ყინვიანი დღეები მაინც გვხვდება, განსაკუთრებით ღამით, და ბეტონის ჩასხმა, წყობა და ლესვა ამინდის პროგნოზის მიხედვით იგეგმება. ქარი და წვიმა სახურავის და ფასადის სამუშაოებს უფრო ხშირად აფერხებს, ვიდრე სიცივე.',
+          'მთიან რეგიონებში კი თოვლი და ხანგრძლივი ყინვა გარე სამუშაოებს ზღუდავს და ზამთარი უფრო მეტად დაგეგმვის, პროექტის და ნებართვის მომზადების დროა. ორივე შემთხვევაში სამშენებლო კომპანია გრაფიკს რეგიონის მიხედვით ადგენს.',
+        ],
+      },
     ],
     faq: [
       {
@@ -2694,9 +2702,13 @@ const ka: Guide[] = [
         q: 'რომელი სამუშაოები ჯობს ზამთარში?',
         a: 'შიდა სამუშაოები დახურულ, გამთბარ შენობაში: ტიხრები, ინჟინერია, თაბაშირმუყაო, ფილა და შეღებვა. გარე სველი სამუშაოები, მაგალითად ფასადის ბათქაში, უმჯობესია თბილ სეზონზე გადავიდეს.',
       },
+      {
+        q: 'შეიძლება მშენებლობა ზამთარში თბილისში?',
+        a: 'ხშირად დიახ, რადგან ზამთარი რბილია. ბეტონის და სველი სამუშაოები ყინვიან დღეებში ამინდის მიხედვით იგეგმება.',
+      },
     ],
     service: 'residential-construction',
-    updated: '2026-12-09',
+    updated: '2027-01-02',
     related: ['winter-interior-renovation', 'house-construction-borjomi-bakuriani', 'house-construction-stages'],
   },
   {
@@ -12041,6 +12053,83 @@ const ka: Guide[] = [
     service: 'residential-construction',
     related: ['construction-supervision', 'choose-construction-company', 'construction-contract'],
   },
+  {
+    slug: GUIDE_SLUGS[137],
+    metaTitle: 'სპორტული დარბაზის მოწყობა და რემონტი: იატაკი, ხმა და ვენტილაცია',
+    metaDescription:
+      'სპორტული დარბაზის ან ფიტნეს სივრცის რემონტი: შენობის შერჩევა, გადახურვის დატვირთვა, დარტყმაგამძლე იატაკი, ხმის და ვიბრაციის იზოლაცია, ვენტილაცია, გასახდელები და სველი წერტილები, განათება.',
+    h1: 'სპორტული დარბაზის მოწყობა და რემონტი',
+    lead: 'სპორტული დარბაზის რემონტი ჩვეულებრივი ოფისის ან მაღაზიის რემონტისგან განსხვავდება. მძიმე ტრენაჟორები, დავარდნილი ჰანტელები, მუსიკა და ბევრი ადამიანი ერთად ოთახზე, იატაკზე და მეზობლებზე დამატებით დატვირთვას ქმნის. ამ სტატიაში აგიხსნით, რა უნდა გაითვალისწინოთ ფიტნეს სივრცის მოწყობისას.',
+    published: '2027-01-02',
+    sections: [
+      {
+        h2: '1. შენობის შერჩევა და დატვირთვა',
+        paragraphs: [
+          'დარბაზისთვის სივრცის არჩევამდე უნდა შემოწმდეს გადახურვის მზიდუნარიანობა, განსაკუთრებით თუ დარბაზი პირველ სართულზე მაღლა იგეგმება. თავისუფალი ძალოსნობის ზონა და მძიმე ტრენაჟორები კონცენტრირებულ დატვირთვას ქმნის. პირველი სართული ან სარდაფი ხშირად უფრო მარტივი გამოსავალია, რადგან ვიბრაცია და ხმა ნაკლებად ვრცელდება.',
+        ],
+      },
+      {
+        h2: '2. იატაკი',
+        paragraphs: [
+          'სხვადასხვა ზონას განსხვავებული იატაკი სჭირდება. ძალოსნობის ზონაში იგება სქელი რეზინის ფილები, რომლებიც დარტყმას შთანთქავს და გადახურვას იცავს. ჯგუფური ვარჯიშისთვის ჯობს ელასტიური საფარი, ხოლო კარდიო ზონაში საკმარისია მყარი, გასაწმენდად მარტივი ზედაპირი. იატაკის ქვეშ ფუძე სწორი და მტკიცე უნდა იყოს.',
+        ],
+      },
+      {
+        h2: '3. ხმის და ვიბრაციის იზოლაცია',
+        paragraphs: [
+          'საცხოვრებელ კორპუსში ან ოფისებთან ახლოს მდებარე დარბაზში ხმა და ვიბრაცია ყველაზე ხშირი პრობლემაა. გამოიყენება მცურავი იატაკი, ვიბროსაიზოლაციო საფენები, ჭერის და კედლების აკუსტიკური მოპირკეთება. მუსიკის სისტემის და ძალოსნობის ზონის განლაგება მეზობელი სივრცეებიდან მოშორებით პრობლემის დიდ ნაწილს ამცირებს.',
+        ],
+      },
+      {
+        h2: '4. ვენტილაცია და კონდიცირება',
+        paragraphs: [
+          'ვარჯიშის დროს ადამიანები ბევრ სითბოს და ტენს გამოყოფენ, ამიტომ დარბაზს სჭირდება მიმწოდ-გამწოვი ვენტილაცია და კონდიცირება. ფანჯრების გაღება საკმარისი არ არის. ვენტილაცია სივრცის ზომას და ერთდროულად მყოფი ადამიანების რაოდენობას უნდა შეესაბამებოდეს.',
+        ],
+      },
+      {
+        h2: '5. გასახდელები და სველი წერტილები',
+        paragraphs: [
+          'გასახდელებს, საშხაპეებს და სველ წერტილებს სჭირდება საიმედო ჰიდროიზოლაცია, ტენგამძლე მასალები და ძლიერი გამწოვი. კანალიზაციის და წყლის მიერთების შესაძლებლობა შენობის შერჩევისას უნდა შემოწმდეს, რადგან მოგვიანებით მათი გადატანა რთულია.',
+        ],
+      },
+      {
+        h2: '6. განათება, სარკეები და ელექტროობა',
+        paragraphs: [
+          'დარბაზში საჭიროა თანაბარი, არამბრწყინავი განათება. სარკეები კედელზე მყარად უნდა დამაგრდეს. ელექტრო ტრენაჟორებისთვის, აუდიოსისტემისთვის და კონდიცირებისთვის ელექტროქსელი წინასწარ უნდა დაიგეგმოს საკმარისი სიმძლავრით და ცალკე ხაზებით.',
+        ],
+      },
+      {
+        h2: '7. როგორ ვმუშაობთ',
+        paragraphs: [
+          'BAU BILD სპორტული დარბაზის რემონტს სივრცის დათვალიერებით იწყებს: ვამოწმებთ გადახურვას, კომუნიკაციებს და მეზობელ სივრცეებს, შემდეგ ვამზადებთ ზონირებას, ხარჯთაღრიცხვას და სამუშაოების გრაფიკს.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'რომელი სართული ჯობს სპორტული დარბაზისთვის?',
+        a: 'ხშირად პირველი სართული ან სარდაფი, რადგან დატვირთვა და ვიბრაცია ნაკლებ პრობლემას ქმნის.',
+      },
+      {
+        q: 'რა იატაკი ჯობს ძალოსნობის ზონაში?',
+        a: 'სქელი რეზინის ფილები, რომლებიც დარტყმას შთანთქავს.',
+      },
+      {
+        q: 'როგორ შევამციროთ ხმა მეზობლებისთვის?',
+        a: 'მცურავი იატაკით, ვიბროსაიზოლაციით, აკუსტიკური მოპირკეთებით და ზონების სწორი განლაგებით.',
+      },
+      {
+        q: 'საჭიროა დარბაზში ვენტილაცია?',
+        a: 'დიახ, მიმწოდ-გამწოვი ვენტილაცია და კონდიცირება აუცილებელია.',
+      },
+      {
+        q: 'აკეთებთ სპორტული დარბაზის რემონტს?',
+        a: 'დიახ, კომერციული ფართების რემონტის ნაწილად.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'office-renovation', 'renovation-neighbors'],
+  },
 ];
 
 const en: Guide[] = [
@@ -12963,7 +13052,7 @@ const en: Guide[] = [
     ],
     service: 'commercial-construction',
     updated: '2026-11-24',
-    related: ['rented-space-renovation', 'office-renovation', 'reading-an-estimate'],
+    related: ['gym-renovation', 'rented-space-renovation', 'office-renovation'],
   },
   {
     slug: GUIDE_SLUGS[12],
@@ -22837,6 +22926,83 @@ const en: Guide[] = [
     ],
     service: 'residential-construction',
     related: ['construction-supervision', 'choose-construction-company', 'construction-contract'],
+  },
+  {
+    slug: GUIDE_SLUGS[137],
+    metaTitle: 'Gym Fit-Out and Renovation: Flooring, Sound and Ventilation',
+    metaDescription:
+      'Renovating a gym or fitness space: choosing the building, floor loads, impact flooring, sound and vibration insulation, ventilation, changing rooms and showers, lighting.',
+    h1: 'Gym fit-out and renovation',
+    lead: 'A gym renovation differs from an ordinary office or shop fit-out. Heavy machines, dropped weights, music and many people add load to the floor, the structure and the neighbours. Here is what to consider when fitting out a fitness space.',
+    published: '2027-01-02',
+    sections: [
+      {
+        h2: '1. Choosing the building and loads',
+        paragraphs: [
+          'Before choosing a space, check the floor slab capacity, especially above the ground floor. Free-weight areas and heavy machines create concentrated loads. A ground floor or basement is often simpler, as vibration and noise travel less.',
+        ],
+      },
+      {
+        h2: '2. Flooring',
+        paragraphs: [
+          'Different zones need different floors. Free-weight areas get thick rubber tiles that absorb impact and protect the slab. Group classes suit a sprung surface, and cardio zones need a firm, easy-clean floor. The base must be level and solid.',
+        ],
+      },
+      {
+        h2: '3. Sound and vibration insulation',
+        paragraphs: [
+          'Near homes or offices, noise and vibration are the main issue. Floating floors, anti-vibration underlays and acoustic wall and ceiling finishes are used. Placing speakers and the weights area away from neighbours solves much of the problem.',
+        ],
+      },
+      {
+        h2: '4. Ventilation and air conditioning',
+        paragraphs: [
+          'Exercise produces a lot of heat and moisture, so a gym needs mechanical supply and extract ventilation plus cooling. Opening windows is not enough. The system should match the size and the number of people at once.',
+        ],
+      },
+      {
+        h2: '5. Changing rooms and showers',
+        paragraphs: [
+          'Changing rooms and showers need reliable waterproofing, moisture-resistant materials and strong extraction. Check drainage and water connections when choosing the building, as moving them later is hard.',
+        ],
+      },
+      {
+        h2: '6. Lighting, mirrors and electrics',
+        paragraphs: [
+          'Gyms need even, glare-free lighting. Mirrors must be fixed securely. Plan electrical capacity and separate circuits for powered machines, audio and air conditioning in advance.',
+        ],
+      },
+      {
+        h2: '7. How we work',
+        paragraphs: [
+          'BAU BILD starts a gym renovation with a site visit to check the slab, services and neighbouring spaces, then prepares zoning, an estimate and a schedule.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Which floor is best for a gym?',
+        a: 'Often the ground floor or basement, where loads and vibration cause fewer problems.',
+      },
+      {
+        q: 'What flooring suits a free-weight area?',
+        a: 'Thick rubber tiles that absorb impact.',
+      },
+      {
+        q: 'How can noise for neighbours be reduced?',
+        a: 'With floating floors, anti-vibration layers, acoustic finishes and careful zoning.',
+      },
+      {
+        q: 'Does a gym need ventilation?',
+        a: 'Yes, mechanical ventilation and cooling are essential.',
+      },
+      {
+        q: 'Do you renovate gyms?',
+        a: 'Yes, as part of commercial space renovations.',
+      },
+    ],
+    service: 'commercial-construction',
+    related: ['commercial-fit-out', 'office-renovation', 'renovation-neighbors'],
   },
 ];
 
